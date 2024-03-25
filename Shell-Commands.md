@@ -13,3 +13,9 @@ Plugins used:
     - In the **General tab**, set an **Alias** for the command (e.g., "tasks_today"). You will be able to execute this from a slash command.
     - In the **Output tab**, change **Output channel for stdout** to **Current file: caret position**.
 4. Copy the command's URI (using the link (🔗) icon under each command).
+
+**Examples**
+
+- Calendar events for today, via [https://hasseg.org/icalBuddy/](icalBuddy)
+- Git Activity via [gitactivity2md](https://github.com/chrisgurney/gitactivity2md/)
+- Things3 tasks via [things2md](https://github.com/chrisgurney/things2md/)
