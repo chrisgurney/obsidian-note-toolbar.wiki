@@ -2,7 +2,7 @@
 
 Plugins used:
 
-- [Shell Commands](https://github.com/Taitava/obsidian-shellcommands) (install via Community Plugins: Shell Commands)
+- [Shell Commands](https://github.com/Taitava/obsidian-shellcommands) (install via `Community Plugins: Shell Commands`)
 
 **Steps** (to get the URL)
 
