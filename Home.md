@@ -1,3 +1,5 @@
 Welcome to the obsidian-note-toolbar wiki!
 
-Here are some detailed examples of toolbar usage. [Share your own](/discussions), and I'll add them here!
+Here are some detailed examples of toolbar usage. [Share your own](https://github.com/chrisgurney/obsidian-note-toolbar/discussions), and I'll add them here!
+
+- [Templates](Templates)
