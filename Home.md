@@ -2,4 +2,6 @@ Welcome to the obsidian-note-toolbar wiki!
 
 Here are some detailed examples of toolbar usage. [Share your own](https://github.com/chrisgurney/obsidian-note-toolbar/discussions), and I'll add them here!
 
+- [Bookmarks](Bookmarks)
+- [Daily Notes](Daily-Notes)
 - [Templates](Templates)
