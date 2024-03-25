@@ -1,4 +1,4 @@
-## *Select a template and insert it at my cursor position.*
+## Select a template and insert it at my cursor position.
 
 Plugins used: [Templater](obsidian://show-plugin?id=templater-obsidian) and [Advanced URI](obsidian://show-plugin?id=obsidian-advanced-uri)
 
