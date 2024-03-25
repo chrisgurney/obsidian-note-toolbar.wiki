@@ -11,4 +11,4 @@ The intent of this wiki is to share more detailed examples of how the toolbar ca
 
 Options to explore:
 
-- [https://github.com/macstories/obsidian-shortcut-launcher]()
+- [[https://github.com/macstories/obsidian-shortcut-launcher]]
