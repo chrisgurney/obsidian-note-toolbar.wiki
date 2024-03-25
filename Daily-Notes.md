@@ -1,6 +1,9 @@
 ## Open today's daily note
 
-**Plugins used**: Core _Daily notes_ plugin and [Advanced URI](obsidian://show-plugin?id=obsidian-advanced-uri)
+**Plugins used**
+
+- Core _Daily notes_ plugin
+- [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (install via Community plugins: Advanced URI)
 
 **Steps** (to get the URL)
 
