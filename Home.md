@@ -6,4 +6,5 @@ Here are some detailed examples of toolbar usage. [Share your own](https://githu
 
 - [Bookmarks](Bookmarks)
 - [Daily Notes](Daily-Notes)
+- [Shell Commands](Shell-Commands)
 - [Templates](Templates)
