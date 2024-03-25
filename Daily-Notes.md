@@ -1,4 +1,4 @@
-## Open today's daily note.
+## Open today's daily note
 
 **Plugins used**: Core _Daily notes_ plugin and [Advanced URI](obsidian://show-plugin?id=obsidian-advanced-uri)
 
@@ -13,7 +13,7 @@
 obsidian://advanced-uri?vault=MyVault&commandid=daily-notes
 ```
 
-## ← Go to previous daily note.
+## ← Go to previous daily note
 
 Repeat the steps above, but select the command: `Daily notes: Open previous daily note`. Example:
 
@@ -21,7 +21,7 @@ Repeat the steps above, but select the command: `Daily notes: Open previous dail
 obsidian://advanced-uri?vault=MyVault&commandid=daily-notes%253Agoto-prev
 ```
 
-## → Go to next daily note.
+## → Go to next daily note
 
 Repeat the steps above, but select the command: `Daily notes: Open next daily note`. Example:
 
