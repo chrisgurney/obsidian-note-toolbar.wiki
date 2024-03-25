@@ -1,0 +1,32 @@
+## 📅 Daily Notes
+
+### *Open today's daily note.*
+
+**Plugins used**: Core _Daily notes_ plugin and [Advanced URI](obsidian://show-plugin?id=obsidian-advanced-uri)
+
+**Steps** (to get the URL)
+
+1. In any note, run the command: `/Advanced URI: copy URI for command`
+2. Select: `<Don't specify a file>`
+3. Select: `Daily notes: Open today's daily note`
+4. Paste the URL into the toolbar item URL. Example:
+
+```
+obsidian://advanced-uri?vault=MyVault&commandid=daily-notes
+```
+
+### ← *Go to previous daily note.
+
+Repeat the steps above, but select the command: `Daily notes: Open previous daily note`. Example:
+
+```
+obsidian://advanced-uri?vault=MyVault&commandid=daily-notes%253Agoto-prev
+```
+
+### → *Go to next daily note.*
+
+Repeat the steps above, but select the command: `Daily notes: Open next daily note`. Example:
+
+```
+obsidian://advanced-uri?vault=MyVault&commandid=daily-notes%253Agoto-next
+```
