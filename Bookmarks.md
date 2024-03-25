@@ -2,7 +2,7 @@
 
 **Plugins used**
 
-- [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (install via Community plugins: Advanced URI)
+- [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (install via `Community plugins: Advanced URI`)
 
 **Steps**
 
@@ -21,7 +21,7 @@ Using [note toolbar callouts](https://github.com/chrisgurney/obsidian-note-toolb
 
 **Plugins used**:
 
-- [Dataview](https://github.com/blacksmithgu/obsidian-dataview)
+- [Dataview](https://github.com/blacksmithgu/obsidian-dataview) (install via `Community Plugins: Dataview`)
 
 **Example Note Toolbar Callout**
 
