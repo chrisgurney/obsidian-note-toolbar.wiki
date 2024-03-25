@@ -1,6 +1,8 @@
 ## Open the bookmarks view
 
-**Plugins used**: [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (Community plugins: Advanced URI)
+**Plugins used**
+
+- [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (install via Community plugins: Advanced URI)
 
 **Steps**
 
