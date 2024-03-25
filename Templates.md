@@ -2,7 +2,7 @@
 
 Plugins used:
 
-- [Templater](obsidian://show-plugin?id=templater-obsidian) (install via Community plugins: Templater)
+- [Templater](https://github.com/SilentVoid13/Templater) (install via Community plugins: Templater)
 - [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (install via Community plugins: Advanced URI)
 
 **Steps** (to get the URL)
