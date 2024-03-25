@@ -1,6 +1,8 @@
 ## Execute any shell command and insert its output at your cursor position
 
-Plugins used: [Shell Commands](obsidian://show-plugin?id=obsidian-shellcommands)
+Plugins used:
+
+- [Shell Commands](https://github.com/Taitava/obsidian-shellcommands) (install via Community Plugins: Shell Commands)
 
 **Steps** (to get the URL)
 
