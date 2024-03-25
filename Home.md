@@ -8,3 +8,7 @@ The intent of this wiki is to share more detailed examples of how the toolbar ca
 - [Daily Notes](Daily-Notes)
 - [Shell Commands](Shell-Commands)
 - [Templates](Templates)
+
+Options to explore:
+
+- [https://github.com/macstories/obsidian-shortcut-launcher]
