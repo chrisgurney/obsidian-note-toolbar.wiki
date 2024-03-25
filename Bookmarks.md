@@ -13,7 +13,7 @@
 obsidian://advanced-uri?vault=MyVault&commandid=bookmarks%253Aopen
 ```
 
-## Generate a toolbar callout containing your top bookmarks
+## Generate a toolbar callout containing your bookmarks
 
 Using note toolbar callouts, you can dynamically generate a toolbar containing bookmarks.
 Works well if you have a small amount of bookmarks.
