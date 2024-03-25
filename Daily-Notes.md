@@ -3,7 +3,7 @@
 **Plugins used**
 
 - Core _Daily notes_ plugin
-- [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (install via Community plugins: Advanced URI)
+- [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (install via `Community Plugins: Advanced URI`)
 
 **Steps** (to get the URL)
 
