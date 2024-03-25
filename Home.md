@@ -1,8 +1,8 @@
-Welcome to the obsidian-note-toolbar wiki!
+The intent of this wiki is to share more detailed examples of how the toolbar can be used.
 
 ## Example Toolbar Items
 
-Here are some detailed examples of toolbar usage. [Share your own](https://github.com/chrisgurney/obsidian-note-toolbar/discussions), and I'll add them here!
+[Share your own examples](https://github.com/chrisgurney/obsidian-note-toolbar/discussions), and I'll add them here!
 
 - [Bookmarks](Bookmarks)
 - [Daily Notes](Daily-Notes)
