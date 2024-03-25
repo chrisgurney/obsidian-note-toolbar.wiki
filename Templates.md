@@ -1,6 +1,9 @@
 ## Select a template and insert it at my cursor position
 
-Plugins used: [Templater](obsidian://show-plugin?id=templater-obsidian) and [Advanced URI](obsidian://show-plugin?id=obsidian-advanced-uri)
+Plugins used:
+
+- [Templater](obsidian://show-plugin?id=templater-obsidian) (install via Community plugins: Templater)
+- [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (install via Community plugins: Advanced URI)
 
 **Steps** (to get the URL)
 
