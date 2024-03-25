@@ -1,4 +1,4 @@
-The intent of this wiki is to share more detailed examples of how the toolbar can be used.
+The intent of this wiki is to share more detailed examples of how the toolbar can be used, and further information about configuration.
 
 ## Example Toolbar Items
 
