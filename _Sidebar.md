@@ -1,4 +1,4 @@
-User Guide
+[[User Guide|Home]]
 - [[Creating toolbars]]
 - [[Defining where to show toolbars]]
 - [[Note Toolbar Callouts]]
