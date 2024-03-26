@@ -4,3 +4,6 @@ Examples
 - [[Navigation]]
 - [[Shell Commands]]
 - [[Templates]]
+
+Support
+- [[Troubleshooting]]
