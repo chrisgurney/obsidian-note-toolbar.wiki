@@ -20,9 +20,11 @@ Add each item to your toolbar:
 | Hide on mobile | Enable this to simplify your experience on mobile due to limited screen real-estate, or for items that just don't work on mobile (e.g., [[Shell Commands]]). |
 | Hide on desktop | If you have items you prefer not to see on desktop. |
 
-### URLs
+### URL or note
 
 Toolbar items can link to notes, or URLs (linking to internal or external locations). See [[Examples]] for directions on how to generate URLs.
+
+#### Variables
 
 The following variables are supported, which are substituted on click:
 
