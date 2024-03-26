@@ -1,4 +1,4 @@
-## Select a template and insert it at my cursor position
+## _Example:_ Select a template and insert it at my cursor position
 
 Plugins used:
 
