@@ -65,4 +65,4 @@ _Notes on precedence:_
 - Styles are applied in the order you add them in settings. Per how CSS works, styles later in the lists take precedence.
 - In case it helps, styles are defined alphabetically in [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css) (with the exception of float being at the top).
 
-**Next: [[Defining where to show toolbars]]**
+**Next: [[Defining where to show toolbars]] →**
