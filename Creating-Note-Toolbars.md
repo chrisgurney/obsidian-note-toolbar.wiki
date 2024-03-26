@@ -1,10 +1,10 @@
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/settings_edit_toolbar.png" title="Edit Toolbar dialog, showing name, items, styles, and a delete button" width="800"/>
 
-### Name
+## Name
 
 Give your toolbar a name. This name will be used from your note properties, or when mapping folders (see below).
 
-### Items
+## Items
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/settings_edit_toolbar_item.png" title="Edit Toolbar Item form, showing label, tooltip, link, and a visibility toggles for desktop and mobile" width="800"/>
 
@@ -18,7 +18,7 @@ Add each item to your toolbar:
 | Hide on mobile | Enable this to simplify your experience on mobile due to limited screen real-estate, or for items that just don't work on mobile (e.g., [[Shell Commands]]). |
 | Hide on desktop | If you have items you prefer not to see on desktop. |
 
-#### URLs
+### URLs
 
 Toolbar items can link to notes, or URLs (linking to internal or external locations). For examples, and directions on how to generate URLs, see [the wiki](Home).
 
@@ -33,7 +33,7 @@ Variable values are [encoded](https://developer.mozilla.org/en-US/docs/Web/JavaS
 
 [Let me know](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) what else you might want to add.
 
-### Styles
+## Styles
 
 Styles define how the toolbar will look (and behave).
 
