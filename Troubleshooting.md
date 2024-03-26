@@ -18,7 +18,7 @@ If you prefer to workaround any issues in the short term, styling is handled in 
 
 ## Plugin support
 
-If you're having an issue with a particular plugin, please see their respective help documentation.
+If you're having an issue with a particular plugin, please refer to their help documentation.
 
 ## Still need help? 🛟
 
