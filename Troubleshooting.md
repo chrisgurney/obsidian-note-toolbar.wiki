@@ -6,7 +6,7 @@ You can also link to items within your vault by getting a URL to a note (`Copy O
 
 ## The styling of my toolbar looks weird...
 
-First look at notes in the [[Styles]] documentation around precedence.
+First look at notes in the [[Styles|Creating-Toolbars#Styles]] documentation around precedence.
 
 However, if you use other plugins or themes that modify how callouts behave or look, they _may_ have an effect on this plugin. 
 
