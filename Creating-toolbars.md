@@ -29,9 +29,9 @@ The following variables are supported, which are substituted on click:
 | `{{note_title}}` | The title (a.k.a. basename) of the current note. |
 | `{{prop_NAME}}` | Property in the current note with the given name. If the property does not exist, the variable will not be substitued. e.g., if you have a property called "date" use `{{prop_date}}` |
 
-Variable values are [encoded](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent) for safety.
+Variable values are [encoded](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent) for safety, if your link is determined to be a URL (e.g., `protocol://...`, `localhost:8080`).
 
-[Let me know](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) what else you might want to add.
+[Let me know](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) if you have ideas for variables you would like to see added.
 
 ## Styles
 
