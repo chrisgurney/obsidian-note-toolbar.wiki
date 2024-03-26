@@ -14,4 +14,4 @@ Options to explore:
 
 # Troubleshooting
 
-[[Troubleshooting]]
+See [[Troubleshooting]]
