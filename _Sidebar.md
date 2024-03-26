@@ -2,7 +2,7 @@ User Guide
 - [[Creating Note Toolbars]]
 - [[Note Toolbar Callouts]]
 
-[[Examples]]
+Examples
 - [[Bookmarks]]
 - [[Daily Notes]]
 - [[Navigation]]
