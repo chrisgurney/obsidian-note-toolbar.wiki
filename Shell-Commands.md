@@ -1,6 +1,6 @@
 ## Execute any shell command and insert its output at your cursor position
 
-**Plugins used** 🧩
+🧩 **Plugins used:**
 
 - [Shell Commands](https://github.com/Taitava/obsidian-shellcommands) (install via `Community Plugins: Shell Commands`)
 
