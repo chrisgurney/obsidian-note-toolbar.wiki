@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## I want to link a toolbar item to a note...
 
 Simply enter the name of the note in the URL. If it doesn't exist on click, a new one will be created (per Obsidian's default behavior).
