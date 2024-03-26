@@ -33,3 +33,7 @@ Using [[Note Toolbar Callouts]], you can dynamically generate a toolbar containi
 > SORT file.name
 > ```
 ```
+
+## Need help? 🛟
+
+[Log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) or [ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
