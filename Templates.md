@@ -15,3 +15,7 @@
 ```
 obsidian://advanced-uri?vault=MyVault&commandid=templater-obsidian%253Ainsert-templater
 ```
+
+## Need help? 🛟
+
+[Log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) or [ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
