@@ -1,6 +1,6 @@
 ## _Example:_ Select a template and insert it at my cursor position
 
-Plugins used:
+**Plugins used** 🧩
 
 - [Templater](https://github.com/SilentVoid13/Templater) (install via `Community Plugins: Templater`)
 - [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (install via `Community Plugins: Advanced URI`)
