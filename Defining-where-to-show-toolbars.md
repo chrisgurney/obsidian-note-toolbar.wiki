@@ -17,3 +17,5 @@ For example, if your daily notes are all in the same root folder, just specify t
 _Notes on precedence_:
 - Notes are matched to folders starting from the top of the list.
 - If you have a property on a given note, it will override the folder mapping.
+
+**Next: [[Note Toolbar Callouts]]→**
