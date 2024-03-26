@@ -5,7 +5,7 @@
 
 # Examples
 
-See [[Examples]] for ideas on how to use Note Toolbar, including for [[Bookmarks]], [[Daily Notes]], [[Navigation]], and more! [Share your own examples](https://github.com/chrisgurney/obsidian-note-toolbar/discussions), and I'll add them here!
+See [[Examples]] for ideas on how to use Note Toolbar, including for [[Bookmarks]], [[Daily Notes]], [[Navigation]], and more!
 
 # Support 🛟
 
