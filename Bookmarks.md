@@ -17,7 +17,7 @@ obsidian://advanced-uri?vault=MyVault&commandid=bookmarks%253Aopen
 
 ## Generate a toolbar callout containing your bookmarks
 
-Using [note toolbar callouts](https://github.com/chrisgurney/obsidian-note-toolbar#note-toolbar-callouts), you can dynamically generate a toolbar containing bookmarks. (This example works best if you have a small amount of bookmarks.)
+Using [[Note Toolbar Callouts]], you can dynamically generate a toolbar containing bookmarks. (This example works best if you have a small amount of bookmarks.)
 
 **Plugins used**:
 
