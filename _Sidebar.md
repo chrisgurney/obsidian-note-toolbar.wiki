@@ -10,5 +10,5 @@
 - [[Shell Commands]]
 - [[Templates]]
 
-Support
+[[Support]]
 - [[Troubleshooting]]
