@@ -1,4 +1,4 @@
-# Features
+# User Guide
 
 - [[Note Toolbar Callouts]]
 
