@@ -20,7 +20,7 @@ Add each item to your toolbar:
 
 ### URLs
 
-Toolbar items can link to notes, or URLs (linking to internal or external locations). For examples, and directions on how to generate URLs, see [the wiki](Home).
+Toolbar items can link to notes, or URLs (linking to internal or external locations). See [[Examples]] for directions on how to generate URLs.
 
 The following variables are supported, which are substituted on click:
 
