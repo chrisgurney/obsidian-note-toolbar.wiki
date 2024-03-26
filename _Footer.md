@@ -1,1 +1,1 @@
-### [[User Guide|Home]] • [[Examples]] • [[Support]]
+### Note Toolbar: [[User Guide|Home]] • [[Examples]] • [[Support]]
