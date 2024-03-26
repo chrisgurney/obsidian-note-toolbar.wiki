@@ -4,7 +4,7 @@ Toolbars are actually callouts! You can use a toolbar callout directly, to add a
 
 ## How to use
 
-Create a toolbar by creating a callout containing any list, like this:
+Create a toolbar anywhere in a note by creating a callout containing any list, like this:
 ```markdown
 > [!note-toolbar]
 > - [Link Menu Item](obsidian://...)
