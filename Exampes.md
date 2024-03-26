@@ -1,7 +1,3 @@
-The intent of this wiki is to share more detailed examples of how the toolbar can be used, and further information about configuration.
-
-## Examples
-
 [Share your own examples](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) of how you use Note Toolbar, and I'll add them here!
 
 - [Bookmarks](Bookmarks)
