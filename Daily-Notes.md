@@ -1,6 +1,6 @@
 ## _Example:_ Open today's daily note
 
-**Plugins used** 🧩
+🧩 **Plugins used:**
 
 - Core _Daily notes_ plugin
 - [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (install via `Community Plugins: Advanced URI`)
