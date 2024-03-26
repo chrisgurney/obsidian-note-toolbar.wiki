@@ -1,0 +1,19 @@
+# Troubleshooting
+
+## I want to link a toolbar item to a note...
+
+Simply enter the name of the note in the URL. If it doesn't exist on click, a new one will be created (per Obsidian's default behavior).
+
+You can also link to items within your vault by getting a URL to a note (`Copy Obsidian URL`) or from a plugin (e.g., Advanced URI).
+
+## The styling of my toolbar looks weird...
+
+First look at notes in the [[Styles]] documentation around precedence.
+
+However, if you use other plugins or themes that modify how callouts behave or look, they _may_ have an effect on this plugin. 
+
+As noted, toolbars are a special form of callout, designed to fit naturally with Obsidian's look and feel. The plugin inserts between the metadata and content portions of the editor view, assuming certain criteria are met.
+
+Please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) if you think there’s a conflict with a theme, for example, that can be resolved in the plugin itself (e.g., missed a style that needs to be overridden). Pull requests are also welcome.
+
+If you prefer to workaround any issues in the short term, styling is handled in [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css) by `.callout[data-callout="note-toolbar"]`.
