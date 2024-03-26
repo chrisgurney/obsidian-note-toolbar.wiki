@@ -21,3 +21,7 @@ Since you can execute any shell command, Python script, PHP script, etc. using t
 - Calendar events (today, tomorrow), via (icalBuddy)[https://hasseg.org/icalBuddy/]
 - Git activity (commits, PRs) via [gitactivity2md](https://github.com/chrisgurney/gitactivity2md/)
 - Things3 tasks (todo, completed) via [things2md](https://github.com/chrisgurney/things2md/)
+
+## Need help? 🛟
+
+[Log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) or [ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
