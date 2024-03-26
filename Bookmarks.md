@@ -36,4 +36,6 @@ Using [[Note Toolbar Callouts]], you can dynamically generate a toolbar containi
 
 ## Need help? 🛟
 
-[Log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) or [ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
+If you're having an issue with a particular plugin, please refer to their help documentation.
+
+Otherwise [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) or [ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
