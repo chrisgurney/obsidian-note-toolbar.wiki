@@ -1,1 +1,1 @@
-### [[User Guide|Home]] • [[Examples]] • [[Support]] • (Note Toolbar by [Chris Gurney](https://github.com/chrisgurney/))
+### [[User Guide|Home]] • [[Examples]] • [[Support]] • ( Note Toolbar by [Chris Gurney](https://github.com/chrisgurney/) )
