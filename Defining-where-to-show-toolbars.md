@@ -18,4 +18,4 @@ _Notes on precedence_:
 - Notes are matched to folders starting from the top of the list.
 - If you have a property on a given note, it will override the folder mapping.
 
-**Next → [[Note Toolbar Callouts]]**
+> **Next → [[Note Toolbar Callouts]]**
