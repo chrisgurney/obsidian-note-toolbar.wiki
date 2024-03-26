@@ -25,4 +25,6 @@ Refer directly to the [styles.css](https://github.com/chrisgurney/obsidian-note-
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/callout_examples.png" title="Examples of toolbars placed in notes" width="800"/>
 
+[[Here's another example|Bookmarks]] that shows your bookmarks, thanks to Dataview.
+
 ### Next: [[Toolbar Examples|Examples]]
