@@ -16,6 +16,6 @@ Please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issue
 
 If you prefer to workaround any issues in the short term, styling is handled in [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css) by `.callout[data-callout="note-toolbar"]`.
 
-## Still need help?
+## Still need help? 🛟
 
 [Log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) or [ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
