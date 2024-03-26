@@ -1,0 +1,60 @@
+### Name
+
+Give your toolbar a name. This name will be used from your note properties, or when mapping folders (see below).
+
+### Items
+
+Add each item to your toolbar:
+
+| Setting | What it does |
+| --- | --- |
+| Item label | What's shown on the toolbar |
+| Tooltip | Displayed on hovering over the item on the toolbar. Nothing is displayed if this is not set. |
+| URL | What the item links to. See the [URLs](#urls) section. |
+| Hide on mobile | Enable this to simplify your experience on mobile due to limited screen real-estate, or for items that just don't work on mobile (e.g., Shell Commands). |
+| Hide on desktop | If you have items you prefer not to see on desktop. |
+
+#### URLs
+
+Toolbar items can link to notes, or URLs (linking to internal or external locations). For examples, and directions on how to generate URLs, see [the wiki](Home).
+
+The following variables are supported, which are substituted on click:
+
+| Variable | What it is |
+| --- | --- |
+| `{{note_title}}` | The title (a.k.a. basename) of the current note. |
+| `{{prop_NAME}}` | Property in the current note with the given name. If the property does not exist, the variable will not be substitued. e.g., if you have a property called "date" use `{{prop_date}}` |
+
+Variable values are [encoded](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent) for safety.
+
+[Let me know](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) what else you might want to add.
+
+### Styles
+
+Styles define how the toolbar will look (and behave).
+
+Add them to the _Defaults_ section. In the _Mobile_ section, you can add equivalent styles that allow you to override these defaults, on mobile.
+
+In the example below, on mobile the toolbar will _not_ have a border, and _not_ be sticky, but the items will stay as right aligned.  
+
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/styles_settings.png" title="Styles settings example showing how default styles can be overridden" width="800"/>
+
+Here's how they're applied:
+
+| Style | Example/Clarification |
+| --- | --- |
+| border | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_border_even.png" width="600"/> |
+| no border | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_noborder.png" width="600"/><br/>Simply remove the `border` style if you don't want a border; use `no border` if you don't want a border on mobile. |
+| center items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_center.png" width="600"/> |
+| evenly space items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_border_even.png" width="600"/> |
+| left align items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_left.png" width="600"/><br/>This is the default alignment; use this if you want left alignment on mobile. |
+| right align items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_right.png" width="600"/> |
+| float left | Floats the toolbar left of nearby content. Works best with [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts). |
+| float right | Floats the toolbar right of nearby content. Works best with [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts). |
+| no float | |
+| sticky | Sticks toolbar to top on scroll. |
+| not sticky | Simply remove the `sticky` style if you don't it to stick; use `not sticky` if you don't want it to stick on mobile. |
+
+_Notes on precedence:_
+- Styles are applied in the order you add them in settings. Per how CSS works, styles later in the lists take precedence.
+- In case it helps, styles are defined alphabetically in [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css) (with the exception of float being at the top).
