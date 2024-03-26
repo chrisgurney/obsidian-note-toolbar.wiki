@@ -17,4 +17,6 @@ See [[Examples]] for ideas on how to use Note Toolbar, including for [[Bookmarks
 
 First check out [[Troubleshooting]], to see if your problem has been addressed.
 
+If you're having an issue with a particular plugin, please see their respective help documentation.
+
 Otherwise, [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) or [ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
