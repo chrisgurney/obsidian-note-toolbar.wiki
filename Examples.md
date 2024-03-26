@@ -8,7 +8,7 @@ Some ideas on how to use Note Toolbar. [Share your own examples](https://github.
 
 I haven't tried these, but they may prove useful for some use cases:
 
-- Apple Shortcuts via [Shortcut Launcher](https://github.com/macstories/obsidian-shortcut-launcher)
+- Apple Shortcuts (via [Shortcut Launcher](https://github.com/macstories/obsidian-shortcut-launcher))
 
 ## Plugins that pair nicely with Note Toolbar 🍻
 
