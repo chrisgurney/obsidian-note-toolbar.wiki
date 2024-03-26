@@ -31,3 +31,7 @@ Repeat the steps above, but select the command: `Daily notes: Open next daily no
 ```
 obsidian://advanced-uri?vault=MyVault&commandid=daily-notes%253Agoto-next
 ```
+
+## Need help? 🛟
+
+[Log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) or [ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
