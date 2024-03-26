@@ -1,6 +1,7 @@
 # User Guide
 
-- [[Creating Note Toolbars]]
+- [[Creating toolbars]]
+- [[Defining where to show toolbars]]
 - [[Note Toolbar Callouts]]
 
 # Examples
