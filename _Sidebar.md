@@ -1,3 +1,6 @@
+User Guide
+- [[Note Toolbar Callouts]]
+
 Examples
 - [[Bookmarks]]
 - [[Daily Notes]]
