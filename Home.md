@@ -11,3 +11,7 @@ Some ideas on how to use Note Toolbar. [Share your own examples](https://github.
 Options to explore:
 
 - Apple Shortcuts via [Shortcut Launcher](https://github.com/macstories/obsidian-shortcut-launcher)
+
+# Troubleshooting
+
+[[Troubleshooting]]
