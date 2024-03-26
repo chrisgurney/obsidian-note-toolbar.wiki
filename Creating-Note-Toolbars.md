@@ -13,9 +13,9 @@ Add each item to your toolbar:
 | Setting | What it does |
 | --- | --- |
 | Item label | What's shown on the toolbar |
-| Tooltip | Displayed on hovering over the item on the toolbar. Nothing is displayed if this is not set. |
+| Tooltip | (Optional) Displayed on hovering over the item on the toolbar. Nothing is displayed if this is not set. |
 | URL | What the item links to. See the [URLs](#urls) section. |
-| Hide on mobile | Enable this to simplify your experience on mobile due to limited screen real-estate, or for items that just don't work on mobile (e.g., Shell Commands). |
+| Hide on mobile | Enable this to simplify your experience on mobile due to limited screen real-estate, or for items that just don't work on mobile (e.g., [[Shell Commands]]). |
 | Hide on desktop | If you have items you prefer not to see on desktop. |
 
 #### URLs
