@@ -6,6 +6,8 @@ Give your toolbar a name. This name will be used from your note properties, or w
 
 ### Items
 
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/settings_edit_toolbar_item.png" title="Edit Toolbar Item form, showing label, tooltip, link, and a visibility toggles for desktop and mobile" width="800"/>
+
 Add each item to your toolbar:
 
 | Setting | What it does |
