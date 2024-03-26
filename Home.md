@@ -1,6 +1,6 @@
 # Examples
 
-[Share your own examples](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) of how you use Note Toolbar, and I'll add them here!
+Some ideas on how to use Note Toolbar. [Share your own examples](https://github.com/chrisgurney/obsidian-note-toolbar/discussions), and I'll add them here!
 
 - [Bookmarks](Bookmarks)
 - [Daily Notes](Daily-Notes)
