@@ -1,4 +1,4 @@
-## Example: Open the bookmarks view
+## _Example:_ Open the bookmarks view
 
 **Plugins used**
 
@@ -15,7 +15,7 @@
 obsidian://advanced-uri?vault=MyVault&commandid=bookmarks%253Aopen
 ```
 
-## Example: Generate a toolbar callout containing your bookmarks
+## _Example:_ Generate a toolbar callout containing your bookmarks
 
 Using [[Note Toolbar Callouts]], you can dynamically generate a toolbar containing bookmarks. (This example works best if you have a small amount of bookmarks.)
 
