@@ -1,6 +1,6 @@
 ## _Example:_ Open the bookmarks view
 
-🧩 **Plugins used**
+🧩 **Plugins used:**
 
 - [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (install via `Community plugins: Advanced URI`)
 
@@ -19,7 +19,7 @@ obsidian://advanced-uri?vault=MyVault&commandid=bookmarks%253Aopen
 
 Using [[Note Toolbar Callouts]], you can dynamically generate a toolbar containing bookmarks. (This example works best if you have a small amount of bookmarks.)
 
-🧩 **Plugins used**
+🧩 **Plugins used:**
 
 - [Dataview](https://github.com/blacksmithgu/obsidian-dataview) (install via `Community Plugins: Dataview`)
 
