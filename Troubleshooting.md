@@ -1,4 +1,4 @@
-# Issues
+# Questions/Problems
 
 ## I want to link a toolbar item to a note...
 
