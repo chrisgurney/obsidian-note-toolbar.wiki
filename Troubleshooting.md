@@ -1,3 +1,5 @@
+# Issues
+
 ## I want to link a toolbar item to a note...
 
 Simply enter the name of the note in the URL. If it doesn't exist on click, a new one will be created (per Obsidian's default behavior).
@@ -25,10 +27,10 @@ This is because I changed the ID of the plugin from `obsidian-note-toolbar` to `
 
 (If you installed via BRAT, simply renaming the folder and updating again with BRAT might work as well.)
 
-## Plugin support
+# Plugin support
 
 If you're having an issue with a particular plugin, please refer to their help documentation.
 
-## Still need help? 🛟
+# Still need help? 🛟
 
 [Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) or [request a feature](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas)! If you run into something that looks like a bug, please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues).
