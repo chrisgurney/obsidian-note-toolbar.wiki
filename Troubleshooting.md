@@ -2,13 +2,13 @@
 
 Simply enter the name of the note in the URL. If it doesn't exist on click, a new one will be created (per Obsidian's default behavior).
 
-You can also link to items within your vault by getting a URL to a note (`Copy Obsidian URL`) or from a plugin (e.g., Advanced URI).
+You can also link to items within your vault by getting a URL to a note via `Copy Obsidian URL` or from a plugin (e.g., Advanced URI).
 
 ## The styling of my toolbar looks weird...
 
 First look at notes in the [[Styles|Creating-Toolbars#Styles]] documentation around precedence.
 
-However, if you use other plugins or themes that modify how callouts behave or look, they _may_ have an effect on this plugin. 
+However, if you use other plugins or themes that modify how callouts behave or look, they _may_ have an effect on this plugin.
 
 As noted, toolbars are a special form of callout, designed to fit naturally with Obsidian's look and feel. The plugin inserts between the metadata and content portions of the editor view, assuming certain criteria are met.
 
@@ -16,10 +16,17 @@ Please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issue
 
 If you prefer to workaround any issues in the short term, styling is handled in [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css) by `.callout[data-callout="note-toolbar"]`.
 
+## I was using the beta (pre-1.3.0) and my settings disappeared...
+
+This is because I changed the ID of the plugin from `obsidian-note-toolbar` to `note-toolbar`. To migrate your settings:
+
+1. Find the old `data.json` in `YOURVAULT/.obsidian/plugins/obsidian-note-toolbar/data.json`
+2. Copy its contents to `data.json` for the new plugin: `YOURVAULT/.obsidian/plugins/note-toolbar/data.json`
+
 ## Plugin support
 
 If you're having an issue with a particular plugin, please refer to their help documentation.
 
 ## Still need help? 🛟
 
-[Log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) or [ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
+[Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) or [request a feature](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas)! If you run into something that looks like a bug, please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues).
