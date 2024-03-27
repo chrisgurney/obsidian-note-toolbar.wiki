@@ -6,7 +6,7 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 - [[Shell Commands]]
 - [[Templates]]
 
-I haven't tried these, but they may prove useful for some use cases:
+Other ideas:
 
 - Apple Shortcuts (via [Shortcut Launcher](https://github.com/macstories/obsidian-shortcut-launcher) + Advanced URI)
 - Pomodoro Timer (via [Status Bar Pomo Timer](https://github.com/kzhovn/statusbar-pomo-obsidian) + Advanced URI)
