@@ -18,10 +18,12 @@ If you prefer to workaround any issues in the short term, styling is handled in 
 
 ## I was using the beta (pre-1.3.0) and my settings disappeared...
 
-This is because I changed the ID of the plugin from `obsidian-note-toolbar` to `note-toolbar`. To migrate your settings:
+This is because I changed the ID of the plugin from `obsidian-note-toolbar` to `note-toolbar` for 1.3.0. To migrate your settings:
 
 1. Find the old `data.json` in `YOURVAULT/.obsidian/plugins/obsidian-note-toolbar/data.json`
 2. Copy its contents to `data.json` for the new plugin: `YOURVAULT/.obsidian/plugins/note-toolbar/data.json`
+
+(If you installed via BRAT, simply renaming the folder and updating again with BRAT might work as well.)
 
 ## Plugin support
 
