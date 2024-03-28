@@ -10,6 +10,7 @@ With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisg
 - [[Creating toolbars]]
 - [[Defining where to show toolbars]]
 - [[Note Toolbar Callouts]]
+- [[Accessibility]]
 
 # Examples
 
