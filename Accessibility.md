@@ -1,7 +1,7 @@
 As the maintainer I'm committed to ensuring that Note Toolbar is implemented in an accessible way.
 
 - Use the command: `Note Toolbar: Focus` to put keyboard focus within the toolbar. You can then navigate between items using the arrow keys, and click using `enter` or `spacebar`.
-- Toolbar items use Obsidian's color variables. If you require higher contrast, use a theme or a snippet that set these variables with higher-contrasting colors.
+- Toolbar items use Obsidian's color variables. If you require higher contrast, use a theme or a snippet that set these variables with higher-contrasting colors:
   - item text uses the CSS variable `--metadata-label-text-color`
   - the background is `--callout-content-background` 
 - Setting tooltips for your toolbar items will set them the `aria-label` attribute for each item in the list.
