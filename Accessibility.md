@@ -6,4 +6,4 @@ As the maintainer I'm committed to ensuring that Note Toolbar is implemented in 
   - background: `--callout-content-background` 
 - Setting tooltips for your toolbar items will set the `aria-label` attribute for each item in the list.
 
-If you spot any issues or identify any improvements that would make this plugin (including its settings windows) more accessible, please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues/new).
+If you spot any issues or identify any improvements that would make this plugin (including its settings windows) more accessible, please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues/new?template=bug_report.md).
