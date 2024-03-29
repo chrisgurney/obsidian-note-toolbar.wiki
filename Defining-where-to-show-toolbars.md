@@ -10,7 +10,7 @@ Change what property to use by looking at by changing the `Property` setting.
 
 If you prefer not to use properties, try Folder Mappings.
 
-## Folder Mappings
+## Folder mappings
 
 Use the folder the note lives in to determine what toolbar should appear.
 
