@@ -12,9 +12,9 @@ If you prefer not to use properties, try Folder Mappings.
 
 ## Folder Mappings
 
-Specify the folders you want your toolbars to appear on.
+Use the folder the note lives in to determine what toolbar should appear.
 
-For example, if your daily notes are all in the same root folder, just specify that folder and map it to your "Daily Notes" toolbar, and it will appear on all existing, and new daily notes.
+For example, if your daily notes are all in the same parent folder, just specify that folder and map it to your "Daily Notes" toolbar, and it will appear on all existing, and new daily notes.
 
 _Notes on precedence_:
 - Notes are matched to folders starting from the top of the list.
