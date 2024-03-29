@@ -29,4 +29,4 @@ Use Note Toolbar Callouts anywhere in your notes, including in other callouts:
 
 [[Here's another example|Bookmarks]] that shows your bookmarks, thanks to Dataview.
 
-### Next: [[Toolbar Examples|Examples]]
+### Next: [[Accessibility]]
