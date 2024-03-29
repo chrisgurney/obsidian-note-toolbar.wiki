@@ -1,5 +1,7 @@
 Tell the plugin which notes to display toolbars on, in one of two ways: based on a property, or based on the folder the note is in.
 
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/settings_rules.png" title="Rules section of the settings, defining where to show the toolbar" width="800"/>
+
 ## Note property
 
 Set the `notetoolbar` property on your note with the name of the toolbar you want to display.
