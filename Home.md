@@ -16,6 +16,10 @@ With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisg
 
 See [[Examples]] for ideas on how to use Note Toolbar, including for [[Bookmarks]], [[Daily Notes]], [[Navigation]], and more!
 
+# Release Notes
+
+For the latest on what's new, see the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
+
 # Support 🛟
 
 First check out [[Troubleshooting]], to see if your problem has been addressed.
