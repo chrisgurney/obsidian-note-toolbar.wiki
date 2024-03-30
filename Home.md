@@ -4,6 +4,8 @@ The Note Toolbar plugin for [Obsidian](https://obsidian.md) provides a flexible 
 
 With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) which you can add anywhere in your notes.
 
+For the latest on what's new, see the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
+
 # User Guide
 
 - Installation: See the [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation)
@@ -15,10 +17,6 @@ With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisg
 # Examples
 
 See [[Examples]] for ideas on how to use Note Toolbar, including for [[Bookmarks]], [[Daily Notes]], [[Navigation]], and more!
-
-# Release Notes
-
-For the latest on what's new, see the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
 
 # Support 🛟
 
