@@ -17,7 +17,7 @@ With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisg
 
 # Examples
 
-See [[Examples]] for ideas on how to use Note Toolbar, including for [[Bookmarks]], [[Daily Notes]], [[Navigation]], and more!
+See [[Examples]] for ideas on how to use Note Toolbar, including for [[Bookmarks]], [[Daily Notes]], [[Navigation]], and [[more|Examples]]!
 
 # Support 🛟
 
