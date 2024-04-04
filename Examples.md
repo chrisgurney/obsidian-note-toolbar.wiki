@@ -10,7 +10,7 @@ Other ideas:
 
 - Apple Shortcuts (via [Shortcut Launcher](https://github.com/macstories/obsidian-shortcut-launcher))
 - Copy Note URL (via `Copy Obsidian URL` command)
-- Pomodoro Timer (via [Status Bar Pomo Timer](https://github.com/kzhovn/statusbar-pomo-obsidian))
+- Pomodoro Timer (via `Status Bar Pomodoro Timer: Start pomodoro` command from [Status Bar Pomo Timer](https://github.com/kzhovn/statusbar-pomo-obsidian))
 
 ## Plugins that pair nicely with Note Toolbar 🍻
 
