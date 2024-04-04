@@ -17,4 +17,4 @@
 - [[Troubleshooting]]
 - [Discussions ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions)
 
-[Buy me a coffee](https://www.buymeacoffee.com/cheznine)
+[Buy me a coffee](https://www.buymeacoffee.com/cheznine) ☕️
