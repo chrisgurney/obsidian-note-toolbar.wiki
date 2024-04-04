@@ -21,13 +21,25 @@ Add each item to your toolbar:
 | Hide on mobile | Enable this to simplify your experience on mobile due to limited screen real-estate, or for items that just don't work on mobile (e.g., [[Shell Commands]]). |
 | Hide on desktop | If you have items you prefer not to see on desktop. |
 
-### URL or note
+## Link Types
 
-Toolbar items can link to notes, or URLs (linking to internal or external locations). See [[Examples]] for directions on how to generate URLs.
+### Commands
+
+After selecting `Commmand`, search for the command to execute when the toolbar item is clicked.
+
+### Files
+
+After selecting `File`, specify a path to any file within your vault, with the folder and the file extension (e.g., `.md`). You can link to any file, including PDFs and images.
+
+### URIs
+
+URIs, which include URLs, can link to a website or any internal location
+
+See [[Examples]] for directions on how to generate URLs with a plugin such as Advanced URI.
 
 #### Variables
 
-The following variables are supported, which are substituted on click:
+The following variables are supported within URIs/URLs, which are substituted on click:
 
 | Variable | What it is |
 | --- | --- |
