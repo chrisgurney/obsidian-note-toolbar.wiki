@@ -1,4 +1,4 @@
-🍻
+Here's a list of plugins that pair nicely with Note Toolbar 🍻
 
 | Plugin | Example Use Cases |
 | --- | --- |
