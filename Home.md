@@ -10,6 +10,7 @@ With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisg
 
 - Installation: See the [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation)
 - [[Creating toolbars]]
+- [[Styling toolbars]]
 - [[Defining where to show toolbars]]
 - [[Note Toolbar Callouts]]
 - [[Accessibility]]
