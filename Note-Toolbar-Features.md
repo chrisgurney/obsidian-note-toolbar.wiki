@@ -1,4 +1,4 @@
-See below for a full list of features of the Note Toolbar plugin for Obsidian. For what's new, see the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
+See below for a full list of features of the Note Toolbar plugin for Obsidian. For the latest, see the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
 
 - Create toolbars with items that link to Commands, Files, and URIs/URLs
 - Designed to fit cleanly with Obsidian's UI, inserted just below the Properties section
