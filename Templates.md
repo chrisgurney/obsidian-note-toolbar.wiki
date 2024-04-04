@@ -6,7 +6,7 @@
 
 **Steps**
 
-1. Create a toolbar item of type `Command`. If you'd rather use `URI` here are [[instructions|Get-a-URI-with-Advanced-URI]].
+1. Create a toolbar item of type `Command`. If you'd rather use `URI` here are [[instructions|How-to-get-a-URI-with-Advanced-URI]].
 2. Search for the command: `Templater: Open Insert Template modal`
 
 ## Need help? 🛟
