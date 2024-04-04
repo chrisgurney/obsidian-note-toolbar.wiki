@@ -8,10 +8,10 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 
 Other ideas:
 
-- App launcher (via [[Shell Commands]] OR Apple [Shortcut Launcher](https://github.com/macstories/obsidian-shortcut-launcher))
-- Apple Shortcuts (via [Shortcut Launcher](https://github.com/macstories/obsidian-shortcut-launcher))
 - Copy Note URL (via `Copy Obsidian URL` command), for pasting into other apps
-- Pomodoro timer (via `Status Bar Pomodoro Timer: Start pomodoro` command from [Status Bar Pomo Timer](https://github.com/kzhovn/statusbar-pomo-obsidian))
+- Launch apps (via [[Shell Commands]] OR Apple [Shortcut Launcher](https://github.com/macstories/obsidian-shortcut-launcher))
+- Launch Apple Shortcuts (via [Shortcut Launcher](https://github.com/macstories/obsidian-shortcut-launcher))
+- Start Pomodoro timer (via `Status Bar Pomodoro Timer: Start pomodoro` command from [Status Bar Pomo Timer](https://github.com/kzhovn/statusbar-pomo-obsidian))
 
 ## Plugins that pair nicely with Note Toolbar 🍻
 
