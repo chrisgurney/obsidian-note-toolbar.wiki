@@ -12,4 +12,4 @@
 - Change or override these styles on mobile
 - Keyboard control via the _Note Toolbar: Focus_ command
 
-### Read Next: [[Creating toolbars]]
+### Read next: [[Creating toolbars]]
