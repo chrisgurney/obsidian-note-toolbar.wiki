@@ -5,3 +5,7 @@ Otherwise, [ask a question](https://github.com/chrisgurney/obsidian-note-toolbar
 ## Plugin support
 
 If you're having an issue with a particular plugin, please refer to their help documentation.
+
+## Other notes
+
+- [[How to get a URI with Advanced URI]]
