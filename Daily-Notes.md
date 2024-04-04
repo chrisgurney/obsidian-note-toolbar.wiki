@@ -9,11 +9,11 @@
 1. Create a toolbar item of type `Command`. If you'd rather use `URI` here are [instructions](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Get-a-URI-with-Advanced-URI).
 2. Search for the command: `Daily notes: Open today's daily note`
 
-## ℹ️ _Example:_ ← Go to previous daily note
+## ℹ️ (Example) ← Go to previous daily note
 
 Repeat the steps above, but select the command: `Daily notes: Open previous daily note`.
 
-## ℹ️ _Example:_ → Go to next daily note
+## ℹ️ (Example) → Go to next daily note
 
 Repeat the steps above, but select the command: `Daily notes: Open next daily note`.
 
