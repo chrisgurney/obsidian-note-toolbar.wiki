@@ -17,7 +17,7 @@ Full list of [[Note Toolbar Features]]. Wondering what's new? See the [Release N
 
 # Examples
 
-See [[Examples]] for ideas on how to use Note Toolbar, including for [[Bookmarks]], [[Daily Notes]], [[Navigation]], and [[more|Examples]]!
+See [[Examples]] for ideas on how to use Note Toolbar, including for [[Bookmarks]], [[Daily Notes]], [[Navigation]], and [[more|Examples]].
 
 # Support 🛟
 
