@@ -1,19 +1,9 @@
 ## _Example:_ Open the bookmarks view
 
-🧩 **Plugins used:**
-
-- [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) (install via `Community plugins: Advanced URI`)
-
 **Steps**
 
-1. In any note, run the command: `/Advanced URI: copy URI for command`
-2. Select: `<Don't specify a file>`
-3. Select: `Bookmarks: Show bookmarks`
-4. Paste the URL into the toolbar item URL. Example:
-
-```
-obsidian://advanced-uri?vault=MyVault&commandid=bookmarks%253Aopen
-```
+1. Create a toolbar item of type `Command` ([instructions](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Get-a-URI-with-Advanced-URI) if you'd rather use a URI).
+2. Search for the command: `Bookmarks: Show bookmarks`
 
 ## _Example:_ Generate a toolbar callout containing your bookmarks
 
