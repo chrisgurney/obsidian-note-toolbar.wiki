@@ -17,7 +17,9 @@ Full list of [[Note Toolbar Features]]. Wondering what's new? See the [Release N
 
 # Examples
 
-See [[Examples]] for ideas on how to use Note Toolbar, including for [[Bookmarks]], [[Daily Notes]], [[Navigation]], and [[more|Examples]].
+See [[Examples]] for ideas on items to put in your toolbars, including for [[Bookmarks]], [[Daily Notes]], [[Navigation]], and [[more|Examples]].
+
+See the [Show and Tell](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell) discussion for examples of toolbars in practice.
 
 # Support 🛟
 
