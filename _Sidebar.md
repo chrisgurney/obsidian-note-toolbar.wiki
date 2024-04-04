@@ -1,4 +1,5 @@
 [[Note Toolbar Features]]
+
 [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
 
 [[User Guide|Home]]
