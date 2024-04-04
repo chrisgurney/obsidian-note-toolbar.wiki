@@ -12,4 +12,6 @@
 - Change or override these styles on mobile
 - Keyboard control via the _Note Toolbar: Focus_ command
 
+What's new? See the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases) 🎉
+
 ### Read next: [[Creating toolbars]]
