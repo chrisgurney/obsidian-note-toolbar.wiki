@@ -6,7 +6,7 @@ Three approaches:
 
 - Enter the name of the file (with folder and extension) in a `File` type link.
 - Enter the name of the note in `URI` type link. If it doesn't exist on click, a new one will be created (per Obsidian's default behavior).
-- Link to items within your vault by getting a URL to a note via `Copy Obsidian URL` or from a plugin (e.g., Advanced URI).
+- Link to items within your vault by getting a URL to a note via `Copy Obsidian URL` or from a plugin (e.g., [[Advanced URI|How-to-get-a-URI-with-Advanced-URI]]).
 
 ## The styling of my toolbar looks weird...
 
