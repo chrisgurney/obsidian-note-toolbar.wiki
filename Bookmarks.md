@@ -5,7 +5,7 @@
 1. Create a toolbar item of type `Command`. If you'd rather use `URI` here are [instructions](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Get-a-URI-with-Advanced-URI).
 2. Search for the command: `Bookmarks: Show bookmarks`
 
-## ℹ️ _Example:_Generate a toolbar callout containing your bookmarks
+## ℹ️ _Example:_ Generate a toolbar callout containing your bookmarks
 
 Using [[Note Toolbar Callouts]], you can dynamically generate a toolbar containing bookmarks. (This example works best if you have a small amount of bookmarks.)
 
