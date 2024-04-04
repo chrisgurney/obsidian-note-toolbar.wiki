@@ -5,7 +5,7 @@
 - Use Obsidian's built in icons, labels, or a mix of both
 - Use variables to sub in the note's title or properties into toolbar links
 - Toolbars appear on notes based on their folders, or a property
-- Hide items specifically on mobile or desktop
+- Show items specifically on mobile or desktop
 - Note Toolbar _callouts_ let you create and place toolbars anywhere within your notes
 - Set optional tooltips for each item
 - Style toolbars by adding a border, sticking to the top of your note on scroll, and aligning items (left, right, centered, evenly spaced)
