@@ -2,9 +2,11 @@
 
 ## I want to link a toolbar item to a note...
 
-Simply enter the name of the note in the URL. If it doesn't exist on click, a new one will be created (per Obsidian's default behavior).
+Three approaches:
 
-You can also link to items within your vault by getting a URL to a note via `Copy Obsidian URL` or from a plugin (e.g., Advanced URI).
+- Enter the name of the file (with folder and extension) in a `File` type link.
+- Enter the name of the note in `URI` type link. If it doesn't exist on click, a new one will be created (per Obsidian's default behavior).
+- Link to items within your vault by getting a URL to a note via `Copy Obsidian URL` or from a plugin (e.g., Advanced URI).
 
 ## The styling of my toolbar looks weird...
 
