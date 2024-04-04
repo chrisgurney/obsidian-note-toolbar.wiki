@@ -1,4 +1,4 @@
-## ℹ️ [Example:] Open today's daily note
+## ℹ️ (Example:) Open today's daily note
 
 🧩 **Plugins used:**
 
