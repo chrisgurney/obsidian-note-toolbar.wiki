@@ -1,5 +1,5 @@
+## Features
 
-**Features**
 - Create toolbars with items that link to Commands, Files, and URIs/URLs
 - Designed to fit cleanly with Obsidian's UI, inserted just below the Properties section
 - Use Obsidian's built in icons, labels, or a mix of both
