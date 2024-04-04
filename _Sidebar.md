@@ -1,4 +1,4 @@
-[[Features|Note Toolbar Features]] • [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
+[[Features|Note Toolbar Features]] and [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
 
 [[User Guide|Home]]
 - Installation [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation)
