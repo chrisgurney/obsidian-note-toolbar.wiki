@@ -1,5 +1,3 @@
-## Styles
-
 Styles define how the toolbar will look (and behave).
 
 Add them to the _Defaults_ section. In the _Mobile_ section, you can add equivalent styles that allow you to override these defaults, on mobile.
