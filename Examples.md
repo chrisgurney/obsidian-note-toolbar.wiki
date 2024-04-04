@@ -12,3 +12,5 @@ Other ideas:
 - Launch apps (via [[Shell Commands]] OR Apple [Shortcut Launcher](https://github.com/macstories/obsidian-shortcut-launcher))
 - Launch Apple Shortcuts (via [Shortcut Launcher](https://github.com/macstories/obsidian-shortcut-launcher))
 - Start Pomodoro timer (via `Status Bar Pomodoro Timer: Start pomodoro` command from [Status Bar Pomo Timer](https://github.com/kzhovn/statusbar-pomo-obsidian))
+
+See the [Show and Tell](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell) discussion for examples of toolbars in practice.
