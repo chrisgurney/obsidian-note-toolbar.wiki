@@ -8,6 +8,6 @@
 - Hide items specifically on mobile or desktop
 - Note Toolbar _callouts_ let you create and place toolbars anywhere within your notes
 - Set optional tooltips for each item
-- Style toolbars by adding a border, sticking them on scroll, and aligning items (left, right, centered, evenly spaced)
+- Style toolbars by adding a border, sticking to the top of your note on scroll, and aligning items (left, right, centered, evenly spaced)
 - Override these styles on mobile
 - Keyboard control via the `Note Toolbar: Focus` command
