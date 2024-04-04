@@ -11,3 +11,5 @@
 - Style toolbars by adding a border, sticking to the top of your note on scroll, and aligning items (left, right, centered, evenly spaced)
 - Change or override these styles on mobile
 - Keyboard control via the _Note Toolbar: Focus_ command
+
+## Read Next: [[Creating toolbars]]
