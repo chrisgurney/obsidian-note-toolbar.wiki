@@ -1,4 +1,4 @@
-## Example ℹ️ Open the bookmarks view
+## ℹ️ (Example) Open the bookmarks view
 
 **Steps**
 
