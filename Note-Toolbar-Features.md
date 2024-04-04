@@ -1,4 +1,4 @@
-Full list of features of the Note Toolbar plugin for Obsidian:
+See below for a full list of features of the Note Toolbar plugin for Obsidian. For what's new, see the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
 
 - Create toolbars with items that link to Commands, Files, and URIs/URLs
 - Designed to fit cleanly with Obsidian's UI, inserted just below the Properties section
@@ -11,7 +11,5 @@ Full list of features of the Note Toolbar plugin for Obsidian:
 - Style toolbars by adding borders, sticking to the top of your note on scroll, and aligning items (left, right, centered, evenly spaced)
 - Change or override these styles on mobile
 - Keyboard control via the _Note Toolbar: Focus_ command
-
-What's new? See the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases) 🎉
 
 ### Read next: [[Creating toolbars]]
