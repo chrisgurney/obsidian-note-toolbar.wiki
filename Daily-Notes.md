@@ -1,4 +1,4 @@
-## ℹ️ (Example) Open today's daily note
+## ℹ️ Open today's daily note (example)
 
 🧩 **Plugins used:**
 
@@ -9,11 +9,11 @@
 1. Create a toolbar item of type `Command`. If you'd rather use `URI` here are [[instructions|How-to-get-a-URI-with-Advanced-URI]].
 2. Search for the command: `Daily notes: Open today's daily note`
 
-## ℹ️ (Example) ← Go to previous daily note
+## ℹ️ ← Go to previous daily note (example)
 
 Repeat the steps above, but select the command: `Daily notes: Open previous daily note`.
 
-## ℹ️ (Example) → Go to next daily note
+## ℹ️ → Go to next daily note (example)
 
 Repeat the steps above, but select the command: `Daily notes: Open next daily note`.
 
