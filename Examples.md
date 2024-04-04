@@ -1,4 +1,4 @@
-Here are some ideas on how to use Note Toolbar. [Share your own examples](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell), and I'll add them here!
+Here are some ideas on how to use Note Toolbar. [Share your own examples](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell), and I'll add any interesting use cases here.
 
 - [[Bookmarks]]
 - [[Daily Notes]]
