@@ -1,4 +1,4 @@
-There may be times when you want to execute a command via a URI, for example in a Note Toolbar Callout. Here's how to do that with the Advanced URI plugin:
+There may be times when you want to execute a command via a URI, for example in a [[Note Toolbar Callout]]. Here's how to do that with the Advanced URI plugin:
 
 1. Install the [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) plugin (install via `Community plugins: Advanced URI`)
 2. Press `Ctrl+P` (or `Cmd+P` on macOS) to open the Command palette.
