@@ -33,9 +33,9 @@ After selecting `File`, specify a path to any file within your vault, with the f
 
 ### URIs
 
-URIs, which include URLs, can link to a website or any internal location
+URIs, which include URLs, can link to a website or any internal location.
 
-See [[Examples]] for directions on how to generate URLs with a plugin such as Advanced URI.
+Help on generating URIs for commands: [[How to get a URI with Advanced URI]]
 
 #### Variables
 
