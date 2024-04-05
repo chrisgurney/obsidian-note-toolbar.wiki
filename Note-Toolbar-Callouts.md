@@ -4,7 +4,7 @@ Toolbars are actually callouts! You can use a toolbar callout directly, to add a
 
 Note Toolbar Callouts allow for more flexibility, and using other plugins (e.g., Templater, Dataview) to generate the contents of the toolbar.
 
-## How to use
+## How to use Note Toolbar Callouts
 
 Create a toolbar anywhere in a note by creating a callout containing any list, like this:
 ```markdown
