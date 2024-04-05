@@ -14,14 +14,6 @@ Themes and CSS snippets can affect the placement of the toolbar. I am interested
 
 If you want to create a snippet to override the top position, [here's the relevant part](https://github.com/chrisgurney/obsidian-note-toolbar/blob/246bae9d2bf6ed0e904a9f0e5e4fdef33c131d55/styles.css#L90) of the CSS.
 
-## I want to link a toolbar item to a note...
-
-Three approaches:
-
-- Enter the name of the file (with folder and extension) in a `File` type link.
-- Enter the name of the note in `URI` type link. If it doesn't exist on click, a new one will be created (per Obsidian's default behavior).
-- Link to items within your vault by getting a URL to a note via `Copy Obsidian URL` or from a plugin (e.g., [[Advanced URI|How-to-get-a-URI-with-Advanced-URI]]).
-
 ## The styling of my toolbar looks weird...
 
 First look at notes in the [[Styles|Creating-Toolbars#Styles]] documentation around precedence.
@@ -33,6 +25,14 @@ As noted, toolbars are a special form of callout, designed to fit naturally with
 Please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) if you think there’s a conflict with a theme, for example, that can be resolved in the plugin itself (e.g., missed a style that needs to be overridden). Pull requests are also welcome.
 
 If you prefer to workaround any issues in the short term, styling is handled in [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css) by `.callout[data-callout="note-toolbar"]`.
+
+## I want to link a toolbar item to a note...
+
+Three approaches:
+
+- Enter the name of the file (with folder and extension) in a `File` type link.
+- Enter the name of the note in `URI` type link. If it doesn't exist on click, a new one will be created (per Obsidian's default behavior).
+- Link to items within your vault by getting a URL to a note via `Copy Obsidian URL` or from a plugin (e.g., [[Advanced URI|How-to-get-a-URI-with-Advanced-URI]]).
 
 ## I was using the beta (pre-1.3.0) and my settings disappeared...
 
