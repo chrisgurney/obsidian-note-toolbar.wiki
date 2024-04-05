@@ -14,6 +14,8 @@ Create a toolbar anywhere in a note by creating a callout containing any list, l
 > - Menu Item That Won't Do Anything
 ```
 
+To generate links to commands, see: [[How to get a URI with Advanced URI]]
+
 To control its appearance, optionally add metadata by adding a | and listing styles, for example:
 ```markdown
 > [!note-toolbar|border-right-sticky]
