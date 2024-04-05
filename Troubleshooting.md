@@ -1,5 +1,19 @@
 # Questions/Problems
 
+## Settings are not synchronizing between devices...
+
+Try disabling/enabling the plugin, or restarting the app, to pick up the latest changes.
+
+Unfortunately changes aren't synced in real-time at the moment. See issue [#21](https://github.com/chrisgurney/obsidian-note-toolbar/issues/21) for updates.
+
+## Toolbar isn't sticking to the top of the note (or there's a gap)...
+
+In Reading mode, the `sticky` style doesn't seem to work at the moment. See issue [#20](https://github.com/chrisgurney/obsidian-note-toolbar/issues/20) for updates.
+
+Themes and CSS snippets can affect the placement of the toolbar. I am interested in any conflicts with themes, so feel free to [submit specifics here](https://github.com/chrisgurney/obsidian-note-toolbar/issues/new?template=bug_report.md).
+
+If you want to create a snippet to override the top position, [here's the relevant part](https://github.com/chrisgurney/obsidian-note-toolbar/blob/246bae9d2bf6ed0e904a9f0e5e4fdef33c131d55/styles.css#L90) of the CSS.
+
 ## I want to link a toolbar item to a note...
 
 Three approaches:
