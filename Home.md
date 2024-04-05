@@ -1,4 +1,4 @@
-# Note Toolbar
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/readme_banner.png" title="Note Toolbar Obsidian Plugin"/>
 
 The Note Toolbar plugin for [Obsidian](https://obsidian.md) provides a flexible way to create toolbars at the top of your notes.
 
