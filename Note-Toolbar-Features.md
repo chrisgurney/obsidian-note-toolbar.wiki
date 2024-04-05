@@ -8,7 +8,7 @@ Below is a full list of features of the Note Toolbar plugin. For the latest, see
 - Show items specifically on mobile, desktop, or both
 - [[Note Toolbar Callouts]] let you create and place toolbars anywhere within your notes
 - Set optional tooltips for each item
-- [[Styling toolbars|Style toolbars]] by adding borders, sticking to the top of your note on scroll, and aligning items (left, right, centered, evenly spaced)
+- [[Style toolbars|Styling toolbars]] by adding borders, sticking to the top of your note on scroll, and aligning items (left, right, centered, evenly spaced)
 - Change or override these styles on mobile
 - [[Keyboard controls|Accessibility]] available via the _Note Toolbar: Focus_ command
 
