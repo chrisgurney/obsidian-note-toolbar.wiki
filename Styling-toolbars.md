@@ -6,7 +6,7 @@ In the example below, on mobile the toolbar will _not_ have a border, and _not_ 
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/styles_settings.png" title="Styles settings example showing how default styles can be overridden" width="800"/>
 
-### How styles are applied
+## How styles are applied
 
 | Style | Example/Clarification |
 | --- | --- |
