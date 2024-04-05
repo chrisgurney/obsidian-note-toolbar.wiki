@@ -5,4 +5,4 @@ There may be times when you want to execute a command via a URI, for example in 
 3. Run the command: `Advanced URI: copy URI for command`
 4. Select: `<Don't specify a file>`
 5. Search for the command you wish to run and press enter. The URI will be copied to your clipboard.
-6. Paste the URL into the toolbar item URI.
+6. Paste the URL into your markdown link or toolbar item URI field.
