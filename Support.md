@@ -9,3 +9,4 @@ If you're having an issue with a particular plugin, please refer to their help d
 ## More help
 
 - [[How to get a URI with Advanced URI]]
+- [Linking to external files & folders ↗](https://forum.obsidian.md/t/linking-to-external-files-folders/70121)
