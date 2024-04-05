@@ -3,7 +3,7 @@ Below is a full list of features of the Note Toolbar plugin. For the latest, see
 - Create toolbars with items that link to Commands, Files, and URIs/URLs
 - Designed to fit cleanly with Obsidian's UI, inserted just below the Properties section
 - Use Obsidian's built-in icons, labels, or a mix of both
-- Variables let you sub in the note's title or properties into URIs
+- [[Variables|Creating toolbars#Variables]] let you sub in the note's title or properties into URIs
 - Define where Toolbars appear based on their folders, or a user-defined property
 - Show items specifically on mobile, desktop, or both
 - [[Note Toolbar Callouts]] let you create and place toolbars anywhere within your notes
