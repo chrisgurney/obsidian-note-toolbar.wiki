@@ -45,7 +45,7 @@ This is because I changed the ID of the plugin from `obsidian-note-toolbar` to `
 
 # Plugin support
 
-If you're having an issue with a particular plugin, please refer to their help documentation.
+If you're having an issue with commands or URIs for a particular plugin, please check their help documentation first.
 
 # Still need help? 🛟
 
