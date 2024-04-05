@@ -10,6 +10,6 @@ Below is a full list of features of the Note Toolbar plugin. For the latest, see
 - Set optional tooltips for each item
 - Style toolbars by adding borders, sticking to the top of your note on scroll, and aligning items (left, right, centered, evenly spaced)
 - Change or override these styles on mobile
-- Keyboard controls available via the _Note Toolbar: Focus_ command
+- [[Keyboard controls|Accessibility]] available via the _Note Toolbar: Focus_ command
 
 ### Read next: [[Creating toolbars]]
