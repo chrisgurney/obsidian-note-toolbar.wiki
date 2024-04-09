@@ -11,7 +11,7 @@ Note Toolbar lets you link to the names of existing notes, so as an idea you can
 
 | Task | How |
 | --- | --- |
-| Create a new note | Use the `Create new note` command |
+| Create a new note | Create a `Command` link that just uses the `Create new note` command. |
 
 ## Need help? 🛟
 
