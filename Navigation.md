@@ -7,6 +7,12 @@ Note Toolbar lets you link to the names of existing notes, so as an idea you can
 | _Bookmarks_ | See [[Bookmarks]] on how to open the Bookmarks panel. |
 | Parent note | If you have a note property that links to a parent note, you can use a link variable to link to it. For example, if I have a property called _Up_ I can link to it in a `URI` link with `{{prop_up}}`. |
 
+or use it for common tasks, such as:
+
+| Where | How |
+| --- | --- |
+| New Note | Use the `Create new note` command |
+
 ## Need help? 🛟
 
 If you're having an issue with a particular plugin, please refer to their help documentation.
