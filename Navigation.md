@@ -9,7 +9,7 @@ Note Toolbar lets you link to the names of existing notes, so as an idea you can
 
 ...or use it for common tasks, such as:
 
-| Where | How |
+| Task | How |
 | --- | --- |
 | New Note | Use the `Create new note` command |
 
