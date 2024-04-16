@@ -14,8 +14,8 @@ The intent was also originally to get sticky toolbars working in Reading mode; u
   - `*` = apply toolbars for all of your notes (note that you can still override this with more specific folder mappings or the property)
 - Support for styling via the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin (see below)
 - A new "button" style to make toolbar items look like buttons
-- A new 'Open Settings' command, for convenient access to your toolbar configuration
-- A new 'Toggle Properties' (and Open/Close Properties commands) to _completely_ expand/collapse the Properties section:
+- A new `Open Settings` command, for convenient access to your toolbar configuration
+- A new `Toggle Properties` (and Open/Close Properties commands) to _completely_ expand/collapse the Properties section:
   - When expanding Properties, the command also completely unfolds the Properties heading.
   - Your Preference seems to stay maintained if operating within the same tab/window; opening a new tab/window requires the command to be run again.
   - As before saving the file remembers your fold preference (which includes Properties), though this only seems to work in Reading/Preview mode.
