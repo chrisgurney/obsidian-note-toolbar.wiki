@@ -21,6 +21,7 @@ The intent was also originally to get sticky toolbars working in Reading mode; u
     - When expanding Properties, the command also completely unfolds the Properties heading.
     - Your Preference seems to stay maintained if operating within the same tab/window; opening a new tab/window requires the command to be run again.
     - As before saving the file remembers your fold preference (which includes Properties), though this only seems to work in Reading/Preview mode.
+    - Disclaimer: I'm considering feature as experimental, as your mileage may vary. Getting it to work within Obsidian's boundaries took some experimentation. It may never quite work perfectly, but I do believe it's an improvement over the built-in `Toggle fold properties` command.
 
 ## Improvements
 
