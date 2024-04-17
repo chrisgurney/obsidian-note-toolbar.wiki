@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/readme_banner.png" title="Note Toolbar Obsidian Plugin"/>
 
-The Note Toolbar plugin for [Obsidian](https://obsidian.md) provides a flexible way to create toolbars at the top of your notes.
+The Note Toolbar plugin for [Obsidian](https://obsidian.md) provides a flexible way to create toolbars at the top of your notes, which can include commands, and links to vault files or websites/URIs.
 
 With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) which you can add anywhere in your notes.
 
