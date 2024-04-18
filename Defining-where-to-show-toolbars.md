@@ -20,9 +20,10 @@ For example, if your daily notes are all in the same parent folder, just specify
 
 ### Special folder mappings
 
-- `/` = Map toolbars for notes that just live in the root folder
-- `*` = Apply toolbars for all of your notes (note that you can still override this with more specific folder mappings or the property)
-  - Tip: Put this at the bottom of your Folder Mappings in order to make sure more specific folder mappings take precedence.
+| Folder | What it does |
+| --- | --- |
+| `/` | Maps toolbars for notes that _just_ live in the root folder. |
+| `*` | Applies toolbars for _all) of your notes (note that you can still override this with more specific folder mappings or the property). Tip: Put this at the bottom of your Folder Mappings in order to make sure more specific folder mappings take precedence. |
 
 ### About precedence
 
