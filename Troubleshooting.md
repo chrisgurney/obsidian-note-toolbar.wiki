@@ -34,9 +34,13 @@ Three approaches:
 - Enter the name of the note in `URI` type link. If it doesn't exist on click, a new one will be created (per Obsidian's default behavior).
 - Link to items within your vault by getting a URL to a note via `Copy Obsidian URL` or from a plugin (e.g., [[Advanced URI|How-to-get-a-URI-with-Advanced-URI]]).
 
-## I was using the beta (pre-1.3.0) and my settings disappeared...
+## I was using a beta and my settings disappeared...
 
-This is because I changed the ID of the plugin from `obsidian-note-toolbar` to `note-toolbar` for 1.3.0. To migrate your settings:
+When using a beta, please always remember to back stuff up.
+
+### Pre-1.3.0
+
+I changed the ID of the plugin from `obsidian-note-toolbar` to `note-toolbar` for 1.3.0. To migrate your settings:
 
 1. Find the old `data.json` in `YOURVAULT/.obsidian/plugins/obsidian-note-toolbar/data.json`
 2. Copy its contents to `data.json` for the new plugin: `YOURVAULT/.obsidian/plugins/note-toolbar/data.json`
