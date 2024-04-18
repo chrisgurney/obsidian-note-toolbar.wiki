@@ -1,0 +1,24 @@
+Note Toolbar includes a few helpful commands (`CMD-P` by default).
+
+> Tip: Remember that you can assign a keyboard shortcut to any of these commands in Obsidian, via _Settings > Hotkeys_, and add them to any (non-callout) toolbar directly.
+
+## `Note Toolbar: Focus`
+
+Puts keyboard focus within the toolbar. You can then navigate between items using the arrow keys, and click using enter or spacebar. |
+
+## `Note Toolbar: Open Settings`
+
+For convenient access to your toolbar configuration.
+
+> Tip: Right-click anywhere on a (non-callout) toolbar for access to settings, as well (hopefully one day I'll be able to link _directly_ to the toolbar's configuration).
+
+## `Note Toolbar: Toggle Properties`
+
+Completely expands/collapses the Properties section:
+
+- When expanding Properties, the command also completely unfolds the Properties heading.
+- Your Preference seems to stay maintained if operating within the same tab/window, while opening a new tab/window requires the command to be run again.
+_ Note that vanilla Obsidian remembers your fold preference on save (which includes Properties), though this only seems to work in Reading/Preview mode (at the moment?).
+- _Disclaimer:_ I'm considering feature as experimental, as your mileage may vary. Getting it to work within Obsidian's boundaries took some experimentation. It may never quite work perfectly, but I do believe it's an improvement over the built-in `Toggle fold properties` command.
+
+There are also `Open Properties` and `Close Properties` commands.
