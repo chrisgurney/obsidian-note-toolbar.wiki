@@ -8,7 +8,7 @@ Full list of [[Note Toolbar Features]]. Wondering what's new? See the [Release N
 
 # User Guide
 
-- Installation: See the [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation)
+- Installation: [From Community Plugins](https://obsidian.md/plugins?id=note-toolbar) or see the [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation) for beta releases.
 - [[Creating toolbars]]
 - [[Styling toolbars]]
 - [[Defining where to show toolbars]]
