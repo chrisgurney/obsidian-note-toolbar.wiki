@@ -9,7 +9,7 @@ Via the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) pl
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/plugin_style_settings.png" title="Style Settings plugin screenshot showing where styles can be overridden" width="800"/>
 
-Styles available include:
+## Available styles
 
 - Toolbar
   - Border color
