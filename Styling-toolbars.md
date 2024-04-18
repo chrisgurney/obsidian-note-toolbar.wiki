@@ -1,6 +1,15 @@
-Styles define how the toolbar will look (and behave).
+There are three ways to style toolbars, depending on what look you're trying to achieve:
 
-Add them to the _Defaults_ section. In the _Mobile_ section, you can add equivalent styles that allow you to override these defaults, on mobile.
+- Using Note Toolbar's [[Styles|#Styles]] section of settings: This allows you to individually style toolbars, and define their behavior.
+- Using the [[Style Settings Plugin|Style Settings Plugin Support]]: Applies styles globally to all toolbars, overriding the defaults (which are designed to adapt to the theme). You can use this to fix certain issues you encounter with your theme.
+- Using CSS snippets, if you wish to make even more specific changes. See [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css).
+
+## Styles
+
+Style individual toolbars using this section of the settings. Here's how it works:
+
+- Styles added to the _Defaults_ section apply to both desktop and mobile, unless they're overridden...
+- ...in the _Mobile_ section. Here you can add equivalent styles that allow you to override the defaults.
 
 In the example below, on mobile the toolbar will _not_ have a border, and _not_ be sticky, but the items will stay as right aligned.  
 
