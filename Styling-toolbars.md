@@ -23,9 +23,9 @@ In the example below, on mobile the toolbar will _not_ have a border, and _not_ 
 | sticky | Sticks toolbar to top on scroll. Not supported in Reading mode (see [this issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues/20)). |
 | not sticky | Simply remove the `sticky` style if you don't it to stick; use `not sticky` if you don't want it to stick on mobile. |
 
-## Precedence:
+## Precedence
 
-Notes on precedence
+Notes on precedence:
 
 - Styles are applied in the order you add them in settings. Per how CSS works, styles later in the lists take precedence.
 - In case it helps, styles are defined alphabetically in [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css) (with the exception of float being at the top).
