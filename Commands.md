@@ -16,7 +16,7 @@ For convenient access to your toolbar configuration.
 
 ### `Note Toolbar: Toggle Properties`
 
-Completely expands/collapses the Properties section:
+Completely expands/collapses the Properties section. _Works great when added to a toolbar!_
 
 - When expanding Properties, the command also completely unfolds the Properties heading.
 - Your Preference seems to stay maintained if operating within the same tab/window, while opening a new tab/window requires the command to be run again.
