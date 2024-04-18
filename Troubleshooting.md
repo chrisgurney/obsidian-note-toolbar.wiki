@@ -16,11 +16,11 @@ I am interested in any conflicts with themes (and plugins), so feel free to [sub
 
 ## The styling of my toolbar looks weird...
 
-First look at notes in the [[Styles|Creating-Toolbars#Styles]] documentation around precedence.
+First look at notes in the [[Styles|Creating-Toolbars#Styles]] documentation around precedence. If you're using [[Style Settings plugin|Style Settings plugin support]] please consult their documentation as well.
 
-However, if you use other plugins or themes that modify how callouts behave or look, they _may_ have an effect on this plugin.
+However, if you use other plugins, themes, or snippets that modify how callouts behave or look, they _may_ have an effect on this plugin.
 
-As noted, toolbars are a special form of callout, designed to fit naturally with Obsidian's look and feel. The plugin inserts between the metadata and content portions of the editor view, assuming certain criteria are met.
+As noted, toolbars are a special form of callout, designed to fit naturally with Obsidian's look and feel. The plugin inserts toolbars between the metadata and content portions of the editor view, or at the top of the editor, assuming certain criteria are met.
 
 Please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) if you think there’s a conflict with a theme, for example, that can be resolved in the plugin itself (e.g., missed a style that needs to be overridden). Pull requests are also welcome.
 
