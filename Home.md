@@ -7,7 +7,7 @@ With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisg
 [[Note Toolbar Features]]
 
 - Wondering what's new? See the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases) 
-- Wondering [[What makes Note Toolbar different from other plugins?]]
+- [[What makes Note Toolbar different from other plugins?]]
 
 # User Guide
 
