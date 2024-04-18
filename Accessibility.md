@@ -11,7 +11,7 @@ Note Toolbar's settings UI is also designed to be fully keyboard navigable.
 
 ## Colors
 
-Toolbar items use Obsidian's color variables. If you require higher contrast, use a theme or a snippet that sets these CSS variables with higher-contrasting colors:
+Toolbar items use Obsidian's color variables. If you require higher contrast, use a theme, the [[Style Settings plugin|Style Settings Plugin Support]], or a snippet that sets these CSS variables with higher-contrasting colors:
 
 - item text: `--metadata-label-text-color`
 - background: `--callout-content-background` 
