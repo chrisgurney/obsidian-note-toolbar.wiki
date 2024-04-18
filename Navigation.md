@@ -1,3 +1,9 @@
+Create a global navigation toolbar by using the `*` folder mapping to get a default toolbar to appear across your vault.
+
+- Tip: Put the `*` at the bottom of your [[Folder Mappings|Defining-where-to-show-toolbars#folder-mappings]] in order to make sure more specific folder mappings take precedence.
+
+## Item examples
+
 Note Toolbar lets you link to the names of existing notes, so as an idea you can use it to setup a navigation menu to link to:
 
 | Where | How |
