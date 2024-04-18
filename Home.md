@@ -13,6 +13,7 @@ Full list of [[Note Toolbar Features]]. Wondering what's new? See the [Release N
 - [[Styling toolbars]]
 - [[Defining where to show toolbars]]
 - [[Note Toolbar Callouts]]
+- [[Commands]]
 - [[Accessibility]]
 
 # Examples
