@@ -50,7 +50,7 @@ Variable values are [encoded](https://developer.mozilla.org/en-US/docs/Web/JavaS
 
 [Let me know](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) if you have ideas for variables you would like to see added.
 
-## Positioning
+## Position
 
 Choose the position of the toolbar:
 
