@@ -12,4 +12,4 @@ Below is a full list of features of the Note Toolbar plugin. For the latest, see
 - Change or override these styles on mobile
 - [[Keyboard controls|Accessibility]] available via the _Note Toolbar: Focus_ command
 
-### Read next: [[Creating toolbars]]
+### Read next: [[What makes Note Toolbar different from other plugins?]]
