@@ -2,17 +2,17 @@ Note Toolbar includes a few helpful commands (`CMD-P` by default).
 
 > Tip: Remember that you can assign a keyboard shortcut to any of these commands in Obsidian, via _Settings > Hotkeys_, and add them to any (non-callout) toolbar directly.
 
-## `Note Toolbar: Focus`
+### `Note Toolbar: Focus`
 
 Puts keyboard focus within the toolbar. You can then navigate between items using the arrow keys, and click using enter or spacebar. |
 
-## `Note Toolbar: Open Settings`
+### `Note Toolbar: Open Settings`
 
 For convenient access to your toolbar configuration.
 
 > Tip: Right-click anywhere on a (non-callout) toolbar for access to settings, as well (hopefully one day I'll be able to link _directly_ to the toolbar's configuration).
 
-## `Note Toolbar: Toggle Properties`
+### `Note Toolbar: Toggle Properties`
 
 Completely expands/collapses the Properties section:
 
