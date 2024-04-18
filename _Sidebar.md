@@ -4,6 +4,7 @@
 - Installation [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation)
 - [[Creating toolbars]]
 - [[Styling toolbars]]
+  - [[Style Settings Plugin Support]]
 - [[Defining where to show toolbars]]
 - [[Note Toolbar Callouts]]
 - [[Accessibility]]
