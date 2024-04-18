@@ -24,3 +24,5 @@ Completely expands/collapses the Properties section:
 - _Disclaimer:_ I'm considering feature as experimental, as your mileage may vary. Getting it to work within Obsidian's boundaries took some experimentation. It may never quite work perfectly, but I do believe it's an improvement over the built-in `Toggle fold properties` command.
 
 There are also `Open Properties` and `Close Properties` commands.
+
+### Next: [[Accessibility]]
