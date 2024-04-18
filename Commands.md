@@ -6,6 +6,8 @@ Note Toolbar includes a few helpful commands (`CMD-P` by default).
 
 Puts keyboard focus within the toolbar. You can then navigate between items using the arrow keys, and click using enter or spacebar.
 
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/focus_command.gif" title="Demo of the focus command, which allows keyboard navigation within the toolbar" width="800"/>
+
 ### `Note Toolbar: Open Settings`
 
 For convenient access to your toolbar configuration.
