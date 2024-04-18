@@ -7,7 +7,7 @@ Use the command: `Note Toolbar: Focus` to put keyboard focus within the toolbar.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/focus_command.gif" title="Demo of the focus command, which allows keyboard navigation within the toolbar" width="800"/>
 
-Note Toolbar's settings UI is also fully keyboard navigable.
+Note Toolbar's settings UI is also designed to be fully keyboard navigable.
 
 ## Colors
 
