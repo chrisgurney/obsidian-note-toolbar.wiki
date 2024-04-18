@@ -7,6 +7,7 @@
   - [[Style Settings plugin support]]
 - [[Defining where to show toolbars]]
 - [[Note Toolbar Callouts]]
+- [[Commands]]
 - [[Accessibility]]
 
 [[Examples]]
