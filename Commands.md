@@ -1,4 +1,4 @@
-Note Toolbar includes a few helpful commands (`CMD-P` by default).
+Note Toolbar includes a few helpful commands, accessible via Obsidian's command palette.
 
 > Tip: Remember that you can assign a keyboard shortcut to any of these commands in Obsidian, via _Settings > Hotkeys_, and add them to any (non-callout) toolbar directly.
 
