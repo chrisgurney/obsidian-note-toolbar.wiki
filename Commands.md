@@ -18,6 +18,8 @@ For convenient access to your toolbar configuration.
 
 Completely expands/collapses the Properties section. _Works great when added to a toolbar!_
 
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/demo_properties_buttons.gif" title="Demo of the focus command, which allows keyboard navigation within the toolbar" width="800"/>
+
 - When expanding Properties, the command also completely unfolds the Properties heading.
 - Your Preference seems to stay maintained if operating within the same tab/window, while opening a new tab/window requires the command to be run again.
   - Note that vanilla Obsidian remembers your fold preference on save (which includes Properties), though this only seems to work in Reading/Preview mode (as of Obsidian v1.5.12).
