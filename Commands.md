@@ -20,6 +20,7 @@ Completely expands/collapses the Properties section. _Works great when added to 
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/demo_properties_buttons.gif" title="Demo of the Toggle Properties command, and the new button style" width="800"/>
 
+Notes: 
 - When expanding Properties, the command also completely unfolds the Properties heading.
 - Your Preference seems to stay maintained if operating within the same tab/window, while opening a new tab/window requires the command to be run again.
   - Note that vanilla Obsidian remembers your fold preference on save (which includes Properties), though this only seems to work in Reading/Preview mode (as of Obsidian v1.5.12).
