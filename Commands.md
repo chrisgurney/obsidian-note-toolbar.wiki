@@ -1,6 +1,6 @@
 Note Toolbar includes a few helpful commands, accessible via Obsidian's command palette.
 
-> Tip: Remember that you can assign a keyboard shortcut to any of these commands in Obsidian, via _Settings > Hotkeys_, and add them to any (non-callout) toolbar directly.
+> 💡 Tip: Remember that you can assign a keyboard shortcut to any of these commands in Obsidian, via _Settings > Hotkeys_, and add them to any (non-callout) toolbar directly.
 
 ### `Note Toolbar: Focus`
 
@@ -12,7 +12,7 @@ Puts keyboard focus within the toolbar. You can then navigate between items usin
 
 For convenient access to your toolbar configuration.
 
-> Tip: Right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
+> 💡 Tip: Right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
 
 ### `Note Toolbar: Toggle Properties`
 
