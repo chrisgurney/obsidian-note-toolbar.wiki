@@ -5,7 +5,7 @@ Via the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) pl
 1. [Install the Style Settings plugin](https://obsidian.md/plugins?id=obsidian-style-settings) from Community Plugins and enable it.
 2. Open settings, and expand the Note Toolbar settings.
 
-> Tip: To see your changes more easily, open Style Settings in a new tab by running the `Show style settings view` command.
+> 💡 Tip: To see your changes more easily, open Style Settings in a new tab by running the `Show style settings view` command.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/plugin_style_settings.png" title="Style Settings plugin screenshot showing where styles can be overridden" width="800"/>
 
