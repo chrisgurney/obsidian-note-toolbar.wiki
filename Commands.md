@@ -12,7 +12,7 @@ Puts keyboard focus within the toolbar. You can then navigate between items usin
 
 For convenient access to your toolbar configuration.
 
-> Tip: Right-click anywhere on a (non-callout) toolbar for access to settings, as well (hopefully one day I'll be able to link _directly_ to the toolbar's configuration).
+> Tip: Right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
 
 ### `Note Toolbar: Toggle Properties`
 
