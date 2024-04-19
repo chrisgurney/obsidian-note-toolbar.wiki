@@ -12,8 +12,8 @@ With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisg
 # User Guide
 
 - Install from [Community Plugins](https://obsidian.md/plugins?id=note-toolbar) or see the [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation) for beta releases.
-- [[Creating toolbars]]
-- [[Styling toolbars]]
+- [[Creating toolbars]] • [[Variables]]
+- [[Styling toolbars]] • [[Style Settings plugin support]]
 - [[Defining where to show toolbars]]
 - [[Note Toolbar Callouts]]
 - [[Commands]]
