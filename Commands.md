@@ -23,7 +23,7 @@ Completely expands/collapses the Properties section. _Works great when added to 
 Notes: 
 - There are also `Open Properties` and `Close Properties` commands available.
 - When expanding Properties, the command also completely unfolds the Properties heading (by emulating a click on it).
-- Your Preference seems to stay maintained if operating within the same tab/window. Opening a new tab/window requires the hide command to be run again.
+- Closed properties seem to stay maintained if operating within the same tab/window. Opening a new tab/window requires the close to be run again.
   - Note that vanilla Obsidian remembers your fold preference on save (which includes Properties), though this only seems to work in Reading/Preview mode (as of Obsidian v1.5.12).
 - _Disclaimer:_ I'm considering feature as a bit experimental, as your mileage may vary. Getting it to work within Obsidian's boundaries took some experimentation. That said, I do believe it's an improvement over the built-in `Toggle fold properties` command.
 
