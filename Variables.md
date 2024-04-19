@@ -1,0 +1,10 @@
+The following variables are supported within URIs/URLs, which are substituted on click:
+
+| Variable | What it is |
+| --- | --- |
+| `{{note_title}}` | The name of the current note, without the file extension. |
+| `{{prop_NAME}}` | Property in the current note with the given name. e.g., if you have a property called "date" use `{{prop_date}}` Notes:  If the property does not exist, the variable will be blank. List properties become comma-separated lists. |
+
+Variable values are [encoded](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent) for safety, if your link is determined to be a URL (e.g., `protocol://...`, `localhost:8080`).
+
+[Let me know](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) if you have ideas for variables you would like to see added.
