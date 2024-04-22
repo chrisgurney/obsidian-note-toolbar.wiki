@@ -18,7 +18,7 @@ To generate links to commands for your markdown links, see: [[How to get a URI w
 
 ### Styling
 
-To control its appearance, optionally add metadata by adding a | and listing styles, for example:
+To control its appearance, optionally add metadata by adding a `|` and listing styles (separated with space or some character). For example:
 ```markdown
 > [!note-toolbar|border-right-sticky]
 ```
