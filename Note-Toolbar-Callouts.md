@@ -23,7 +23,7 @@ To control its appearance, optionally add metadata by adding a `|` and listing s
 > [!note-toolbar|border-right-sticky]
 ```
 
-### Style metadata
+**Style metadata**
 
 Hovering over a style in settings will show you the keyword (attribute) to use in your callout's markdown, or see below for a complete list:
 
