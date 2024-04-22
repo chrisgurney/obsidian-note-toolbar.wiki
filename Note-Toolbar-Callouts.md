@@ -23,11 +23,11 @@ To control its appearance, optionally add metadata by adding a `|` and listing s
 > [!note-toolbar|border-right-sticky]
 ```
 
-Hovering over a style in settings will show you the keyword (attribute) to use in your callout's markdown:
+### Style metadata
+
+Hovering over a style in settings will show you the keyword (attribute) to use in your callout's markdown, or see below for a complete list:
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/3a7dfcf9-65e1-4cfc-9533-8761b5bd0d51" alt="Hovering over a style shows a tooltip with the keyword" width="800"/>
-
-### List of style metadata
 
 | Default Style | Mobile Style | Description |
 | --- | --- | --- |
