@@ -1,4 +1,4 @@
-[[Variables]] let you substitute values like properties into URIs, which can include internal link to files within your vault.
+Variables let you substitute values like properties into URIs, which can include internal link to files within your vault.
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/4175144b-558b-4c9c-b306-fdb8ea70c80e" title="Example of using a variable in a URI" width="400"/>
 
