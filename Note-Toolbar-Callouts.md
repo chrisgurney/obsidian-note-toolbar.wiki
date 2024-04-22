@@ -31,18 +31,18 @@ Hovering over a style in settings will show you the keyword (attribute) to use i
 
 | Default Style | Mobile Style | Description |
 | --- | --- | --- |
-| border | mbrder | adds a top and bottom border |
-| noborder | mnbrder | turns off border (default) |
-| button | mbtn | applies a button-like appearance |
-| center | mctr | aligns items center |
-| even | mevn | distributes items evenly |
-| floatl | mfltl | floats the toolbar left of nearby content |
-| floatr | mfltr | floats the toolbar right of nearby content |
-| nofloat | mnflt | turns off float (default) |
-| left | mlft | aligns items left (default) |
-| right | mrght | aligns items right |
-| sticky | mstcky | sticks toolbar to top on scroll |
-| nosticky | mnstcky | turns off stickiness (default) |
+| `border` | `mbrder` | adds a top and bottom border |
+| `noborder` | `mnbrder` | turns off border (default) |
+| `button` | `mbtn` | applies a button-like appearance |
+| `center` | `mctr` | aligns items center |
+| `even` | `mevn` | distributes items evenly |
+| `floatl` | `mfltl` | floats the toolbar left of nearby content |
+| `floatr` | `mfltr` | floats the toolbar right of nearby content |
+| `nofloat` | `mnflt` | turns off float (default) |
+| `left` | `mlft` | aligns items left (default) |
+| `right` | `mrght` | aligns items right |
+| `sticky` | `mstcky` | sticks toolbar to top on scroll |
+| `nosticky` | `mnstcky` | turns off stickiness (default) |
  
 ## Examples
 
