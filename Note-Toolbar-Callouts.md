@@ -27,8 +27,23 @@ Hovering over a style in settings will show you the keyword (attribute) to use i
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/3a7dfcf9-65e1-4cfc-9533-8761b5bd0d51" alt="Hovering over a style shows a tooltip with the keyword" width="800"/>
 
-Or refer directly to the [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css) for the literal attributes.
+### List of styles
 
+| Default Style | Mobile Style | Description |
+| --- | --- | --- |
+| border | mbrder | adds a top and bottom border |
+| noborder | mnbrder | turns off border (default) |
+| button | mbtn | applies a button-like appearance |
+| center | mctr | aligns items center |
+| even | mevn | distributes items evenly |
+| floatl | mfltl | floats the toolbar left of nearby content |
+| floatr | mfltr | floats the toolbar right of nearby content |
+| nofloat | mnflt | turns off float (default) |
+| left | mlft | aligns items left (default) |
+| right | mrght | aligns items right |
+| sticky | mstcky | sticks toolbar to top on scroll |
+| nosticky | mnstcky | turns off stickiness (default) |
+ 
 ## Examples
 
 Use Note Toolbar Callouts anywhere in your notes, including in other callouts:
