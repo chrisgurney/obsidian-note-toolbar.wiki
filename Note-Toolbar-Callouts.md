@@ -34,8 +34,8 @@ Here's a complete list of metadata you can use:
 | `button` | `mbtn` | applies a button-like appearance |
 | `center` | `mctr` | aligns items center |
 | `even` | `mevn` | distributes items evenly |
-| `floatl` | `mfltl` | floats the toolbar left of content within a callout |
-| `floatr` | `mfltr` | floats the toolbar right of content within a callout |
+| `floatl` | `mfltl` | floats the toolbar left of nearby content within a callout |
+| `floatr` | `mfltr` | floats the toolbar right of nearby content within a callout |
 | `nofloat` | `mnflt` | turns off float (default) |
 | `left` | `mlft` | aligns items left (default) |
 | `right` | `mrght` | aligns items right |
