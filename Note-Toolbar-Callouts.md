@@ -25,11 +25,7 @@ To control its appearance, optionally add metadata by adding a `|` and listing s
 
 **Style metadata**
 
-Hovering over a style in settings will show you the keyword (attribute) to use in your callout's markdown:
-
-<img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/3a7dfcf9-65e1-4cfc-9533-8761b5bd0d51" alt="Hovering over a style shows a tooltip with the keyword" width="800"/>
-
-See below for a complete list:
+Here's a complete list of metadata you can use:
 
 | Default Style | Mobile Style | Description |
 | --- | --- | --- |
@@ -46,6 +42,10 @@ See below for a complete list:
 | `sticky` | `mstcky` | sticks toolbar to top on scroll |
 | `nosticky` | `mnstcky` | turns off stickiness (default) |
  
+Hovering over a style in settings will also show you the metadata to use in your callout's markdown, from the above list:
+
+<img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/3a7dfcf9-65e1-4cfc-9533-8761b5bd0d51" alt="Hovering over a style shows a tooltip with the keyword" width="800"/>
+
 ## Examples
 
 Use Note Toolbar Callouts anywhere in your notes, including in other callouts:
