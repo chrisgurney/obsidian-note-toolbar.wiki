@@ -6,7 +6,7 @@ Here is a list of key features of the Note Toolbar plugin. For the latest additi
 - Set optional tooltips for each item
 - Show items specifically on mobile, desktop, or both
 - [[Variables]] let you sub in the note's title or properties into URIs
-- [[Define where and how toolbars are displayed|Defining where to show toolbars]]: Based on their folders, or a user-defined property; and if they're positioned under Properties, or at the top of notes.
+- [[Define where and how toolbars are displayed|Defining where to show toolbars]]: Based on their folders, or a user-defined property.
 - [[Note Toolbar Callouts]] let you create and place toolbars anywhere within your notes
 - [[Style toolbars|Styling toolbars]] by adding borders, sticking to the top of your note on scroll, making them look like buttons, and aligning items (left, right, centered, evenly spaced)
 - Change or override these styles on mobile
