@@ -1,4 +1,4 @@
-## ℹ️ Select a template and insert it at my cursor position (example)
+## EXAMPLE: Select a template and insert it at my cursor position
 
 🧩 **Plugins used:**
 
