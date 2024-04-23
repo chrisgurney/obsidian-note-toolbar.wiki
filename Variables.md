@@ -11,7 +11,7 @@ The following variables are supported within URIs/URLs, which are substituted on
 | `{{note_title}}` | The name of the current note, without the file extension. |
 | `{{prop_NAME}}` | Property in the current note with the given name. e.g., if you have a property called "date" use `{{prop_date}}` Notes:  If the property does not exist, the variable will be blank. List properties become comma-separated lists. |
 
-IN BETA: Variable values are not [encoded](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent). If this feature is needed, please [let me know](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas).
+IN BETA: Variable values are not [encoded ↗](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent). If this feature is needed, please [let me know ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas).
 
 [Let me know](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) if you have ideas for variables you would like to see added.
 
