@@ -4,6 +4,8 @@ The Note Toolbar plugin for [Obsidian](https://obsidian.md) provides a flexible 
 
 With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) which you can add anywhere in your notes.
 
+# Overview
+
 [Note Toolbar Features ↗](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#features)
  
 - [[What makes Note Toolbar different from other plugins?]]
