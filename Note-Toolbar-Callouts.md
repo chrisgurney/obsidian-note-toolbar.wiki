@@ -54,7 +54,7 @@ Hovering over a style in settings will also show you the metadata to use in your
 
 ## Examples
 
-Use Note Toolbar Callouts anywhere in your notes, including in other callouts:
+Use Note Toolbar Callouts anywhere in your notes, including in other callouts. Below is an example with the styles that are applied:
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/callout_examples.png" title="Examples of toolbars placed in notes" width="800"/>
 
