@@ -11,6 +11,6 @@ Here is a list of key features of the Note Toolbar plugin. For the latest additi
 - [Style toolbars](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Styling-toolbars) by adding borders, sticking to the top of your note on scroll, making them look like buttons, and aligning items (left, right, centered, evenly spaced)
   - Change or override these styles on mobile
 - [Commands](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Commands) to _completely_ toggle hiding of note properties, and to quickly access toolbar configuration 
-- [[Keyboard controls|Accessibility]] available via the _Note Toolbar: Focus_ command
+- [Keyboard controls](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Accessibility) available via the _Note Toolbar: Focus_ command
 
 ### Read next: [[What makes Note Toolbar different from other plugins?]]
