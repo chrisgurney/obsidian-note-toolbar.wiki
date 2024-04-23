@@ -4,6 +4,8 @@ There are three ways to style toolbars, depending on what look you're trying to 
 - Using the [[Style Settings Plugin|Style Settings Plugin Support]]: Applies styles globally to all toolbars, overriding the defaults (which are designed to adapt to the theme). You can use this to fix certain issues you encounter with your theme.
 - Using CSS snippets, if you wish to make even more specific changes. See [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css).
 
+See [[Note Toolbar Callouts]] for how to apply styles in callouts specifically.
+
 ## Styles
 
 Style individual toolbars using this section of the settings. Here's how it works:
