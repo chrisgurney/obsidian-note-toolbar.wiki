@@ -9,11 +9,11 @@
 1. Create a toolbar item of type `Command`. If you'd rather use `URI` here are [[instructions|How-to-get-a-URI-with-Advanced-URI]].
 2. Search for the command: `Daily notes: Open today's daily note`
 
-## EXAMPLE: ← Go to previous daily note (example)
+## EXAMPLE: ← Go to previous daily note
 
 Repeat the steps above, but select the command: `Daily notes: Open previous daily note`.
 
-## EXAMPLE: → Go to next daily note (example)
+## EXAMPLE: → Go to next daily note
 
 Repeat the steps above, but select the command: `Daily notes: Open next daily note`.
 
