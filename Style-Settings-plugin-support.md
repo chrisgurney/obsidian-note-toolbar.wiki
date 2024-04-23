@@ -21,9 +21,11 @@ The following styles can be modified using this plugin (see the Style Settings p
   - Top sticky offset mobile (in `rem` units)
 - Toolbar Items
   - Background color (on hover)
-  - Border radius (in `px` units)
   - Text color
   - Text color (on hover)
+  - Border radius (in `px` units)
+  - Font size (in `em` units)
+  - Icon size (in `px` units)
 - Toolbar Items (“button” style)
   - Background color
 
