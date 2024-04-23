@@ -18,14 +18,20 @@ To generate links to commands for your markdown links, see: [[How to get a URI w
 
 ### Styling
 
-To control its appearance, optionally add metadata by adding a `|` and listing styles (separated with space or some character). For example:
+To control its appearance, optionally add metadata by adding a `|` and listing styles (separated with space or some character).
+
+For example, here's the above callout with three styles applied:
+
 ```markdown
 > [!note-toolbar|border-right-sticky]
+> - [Link Menu Item](obsidian://...)
+> - [[Page Menu Item]]
+> - Menu Item That Won't Do Anything
 ```
 
 **Style metadata**
 
-Here's a complete list of metadata you can use:
+Here's a complete list of style callout metadata you can use in Note Toolbar callouts:
 
 | Default Style | Mobile Style | Description |
 | --- | --- | --- |
