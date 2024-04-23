@@ -24,8 +24,8 @@ The following styles can be modified using this plugin (see the Style Settings p
   - Text color
   - Text color (on hover)
   - Border radius (in `px` units)
-  - Font size (in `em` units)
-  - Icon size (in `px` units)
+  - Font size (in `em` units) IN BETA
+  - Icon size (in `px` units) IN BETA
 - Toolbar Items (“button” style)
   - Background color
 
