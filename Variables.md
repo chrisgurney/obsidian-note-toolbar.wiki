@@ -13,6 +13,6 @@ The following variables are supported within URIs/URLs, which are substituted on
 
 IN BETA: Variable values are not [encoded ↗](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent). If this feature is needed, please [let me know ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas).
 
-[Let me know](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) if you have ideas for variables you would like to see added.
+[Let me know ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas) if you have ideas for variables you would like to see added.
 
 ### Back to: [[Creating toolbars]]
