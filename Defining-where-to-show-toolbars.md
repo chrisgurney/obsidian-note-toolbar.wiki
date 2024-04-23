@@ -4,11 +4,11 @@ Tell the plugin which notes to display toolbars on, in one of two ways: based on
 
 ## Property
 
-Set the `notetoolbar` property on any note with the name of the toolbar you want to display.
+Set the `notetoolbar` property on any note with the name of the toolbar you want to display, or set it to `none` to not display any toolbar at all for that note.
 
-Change what property to use by looking at by changing the `Property` setting.
+Change the name of the property to use by by changing the `Property` setting.
 
-If you prefer not to use properties, try Folder Mappings.
+If you prefer not to use properties, try Folder Mappings. (Properties always override Folder Mappings.)
 
 ## Folder mappings
 
