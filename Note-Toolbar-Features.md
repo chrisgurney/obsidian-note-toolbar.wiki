@@ -1,8 +1,8 @@
 Here is a list of key features of the Note Toolbar plugin. For the latest additions, see the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
 
 - [[Create toolbars|Creating toolbars]] with items that link to Commands, Files, and URIs/URLs
-- Designed to fit cleanly with Obsidian's UI; position each toolbar below the Properties section, or at the top of each note
 - [[Define where and how toolbars are displayed|Defining where to show toolbars]]: Based on their folders, or a user-defined property
+  - Designed to fit cleanly with Obsidian's UI; position each toolbar below the Properties section, or at the top of each note
   - Toolbar items can use Obsidian's built-in icons, labels (which can include emojis), or a mix of both
   - Set optional tooltips for each item
   - Show items specifically on mobile, desktop, or both
