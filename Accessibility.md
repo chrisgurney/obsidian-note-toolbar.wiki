@@ -1,4 +1,4 @@
-As the maintainer I'm committed to ensuring that Note Toolbar is implemented in an accessible way.
+As maintainer, I'm committed to ensuring that Note Toolbar is implemented in an accessible way.
 
 ## Keyboard navigation
 
