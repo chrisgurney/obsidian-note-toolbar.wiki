@@ -11,7 +11,7 @@ Create a toolbar anywhere in a note by creating a callout containing any list, l
 > [!note-toolbar]
 > - [Some Website](https://google.com)
 > - [Some Command](obsidian://...)
-> - [[My Note]]
+> - [[A Note]]
 ```
 
 To generate links to commands for your markdown links, see: [[How to get a URI with Advanced URI]]
@@ -26,7 +26,7 @@ For example, here's the above callout with three styles applied:
 > [!note-toolbar|border-right-sticky]
 > - [Some Website](https://google.com)
 > - [Some Command](obsidian://...)
-> - [[My Note]]
+> - [[A Note]]
 ```
 
 **Style metadata**
