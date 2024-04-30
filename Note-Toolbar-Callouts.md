@@ -9,9 +9,9 @@ Unfortunately you can't add an existing toolbar you've created as a callout, **b
 Create a toolbar anywhere in a note by creating a callout containing any list, like this:
 ```markdown
 > [!note-toolbar]
-> - [Link Menu Item](obsidian://...)
-> - [[Page Menu Item]]
-> - Menu Item That Won't Do Anything
+> - [Some Website](https://google.com)
+> - [Some Command](obsidian://...)
+> - [[My Note]]
 ```
 
 To generate links to commands for your markdown links, see: [[How to get a URI with Advanced URI]]
@@ -24,9 +24,9 @@ For example, here's the above callout with three styles applied:
 
 ```markdown
 > [!note-toolbar|border-right-sticky]
-> - [Link Menu Item](obsidian://...)
-> - [[Page Menu Item]]
-> - Menu Item That Won't Do Anything
+> - [Some Website](https://google.com)
+> - [Some Command](obsidian://...)
+> - [[My Note]]
 ```
 
 **Style metadata**
