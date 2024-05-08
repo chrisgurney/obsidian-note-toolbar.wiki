@@ -22,6 +22,9 @@ Adds a button that floats over your content in the lower left or right corner of
 - Make adjustments to the button with the [[Style Settings plugin|Style Settings plugin support]], including the precise position of the button.
 - Change the icon in settings.
 - Optionally display a link to the toolbar's configuration in the menu, to easily make changes.
+- How toolbar items are shown in the "toolbar menu":
+  - Each item in the menu consists of the item’s icon, the label, or if the label’s blank, the tooltip.
+  - 💡 Tip: Even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.
 
 ### Nav bar access (mobile only)
 
