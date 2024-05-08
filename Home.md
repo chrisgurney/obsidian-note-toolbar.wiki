@@ -7,9 +7,9 @@ With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisg
 # Overview
 
 [Note Toolbar Features ↗](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#features)
- 
+
+- Wondering what's new? See the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases) 
 - [[What makes Note Toolbar different from other plugins?]]
-- Wondering what's new? See the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
 
 # User Guide
 
