@@ -8,9 +8,13 @@ Puts keyboard focus within the toolbar. You can then navigate between items usin
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/focus_command.gif" title="Demo of the focus command, which allows keyboard navigation within the toolbar" width="800"/>
 
-### `Note Toolbar: Open Settings`
+### `Note Toolbar: Open Plugin Settings`
 
-For convenient access to your toolbar configuration.
+Opens the main plugin configuration.
+
+### `Note Toolbar: Open Toolbar Settings`
+
+Opens the settings for the toolbar on the present note, if there is one.
 
 > 💡 Tip: Right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
 
