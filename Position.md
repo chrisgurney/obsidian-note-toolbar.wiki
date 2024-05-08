@@ -7,4 +7,10 @@ Choose the position of the toolbar, on desktop and mobile:
 - `Floating button: left` or `right` = Adds a button that floats over your content in the lower left or right corner of the editor. This option only appears on mobile. Make adjustments to the button with the [[Style Settings plugin|Style Settings plugin support]], including the precise position of the button. Change the icon in settings.
 - `Hidden` = completely hide the toolbar on that platform. ⚠️ Tip: Use this with the nav bar for a more minimal access to your toolbars.
 
+By default, Note Toolbar is also added to the nav bar (ribbon) on mobile. To add to the navigation bar on mobile go to Obsidian settings: `Appearance > Ribbon menu > Manage`. Notes:
+
+- Items completely hidden on mobile will _not_ appear in this menu.
+- You can change the icon in mobile settings.
+- ⚠️ Tip: This allows you access to the toolbar from a canvas (based on where the canvas file is located and your folder mappings).
+
 ### Next: [[Styling toolbars]]
