@@ -19,7 +19,7 @@ Add each item to your toolbar:
 | Change desktop visibility (desktop icon) | Click this icon to toggle icon and label visibility on desktop, or to completely hide this item on desktop. |
 | Change mobile visibility (mobile icon)  | Click this icon to toggle icon and label visibility on mobile (phone and tablet), or to completely hide this item on mobile. Consider hiding items that just don't work on mobile (e.g., [[Shell Commands]]). |
 
-> 💡 Visibility settings work well when accessing toolbars from the floating button and nav bar, where you will probably want to display text labels next to icons in the menu.
+> 💡 Tip: Visibility settings work well when accessing toolbars from the floating button and nav bar, where you will probably want to display text labels next to icons in the menu.
 
 ## Link Types
 
