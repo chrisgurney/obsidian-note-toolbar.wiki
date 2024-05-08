@@ -4,7 +4,7 @@ Once the plugin is [installed](https://github.com/chrisgurney/obsidian-note-tool
 
 ## Name
 
-Give your toolbar a name. This name will be used from your note properties, or when mapping folders (see below).
+Give your toolbar a name. This name will be used from your note properties, or when [[mapping folders|Defining where to show toolbars]].
 
 ## Items
 
