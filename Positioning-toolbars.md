@@ -36,7 +36,7 @@ Notes:
 - Items completely hidden on mobile will _not_ appear in this menu.
 - You can change the icon in mobile settings.
 
-> 💡 Tip: This allows you access to the toolbar from a canvas (based on where the canvas file is located and your folder mappings).
+> 💡 Tip: This allows you access to the toolbar from a canvas on mobile (based on where the canvas file is located and your folder mappings).
 
 ### `Hidden`
 
