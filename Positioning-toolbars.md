@@ -17,7 +17,7 @@ Places the toolbar below the note's Properties.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_floating_button.gif" width="400px"/>
 
-Adds a button that floats over your content in the lower left or right corner of the editor. This option only appears on mobile. 
+Adds a button that floats over your content in the lower left or right corner of the editor. This option only appears on mobile (i.e., phone and tablet). 
 
 - Make adjustments to the button with the [[Style Settings plugin|Style Settings plugin support]], including the precise position of the button.
 - Change the icon in settings.
