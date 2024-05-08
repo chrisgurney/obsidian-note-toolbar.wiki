@@ -1,10 +1,10 @@
 Choose the position of the toolbar, on desktop and mobile:
 
-### Top (fixed)
+### `Top (fixed)`
 
 Fixes the toolbar to the top of the tab, regardless of scroll position.
 
-### Below Properties
+### `Below Properties`
 
 Places the toolbar below the note's Properties.
 
@@ -13,7 +13,7 @@ Places the toolbar below the note's Properties.
 
 > 💡 Tip: You can also right-click on a toolbar to toggle between `Top (fixed)` and `Below Properties` positions.
 
-### Floating button (mobile only)
+### `Floating button` (mobile only)
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_floating_button.gif" width="400px"/>
 
@@ -34,7 +34,7 @@ By default, Note Toolbar is also added to the nav bar (ribbon) on mobile. To acc
 
 > 💡 Tip: This allows you access to the toolbar from a canvas (based on where the canvas file is located and your folder mappings).
 
-### Hidden
+### `Hidden`
 
 Completely hide the toolbar on that platform.
 
