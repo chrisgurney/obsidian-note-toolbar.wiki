@@ -45,11 +45,14 @@ Help on generating URIs for commands: [[How to get a URI with Advanced URI]]
 
 ## Position
 
-Choose the position of the toolbar:
+Choose the position of the toolbar, on desktop and mobile:
 
 - `Below Properties` = Places the toolbar below the note's Properties.
   - If there are no Properties, the toolbar is placed where the properties would be (below your note's title, if they're configured to show).
   - Use this position, in combination with the "sticky" style (in Editing/Source mode), to stick the toolbar to the top of the editor view on scroll.
 - `Top (fixed)` = Fixes the toolbar to the top of the tab, regardless of scroll position.
+- `Floating button: left` This option only appears on mobile. Make adjustments to the button with the [[Style Settings plugin|Style Settings plugin support]], including the precise position of the button.
+- `Floating button: right` This option only appears on mobile. Make adjustments to the button with the [[Style Settings plugin|Style Settings plugin support]], including the precise position of the button.
+- `Hidden` = completely hide the toolbar on that platform. ⚠️ Tip: Use this with the nav bar for a more minimal access to your toolbars.
 
 ### Next: [[Styling toolbars]]
