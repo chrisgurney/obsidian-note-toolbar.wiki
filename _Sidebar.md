@@ -22,6 +22,7 @@
 [[Support]]
 - [[Troubleshooting]]
 - [[More resources]]
+  - [[How to get a URI with Advanced URI]]
 - [Discussions ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions)
 
 [Buy me a coffee](https://www.buymeacoffee.com/cheznine) ☕️
