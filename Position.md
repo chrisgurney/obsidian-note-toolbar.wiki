@@ -35,6 +35,8 @@ By default, Note Toolbar is also added to the nav bar (ribbon) on mobile. To acc
 
 ### Hidden
 
-Completely hide the toolbar on that platform. ⚠️ Tip: Use this with the nav bar for a more minimal access to your toolbars.
+Completely hide the toolbar on that platform.
+
+⚠️ Tip: Use this with the nav bar for a more minimal access to your toolbars.
 
 ### Next: [[Styling toolbars]]
