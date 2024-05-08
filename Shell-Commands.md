@@ -18,7 +18,7 @@
 
 Since you can execute any shell command, Python script, PHP script, etc. using this plugin, you can take advantage of a number of other projects available, including:
 
-- Calendar events (today, tomorrow), via (icalBuddy)[https://hasseg.org/icalBuddy/]
+- Calendar events (today, tomorrow), via [icalBuddy](https://hasseg.org/icalBuddy/)
 - Git activity (commits, PRs) via [gitactivity2md](https://github.com/chrisgurney/gitactivity2md/)
 - Things3 tasks (todo, completed) via [things2md](https://github.com/chrisgurney/things2md/)
 
