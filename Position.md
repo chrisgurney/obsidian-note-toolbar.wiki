@@ -11,6 +11,7 @@ Choose the position of the toolbar, on desktop and mobile:
 
 - Make adjustments to the button with the [[Style Settings plugin|Style Settings plugin support]], including the precise position of the button.
 - Change the icon in settings.
+- Optionally display a link to the toolbar's configuration in the menu, to easily make changes.
 
 ### Nav bar access (mobile only)
 
