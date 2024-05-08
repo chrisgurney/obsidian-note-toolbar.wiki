@@ -31,12 +31,13 @@ By default, Note Toolbar is also added to the nav bar (ribbon) on mobile. To acc
 
 - Items completely hidden on mobile will _not_ appear in this menu.
 - You can change the icon in mobile settings.
-- ⚠️ Tip: This allows you access to the toolbar from a canvas (based on where the canvas file is located and your folder mappings).
+
+> 💡 Tip: This allows you access to the toolbar from a canvas (based on where the canvas file is located and your folder mappings).
 
 ### Hidden
 
 Completely hide the toolbar on that platform.
 
-⚠️ Tip: Use this with the nav bar for a more minimal access to your toolbars.
+> 💡 Tip: Use this with the nav bar for a more minimal access to your toolbars.
 
 ### Next: [[Styling toolbars]]
