@@ -3,6 +3,7 @@
 [[User Guide|Home]]
 - Installation [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation)
 - [[Creating toolbars]]
+- [[Creating toolbar items]]
   - [[Variables]]
 - [[Positioning toolbars]]
 - [[Styling toolbars]]
