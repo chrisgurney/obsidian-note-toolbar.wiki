@@ -9,6 +9,8 @@ Choose the position of the toolbar, on desktop and mobile:
 
 ### Floating button (mobile only)
 
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_floating_button.gif" width="400px"/>
+
 - Make adjustments to the button with the [[Style Settings plugin|Style Settings plugin support]], including the precise position of the button.
 - Change the icon in settings.
 - Optionally display a link to the toolbar's configuration in the menu, to easily make changes.
