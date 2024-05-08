@@ -1,4 +1,4 @@
-Choose the position of the toolbar, on desktop and mobile:
+Choose the position of the toolbar, on desktop and mobile (i.e., phone and tablet):
 
 ### `Top (fixed)`
 
