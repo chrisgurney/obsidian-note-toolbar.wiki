@@ -6,41 +6,8 @@ Once the plugin is [installed](https://github.com/chrisgurney/obsidian-note-tool
 
 Give your toolbar a name. This name will be used from your note properties, or when [[mapping folders|Defining where to show toolbars]].
 
-## Items
+### Next: [[Creating toolbar items]]
 
-Add each item to your toolbar:
-
-| Setting | What it does |
-| --- | --- |
-| Icon | (Optional) Choose an icon to use. If a label is also set, the icon will be displayed to the left of the label. |
-| Label | (Optional) Set text to use for this item; if left blank, the icon will be used. |
-| Tooltip | (Optional) Displayed on hovering over the item on the toolbar. Nothing is displayed if this is not set. |
-| Command, File, or URI | Select the type of item this is. **Command**: Search for a command to execute. **File**: Link to a file in your vault, specifying the folder and file extension. **URI**: A website URL, or plugin URI. Can also be the name of the note (without the `[[` and `]]` brackets). |
-| Change desktop visibility (desktop icon) | Click this icon to toggle icon and label visibility on desktop, or to completely hide this item on desktop. |
-| Change mobile visibility (mobile icon)  | Click this icon to toggle icon and label visibility on mobile (phone and tablet), or to completely hide this item on mobile. Consider hiding items that just don't work on mobile (e.g., [[Shell Commands]]). |
-
-> 💡 Tip: Visibility settings work well when accessing toolbars from the floating button and nav bar, where you will probably want to display text labels next to icons in the menu.
-
-## Link Types
-
-### Commands
-
-After selecting `Commmand`, search for the command to execute when the toolbar item is clicked.
-
-### Files
-
-After selecting `File`, specify a path to any file within your vault, with the folder and the file extension (e.g., `.md`). You can link to any file, including PDFs and images.
-
-### URIs
-
-URIs, which include URLs, can link to a website or any internal location.
-
-Help on generating URIs for commands: [[How to get a URI with Advanced URI]]
-
-#### Variables
-
-[[Variables]] let you substitute values like properties into URIs, which can include internal link to files within your vault.
-
-<img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/4175144b-558b-4c9c-b306-fdb8ea70c80e" title="Example of using a variable in a URI" width="400"/>
-
-### Next: [[Positioning toolbars]]
+Or jump to:
+- [[Positioning toolbars]]
+- [[Styling toolbars]]
