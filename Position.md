@@ -7,6 +7,8 @@ Choose the position of the toolbar, on desktop and mobile:
 - `Floating button: left` or `right` = Adds a button that floats over your content in the lower left or right corner of the editor. This option only appears on mobile. 
 - `Hidden` = completely hide the toolbar on that platform. ⚠️ Tip: Use this with the nav bar for a more minimal access to your toolbars.
 
+⚠️ Tip: You can also right-click on a toolbar to toggle between `Top (fixed)` and `Below Properties` positions.
+
 ### Floating button (mobile only)
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_floating_button.gif" width="400px"/>
