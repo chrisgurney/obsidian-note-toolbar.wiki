@@ -19,7 +19,7 @@ Styles are grouped under these headings in the Style Settings plugin:
 - Style
 - Floating button 
 
-## Tips
+## 💡 Tips
 
 - The second slider in the color picker allows you to set transparency for the toolbar itself, or buttons/links on top of it.
   - When `Position = Below Properties` note content will be able to show through the toolbar, as the toolbar which floats above it.
