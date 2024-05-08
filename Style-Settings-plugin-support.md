@@ -11,23 +11,13 @@ Via the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) pl
 
 ## Available styles
 
-The following styles can be modified using this plugin (see the Style Settings plugin for the most up-to-date list):
+Styles are grouped under these headings in the Style Settings plugin:
 
-- Toolbar
-  - Border color
-  - Background color
-  - Left + Right padding (in `em` units)
-  - Top sticky offset desktop (in `px` units)
-  - Top sticky offset mobile (in `rem` units)
-- Toolbar Items
-  - Background color (on hover)
-  - Text color
-  - Text color (on hover)
-  - Border radius (in `px` units)
-  - Font size (in `em` units)
-  - Icon size (in `px` units)
-- Toolbar Items (“button” style)
-  - Background color
+- Colors
+- Positioning
+- Sizing and Spacing
+- Style
+- Floating button 
 
 ## Tips
 
