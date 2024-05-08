@@ -9,7 +9,7 @@ Choose the position of the toolbar, on desktop and mobile:
 
 ### Nav bar access (mobile only)
 
-By default, Note Toolbar is also added to the nav bar (ribbon) on mobile. To add to the navigation bar on mobile go to Obsidian settings: `Appearance > Ribbon menu > Manage`. 
+By default, Note Toolbar is also added to the nav bar (ribbon) on mobile. To access it from the navigation bar, in the mobile app go to Obsidian settings: `Appearance > Ribbon menu > Manage`.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_nav_ribbon_bar.png" width="400px"/>
 
