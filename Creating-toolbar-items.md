@@ -1,4 +1,4 @@
-In the **Items** section, add each item to your toolbar:
+In the **Items** section, add the items you would like in your toolbar:
 
 | Setting | What it does |
 | --- | --- |
