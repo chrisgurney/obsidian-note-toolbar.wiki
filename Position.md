@@ -15,11 +15,9 @@ Places the toolbar below the note's Properties.
 
 ### Floating button (mobile only)
 
-Adds a button that floats over your content in the lower left or right corner of the editor. This option only appears on mobile. 
-
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_floating_button.gif" width="400px"/>
 
-Notes:
+Adds a button that floats over your content in the lower left or right corner of the editor. This option only appears on mobile. 
 
 - Make adjustments to the button with the [[Style Settings plugin|Style Settings plugin support]], including the precise position of the button.
 - Change the icon in settings.
@@ -27,11 +25,9 @@ Notes:
 
 ### Nav bar access (mobile only)
 
-By default, Note Toolbar is also added to the nav bar (ribbon) on mobile. To access it from the navigation bar, in the mobile app go to Obsidian settings: `Appearance > Ribbon menu > Manage`.
-
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_nav_ribbon_bar.png" width="400px"/>
 
-Notes:
+By default, Note Toolbar is also added to the nav bar (ribbon) on mobile. To access it from the navigation bar, in the mobile app go to Obsidian settings: `Appearance > Ribbon menu > Manage`.
 
 - Items completely hidden on mobile will _not_ appear in this menu.
 - You can change the icon in mobile settings.
