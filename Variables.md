@@ -15,7 +15,7 @@ Variable values are _not_ [encoded ↗](https://developer.mozilla.org/en-US/docs
 
 [Let me know ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas) if you have ideas for variables you would like to see added.
 
-**Example**
+### Example
 
 If your property is called `url` and `url` = `google.com` then: 
 
