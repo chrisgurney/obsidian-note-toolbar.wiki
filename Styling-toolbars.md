@@ -30,9 +30,9 @@ In the example below, on mobile the toolbar will _not_ have a border, and _not_ 
 | right align items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_right.png" width="600"/> |
 | float left | Floats the toolbar left of nearby content. Works best with [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts). |
 | float right | Floats the toolbar right of nearby content. Works best with [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts). |
-| no float | |
+| no float | Use in your Note Toolbar Callout if you don't want it to float on mobile. |
 | sticky | Sticks toolbar to top on scroll, when toolbars are positioned `Below Properties`. ⚠️ Not supported in Reading mode (see [this issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues/20)). |
-| not sticky | Simply remove the `sticky` style if you don't it to stick; use `not sticky` if you don't want it to stick on mobile. |
+| not sticky | Simply remove the `sticky` style if you don't want it to stick; use `not sticky` if you don't want it to stick on mobile. |
 
 ## Precedence
 
