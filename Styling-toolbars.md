@@ -10,10 +10,10 @@ See [[Note Toolbar Callouts]] for how to apply styles in callouts specifically.
 
 Style individual toolbars using this section of the settings. Here's how it works:
 
-- Styles added to the _Defaults_ section apply to both desktop and mobile, unless they're overridden...
+- Styles added to the _Defaults_ section apply to both desktop and mobile (i.e., phone and tablet), unless they're overridden...
 - ...in the _Mobile_ section. Here you can add equivalent styles that allow you to override the defaults.
 
-In the example below, on mobile (i.e., phone and tablet) the toolbar will _not_ have a border, and _not_ be sticky, but the items will stay as right aligned.  
+In the example below, on mobile the toolbar will _not_ have a border, and _not_ be sticky, but the items will stay as right aligned.  
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/styles_settings.png" title="Styles settings example showing how default styles can be overridden" width="800"/>
 
