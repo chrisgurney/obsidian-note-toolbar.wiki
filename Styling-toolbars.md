@@ -6,7 +6,7 @@ There are three ways to style toolbars, depending on what look you're trying to 
 
 See [[Note Toolbar Callouts]] for how to apply styles in callouts specifically.
 
-## Styles
+## Styles section
 
 Style individual toolbars using this section of the settings. Here's how it works:
 
