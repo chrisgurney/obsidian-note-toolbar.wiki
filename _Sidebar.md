@@ -6,6 +6,7 @@
   - [[Creating toolbar items]]
     - [[Variables]]
   - [[Positioning toolbars]]
+    - [[Navigation bar access]]
   - [[Styling toolbars]]
     - [[Style Settings plugin support]]
 - [[Defining where to show toolbars]]
