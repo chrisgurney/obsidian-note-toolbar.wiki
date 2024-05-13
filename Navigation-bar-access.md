@@ -13,8 +13,8 @@ To add Note Toolbar to your navigation bar:
 
 ## 💡 Tips
 
-You can still hold your finger down on the Note Toolbar icon (i.e., long-press it) to access your other navigation bar / ribbon items. You might be able to add other items to your toolbar, depending on what commands they provide.
+- You can still hold your finger down on the Note Toolbar icon (i.e., long-press it) to access your other navigation bar / ribbon items.
+- You might be able to add other items to your toolbar, depending on what commands they provide.
+- You can optionally set the toolbar's position to `Hidden / Navigation bar` which will not show the toolbar within the note, for a cleaner experience.
 
-You can optionally set the toolbar's position to `Hidden / Navigation bar` which will not show the toolbar within the note, for a cleaner experience.
-
-Toolbar menu items use the icon set and the label, or if that's not set, the tooltip.
+Toolbar menu items use the icon set and the label, or if that's not set, it shows the item's tooltip.
