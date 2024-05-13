@@ -1,0 +1,20 @@
+On mobile you can access Note Toolbar from the ribbon menu, in a couple taps.
+
+Or you can replace the ribbon menu icon with Note Toolbar, for access with one tap, if you don't mind replacing one of your other items:
+
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_nav_ribbon_bar.png" width="400px"/>
+
+## How to add
+
+To add Note Toolbar to your navigation bar:
+
+1. In the mobile app, go to Obsidian settings: Appearance > Ribbon menu > Manage
+2. Set the `Quick access ribbon item` to `Note Toolbar`.
+
+## Tips
+
+You can still hold your finger down on the Note Toolbar icon (i.e., long-press it) to access your other navigation bar / ribbon items. You might be able to add other items to your toolbar, depending on what commands they provide.
+
+You can optionally set the toolbar's position to `Hidden / Navigation bar` which will not show the toolbar within the note, for a cleaner experience.
+
+Toolbar menu items use the icon set and the label, or if that's not set, the tooltip.
