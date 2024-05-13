@@ -41,6 +41,8 @@ Notes:
 
 > 💡 Tip: This allows you access to the toolbar from a canvas on mobile (based on where the canvas file is located and your folder mappings).
 
+Read more about [[Navigation bar]] access.
+
 ### `Hidden`
 
 Completely hide the toolbar on that platform.
