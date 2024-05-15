@@ -23,14 +23,14 @@ In the example below, on mobile the toolbar will _not_ have a border, and _not_ 
 | --- | --- |
 | auto-hide | Hides the toolbar until you hover over it. Only applies on desktop. |
 | border | Adds a border to the top and bottom of the toolbar.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_border_even.png" width="600"/> |
-| no border | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_noborder.png" width="600"/><br/>Simply remove the `border` style if you don't want a border; use `no border` if you don't want a border specifically on mobile. |
-| button | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_button.png" width="600"/><br/>Styles items to look like buttons. |
+| no border | Simply remove the `border` style if you don't want a border; use `no border` if you don't want a border specifically on mobile.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_noborder.png" width="600"/> |
+| button | Styles items to look like buttons.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_button.png" width="600"/> |
 | center items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_center.png" width="600"/> |
 | evenly space items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_border_even.png" width="600"/> |
-| left align items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_left.png" width="600"/><br/>This is the default alignment; use this if you want left alignment on mobile. |
+| left align items | This is the default alignment; use this if you want left alignment on mobile.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_left.png" width="600"/> |
 | right align items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_right.png" width="600"/> |
-| float left | Floats the toolbar left of nearby content. Works best with [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts). |
-| float right | Floats the toolbar right of nearby content. Works best with [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts). |
+| float left | Floats the toolbar left of nearby content within a callout. Works best with [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts). |
+| float right | Floats the toolbar right of nearby content within a callout. Works best with [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts). |
 | no float | Use in your Note Toolbar Callout if you don't want it to float on mobile. |
 | sticky | Sticks toolbar to top on scroll, when toolbars are positioned `Below Properties`. ⚠️ Not supported in Reading mode (see [this issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues/20)). |
 | not sticky | Simply remove the `sticky` style if you don't want it to stick; use `not sticky` if you don't want it to stick on mobile. |
