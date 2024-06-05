@@ -1,4 +1,4 @@
-Via the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin, it is possible to style Note Toolbar more easily, particularly if you don’t have knowledge of CSS.
+Via the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin, it is possible to style Note Toolbar, even if you don’t have knowledge of CSS.
 
 ## Usage
 
