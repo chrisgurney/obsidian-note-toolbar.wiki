@@ -17,11 +17,11 @@ Note Toolbar lets you link to the names of existing notes, so as an idea you can
 
 | Task | How |
 | --- | --- |
-| Close the current tab |  `Close current tab` command. |
-| Creating new notes | `Create new note` command. |
-| Go to the next tab | `Go to next tab` command. |
-| Go to the previous tab | `Go to previous tab` command. |
-| Open a new tab | `New tab` command. |
+| Close the current tab |  `Close current tab` command |
+| Creating new notes | `Create new note` command |
+| Go to the next tab | `Go to next tab` command |
+| Go to the previous tab | `Go to previous tab` command |
+| Open a new tab | `New tab` command |
 
 ## Need help? 🛟
 
