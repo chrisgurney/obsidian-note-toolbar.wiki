@@ -1,4 +1,4 @@
-## [Commander](https://github.com/phibr0/obsidian-commander)
+## How is Note Toolbar different from [Commander](https://github.com/phibr0/obsidian-commander)?
 
 Commander’s a great plugin, but there’s definitely some big differences:
 
