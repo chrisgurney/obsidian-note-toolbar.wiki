@@ -1,12 +1,12 @@
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/readme_banner.png" title="Note Toolbar Obsidian Plugin"/>
 
-The Note Toolbar plugin for [Obsidian](https://obsidian.md) provides a flexible way to create toolbars for your notes, which can include commands, and links to vault files or websites/URIs.
-
-With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) which you can add anywhere in your notes.
-
 # Overview
 
 [Note Toolbar Features ↗](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#features)
+
+The Note Toolbar plugin for [Obsidian](https://obsidian.md) provides a flexible way to create toolbars for your notes, which can include commands, and links to vault files or websites/URIs.
+
+With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) which you can add anywhere in your notes.
 
 - Wondering what's new? See the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases) 
 - [[What makes Note Toolbar different from other plugins?]]
