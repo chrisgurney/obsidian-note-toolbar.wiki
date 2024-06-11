@@ -5,7 +5,7 @@ In the **Items** section, add the items you would like in your toolbar:
 | Icon | (Optional) Choose an icon to use. If a label is also set, the icon will be displayed to the left of the label. |
 | Label | (Optional) Set text to use for this item; if left blank, the icon will be used. |
 | Tooltip | (Optional) Displayed on hovering over the item on the toolbar. Nothing is displayed if this is not set. |
-| Command, File, or URI | Select the type of item this is. **Command**: Search for a command to execute. **File**: Link to a file in your vault, specifying the folder and file extension. **URI**: A website URL, or plugin URI. Can also be the name of the note (without the `[[` and `]]` brackets). |
+| Command, File, or URI | Select the type of item this is. **Command**: Search for a command to execute. **File**: Link to a file in your vault. **URI**: A website URL, or plugin URI. Can also be the name of the note (without the `[[` and `]]` brackets). |
 | Change desktop visibility (desktop icon) | Click this icon to toggle icon and label visibility on desktop, or to completely hide this item on desktop. |
 | Change mobile visibility (mobile icon)  | Click this icon to toggle icon and label visibility on mobile (phone and tablet), or to completely hide this item on mobile. Consider hiding items that just don't work on mobile (e.g., [[Shell Commands]]). |
 
