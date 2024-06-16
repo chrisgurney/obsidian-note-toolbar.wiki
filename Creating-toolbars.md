@@ -8,6 +8,4 @@ Give your toolbar a name. This name will be used from your note properties, or w
 
 ### Next: [[Creating toolbar items]]
 
-Or jump to:
-- [[Positioning toolbars]]
-- [[Styling toolbars]]
+Or jump ahead to: [[Positioning toolbars]] • [[Styling toolbars]]
