@@ -49,4 +49,4 @@ Completely hide the toolbar on that platform.
 
 > 💡 Tip: Use this with the nav bar for a more minimal access to your toolbars.
 
-### Next: [[Styling toolbars]]
+### Read Next: [[Styling toolbars]]
