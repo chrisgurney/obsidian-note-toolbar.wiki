@@ -30,4 +30,4 @@ The order in which you define mappings matters:
 - Notes are matched to folders starting from the top of the list.
 - If you have a property on a given note, it will override the folder mapping.
 
-### Next: [[Note Toolbar Callouts]]
+### Read Next: [[Note Toolbar Callouts]]
