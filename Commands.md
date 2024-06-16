@@ -31,4 +31,4 @@ Notes:
   - Note that vanilla Obsidian remembers your fold preference on save (which includes Properties), though this only seems to work in Reading/Preview mode (as of Obsidian v1.5.12).
 - _Disclaimer:_ I'm considering feature as a bit experimental, as your mileage may vary. Getting it to work within Obsidian's boundaries took some experimentation. That said, I do believe it's an improvement over the built-in `Toggle fold properties` command.
 
-### Next: [[Accessibility]]
+### Read Next: [[Accessibility]]
