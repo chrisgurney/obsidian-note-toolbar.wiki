@@ -1,5 +1,7 @@
 In the **Items** section, add the items you would like in your toolbar:
 
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/settings_edit_toolbar_item.png" title="Edit Toolbar item form, showing icon, label, tooltip, type, and visibility controls" width="800"/>
+
 | Setting | What it does |
 | --- | --- |
 | Icon | (Optional) Choose an icon to use. If a label is also set, the icon will be displayed to the left of the label. |
