@@ -1,4 +1,4 @@
-In the **Items** section, click the _Add toolbar item_ button to start add items to your toolbar:
+In the **Items** section, click the `Add toolbar item` button to start add items to your toolbar:
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/settings_edit_toolbar_item.png" title="Edit Toolbar item form, showing icon, label, tooltip, type, and visibility controls" width="800"/>
 
