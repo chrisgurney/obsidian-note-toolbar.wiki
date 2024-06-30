@@ -19,4 +19,4 @@ To add Note Toolbar to your navigation bar:
   - You might be able to add your ribbon items to your toolbar, depending on what commands they provide.
 - You can optionally set the toolbar's position to `Hidden / Navigation bar` which will _not_ show the toolbar within the note, for a cleaner experience.
 - Toolbar menu items use the icon and the label, or if that's not set, it shows the item's tooltip.
-  - Setting the icon or label to `hidden` on mobile does not affect whether it's shown in the menu.
+  - Note that setting the icon or label to `hidden` on mobile does not affect whether it's shown in the menu.
