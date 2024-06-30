@@ -2,7 +2,7 @@ The **Display rules** section tells the plugin which notes to display toolbars o
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/settings_rules.png" title="Rules section of the settings, defining where to show the toolbar" width="800"/>
 
-## Property
+## `Property`
 
 Set the `notetoolbar` property on any note with the name of the toolbar you want to display. Set that note's property to `none` to not display a toolbar at all for that note.
 
@@ -10,7 +10,7 @@ Change the name of the property to use by by changing the `Property` setting.
 
 If you prefer not to use properties, try Folder Mappings. (Properties always override Folder Mappings.)
 
-## Folder mappings
+## `Folder mappings`
 
 Use the folder the note lives in to determine what toolbar should appear.
 
