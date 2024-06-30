@@ -18,7 +18,7 @@ Toolbar items use Obsidian's color variables. If you require higher contrast, us
 - item text color (on hover): `--cg-nt-item-text-color-hover`
 - toolbar background color: `--cg-nt-tbar-bg-color` 
 
-## Note for screen readers
+## For screen readers
 
 Setting tooltips for your toolbar items will set the `aria-label` attribute for each item in the list.
 
