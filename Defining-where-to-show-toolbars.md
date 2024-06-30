@@ -25,9 +25,11 @@ For example, if your daily notes are all in the same parent folder, just specify
 
 ### About precedence
 
-The order in which you define mappings matters:
+The order in which mappings are listed here matters:
 
 - Notes are matched to folders starting from the top of the list.
 - If you have a property on a given note, it will override the folder mapping.
+
+Drag a mapping up or down to change where it is in the list.
 
 ### Read Next: [[Note Toolbar Callouts]]
