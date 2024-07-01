@@ -18,17 +18,30 @@ Opens the settings for the toolbar on the present note, if there is one.
 
 > 💡 Tip: Right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
 
+## Properties helpers
+
 ### `Note Toolbar: Toggle Properties`
 
 Completely expands/collapses the Properties section. _Works great when added to a toolbar!_
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/demo_properties_buttons.gif" title="Demo of the Toggle Properties command, and the new button style" width="800"/>
 
-Notes: 
-- `Open Properties` and `Close Properties` commands are also available.
+Notes:
 - When expanding Properties, the command also completely unfolds the Properties heading (by emulating a click on it).
 - Closed properties seem to stay maintained if operating within the same tab. Opening a new tab requires the close to be run again.
   - Note that vanilla Obsidian remembers your fold preference on save (which includes Properties), though this only seems to work in Reading/Preview mode (as of Obsidian v1.5.12).
 - _Disclaimer:_ I'm considering feature as a bit experimental, as your mileage may vary. Getting it to work within Obsidian's boundaries took some experimentation. That said, I do believe it's an improvement over the built-in `Toggle fold properties` command.
+
+### `Note Toolbar: Fold Properties`
+
+Folds the Properties section closed.
+
+### `Note Toolbar: Hide Properties`
+
+Completely hides the Properties section from view.
+
+### `Note Toolbar: Show Properties` 
+
+Shows (if hidden) and expands the Properties heading, if it's closed.
 
 ### Read Next: [[Accessibility]]
