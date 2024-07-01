@@ -42,6 +42,6 @@ Completely hides the Properties section from view.
 
 ### `Note Toolbar: Show Properties` 
 
-Shows (if hidden) and expands the Properties heading, if it's closed.
+Shows (if hidden) and expands/unfolds the Properties heading, if it's closed.
 
 ### Read Next: [[Accessibility]]
