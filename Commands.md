@@ -36,6 +36,8 @@ Notes:
 
 Folds the Properties section closed.
 
+> 💡 Tip: Use the `Note Toolbar: Show Properties` command to unfold the Properties heading.
+
 ### `Note Toolbar: Hide Properties`
 
 Completely hides the Properties section from view.
