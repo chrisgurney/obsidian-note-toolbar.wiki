@@ -24,4 +24,8 @@ If your property is called `url` and `url` = `google.com` then:
   - add the protocol in the toolbar item:`https://{{prop_url}}` or 
   - put the `https://` in the property itself: i.e., `url` = `https://google.com`
 
+### Demo
+
+![CleanShot 2024-07-03 at 15 36 29](https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/d885e41e-c829-463c-a181-a29ab8e03ff7)
+
 ### Back to: [[Creating toolbars]]
