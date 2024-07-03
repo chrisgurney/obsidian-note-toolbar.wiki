@@ -21,7 +21,7 @@ If your property is called `url` and `url` = `google.com` then:
 
 - `{{prop_url}}` alone will create a note called `google.com`
 - To make it a link, either:
-  - add the protocol in the toolbar item:`https://{prop_url}}` or 
+  - add the protocol in the toolbar item:`https://{{prop_url}}` or 
   - put the `https://` in the property itself: i.e., `url` = `https://google.com`
 
 ### Back to: [[Creating toolbars]]
