@@ -4,7 +4,7 @@ Variables let you substitute the note's title or properties into labels, tooltip
 
 ### Supported variables
 
-The following variables are supported within URIs/URLs, which are substituted on click:
+The following variables are supported within labels, tooltips, and URIs:
 
 | Variable | What it is |
 | --- | --- |
