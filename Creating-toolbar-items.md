@@ -25,7 +25,7 @@ After selecting `File`, specify a path to any file within your vault, with the f
 
 ### Menu (BETA)
 
-Select an existing toolbar to add as a drop-down menu to your toolbar.
+After selecting `Menu`, select an existing toolbar to add as a drop-down menu to your toolbar.
 
 ### URIs
 
