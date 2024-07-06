@@ -23,6 +23,10 @@ After selecting `Commmand`, search for the command to execute when the toolbar i
 
 After selecting `File`, specify a path to any file within your vault, with the folder and the file extension (e.g., `.md`). You can link to any file, including PDFs and images.
 
+### Menus (BETA)
+
+Select an existing toolbar to add as a drop-down menu to your toolbar.
+
 ### URIs
 
 URIs, which include URLs, can link to a website or any internal location.
