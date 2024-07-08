@@ -27,7 +27,7 @@ After selecting `File`, specify a path to any file within your vault, with the f
 
 After selecting `Menu`, select an existing toolbar to add as a drop-down menu to your toolbar.
 
-<img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/example_item_menu.png" title="Example of using a variable in a URI" width="400"/>
+<img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/example_item_menu.png" title="Example of using a variable in a URI" width="800"/>
 
 ### URIs
 
