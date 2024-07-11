@@ -21,7 +21,7 @@ After selecting `Commmand`, search for the command to execute when the toolbar i
 
 ### Files
 
-After selecting `File`, specify a path to any file within your vault, with the folder and the file extension (e.g., `.md`). You can link to any file, including PDFs and images.
+After selecting `File`, search for any file within your vault, including PDFs and images.
 
 > 💡 Tip: When clicking on a file item in the toolbar, you can use [these keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
 
