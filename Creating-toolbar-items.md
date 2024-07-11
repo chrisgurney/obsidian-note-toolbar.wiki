@@ -15,23 +15,23 @@ In the **Items** section, click the `+ Add toolbar item` button to start add ite
 
 ## Link Types
 
-### Commands
+### `Command`
 
 After selecting `Commmand`, search for the command to execute when the toolbar item is clicked.
 
-### Files
+### `File`
 
 After selecting `File`, search for any file within your vault, including PDFs and images.
 
 > 💡 Tip: When clicking on a file item in the toolbar, you can use [these keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
 
-### Menus (IN BETA)
+### `Menu` (IN BETA)
 
 After selecting `Menu`, select an existing toolbar to add as a drop-down menu to your toolbar.
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/example_item_menu.png" title="Example of using a variable in a URI" width="800"/>
 
-### URIs
+### `URI`
 
 URIs, which include URLs, can link to a website or any internal location.
 
