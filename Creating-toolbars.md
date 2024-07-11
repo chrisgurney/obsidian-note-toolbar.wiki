@@ -2,7 +2,7 @@ Once the plugin is [installed](https://github.com/chrisgurney/obsidian-note-tool
 
 Getting started is as easy as:
 
-1. Give your toolbar a unique name. This name will be used from your note properties, or when [[mapping folders|Defining where to show toolbars]].
+1. Give your toolbar a unique `Name`. This name will be used from your note properties, or when [[mapping folders|Defining where to show toolbars]].
 2. Add items
 3. _Optionally_ set a [[position|Positioning toolbars]] (it's under Properties by default) and [[style|Styling toolbars]] the toolbar.
 4. [[Choose the notes|Defining-where-to-show-toolbars]] on which to show toolbars (by folder or property).
