@@ -25,7 +25,7 @@ After selecting `File`, specify a path to any file within your vault, with the f
 
 > 💡 Tip: When clicking on a file item in the toolbar, you can use [these keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
 
-### Menus (BETA)
+### Menus (IN BETA)
 
 After selecting `Menu`, select an existing toolbar to add as a drop-down menu to your toolbar.
 
