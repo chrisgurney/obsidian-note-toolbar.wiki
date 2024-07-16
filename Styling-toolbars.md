@@ -34,7 +34,7 @@ In the example below, on mobile the toolbar will _not_ have a border, and _not_ 
 | no float | Use in your Note Toolbar Callout if you don't want it to float on mobile. |
 | sticky | Sticks toolbar to top on scroll, when toolbars are positioned `Below Properties`. ⚠️ Not supported in Reading mode (see [this issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues/20)). |
 | not sticky | Simply remove the `sticky` style if you don't want it to stick; use `not sticky` if you don't want it to stick on mobile. |
-| don't wrap items | _Mobile only._ When set, all items will be on one line making the toolbar horizontally scrollable. ⚠️ For this to work best, ensure your items are not centered or evenly spaced (i.e., left-align them). |
+| don't wrap items | _Mobile only._ When set, all items will be on one line making the toolbar horizontally scrollable. ⚠️ For this to work best, ensure your items are not centered or evenly spaced (i.e., left-align them).<br/><img src="https://github.com/user-attachments/assets/12614b63-6870-4002-bde2-231758ec788c" title="Toolbar with items that are not wrapped" width="500"/> |
 
 ## Precedence
 
