@@ -32,3 +32,5 @@ Here's a preview of new features I'm thinking of adding to Note Toolbar.
 - Right click > toggle position [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
 - Icon/Label visibility by platform [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
 - [`1.6.2`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.6.2)
+- [`1.5.20`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.5.20)
+- [`1.5.14`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.5.14)
