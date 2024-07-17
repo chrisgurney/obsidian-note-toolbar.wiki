@@ -17,8 +17,18 @@ Here's a preview of new features I'm thinking of adding to Note Toolbar.
 
 ## Released 🎉
 
-- Menus [`v1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
-- Link to folders [`v1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
-- Usage section in Settings [`v1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
-- _Don't wrap items_ Style for mobile [`v1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
-- Settings improvements [`v1.8`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8)
+- Menus [`1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
+- Link to folders [`1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
+- _Usage_ section in Settings [`1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
+- _Don't wrap items_ style (mobile) [`1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
+- Use variables in labels and tooltips [`1.8.3`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8.3)
+- Settings UX improvements: expand/collapse and drag-and-drop within lists [`1.8`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8)
+- _Fold properties_ command [`1.8`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8)
+- _Auto-hide_ style (desktop) [`1.7.27`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.27)
+- Toolbar positioning by platform [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
+- Floating button (mobile) [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
+- _Hidden_ position [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
+- Navigation bar access (mobile) [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
+- Right click > toggle position [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
+- Icon/Label visibility by platform [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
+- [`1.6.2`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.6.2)
