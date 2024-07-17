@@ -34,3 +34,4 @@ Here's a preview of new features I'm thinking of adding to Note Toolbar.
 - [`1.6.2`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.6.2)
 - [`1.5.20`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.5.20)
 - [`1.5.14`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.5.14)
+- [`1.4.8`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.4.8)
