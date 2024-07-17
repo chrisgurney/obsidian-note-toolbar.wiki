@@ -18,4 +18,6 @@ Here's a preview of new features I'm thinking of adding to Note Toolbar.
 ## Released 🎉
 
 - Menus [`v1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
+- Link to folders [`v1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
+- Usage section in Settings [`v1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
 - Settings improvements [`v1.8`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8)
