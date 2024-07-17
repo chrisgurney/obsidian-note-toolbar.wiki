@@ -14,7 +14,7 @@ Have a feature request? Check out the [Ideas discussions](https://github.com/chr
   - Say Toolbar 1 has these items: `A` `B` `C`, and Toolbar 2 has these items: `D` `E`
   - Add an _Item Group_ type item to the end of Toolbar 2 that's just a reference to Toolbar 1's items: Now Toolbar 2 has these items: `D` `E` `A` `B` `C`
   - (Toolbar 2 will continue to be styled and positioned per Toolbar 2's settings.)
-- Menu separators (which will also be helpful for Item Groups) 
+- `Menu separators` (which will also be helpful for Item Groups) 
 - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder. Note: This can sort of be accomplished today by changing the notetoolbar property to tags in settings, assuming you name your toolbars according to your tags.
 - `File Pattern` mapping type, so that those who name their folders based on dates for example (e.g., daily notes are in 2024/06) will be able to map a toolbar to a regular expression pattern.
 
