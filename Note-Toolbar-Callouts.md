@@ -59,7 +59,7 @@ Hovering over a style in settings will also show you the metadata to use in your
 
 The [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin allows you to add icons to your notes, and works well in callouts. For example:
 
-```
+```markdown
 >[!note-toolbar]
 > - [:LiPin: Pin note](obsidian://note-toolbar?commandid=workspace%3Atoggle-pin)
 ```
