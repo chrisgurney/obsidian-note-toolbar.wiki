@@ -45,7 +45,7 @@ Here's a complete list of style callout metadata you can use in Note Toolbar cal
 | `nosticky` | `mnstcky` | Turns off stickiness (default) |
 | n/a | `mnwrp` | _Mobile only:_ When set, all items will be on one line making the toolbar horizontally scrollable.<br/>⚠️ For this to work best, ensure your items are not centered or evenly spaced (i.e., left-align them). |
  
-Hovering over a style in settings will also show you the metadata to use in your callout's markdown, from the above list:
+💡 Tip: Hovering over a style in settings will also show you the metadata to use in your callout's markdown, from the above list:
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/3a7dfcf9-65e1-4cfc-9533-8761b5bd0d51" alt="Hovering over a style shows a tooltip with the keyword" width="800"/>
 
