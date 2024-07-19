@@ -4,19 +4,13 @@ Toolbars can be added to your notes as callouts!
 
 Note Toolbar Callouts allow for more flexibility, and using other plugins (e.g., Templater, Dataview) to generate the contents of the toolbar. Note that you can't add an existing toolbar you've created as a callout.
 
-## How to use Note Toolbar Callouts
-
-Create a toolbar anywhere in a note by creating a callout containing any list, like this:
+To create a toolbar anywhere, start by creating a callout containing a list of links, like this:
 ```markdown
 > [!note-toolbar]
 > - [Some Website](https://google.com)
 > - [Some Command](obsidian://...)
 > - [[Some Note]]
 ```
-
-- Styling
-- Adding icons
-- Executing commands
 
 ## Styling
 
