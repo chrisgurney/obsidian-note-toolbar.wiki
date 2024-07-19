@@ -14,9 +14,11 @@ Create a toolbar anywhere in a note by creating a callout containing any list, l
 > - [[Some Note]]
 ```
 
-To generate links to commands for your markdown links, see: [[How to get a URI with Advanced URI]]
+- Styling
+- Adding icons
+- Executing commands
 
-### Styling
+## Styling
 
 To control its appearance, optionally add metadata by adding a `|` and listing styles (separated with space or some character).
 
@@ -51,6 +53,28 @@ Here's a complete list of style callout metadata you can use in Note Toolbar cal
 Hovering over a style in settings will also show you the metadata to use in your callout's markdown, from the above list:
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/3a7dfcf9-65e1-4cfc-9533-8761b5bd0d51" alt="Hovering over a style shows a tooltip with the keyword" width="800"/>
+
+## Adding icons
+
+The [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) plugin allows you to add icons to your notes, and works well in callouts. For example:
+
+```
+>[!note-toolbar]
+> - [:LiPin: Pin note](obsidian://note-toolbar?commandid=workspace%3Atoggle-pin)
+```
+
+...appears as:
+
+<img src="https://github.com/user-attachments/assets/1af43091-41fe-494f-b3eb-a4515802ae7b" alt="Example of an Iconize icon in a Note Toolbar Callout item" width="200"/>
+
+## Executing commands
+
+To generate links to commands for your markdown links, see: [How to get a URI with Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI)
+
+As an alternative to the Advanced URI plugin, Note Toolbar can also execute commands, assuming you know the command ID:
+
+- `obsidian://note-toolbar?commandid=workspace%3Atoggle-pin`
+- Disclaimer: For now you will need to manually escape characters in command IDs (e.g., : = %3A), and figure out command IDs on your own in order for this to work (by inspecting an existing toolbar, or by [using Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI) for example). I know this is not ideal, so I will very likely add a Copy URI for command helper/command in the future.
 
 ## Examples
 
