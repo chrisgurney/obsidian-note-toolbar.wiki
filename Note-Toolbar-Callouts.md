@@ -73,7 +73,7 @@ To generate links to commands for your markdown links, see: [How to get a URI wi
 
 As an alternative to the Advanced URI plugin, Note Toolbar can also execute commands, assuming you know the command ID:
 
-- `obsidian://note-toolbar?commandid=workspace%3Atoggle-pin`
+- For example: `obsidian://note-toolbar?commandid=workspace%3Atoggle-pin`
 - Disclaimer: For now you will need to manually escape characters in command IDs (e.g., : = %3A), and figure out command IDs on your own in order for this to work (by inspecting an existing toolbar, or by [using Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI) for example). I know this is not ideal, so I will very likely add a Copy URI for command helper/command in the future.
 
 ## Examples
