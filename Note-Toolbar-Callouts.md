@@ -75,7 +75,7 @@ obsidian://note-toolbar?commandid=workspace%3Atoggle-pin
 Notes:
 
 - URIs must be encoded: e.g., `:` = `%3A`
-- You will have to figure out command IDs on your own in order for this to work. I will very likely add a _Copy URI for command_ helper/command in the future, but for now there's a few ways to do this:
+- You will have to figure out command IDs on your own in order for this to work. I will very likely add a _Copy URI for command_ helper/command in the future, but for now there's a number of ways to do this:
   - by inspecting an existing toolbar
   - using a Templater script: `<% (await tp.system.suggester((item) => item.name, app.commands.listCommands(f => f.name))).id %>` _Thanks [@Moyf](https://github.com/Moyf)!_
   - [using Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI)
