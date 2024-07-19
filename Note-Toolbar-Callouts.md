@@ -49,7 +49,7 @@ Here's a complete list of style callout metadata you can use in Note Toolbar cal
 | `right` | `mrght` | Aligns items right |
 | `sticky` | `mstcky` | Sticks toolbar to top on scroll |
 | `nosticky` | `mnstcky` | Turns off stickiness (default) |
-| n/a | `mnwrp` | When set, all items will be on one line making the toolbar horizontally scrollable.<br/>⚠️ For this to work best, ensure your items are not centered or evenly spaced (i.e., left-align them). |
+| n/a | `mnwrp` | _Mobile only:_ When set, all items will be on one line making the toolbar horizontally scrollable.<br/>⚠️ For this to work best, ensure your items are not centered or evenly spaced (i.e., left-align them). |
  
 Hovering over a style in settings will also show you the metadata to use in your callout's markdown, from the above list:
 
