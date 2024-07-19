@@ -65,7 +65,7 @@ The [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) plugin allows y
 
 ...appears as:
 
-<img src="https://github.com/user-attachments/assets/1af43091-41fe-494f-b3eb-a4515802ae7b" alt="Example of an Iconize icon in a Note Toolbar Callout item" width="100"/>
+<img src="https://github.com/user-attachments/assets/1af43091-41fe-494f-b3eb-a4515802ae7b" alt="Example of an Iconize icon in a Note Toolbar Callout item" width="150"/>
 
 ## Executing commands
 
