@@ -37,18 +37,19 @@ Here's a complete list of style callout metadata you can use in Note Toolbar cal
 
 | Default Style | Mobile Style | Description |
 | --- | --- | --- |
-| `border` | `mbrder` | adds a top and bottom border |
-| `noborder` | `mnbrder` | turns off border (default) |
-| `button` | `mbtn` | applies a button-like appearance |
-| `center` | `mctr` | aligns items center |
-| `even` | `mevn` | distributes items evenly |
-| `floatl` | `mfltl` | floats the toolbar left of nearby content within a callout |
-| `floatr` | `mfltr` | floats the toolbar right of nearby content within a callout |
-| `nofloat` | `mnflt` | turns off float (default) |
-| `left` | `mlft` | aligns items left (default) |
-| `right` | `mrght` | aligns items right |
-| `sticky` | `mstcky` | sticks toolbar to top on scroll |
-| `nosticky` | `mnstcky` | turns off stickiness (default) |
+| `border` | `mbrder` | Adds a top and bottom border |
+| `noborder` | `mnbrder` | Turns off border (default) |
+| `button` | `mbtn` | Applies a button-like appearance |
+| `center` | `mctr` | Aligns items center |
+| `even` | `mevn` | Distributes items evenly |
+| `floatl` | `mfltl` | Floats the toolbar left of nearby content within a callout |
+| `floatr` | `mfltr` | Floats the toolbar right of nearby content within a callout |
+| `nofloat` | `mnflt` | Turns off float (default) |
+| `left` | `mlft` | Aligns items left (default) |
+| `right` | `mrght` | Aligns items right |
+| `sticky` | `mstcky` | Sticks toolbar to top on scroll |
+| `nosticky` | `mnstcky` | Turns off stickiness (default) |
+| n/a | `mnwrp` | When set, all items will be on one line making the toolbar horizontally scrollable.<br/>⚠️ For this to work best, ensure your items are not centered or evenly spaced (i.e., left-align them). |
  
 Hovering over a style in settings will also show you the metadata to use in your callout's markdown, from the above list:
 
