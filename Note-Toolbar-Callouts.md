@@ -70,7 +70,7 @@ The [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) plugin allows y
 
 ## Executing commands
 
-To generate links to commands for your markdown links, see: [How to get a URI with Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI)
+The [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) plugin lets you generate links to commands for your markdown links, see: [How to get a URI with Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI)
 
 As an alternative to the Advanced URI plugin, Note Toolbar can also execute commands, assuming you know the command ID. For example: 
 
