@@ -17,7 +17,8 @@ Styles are grouped under these headings in the Style Settings plugin:
 - Positioning
 - Sizing and Spacing
 - Style
-- Floating button 
+- Floating button
+- Menus
 
 ## 💡 Tips
 
