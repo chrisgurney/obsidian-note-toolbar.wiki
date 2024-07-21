@@ -7,6 +7,7 @@ Have a feature request? Check out the [Ideas discussion category](https://github
 ## Active 👨‍💻
 
 - Roadmap (this page)
+- Fixes and small enhancements
 
 ## Planned ✏️
 
