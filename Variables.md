@@ -31,4 +31,4 @@ If your property is called `url` and `url` = `google.com` then:
 
 ![CleanShot 2024-07-03 at 15 36 29](https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/d885e41e-c829-463c-a181-a29ab8e03ff7)
 
-### Back to: [[Creating toolbars]]
+### Back to: [[Creating toolbar items]]
