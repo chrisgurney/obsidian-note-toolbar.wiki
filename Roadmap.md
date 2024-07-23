@@ -18,9 +18,7 @@ Have a feature request? Check out the [Ideas discussion category](https://github
 - `Menu separators` (which will also be helpful for Item Groups) 
 - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder. Note: This can sort of be accomplished today by changing the notetoolbar property to tags in settings, assuming you name your toolbars according to your tags.
 - `File Pattern` mapping type, so that those who name their folders based on dates for example (e.g., daily notes are in 2024/06) will be able to map a toolbar to a regular expression pattern.
-- **Canvas** support.
-  - I have this working but it would apply toolbars based on folder mappings. I suspect the need will be to map toolbars suited for canvases, so we'll need more granular mapping to handle this. The `File Pattern` mapping type would be one solution here: e.g., mapping to `*.canvas`
-  - The `top` and `floating button` positions are supported. Toolbars in the `props` position are changed to the `top` position on render.
+- **Canvas** support. ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/104))
 
 ## Released 🎉
 
