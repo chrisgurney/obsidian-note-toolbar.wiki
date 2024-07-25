@@ -11,7 +11,7 @@ Have a feature request? Check out the [Ideas discussion category](https://github
 
 ## Planned ✏️
 
-- **Internal IDs** for toolbars, so toolbar name changes don't break existing (mapping and item menu) and future references.
+- **Internal IDs** for toolbars, so toolbar name changes don't break existing (folder mapping,  item menu) and future references.
 - `Item Groups`, which will allow you to embed items from other toolbars within toolbars. Example:
   - Say Toolbar 1 has these items: `A` `B` `C`, and Toolbar 2 has these items: `D` `E`
   - Add an _Item Group_ type item to the end of Toolbar 2 that's just a reference to Toolbar 1's items: Now Toolbar 2 has these items: `D` `E` `A` `B` `C`
