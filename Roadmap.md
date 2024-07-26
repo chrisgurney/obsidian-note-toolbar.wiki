@@ -6,12 +6,10 @@ Have a feature request? Check out the [Ideas discussion category](https://github
 
 ## Active 👨‍💻
 
-- Roadmap (this page)
-- Fixes and small enhancements
+- **Internal IDs** for toolbars, so toolbar name changes don't break existing (folder mappings,  item menus) and future references.
 
 ## Planned ✏️
 
-- **Internal IDs** for toolbars, so toolbar name changes don't break existing (folder mappings,  item menus) and future references.
 - `Item Groups`, which will allow you to embed items from other toolbars within toolbars. Example:
   - Say Toolbar 1 has these items: `A` `B` `C`, and Toolbar 2 has these items: `D` `E`
   - Add an _Item Group_ type item to the end of Toolbar 2 that's just a reference to Toolbar 1's items: Now Toolbar 2 has these items: `D` `E` `A` `B` `C`
@@ -20,10 +18,11 @@ Have a feature request? Check out the [Ideas discussion category](https://github
 - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder. Note: This can sort of be accomplished today by changing the notetoolbar property to tags in settings, assuming you name your toolbars according to your tags.
 - `File Pattern` mapping type, so that those who name their folders based on dates for example (e.g., daily notes are in 2024/06) will be able to map a toolbar to a regular expression pattern.
 - **Canvas** support. ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/104))
-- Ability to **run scripts**.
+- Ability to **run scripts**. ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 
 ## Released 🎉
 
+- Roadmap (this page)
 - Menus [`1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
 - Link to folders [`1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
 - _Usage_ section in Settings [`1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
