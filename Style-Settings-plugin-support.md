@@ -13,10 +13,11 @@ Via the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) pl
 
 Styles are grouped under these headings in the Style Settings plugin:
 
-- Colors
-- Positioning
-- Sizing and Spacing
-- Style
+- Toolbars
+  - Colors
+  - Positioning
+  - Sizing and Spacing
+  - Style
 - Floating button
 - Menus
 
