@@ -24,10 +24,12 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 ## Released 🎉
 
 - Roadmap (this page)
-- Menus [`1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
-- Link to folders [`1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
-- _Usage_ section in Settings [`1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
-- _Don't wrap items_ style (mobile) [`1.9`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
+- Floating button (desktop) [`1.9.6`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.6)
+- Protocol handler to execute commands [`1.9.4`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.4)
+- Menus [`1.9.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
+- Link to folders [`1.9.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
+- _Usage_ section in Settings [`1.9.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
+- _Don't wrap items_ style (mobile) [`1.9.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
 - Use variables in labels and tooltips [`1.8.3`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8.3)
 - Settings UX improvements: expand/collapse and drag-and-drop within lists [`1.8`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8)
 - _Fold properties_ command [`1.8`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8)
