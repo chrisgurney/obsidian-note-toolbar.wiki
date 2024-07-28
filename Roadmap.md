@@ -38,7 +38,7 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 - Floating button (mobile) [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
 - _Hidden_ position [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
 - Navigation bar access (mobile) [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
-- Right click > toggle position [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
+- Context menu to toggle position [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
 - Icon/Label visibility by platform [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
 - Set note property = none to hide toolbar on note [`1.6.2`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.6.2)
 - Context menu access to Edit toolbar [`1.5.20`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.5.20)
