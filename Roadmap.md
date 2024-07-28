@@ -55,7 +55,7 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 - Scroll position in Settings maintained after changes [`1.4.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.4.0)
 - Settings UI keyboard accessibility [`1.3.7`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.3.7)
 - `Focus` command [`1.3.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.3.1)
-- _First public release_ (as a beta) [`1.3.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.3.0)
+- 🚩 _First public release_ (as a beta) [`1.3.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.3.0)
 - URLs can be note names [`1.2`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.2)
 - URLs can use props [`1.1.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.1.0)
-- _First commit_: March 10, 2024
+- 🚩 _First commit_: March 10, 2024
