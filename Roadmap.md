@@ -6,7 +6,7 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 
 ## Active 👨‍💻
 
-- **Internal IDs** for toolbars, so toolbar name changes don't break existing (i.e., folder mappings,  item menus) and future references (e.g., item groups).
+- **Internal IDs** for toolbars, so toolbar name changes don't break existing (i.e., folder mappings,  item menus) and future (e.g., item groups) references.
 
 ## Planned ✏️
 
