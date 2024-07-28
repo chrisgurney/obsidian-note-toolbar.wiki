@@ -43,7 +43,7 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 - Set note property = none to hide toolbar on note [`1.6.2`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.6.2)
 - Context menu access to Edit toolbar [`1.5.20`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.5.20)
 - _Top (fixed)_ position [`1.5.14`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.5.14)
-- Folder mappings for `*` and `/` [`1.5.14`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.5.14)
+- Folder mappings for root and all notes [`1.5.14`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.5.14)
 - Style Settings plugin support [`1.5.14`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.5.14)
 - _Button_ style [`1.5.14`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.5.14)
 - Context menu access to plugin configuration [`1.5.14`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.5.14)
