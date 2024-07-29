@@ -34,6 +34,7 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 - Settings UX improvements: expand/collapse and drag-and-drop within lists [`1.8.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8)
 - _Fold properties_ command [`1.8.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8)
 - _Auto-hide_ style (desktop) [`1.7.27`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.27)
+- Material floating button design (Android) [`1.7.27`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.27)
 - Position by platform [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
 - Floating button (mobile) [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
 - _Hidden_ position [`1.7.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.21)
