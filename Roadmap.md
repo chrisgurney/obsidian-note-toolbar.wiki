@@ -6,11 +6,11 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 
 ## Active 👨‍💻
 
-- **Internal IDs** for toolbars, so toolbar name changes don't break existing (i.e., folder mappings,  item menus) and future (e.g., item groups) references. [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-04)
-- Callout enhancements [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-09)
-- URIs [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-10)
-- Add `Separators` to toolbars and callouts [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-11)
-- Add line `Breaks` to toolbars and callouts [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-13)
+- _Internal IDs_ for toolbars, so toolbar name changes don't break existing (i.e., folder mappings,  item menus) and future (e.g., item groups) references. [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-04)
+- _Callout enhancements_ [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-09)
+- _URIs_ [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-10)
+- _Separators_ for toolbars and callouts [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-11)
+- _Line breaks_ for toolbars and callouts [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-13)
 
 ## Planned ✏️
 
