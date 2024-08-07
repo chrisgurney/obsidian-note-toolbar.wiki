@@ -10,7 +10,7 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 - Callout enhancements [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-09)
 - URIs [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-10)
 - `Separators` (which will also be helpful for Item Groups) [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-11)
-- Add line `Breaks` to toolbars [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-13)
+- Add line `Breaks` to toolbars and callouts [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-13)
 
 ## Planned ✏️
 
