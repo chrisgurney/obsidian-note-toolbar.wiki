@@ -18,6 +18,7 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
   - Say Toolbar 1 has these items: `A` `B` `C`, and Toolbar 2 has these items: `D` `E`
   - Add an _Item Group_ type item to the end of Toolbar 2 that's just a reference to Toolbar 1's items: Now Toolbar 2 has these items: `D` `E` `A` `B` `C`
   - (Toolbar 2 will continue to be styled and positioned per Toolbar 2's settings.)
+- Sharing tools
 - Ability to **run scripts** ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - Note Toolbar **API** ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
