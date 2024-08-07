@@ -9,7 +9,7 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 - **Internal IDs** for toolbars, so toolbar name changes don't break existing (i.e., folder mappings,  item menus) and future (e.g., item groups) references. [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-04)
 - Callout enhancements [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-09)
 - URIs [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-10)
-- `Separators` (which will also be helpful for Item Groups) [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-11)
+- Add `Separators` to toolbars and callouts [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-11)
 - Add line `Breaks` to toolbars and callouts [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-13)
 
 ## Planned ✏️
