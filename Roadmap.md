@@ -7,6 +7,8 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 ## Active 👨‍💻
 
 - **Internal IDs** for toolbars, so toolbar name changes don't break existing (i.e., folder mappings,  item menus) and future (e.g., item groups) references. [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-04)
+- `Separators` (which will also be helpful for Item Groups) [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-11)
+- Add line `Breaks` to toolbars  [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-13)
 
 ## Planned ✏️
 
@@ -14,7 +16,6 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
   - Say Toolbar 1 has these items: `A` `B` `C`, and Toolbar 2 has these items: `D` `E`
   - Add an _Item Group_ type item to the end of Toolbar 2 that's just a reference to Toolbar 1's items: Now Toolbar 2 has these items: `D` `E` `A` `B` `C`
   - (Toolbar 2 will continue to be styled and positioned per Toolbar 2's settings.)
-- `Separators` (which will also be helpful for Item Groups) 
 - Ability to **run scripts** ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - Note Toolbar **API** ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
