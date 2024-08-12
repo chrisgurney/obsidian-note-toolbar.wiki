@@ -16,8 +16,8 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 ## Planned ✏️
 
 - Onboarding experience
-- Duplicate toolbars
-- Sharing tools
+- Duplicate toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
+- Sharing tools ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Ability to **run scripts** ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - Note Toolbar **API** ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
