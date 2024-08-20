@@ -82,13 +82,14 @@ The [Advanced URI ↗](https://github.com/Vinzent03/obsidian-advanced-uri) plugi
 
 As an alternative to the Advanced URI plugin, Note Toolbar can also execute commands, assuming you know the command ID. For example: 
 
-```
-obsidian://note-toolbar?commandid=workspace%3Atoggle-pin
+```markdown
+>[!note-toolbar]
+> - [Toggle pin](<obsidian://note-toolbar?commandid=workspace:toggle-pin>)
 ```
 
 Notes:
 
-- URIs must be encoded: e.g., `:` = `%3A`
+- Surround the Obsidian URL with `<` and `>`, otherwise special characters must be encoded: e.g., `:` = `%3A`
 - You will have to figure out command IDs on your own in order for this to work. I will very likely add a _Copy URI for command_ helper/command in the future, but for now there's a number of ways to do this:
   - add a command item to a toolbar and inspect it
   - use a Templater script: `<% (await tp.system.suggester((item) => item.name, app.commands.listCommands(f => f.name))).id %>` _Thanks [@Moyf](https://github.com/Moyf)!_
