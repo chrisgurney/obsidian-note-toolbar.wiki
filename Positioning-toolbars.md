@@ -37,7 +37,7 @@ Your toolbars are also available from the nav bar (ribbon) on mobile. To add Not
 
 Notes: 
 - Items completely hidden on mobile will _not_ appear in this menu.
-- You can change the icon in mobile settings.
+- You can change the icon in settings.
 
 > 💡 Tip: This allows you access to the toolbar from a canvas on mobile (based on where the canvas file is located and your folder mappings).
 
