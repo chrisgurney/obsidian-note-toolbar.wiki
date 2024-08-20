@@ -13,15 +13,15 @@ Places the toolbar below the note's Properties.
 
 > 💡 Tip: You can also right-click on a toolbar to toggle between `Top (fixed)` and `Below Properties` positions.
 
-### `Floating button` (mobile only)
+### `Floating button`
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_floating_button.gif" width="400px"/>
 
-Adds a button that floats over your content in the lower left or right corner of the editor. This option only appears on mobile (i.e., phone and tablet). 
+Adds a button that floats over your content in the lower left or right corner of the editor. 
 
 - Make adjustments to the button with the [[Style Settings plugin|Style Settings plugin support]], including the precise position of the button.
 - Change the icon in settings.
-- Optionally display a link to the toolbar's configuration in the menu, to easily make changes.
+- Optionally display a link to the toolbar's configuration in the menu, to more easily make changes.
 - How toolbar items are shown in the "toolbar menu":
   - Each item in the menu consists of the item’s icon, the label, or if the label’s blank, the tooltip.
   - 💡 Tip: Even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.
