@@ -53,7 +53,7 @@ After selecting `Item Menu`, select an existing toolbar to add as a drop-down me
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/example_item_menu.png" title="Example of using a variable in a URI" width="800"/>
 
-### `Separators` 
+### Separator (add via icon in lower left)
 
 Use the icon in the lower left to add a separator, which adds a small vertical line between toolbar items. This allows you to visually group items in the toolbar depending on their function, for example.
 
