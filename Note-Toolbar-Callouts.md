@@ -87,28 +87,26 @@ As an alternative to the Advanced URI plugin, Note Toolbar can also execute comm
 > - [Toggle pin](<obsidian://note-toolbar?commandid=workspace:toggle-pin>)
 ```
 
-Notes:
-
-- Surround the Obsidian URL with `<` and `>`, otherwise special characters must be encoded: e.g., `:` = `%3A`
-- You will have to figure out command IDs on your own in order for this to work. I will very likely add a _Copy URI for command_ helper/command in the future, but for now there's a number of ways to do this:
-  - add a command item to a toolbar and inspect it
-  - use a Templater script: `<% (await tp.system.suggester((item) => item.name, app.commands.listCommands(f => f.name))).id %>` _Thanks [@Moyf](https://github.com/Moyf)!_
-  - [use Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI)
-
 ## Open menus, execute commands, focus on folders
 
-- Two methods are available for menus, commands, and focussing on folders:
-  - _URIs_ (see examples below)
-    - URIs don't appear to work in notes that were opened in a new window, as the focus is returned to the main window on click. If that's not suitable for you, use the next method.
-  - _data elements_ (see examples below)
-    - The `folder`, `menu`, and `command` types require empty links `()`, or Obsidian will open the link content instead.
-    - Ensure the `<data>` element is closed (i.e., ends with a `/>`).
-    - These links work in new windows opened from a note as well, unlike `obsidian://` URIs which seem to return focus to the main window.
-  - Notes for both methods:
-    - A message is displayed if the provided command, folder, or URI is invalid.
-    - For commands, you can use either `command=` or `commandid=`  as both work the same.
-    - Commands must be encoded (e.g., `:` becomes `%3A`) or you can surround the Obsidian URL with `<` and `>`.
-    - For menus, you can pass in the toolbar name or the UUID, as shown below.
+Two methods are available for menus, commands, and focussing on folders:
+- _URIs_ (see examples below)
+  - URIs don't appear to work in notes that were opened in a new window, as the focus is returned to the main window on click. If that's not suitable for you, use the next method.
+- _data elements_ (see examples below)
+  - The `folder`, `menu`, and `command` types require empty links `()`, or Obsidian will open the link content instead.
+  - Ensure the `<data>` element is closed (i.e., ends with a `/>`).
+  - These links work in new windows opened from a note as well, unlike `obsidian://` URIs which seem to return focus to the main window.
+
+Notes for both methods:
+- A message is displayed if the provided command, folder, or URI is invalid.
+- For menus, you can pass in the toolbar name or the UUID, as shown below.
+- For commands:
+  - You can use either `command=` or `commandid=` as both work the same.
+  - URIs must be encoded (e.g., `:` becomes `%3A`) or you can surround the Obsidian URL with `<` and `>`.
+  - You will have to figure out command IDs on your own in order for this to work. I will very likely add a _Copy URI for command_ helper/command in the future, but for now there's a number of ways to do this:
+    - add a command item to a toolbar and inspect it
+    - use a Templater script: `<% (await tp.system.suggester((item) => item.name, app.commands.listCommands(f => f.name))).id %>` _Thanks [@Moyf](https://github.com/Moyf)!_
+    - [use Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI)
 
 *Example using URIs, data elements, and separators + breaks:*
 
