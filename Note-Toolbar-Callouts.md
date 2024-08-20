@@ -76,17 +76,6 @@ The [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin allo
 
 <img src="https://github.com/user-attachments/assets/1af43091-41fe-494f-b3eb-a4515802ae7b" alt="Example of an Iconize icon in a Note Toolbar Callout item" width="150"/>
 
-## Executing commands
-
-The [Advanced URI ↗](https://github.com/Vinzent03/obsidian-advanced-uri) plugin lets you generate links to commands for your markdown links, see: [How to get a URI with Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI).
-
-As an alternative to the Advanced URI plugin, Note Toolbar can also execute commands, assuming you know the command ID. For example: 
-
-```markdown
->[!note-toolbar]
-> - [Toggle pin](<obsidian://note-toolbar?commandid=workspace:toggle-pin>)
-```
-
 ## Open menus, execute commands, focus on folders
 
 Two methods are available for menus, commands, and focussing on folders:
