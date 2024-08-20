@@ -12,6 +12,20 @@ Start by creating a callout containing a list of links, like this:
 > - [[Some Note]]
 ```
 
+## Line breaks and separators
+
+For separators use `- <hr>` and for line breaks use `- <br>`
+
+```markdown
+> [!note-toolbar]
+> - [Item before line break](...)
+> - <br>
+> - [Item after line break](...)
+> - [Item before separator](...)
+> - <hr>
+> - [Item after separator](...)
+```
+
 ## Styling
 
 To control its appearance, optionally add metadata by adding a `|` and listing styles (separated with space or some character).
