@@ -13,9 +13,11 @@ Via the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) pl
 
 Styles are grouped under these headings in the Style Settings plugin:
 
-- Toolbars
 - Floating Button
-- Item Menus
+- Items
+- Menus
+- Separators
+- Toolbars
 
 ## 💡 Tips
 
