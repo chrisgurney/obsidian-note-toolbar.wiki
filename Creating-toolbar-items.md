@@ -17,6 +17,14 @@ To add separators and line breaks, use the buttons/icons on the left.
 
 ## Item Types
 
+### Break (add via icon in lower left)
+
+Use the icon in the lower left to add a line break, which forces the toolbar to be displayed over multiple lines.
+
+Notes:
+- Breaks are also displayed as separators within menus.
+- Visibility can be set to desktop/mobile/both.
+
 ### `Command`
 
 After selecting `Commmand`, search for the command to execute when the toolbar item is clicked.
@@ -44,6 +52,13 @@ An `Item Group` type allows you to directly embed a toolbar within another toolb
 After selecting `Item Menu`, select an existing toolbar to add as a drop-down menu to your toolbar.
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/example_item_menu.png" title="Example of using a variable in a URI" width="800"/>
+
+### `Separators` 
+
+Use the icon in the lower left to add a separator, which adds a small vertical line between toolbar items. This allows you to visually group items in the toolbar depending on their function, for example.
+
+Notes:
+- Separators can be styled via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support).
 
 ### `URI`
 
