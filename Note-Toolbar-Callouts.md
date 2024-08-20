@@ -14,7 +14,7 @@ Start by creating a callout containing a list of links, like this:
 
 ## Line breaks and separators
 
-For separators use `- <hr>` and for line breaks use `- <br>`
+For separators use `<hr>` and for line breaks use `<br>`:
 
 ```markdown
 > [!note-toolbar]
