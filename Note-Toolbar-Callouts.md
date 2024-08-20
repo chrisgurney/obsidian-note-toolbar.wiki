@@ -80,7 +80,7 @@ The [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin allo
 
 Two methods are available for menus, commands, and focussing on folders:
 
-### Note Toolbar URIs
+### Via Note Toolbar URIs
 
 ```markdown
 > [!note-toolbar]
@@ -94,7 +94,7 @@ Two methods are available for menus, commands, and focussing on folders:
 Notes:
 - URIs don't appear to work in notes that were opened in a new window, as the focus is returned to the main window on click. If that's not suitable for you, use the next method.
 
-### Data elements
+### Via data elements
 
 ```markdown
 > [!note-toolbar]
@@ -105,14 +105,19 @@ Notes:
 > - [Menu with ID]()<data data-ntb-menu="7fb30215-d92c-43ce-8158-b79096672bd1"/>
 ```
 
+*Demo:*
+
+<img src="https://github.com/user-attachments/assets/3aa59734-484c-40cd-8b48-26af750b39dd" width="700"/>
+
 Notes:
 - The `folder`, `menu`, and `command` types require empty links `()`, or Obsidian will open the link content instead.
 - Ensure the `<data>` element is closed (i.e., ends with a `/>`).
 - These links work in new windows opened from a note as well, unlike `obsidian://` URIs which seem to return focus to the main window.
 
-Notes for both methods:
+### Notes for both methods
+
 - A message is displayed if the provided command, folder, or URI is invalid.
-- For menus, you can pass in the toolbar name or the UUID, as shown below.
+- For menus, you can pass in the toolbar name or the UUID, as shown above.
 - For commands:
   - You can use either `command=` or `commandid=` as both work the same.
   - URIs must be encoded (e.g., `:` becomes `%3A`) or you can surround the Obsidian URL with `<` and `>`.
@@ -120,10 +125,6 @@ Notes for both methods:
     - add a command item to a toolbar and inspect it
     - use a Templater script: `<% (await tp.system.suggester((item) => item.name, app.commands.listCommands(f => f.name))).id %>` _Thanks [@Moyf](https://github.com/Moyf)!_
     - [use Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI)
-
-*Demo:*
-
-<img src="https://github.com/user-attachments/assets/3aa59734-484c-40cd-8b48-26af750b39dd" width="700"/>
 
 ## Examples
 
