@@ -1,4 +1,4 @@
-Note Toolbar also provides a URI that you can use to execute commands, focus on folders, and open menus (only within [[Note Toolbar Callouts]]).
+Note Toolbar also provides a URI that you can use to execute commands, focus on folders, open menus (only within [[Note Toolbar Callouts]]), and to open toolbar settings.
 
 Make sure URIs are properly [encoded](#encoding).
 
