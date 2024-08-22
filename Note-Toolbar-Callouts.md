@@ -49,7 +49,8 @@ Here's a complete list of style callout metadata you can use in Note Toolbar cal
 | `noborder` | `mnbrder` | Turns off border (default) |
 | `button` | `mbtn` | Applies a button-like appearance |
 | `center` | `mctr` | Aligns items center |
-| `even` | `mevn` | Distributes items evenly |
+| `between` | `mbtwn` |  Spreads items out edge to edge |
+| `even` | `mevn` | Distributes items evenly, keeping them centered |
 | `floatl` | `mfltl` | Floats the toolbar left of nearby content within a callout |
 | `floatr` | `mfltr` | Floats the toolbar right of nearby content within a callout |
 | `nofloat` | `mnflt` | Turns off float (default) |
