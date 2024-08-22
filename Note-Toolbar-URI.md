@@ -1,5 +1,7 @@
 Note Toolbar also provides a URI that you can use to execute commands, focus on folders, and open menus (only within [[Note Toolbar Callouts]]).
 
+Make sure URIs are properly [encoded](#encoding).
+
 ```markdown
 > [!note-toolbar]
 > - [Command URI](obsidian://note-toolbar?command=workspace%3Atoggle-pin)
@@ -31,10 +33,6 @@ Focuses on the given folder in the file explorer. This has the same behavior as 
 Format:
 
 - `obsidian://note-toolbar?folder=FOLDERNAME`
-
-Notes:
-
-- URIs must be encoded (e.g., ` ` becomes `%20`) or you can surround the Obsidian URL with `<` and `>`.
 
 ### `menu`
 
