@@ -2,7 +2,7 @@ Toolbars can be added to your notes as callouts!
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/callout_demo.gif" title="Demo of a callout turning into a toolbar" width="800"/>
 
-Note Toolbar Callouts allow for more flexibility, and using other plugins (e.g., Templater, Dataview) to generate the contents of the toolbar. Note that you can't add an existing toolbar you've created as a callout.
+Note Toolbar Callouts allow for more flexibility, and using other plugins (e.g., Templater, Dataview) to generate the contents of the toolbar. Note that you can't add an existing toolbar you've created as a callout, _but_ you can add them as menus.
 
 Start by creating a callout containing a list of links, like this:
 ```markdown
