@@ -79,7 +79,7 @@ The [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin allo
 
 ## Open menus, execute commands, focus on folders
 
-Two methods are available for menus, commands, and focussing on folders:
+Two methods are available to add menus, execute commands, and focus on folders from callouts:
 
 ### Via Note Toolbar URIs
 
