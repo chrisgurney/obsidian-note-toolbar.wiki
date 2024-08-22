@@ -13,7 +13,7 @@ Make sure URIs are wrapped in angle brackets `<` `>` (when used within Obsidian)
 
 ## URI Options
 
-### Commands
+### Execute Commands
 
 **Format**
 ```url
@@ -37,7 +37,7 @@ Focuses on the given folder in the file explorer. This has the same behavior as 
 obsidian://note-toolbar?folder=FOLDERNAME
 ```
 
-### Menus
+### Open Menus
 
 Opens the given toolbar as a menu. This works only when used within [[Note Toolbar Callouts]].
 
