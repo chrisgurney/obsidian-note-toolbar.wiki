@@ -2,17 +2,17 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 
 > 💡 Tip: Remember that you can assign a keyboard shortcut to any of these commands in Obsidian, via _Settings > Hotkeys_, and add them to any toolbar directly. Use the [[Advanced URI plugin|How-to-get-a-URI-with-Advanced-URI]] to execute them from [[Note Toolbar Callouts]].
 
-### `Note Toolbar: Focus`
+## Note Toolbar: Focus
 
 Puts keyboard focus within the toolbar. You can then navigate between items using the arrow keys, and click using `enter` or `spacebar`.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/focus_command.gif" title="Demo of the focus command, which allows keyboard navigation within the toolbar" width="800"/>
 
-### `Note Toolbar: Open Plugin Settings`
+## Note Toolbar: Open Plugin Settings
 
 Opens the main plugin configuration.
 
-### `Note Toolbar: Open Toolbar Settings`
+## Note Toolbar: Open Toolbar Settings
 
 Opens the settings for the toolbar on the present note, if there is one.
 
@@ -20,7 +20,7 @@ Opens the settings for the toolbar on the present note, if there is one.
 
 ## Properties helpers
 
-### `Note Toolbar: Toggle Properties`
+### Note Toolbar: Toggle Properties
 
 Completely expands/collapses the Properties section. _Works great when added to a toolbar!_
 
@@ -32,17 +32,17 @@ Notes:
   - Note that vanilla Obsidian remembers your fold preference on save (which includes Properties), though this only seems to work in Reading/Preview mode (as of Obsidian v1.5.12).
 - _Disclaimer:_ I'm considering feature as a bit experimental, as your mileage may vary. Getting it to work within Obsidian's boundaries took some experimentation. That said, I do believe it's an improvement over the built-in `Toggle fold properties` command.
 
-### `Note Toolbar: Fold Properties`
+### Note Toolbar: Fold Properties
 
 Folds the Properties section closed.
 
 > 💡 Tip: Use the `Note Toolbar: Show Properties` command to unfold the Properties heading.
 
-### `Note Toolbar: Hide Properties`
+### Note Toolbar: Hide Properties
 
 Completely hides the Properties section from view.
 
-### `Note Toolbar: Show Properties` 
+### Note Toolbar: Show Properties
 
 Shows (if hidden) and expands/unfolds the Properties heading, if it's closed.
 
