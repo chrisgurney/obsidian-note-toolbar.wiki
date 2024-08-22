@@ -11,9 +11,9 @@ Note Toolbar also provides a URI that you can use to execute commands, focus on 
 
 ### `command`
 
-Example:
+Format:
 
-- `obsidian://note-toolbar?command=workspace%3Atoggle-pin`
+- `obsidian://note-toolbar?command=COMMANDID`
 
 Notes:
 
@@ -28,7 +28,7 @@ Notes:
 
 Focuses on the given folder in the file explorer. This has the same behavior as clicking on a bookmarked folder.
 
-Example:
+Format:
 
 - `obsidian://note-toolbar?folder=FOLDERNAME`
 
@@ -40,10 +40,9 @@ Notes:
 
 Opens the given toolbar as a menu. This works only when used within [[Note Toolbar Callouts]].
 
-Examples:
+Format:
 
-- `obsidian://note-toolbar?menu=Tools` opens the toolbar called "Tools" as a menu
-- `obsidian://note-toolbar?menu=7fb30215-d92c-43ce-8158-b79096672bd1` does the same, but using its ID/UUID
+- `obsidian://note-toolbar?menu=TOOLBAR_NAME or TOOLBAR_ID`
 
 ### `toolbarsettings`
 
@@ -52,7 +51,7 @@ Opens the settings for the current, or provided toolbar.
 Examples:
 
 - `obsidian://note-toolbar?toolbarsettings` opens the current toolbar's settings
-- `obsidian://note-toolbar?toolbarsettings=TOOLBARNAME` opens the settings of the provided toolbar (if it exists)
+- `obsidian://note-toolbar?toolbarsettings=TOOLBAR_NAME` opens the settings of the provided toolbar (if it exists)
 
 ## Notes when using URIs
 
