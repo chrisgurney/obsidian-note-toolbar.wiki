@@ -1,6 +1,6 @@
 Note Toolbar also provides a URI that you can use to execute commands, focus on folders, and open menus (only within [[Note Toolbar Callouts]]).
 
-```
+```markdown
 > [!note-toolbar]
 > - [Command URI](obsidian://note-toolbar?command=workspace%3Atoggle-pin)
 > - [Folder URI](obsidian://note-toolbar?folder=Demos)
