@@ -15,8 +15,7 @@ Make sure URIs are properly [encoded](#encoding).
 
 ### Commands
 
-Format:
-
+**Format**
 ```
 obsidian://note-toolbar?command=COMMANDID
 ```
@@ -33,7 +32,7 @@ Notes:
 
 Focuses on the given folder in the file explorer. This has the same behavior as clicking on a bookmarked folder.
 
-Format:
+**Format**
 ```
 obsidian://note-toolbar?folder=FOLDERNAME
 ```
@@ -42,8 +41,7 @@ obsidian://note-toolbar?folder=FOLDERNAME
 
 Opens the given toolbar as a menu. This works only when used within [[Note Toolbar Callouts]].
 
-Format:
-
+**Format**
 ```
 obsidian://note-toolbar?menu=TOOLBAR_NAME or TOOLBAR_ID
 ```
@@ -52,7 +50,7 @@ obsidian://note-toolbar?menu=TOOLBAR_NAME or TOOLBAR_ID
 
 Opens the settings for the current, or provided toolbar.
 
-Format:
+**Format**
 
 Open the current toolbar on the current note's settings:
 ```
