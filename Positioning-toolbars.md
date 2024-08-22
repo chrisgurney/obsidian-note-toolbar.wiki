@@ -1,10 +1,10 @@
 Choose the position of the toolbar, on desktop and mobile (i.e., phone and tablet):
 
-### `Top (fixed)`
+## Top (fixed)
 
 Fixes the toolbar to the top of the editor window, regardless of scroll position.
 
-### `Below Properties`
+## Below Properties
 
 Places the toolbar below the note's Properties.
 
@@ -13,7 +13,7 @@ Places the toolbar below the note's Properties.
 
 > 💡 Tip: You can also right-click on a toolbar to toggle between `Top (fixed)` and `Below Properties` positions.
 
-### `Floating button`
+## Floating button
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_floating_button.gif" width="400px"/>
 
@@ -26,7 +26,7 @@ Adds a button that floats over your content in the lower left or right corner of
   - Each item in the menu consists of the item’s icon, the label, or if the label’s blank, the tooltip.
   - 💡 Tip: Even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.
 
-### Nav bar access (mobile only)
+## Nav bar access (mobile only)
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_nav_ribbon_bar.png" width="400px"/>
 
@@ -43,7 +43,7 @@ Notes:
 
 Read more about [[Navigation bar]] access.
 
-### `Hidden`
+## Hidden
 
 Completely hide the toolbar on that platform.
 
