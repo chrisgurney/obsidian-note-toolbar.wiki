@@ -26,7 +26,7 @@ In the example below, on mobile the toolbar will _not_ have a border, and _not_ 
 | no border | Simply remove the `border` style if you don't want a border; use `no border` if you don't want a border specifically on mobile.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_noborder.png" width="600"/> |
 | button | Styles items to look like buttons.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_button.png" width="600"/> |
 | center items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_center.png" width="600"/> |
-| space between items | Spreads items out edge to edge. |
+| space between items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_border_between.png" width="600"/> |
 | space items evenly | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_border_even.png" width="600"/> |
 | left align items | This is the default alignment; use this if you want left alignment on mobile.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_left.png" width="600"/> |
 | right align items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_right.png" width="600"/> |
