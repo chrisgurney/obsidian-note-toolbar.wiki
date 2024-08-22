@@ -17,7 +17,9 @@ Make sure URIs are properly [encoded](#encoding).
 
 Format:
 
-- `obsidian://note-toolbar?command=COMMANDID`
+```
+obsidian://note-toolbar?command=COMMANDID
+```
 
 Notes:
 
@@ -32,8 +34,9 @@ Notes:
 Focuses on the given folder in the file explorer. This has the same behavior as clicking on a bookmarked folder.
 
 Format:
-
-- `obsidian://note-toolbar?folder=FOLDERNAME`
+```
+obsidian://note-toolbar?folder=FOLDERNAME
+```
 
 ### Menus
 
@@ -41,16 +44,25 @@ Opens the given toolbar as a menu. This works only when used within [[Note Toolb
 
 Format:
 
-- `obsidian://note-toolbar?menu=TOOLBAR_NAME or TOOLBAR_ID`
+```
+obsidian://note-toolbar?menu=TOOLBAR_NAME or TOOLBAR_ID
+```
 
 ### Open Toolbar Settings
 
 Opens the settings for the current, or provided toolbar.
 
-Examples:
+Format:
 
-- `obsidian://note-toolbar?toolbarsettings` opens the current toolbar's settings
-- `obsidian://note-toolbar?toolbarsettings=TOOLBAR_NAME` opens the settings of the provided toolbar (if it exists)
+Open the current toolbar on the current note's settings:
+```
+obsidian://note-toolbar?toolbarsettings
+```
+
+Open the settings of the provided toolbar (if it exists):
+```
+obsidian://note-toolbar?toolbarsettings=TOOLBAR_NAME
+```
 
 ## Notes when using URIs
 
