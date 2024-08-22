@@ -82,7 +82,7 @@ This means that special characters like `:` must be converted into a code. You c
 Examples:
 
 ```markdown
-> > [!note-toolbar]
+> [!note-toolbar]
 > - [Toggle pin](obsidian://note-toolbar?command=workspace%3Atoggle-pin)
 > - [Tools Menu](<obsidian://note-toolbar?menu=Tools Menu>)
 > - [Tools Menu](obsidian://note-toolbar?menu=Tools%20Menu)
