@@ -1,6 +1,6 @@
 Note Toolbar also provides a URI format that you can use to execute commands, focus on folders, open menus (only within [[Note Toolbar Callouts]]), and to open toolbar settings.
 
-Make sure URIs are wrapped in angle brackets `<` `>` or properly [encoded](#encoding).
+Make sure URIs are wrapped in angle brackets `<` `>` (when used within Obsidian) or properly [encoded](#encoding).
 
 ```markdown
 > [!note-toolbar]
