@@ -17,7 +17,7 @@ To add separators and line breaks, use the buttons/icons on the left.
 
 ## Item Types
 
-### `Break` (add via icon in lower left)
+### Break (add via icon in lower left)
 
 Use the icon in the lower left to add a line break, which forces the toolbar to be displayed over multiple lines.
 
@@ -26,17 +26,17 @@ Notes:
 - Visibility can be set to desktop/mobile/both.
 - If you use the `nowrap` style (on mobile) you will not see line breaks.
 
-### `Command`
+### Command
 
 After selecting `Commmand`, search for the command to execute when the toolbar item is clicked.
 
-### `File`
+### File
 
 After selecting `File`, search for any file within your vault, including PDFs and images. You can also link to folders, which when selected in the toolbar, will reveal the folder in the file explorer (just like bookmarking the folder).
 
 > 💡 Tip: When clicking on a file item in the toolbar, you can use [these keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
 
-### `Item Group`
+### Item Group
 
 An `Item Group` type allows you to directly embed a toolbar within another toolbar.
   - Example:
@@ -48,20 +48,20 @@ An `Item Group` type allows you to directly embed a toolbar within another toolb
     - The icon, label, and tooltip fields are disabled as they don't do anything for item groups.
     - [Variables](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Variables) used in toolbar items in the embedded toolbar resolve based on the props/values in the current note.
 
-### `Item Menu`
+### Item Menu
 
 After selecting `Item Menu`, select an existing toolbar to add as a drop-down menu to your toolbar.
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/example_item_menu.png" title="Example of using a variable in a URI" width="800"/>
 
-### `Separator` (add via icon in lower left)
+### Separator (add via icon in lower left)
 
 Use the icon in the lower left to add a separator, which adds a small vertical line between toolbar items. This allows you to visually group items in the toolbar depending on their function, for example.
 
 Notes:
 - Separators can be styled via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support).
 
-### `URI`
+### URI
 
 URIs, which include URLs, can link to a website or any internal location.
 
