@@ -59,7 +59,7 @@ Examples:
 
 ### Encoding
 
-If you don't escape URIs [in angle brackets](https://help.obsidian.md/Editing+and+formatting/Basic+formatting+syntax#Escape+blank+spaces+in+links) `<` and `>` then you must encode your URIs.
+If you don't [escape URIs](https://help.obsidian.md/Editing+and+formatting/Basic+formatting+syntax#Escape+blank+spaces+in+links) in angle brackets `<` and `>` then you must encode your URIs.
 
 This means that special characters like `:` must be converted into a code. You can do using an online tool like [this one ↗](https://www.urlencoder.io/).
 
