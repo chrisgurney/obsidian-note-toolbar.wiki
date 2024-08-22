@@ -11,9 +11,9 @@ Make sure URIs are wrapped in angle brackets `<` `>` (when used within Obsidian)
 > - [Menu URI with ID](obsidian://note-toolbar?menu=7fb30215-d92c-43ce-8158-b79096672bd1)
 ```
 
-## URI Options
+Options available:
 
-### Execute Commands
+## Execute Commands
 
 **Format**
 ```url
@@ -28,7 +28,7 @@ Notes:
     - use a Templater script: `<% (await tp.system.suggester((item) => item.name, app.commands.listCommands(f => f.name))).id %>` _Thanks [@Moyf](https://github.com/Moyf)!_
     - [use Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI)
 
-### Link to Folders
+## Link to Folders
 
 Focuses on the given folder in the file explorer. This has the same behavior as clicking on a bookmarked folder.
 
@@ -37,7 +37,7 @@ Focuses on the given folder in the file explorer. This has the same behavior as 
 obsidian://note-toolbar?folder=FOLDERNAME
 ```
 
-### Open Menus
+## Open Menus
 
 Opens the given toolbar as a menu. This works only when used within [[Note Toolbar Callouts]].
 
@@ -46,7 +46,7 @@ Opens the given toolbar as a menu. This works only when used within [[Note Toolb
 obsidian://note-toolbar?menu=TOOLBAR_NAME or TOOLBAR_ID
 ```
 
-### Open Toolbar Settings
+## Open Toolbar Settings
 
 Opens the settings for the current, or provided toolbar.
 
