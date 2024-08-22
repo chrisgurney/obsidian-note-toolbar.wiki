@@ -28,7 +28,7 @@ For separators use `<hr>` and for line breaks use `<br>`:
 
 ## Styling
 
-To control its appearance, optionally add metadata by adding a `|` and listing styles (separated with space or some character).
+To control its appearance, optionally add metadata by adding a `|` and listing styles (separated with spaces or a character; I'm using `-` below).
 
 For example, here's the above callout with three styles applied:
 
