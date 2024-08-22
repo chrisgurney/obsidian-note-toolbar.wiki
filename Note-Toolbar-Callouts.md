@@ -1,4 +1,4 @@
-Toolbars can be added to your notes as callouts!
+Add toolbars within your notes using Note Toolbar Callouts!
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/callout_demo.gif" title="Demo of a callout turning into a toolbar" width="800"/>
 
