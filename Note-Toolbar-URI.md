@@ -11,7 +11,9 @@ Make sure URIs are properly [encoded](#encoding).
 > - [Menu URI with ID](obsidian://note-toolbar?menu=7fb30215-d92c-43ce-8158-b79096672bd1)
 ```
 
-### `command`
+## URI Options
+
+### Commands
 
 Format:
 
@@ -20,13 +22,12 @@ Format:
 Notes:
 
   - You can use either `command=` or `commandid=` as both work the same.
-  - URIs must be encoded (e.g., `:` becomes `%3A`) or you can surround the Obsidian URL with `<` and `>`.
   - You will have to figure out command IDs on your own in order for this to work. I will very likely add a _Copy URI for command_ helper/command in the future, but for now there's a number of ways to do this:
     - add a command item to a toolbar and inspect it
     - use a Templater script: `<% (await tp.system.suggester((item) => item.name, app.commands.listCommands(f => f.name))).id %>` _Thanks [@Moyf](https://github.com/Moyf)!_
     - [use Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI)
 
-### `folder`
+### Link to Folders
 
 Focuses on the given folder in the file explorer. This has the same behavior as clicking on a bookmarked folder.
 
@@ -34,7 +35,7 @@ Format:
 
 - `obsidian://note-toolbar?folder=FOLDERNAME`
 
-### `menu`
+### Menus
 
 Opens the given toolbar as a menu. This works only when used within [[Note Toolbar Callouts]].
 
@@ -42,7 +43,7 @@ Format:
 
 - `obsidian://note-toolbar?menu=TOOLBAR_NAME or TOOLBAR_ID`
 
-### `toolbarsettings`
+### Open Toolbar Settings
 
 Opens the settings for the current, or provided toolbar.
 
