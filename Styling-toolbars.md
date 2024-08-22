@@ -1,5 +1,6 @@
 There are three ways to style toolbars, depending on what look you're trying to achieve:
 
+- Add separators and line breaks when [[creating toolbar items]].
 - Using Note Toolbar's [[Styles|Styling toolbars#Styles]] section of settings: This allows you to individually style toolbars, and define their behavior.
 - Using the [[Style Settings Plugin|Style Settings Plugin Support]]: Applies styles globally to all toolbars, overriding the defaults (which are designed to adapt to the theme). You can use this to fix certain issues you encounter with your theme.
 - Using CSS snippets, if you wish to make even more specific changes. See [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css).
