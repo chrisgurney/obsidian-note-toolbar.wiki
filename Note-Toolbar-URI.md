@@ -42,8 +42,8 @@ Opens the given toolbar as a menu. This works only when used within [[Note Toolb
 
 Examples:
 
-> - `obsidian://note-toolbar?menu=Tools` opens the toolbar called "Tools" as a menu
-> - `obsidian://note-toolbar?menu=7fb30215-d92c-43ce-8158-b79096672bd1` does the same, but using its ID/UUID
+- `obsidian://note-toolbar?menu=Tools` opens the toolbar called "Tools" as a menu
+- `obsidian://note-toolbar?menu=7fb30215-d92c-43ce-8158-b79096672bd1` does the same, but using its ID/UUID
 
 ### `toolbarsettings`
 
