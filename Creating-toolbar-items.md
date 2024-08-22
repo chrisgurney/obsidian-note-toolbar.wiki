@@ -22,7 +22,7 @@ To add separators and line breaks, use the buttons/icons on the left.
 Use the icon in the lower left to add a line break, which forces the toolbar to be displayed over multiple lines.
 
 Notes:
-- Breaks are also displayed as separators within menus.
+- Breaks are displayed as separators within menus.
 - Visibility can be set to desktop/mobile/both.
 - If you use the `nowrap` style (on mobile) you will not see line breaks.
 
