@@ -54,6 +54,8 @@ Examples:
 
 ## Notes when using URIs
 
+Items to be aware of when using URIs:
+
 - URIs don't appear to work in notes that were opened in a new window, as the focus is returned to the main window on click. If that's not suitable for you, use [data elements](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts#via-data-elements).
 
 ### Encoding
