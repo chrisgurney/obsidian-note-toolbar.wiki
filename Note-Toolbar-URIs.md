@@ -4,7 +4,7 @@ Make sure URIs are wrapped in angle brackets `<` `>` or properly [encoded](#enco
 
 ```markdown
 > [!note-toolbar]
-> - [Command URI](obsidian://note-toolbar?command=workspace%3Atoggle-pin)
+> - [Command URI](<obsidian://note-toolbar?command=workspace:toggle-pin>)
 > - [Folder URI](obsidian://note-toolbar?folder=Demos)
 > - <hr>
 > - [Menu URI](obsidian://note-toolbar?menu=Tools)
