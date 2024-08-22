@@ -1,4 +1,4 @@
-There are three ways to style toolbars, depending on what look you're trying to achieve:
+There are several ways to organize and style toolbars, depending on what look you're trying to achieve:
 
 - Add separators and line breaks when [[creating toolbar items]].
 - Using Note Toolbar's [[Styles|Styling toolbars#Styles]] section of settings: This allows you to individually style toolbars, and define their behavior.
