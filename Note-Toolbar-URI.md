@@ -16,7 +16,7 @@ Make sure URIs are properly [encoded](#encoding).
 ### Commands
 
 **Format**
-```
+```http
 obsidian://note-toolbar?command=COMMANDID
 ```
 
