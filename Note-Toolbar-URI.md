@@ -83,6 +83,7 @@ Examples:
 
 ```markdown
 > [!note-toolbar]
+> - [Toggle pin](<obsidian://note-toolbar?command=workspace:toggle-pin>)
 > - [Toggle pin](obsidian://note-toolbar?command=workspace%3Atoggle-pin)
 > - [Tools Menu](<obsidian://note-toolbar?menu=Tools Menu>)
 > - [Tools Menu](obsidian://note-toolbar?menu=Tools%20Menu)
