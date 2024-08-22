@@ -55,4 +55,22 @@ Examples:
 
 ## Notes when using URIs
 
-- URIs don't appear to work in notes that were opened in a new window, as the focus is returned to the main window on click. If that's not suitable for you, use the next method.
+- URIs don't appear to work in notes that were opened in a new window, as the focus is returned to the main window on click. If that's not suitable for you, use [data elements](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts#via-data-elements).
+
+### Encoding
+
+If you don't escape URIs [in angle brackets](https://help.obsidian.md/Editing+and+formatting/Basic+formatting+syntax#Escape+blank+spaces+in+links) `<` and `>` then you must encode your URIs.
+
+This means that special characters like `:` must be converted into a code. You can do using an online tool like [this one ↗](https://www.urlencoder.io/).
+
+- ` ` becomes `%20`
+- `:` becomes `%3A`
+- `/` becomes `%2F`
+- `%` becomes `%25`
+
+Examples:
+
+```markdown
+> - [Command URI](obsidian://note-toolbar?command=workspace%3Atoggle-pin)
+> - [Tools Menu](obsidian://note-toolbar?menu=Tools%20Menu)
+```
