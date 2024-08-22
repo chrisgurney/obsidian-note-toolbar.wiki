@@ -83,6 +83,8 @@ Two methods are available for menus, commands, and focussing on folders:
 
 ### Via Note Toolbar URIs
 
+[[Note Toolbar URIs]] can be used within links, like this:
+
 ```markdown
 > [!note-toolbar]
 > - [Command URI](obsidian://note-toolbar?command=workspace%3Atoggle-pin)
@@ -92,10 +94,12 @@ Two methods are available for menus, commands, and focussing on folders:
 > - [Menu URI with ID](obsidian://note-toolbar?menu=7fb30215-d92c-43ce-8158-b79096672bd1)
 ```
 
-Notes:
+Note:
 - URIs don't appear to work in notes that were opened in a new window, as the focus is returned to the main window on click. If that's not suitable for you, use the next method.
 
 ### Via data elements
+
+Note Toolbar data elements are appended to the end of an empty link, like this:
 
 ```markdown
 > [!note-toolbar]
@@ -129,7 +133,7 @@ Notes:
 
 ## Examples
 
-Use Note Toolbar Callouts anywhere in your notes, including in other callouts. Below is an example with the styles that are applied:
+Use Note Toolbar Callouts anywhere in your notes, including within other callouts. Below is an example with the styles that are applied:
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/callout_examples.png" title="Examples of toolbars placed in notes" width="800"/>
 
