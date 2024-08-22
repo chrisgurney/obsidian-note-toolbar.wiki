@@ -41,7 +41,7 @@ For example, here's the above callout with three styles applied:
 
 **Style metadata**
 
-Here's a complete list of style callout metadata you can use in Note Toolbar callouts. For examples of each, [see how style are applied](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Styling-toolbars#how-styles-are-applied).
+Here's a complete list of style callout metadata you can use in Note Toolbar callouts. For visual examples of each, [see how style are applied](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Styling-toolbars#how-styles-are-applied).
 
 | Default Style | Mobile Style | Description |
 | --- | --- | --- |
