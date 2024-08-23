@@ -10,7 +10,7 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 
 ## Planned ✏️
 
-- Settings UI localization groundwork (to enable others to help translate the settings UI, and later the help documentation)
+- Plugin UI localization groundwork (to enable others to help translate the settings UI, and later the help documentation)
 - Onboarding experience: Help dialog + Tutorial note
 - Duplicate toolbars + items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Export to callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
