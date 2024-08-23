@@ -10,17 +10,17 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 
 ## Planned ✏️
 
-- Plugin UI localization groundwork (to enable others to help translate the settings UI, and later the user guide)
-- Onboarding experience: Help dialog + Tutorial note
-- Duplicate toolbars + items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
-- Export to callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
-- Import from callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
-- Ability to **run scripts** ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
-- Note Toolbar **API** ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
+- Plugin UI _localization groundwork_ (to enable others to help translate the settings UI, and later the user guide)
+- Onboarding experience: _Help dialog_ + _Tutorial note_
+- _Duplicate toolbars + items_ ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
+- _Export_ to callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
+- _Import_ from callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
+- Ability to _run scripts_ ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
+- Note Toolbar _API_ ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
   - Note: This can sort of be accomplished today by changing the `notetoolbar` property to tags in settings, assuming you name your toolbars according to your tags.
 - `File Pattern` mapping type, so that those who name their folders based on dates for example (e.g., daily notes are in 2024/06) will be able to map a toolbar to a regular expression pattern.
-- **Canvas** support ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/104))
+- _Canvas_ support ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/104))
 
 ## Released 🎉
 
