@@ -6,18 +6,15 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 
 ## Active 👨‍💻
 
-- _Internal IDs_ for toolbars, so toolbar name changes don't break existing (i.e., folder mappings,  item menus) and future (e.g., item groups) references. [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-04)
-- _Callout support for menus and folders_ [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-09)
-- _URIs_ [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-10)
-- _Separators_ for toolbars and callouts [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-11)
-- _Line breaks_ for toolbars and callouts [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-13)
-- `Item Groups`, which will allow you to embed items from other toolbars within toolbars. [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.0-beta-17)
+
 
 ## Planned ✏️
 
-- Onboarding experience
+- Settings UI localization groundwork, to enable others to help translate the settings UI, and later the help documentation
+- Onboarding experience: Help dialog + Tutorial note
 - Duplicate toolbars + items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
-- Sharing tools ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
+- Export to callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
+- Import from callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Ability to **run scripts** ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - Note Toolbar **API** ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
@@ -27,6 +24,12 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 
 ## Released 🎉
 
+- Callout support for menus and folders [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
+- Note Toolbar URIs [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
+- Separators for toolbars and callouts [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
+- Line breaks for toolbars and callouts [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
+- Item Groups [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
+- Internal IDs [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
 - Roadmap (this page)
 - Floating button (desktop) [`1.9.6`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.6)
 - Protocol handler to execute commands [`1.9.4`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.4)
