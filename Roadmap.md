@@ -15,8 +15,8 @@ _The order and content in this list is subject to change at any time._
 - Plugin UI localization groundwork, to enable others to help translate the UI, and later the user guide ([Help wanted](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118))
 - Onboarding experience: Help dialog + Tutorial note
 - Copy toolbars + items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
-- Export to callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
-- Import from callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
+- Export to callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
+- Import from callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Run scripts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - Note Toolbar API ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
