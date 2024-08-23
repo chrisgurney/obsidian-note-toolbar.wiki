@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Active 👨‍💻
 
-- _Bug fixing/supporting latest release_ [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
+- Bug fixing/supporting latest release [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
 
 ## Planned ✏️
 
