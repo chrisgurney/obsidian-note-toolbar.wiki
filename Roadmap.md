@@ -12,7 +12,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 _The order and content in this list is subject to change at any time._ 
 
-- Plugin UI localization groundwork (to enable others to help translate the settings UI, and later the user guide)
+- Plugin UI localization groundwork (to enable others to help translate the UI, and later the user guide) ([Help wanted](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118))
 - Onboarding experience: Help dialog + Tutorial note
 - Duplicate toolbars + items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Export to callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
