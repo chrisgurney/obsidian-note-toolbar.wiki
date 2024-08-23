@@ -6,11 +6,11 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Active 👨‍💻
 
-
+- Bug fixing/supporting latest release [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
 
 ## Planned ✏️
 
-_This list can change at any time._ 
+_The order and content in this list is subject to change at any time._ 
 
 - Plugin UI localization groundwork (to enable others to help translate the settings UI, and later the user guide)
 - Onboarding experience: Help dialog + Tutorial note
