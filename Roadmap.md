@@ -1,4 +1,4 @@
-Here's a preview of new features I'm thinking of adding to Note Toolbar.
+Here's how Note Toolbar has evolved, and a preview of new features I'm thinking of adding.
 
 See [Releases](https://github.com/chrisgurney/obsidian-note-toolbar/releases) for individual updates, and keep an eye out for betas to try out new features.
 
