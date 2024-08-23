@@ -14,7 +14,7 @@ _The order and content in this list is subject to change at any time._
 
 - Plugin UI localization groundwork, to enable others to help translate the UI, and later the user guide ([Help wanted](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118))
 - Onboarding experience: Help dialog + Tutorial note
-- Duplicate toolbars + items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
+- Copy toolbars + items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Export to callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Import from callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Run scripts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
