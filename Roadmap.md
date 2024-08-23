@@ -24,6 +24,7 @@ _This list can change at any time._ Have an idea? Check out the [Ideas discussio
 
 ## Released 🎉
 
+- _Editor width_ and _Content width_ styles [`1.10.5`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.5)
 - Callout support for menus and folders [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
 - Note Toolbar URIs [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
 - Separators for toolbars and callouts [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
