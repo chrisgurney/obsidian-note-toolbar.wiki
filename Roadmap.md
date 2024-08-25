@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Active 👨‍💻
 
-- Bug fixing/supporting latest release [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
+- Copy toolbars + items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 
 ## Planned ✏️
 
@@ -14,7 +14,6 @@ _The order and content in this list is subject to change at any time._
 
 - Plugin UI localization groundwork, to enable others to help translate the UI, and later the user guide ([Help wanted](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118))
 - Onboarding experience: Help dialog + Tutorial note
-- Copy toolbars + items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Export to callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Import from callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Run script ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
