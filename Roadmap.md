@@ -16,7 +16,7 @@ _The order and content in this list is subject to change at any time._
 - Onboarding experience: Help dialog + Tutorial note
 - Export to callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Import from callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
-- Run script ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
+- _Script_ item type ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - Note Toolbar API ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
   - Note: This can sort of be accomplished today by changing the `notetoolbar` property to tags in settings, assuming you name your toolbars according to your tags.
