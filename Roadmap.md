@@ -4,7 +4,7 @@ See [Releases](https://github.com/chrisgurney/obsidian-note-toolbar/releases) fo
 
 Have an idea? Check out the [Ideas discussion category](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas)
 
-## Active 👨‍💻
+## In Development 👨‍💻
 
 - Copy toolbars + items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 
