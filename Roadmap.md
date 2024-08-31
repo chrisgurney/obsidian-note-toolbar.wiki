@@ -6,13 +6,12 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Copy toolbars + items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
+- Plugin UI localization groundwork, to enable others to help translate the UI, and later the user guide ([Help wanted](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118))
 
 ## Planned ✏️
 
 _The order and content in this list is subject to change at any time._ 
 
-- Plugin UI localization groundwork, to enable others to help translate the UI, and later the user guide ([Help wanted](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118))
 - Onboarding experience: Help dialog + Tutorial note
 - Export to callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
 - Import from callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
@@ -26,6 +25,7 @@ _The order and content in this list is subject to change at any time._
 
 ## Released 🎉
 
+- Copy toolbars + items [`1.11.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.11.0)
 - _Editor width_ and _Content width_ styles [`1.10.5`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.5)
 - Callout support for menus and folders [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
 - Note Toolbar URIs [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
