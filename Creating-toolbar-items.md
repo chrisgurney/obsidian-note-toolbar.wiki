@@ -1,6 +1,6 @@
 After setting a Name for the toolbar, in the **Items** section, click the `+ Add toolbar item` button to start add items to it.
 
-To add separators and line breaks, use the buttons/icons on the left.
+To add separators and line breaks, use the buttons/icons in the lower left.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/settings_edit_toolbar_item.png" title="Edit Toolbar item form, showing icon, label, tooltip, type, and visibility controls" width="800"/>
 
