@@ -15,6 +15,8 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 
 > 💡 Tip: Visibility settings work well when accessing toolbars from the [[floating button and nav bar|Positioning toolbars]], where you will probably want to display text labels next to icons in the menu.
 
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/demo_visibility.gif" width="600"/>
+
 ## Item Types
 
 ### Break (add via icon in lower left)
