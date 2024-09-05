@@ -6,6 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
+- Quick Tools window 
 - Plugin UI localization groundwork, to enable others to help translate the UI, and later the user guide ([Help wanted](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118))
 
 ## Planned ✏️
