@@ -6,8 +6,8 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Quick Tools window ([In beta](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12-beta-1))
-- Localization groundwork ([Help wanted](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118))
+- Quick Tools window ([in beta](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12-beta-1))
+- Localization groundwork ([help wanted](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118))
   - 简体中文 Simplified Chinese [in beta](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12-beta-6)
   - Український Ukrainian [in beta](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12-beta-7) 
 
