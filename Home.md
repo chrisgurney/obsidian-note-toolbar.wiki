@@ -37,7 +37,7 @@ First check out [[Troubleshooting]], to see if your issue is addressed.
 
 - Also try [[More resources]] for other documentation about creating links to and from Obsidian.
 - If you're having an issue with a particular plugin, please refer to their help documentation.
-- Otherwise, check out the [discussions ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) to [ask a question ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) or [request a feature ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=ideas).
+- Otherwise, check out the [discussions ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) to [ask a question ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=q-a) or [request a feature ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=ideas).
 - If you run into something that feels like a bug, please [log an issue ↗](https://github.com/chrisgurney/obsidian-note-toolbar/issues).
 
 If you find this plugin useful, and wish to support me financially, I accept donations. Thank you!
