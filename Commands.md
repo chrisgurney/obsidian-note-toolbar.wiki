@@ -8,6 +8,8 @@ Puts keyboard focus within the toolbar. You can then navigate between items usin
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/focus_command.gif" title="Demo of the focus command, which allows keyboard navigation within the toolbar" width="800"/>
 
+> 💡 Tip: Open File items via keyboard in various views, but only if these hotkeys are not already mapped in Obsidian's settings: in a new tab via `cmd` (macOS) / `ctrl` (Windows/Linux) and `enter`; or in a split view via `cmd+option` (macOS) / `ctrl+alt` (Windows/Linux) and `enter`
+
 ## _Note Toolbar: Open Plugin Settings_
 
 Opens the main plugin configuration.
