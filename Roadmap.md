@@ -25,11 +25,11 @@ _The order and content in this list is subject to change at any time._
 
 ## Released 🎉
 
-- _Quick Tools_ and _Quick Toolbars_ ([`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1))
-- New translation: Chinese Simplified • 简体中文 ([`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1))
-- New translation: Deutsch ([`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1))
-- New translation: Ukrainian • Український ([`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1))
-- Localization groundwork ([`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1))
+- _Quick Tools_ and _Quick Toolbars_ [`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1)
+- New translation: Chinese Simplified • 简体中文 [`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1)
+- New translation: Deutsch [`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1)
+- New translation: Ukrainian • Український [`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1)
+- Localization groundwork [`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1)
 - Copy toolbars + items [`1.11.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.11.0)
 - _Editor width_ and _Content width_ styles [`1.10.5`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.5)
 - Callout support for menus and folders [`1.10.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.10.1)
