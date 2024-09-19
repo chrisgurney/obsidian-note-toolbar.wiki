@@ -10,7 +10,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Planned ✏️
 
-💭 _The order and content in this list is subject to change at any time._ 
+> _The order and content in this list is subject to change at any time._ 
 
 - Onboarding experience: Tutorial note
 - Export to callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
