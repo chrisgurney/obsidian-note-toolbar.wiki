@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- _What's New_ and _Help_ windows [in beta](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.13-beta-2)
+- _What's New_ and _Help_ windows [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.13-beta-2)
 
 ## Planned ✏️
 
