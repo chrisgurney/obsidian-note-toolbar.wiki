@@ -12,7 +12,7 @@ If you're impacted by this, feel free to comment on [issue #121](https://github.
 
 Try disabling/enabling the plugin, or restarting the app, to pick up the latest changes.
 
-Unfortunately changes aren't synced in real-time at the moment. See issue [#21](https://github.com/chrisgurney/obsidian-note-toolbar/issues/21) for updates.
+Unfortunately changes aren't synced in real-time at the moment. See [issue #21](https://github.com/chrisgurney/obsidian-note-toolbar/issues/21) for updates.
 
 ## Toolbar isn't sticking to the top of the note (or there's a gap)...
 
