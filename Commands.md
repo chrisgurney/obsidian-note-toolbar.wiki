@@ -26,8 +26,6 @@ Opens the settings for the toolbar on the present note, if there is one.
 
 ## Tools access
 
-Read more about [[Quick Tools]].
-
 ### `Note Toolbar: Open quick tools`
 
 Opens a window with all of your tools across all of your toolbars. Select an item and it will use it as if you triggered it from the toolbar.
@@ -37,6 +35,8 @@ Opens a window with all of your tools across all of your toolbars. Select an ite
 Opens a window with all of your toolbars. Select a toolbar and it will open a window with the tools in just that toolbar.
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/demo_quick_tools.gif?raw=1" width="800" alt="Demo of the Quick Toolbars and Quick Tools commands"/>
+
+Read more about how it works in [[Quick Tools]].
 
 ## Properties helpers
 
