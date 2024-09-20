@@ -31,6 +31,6 @@
   - [[How to get a URI with Advanced URI]]
 - [Discussions ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions)
 
-[[Help translate Note Toolbar 🌐]]
-
-[Buy me a coffee](https://www.buymeacoffee.com/cheznine) ☕️
+Contribute
+- [[Help translate Note Toolbar 🌐]]
+- [Buy me a coffee](https://www.buymeacoffee.com/cheznine) ☕️
