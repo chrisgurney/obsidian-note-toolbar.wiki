@@ -1,0 +1,40 @@
+### _**Update: I'm currently not accepting new translations while I update the infrastructure to plug into [Crowdin](https://crowdin.com/). This should (hopefully) make translations even easier to contribute and support in the future.**_
+
+I'd love your help translating Note Toolbar into other languages, or at least reviewing them! [Let me know here](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118) if you're interested.
+
+## Translation Instructions
+
+Want to help with translations?
+
+1. Fork the repo, then update per the below.
+2. Submit a pull request.
+
+### For UI string (i.e., settings, notifications) translations:
+
+1. Copy [`en.json`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/I18n/en.json) to `LANGUAGECODE.json` using the [language codes per Obsidian](https://github.com/obsidianmd/obsidian-translations?tab=readme-ov-file#existing-languages).
+2. Start translating strings. Under the covers the plugin uses [i18next](https://www.i18next.com/translation-function/formatting), so you can refer to their docs for help with formatting strings (in particular refer to [Formatting](https://www.i18next.com/translation-function/formatting), [Plurals](https://www.i18next.com/translation-function/plurals), and [Context](https://www.i18next.com/translation-function/context)).
+3. In [`NoteToolbarSettings.ts`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Settings/NoteToolbarSettings.ts):
+  a. Import the new language; and
+  b. add an `addResourceBundle` line, using the [language codes per Obsidian](https://github.com/obsidianmd/obsidian-translations?tab=readme-ov-file#existing-languages).
+
+### For Style Settings plugin (styles.css) translations:
+
+1. Open [`style-settings.yaml`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/style-settings.yaml) and update per [Style Settings documentation](https://github.com/mgmeyers/obsidian-style-settings?tab=readme-ov-file#localization-support)
+
+Example for Ukrainian:
+```
+title: 'Floating Button'
+title.uk: 'Плаваюча кнопка'
+description: 'Styles for floating buttons (set toolbar position to "floating button")'
+description.uk: 'Стилі для плаваючих кнопок (встановіть позицію панелі інструментів на «плаваючу кнопку»)'
+```
+### For _What's New_ notes:
+
+1. Open [`en-whats-new.md`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/I18n/en-whats-new.md),  translate, and save as `LANGUAGECODE-whats-new.md`.
+2. In [`NoteToolbarSettings.ts`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Settings/NoteToolbarSettings.ts):
+  a. Import the new markdown file; and
+  b. add an `addResourceBundle` line, using the [language codes per Obsidian](https://github.com/obsidianmd/obsidian-translations?tab=readme-ov-file#existing-languages).
+
+### For README and/or User Guide
+
+[Drop me a comment](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118) if you're interested!
