@@ -16,6 +16,9 @@ Quick Tools window:
 
 - Simply select the item and it will use it as if you triggered it from the toolbar.
 - Pressing `←` or `Backspace` when the search field is empty will navigate back to the Quick Toolbars window.
+- Open File items in various views:
+  - use a mouse and [modifier keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open in a new tab, split view, or window.
+  - use the keyboard to open in a new tab (`cmd` / `ctrl` + `enter`) or in a split view (`cmd+option` / `ctrl+alt` + `enter`).
 
 ## Mobile access
 
@@ -27,9 +30,6 @@ Set the ribbon icon (on phones) to open the Quick Tools window, or the Quick Too
 
 - Icons help identify File and URI item types; commands do not have icons.
 - Menus are not shown in the list.
-- Open File items in various views:
-  - use a mouse and [modifier keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open in a new tab, split view, or window.
-  - use the keyboard to open in a new tab (`cmd` / `ctrl` + `enter`) or in a split view (`cmd+option` / `ctrl+alt` + `enter`).
 - Only items set to be visible on the current platform are shown.
 - The window can be styled in [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support).
 
