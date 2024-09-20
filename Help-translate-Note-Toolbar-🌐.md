@@ -4,7 +4,7 @@ Thanks to the help of generous contributors, Note Toolbar is [available in a few
 
 I'd love your help translating Note Toolbar into other languages, or at least reviewing them! Please [let me know here](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118) if you're interested.
 
-## Translation Instructions
+## Instructions
 
 Want to help with translations?
 
