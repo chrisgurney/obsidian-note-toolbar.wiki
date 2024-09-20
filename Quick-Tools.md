@@ -8,14 +8,14 @@ Open with the `Note Toolbar: Open quick tools` or `Note Toolbar: Open quick tool
 
 ## How it works
 
-Quick Toolbars:
+Quick Toolbars window:
 
 - Simply select the toolbar from the list and it will open a _Quick Tools_ window showing only the items in that toolbar.
 
-Quick Tools:
+Quick Tools window:
 
 - Simply select the item and it will use it as if you triggered it from the toolbar.
-- Pressing `←` or `Backspace` in the window when the search field is empty will navigate back to the Quick Toolbars window.
+- Pressing `←` or `Backspace` when the search field is empty will navigate back to the Quick Toolbars window.
 
 ## Mobile access
 
