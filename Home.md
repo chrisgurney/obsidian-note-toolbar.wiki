@@ -45,6 +45,7 @@ First check out [[Troubleshooting]], to see if your issue is addressed.
 # Contribute
 
 - [[Help translate Note Toolbar 🌐]]
-- If you find this plugin useful, and wish to support me financially, I accept donations. Thank you!
+
+If you find this plugin useful, and wish to support me financially, I accept donations. Thank you!
 
 <a href="https://www.buymeacoffee.com/cheznine"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=☕&slug=cheznine&button_colour=fe9b27&font_colour=000000&font_family=Lato&outline_colour=000000&coffee_colour=FFDD00" /></a>
