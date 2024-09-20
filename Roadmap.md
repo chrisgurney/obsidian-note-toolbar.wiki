@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- _What's New_ and _Help_ windows [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.13-beta-2)
+
 
 ## Planned ✏️
 
@@ -25,6 +25,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
+- _What's New_ and _Help_ windows [`1.13`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.13)
 - _Quick Tools_ and _Quick Toolbars_ [`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1)
 - New translation: Chinese Simplified (简体中文) by @Moyf [`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1)
 - New translation: German (Deutsch) by @hartimd [`1.12.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.12.1)
