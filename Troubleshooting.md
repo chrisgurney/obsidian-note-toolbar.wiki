@@ -1,6 +1,6 @@
 # Questions/Problems
 
-## Sticky Note Toolbar Callouts are disappearing when scrolling through a long note...
+## Sticky Note Toolbar Callouts disappear when scrolling through a long note...
 
 Unfortunately this is due to how the editor (which uses CodeMirror) manages the DOM when scrolling, probably in order to manage memory and performance.
 
