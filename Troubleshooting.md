@@ -65,7 +65,7 @@ I changed the ID of the plugin from `obsidian-note-toolbar` to `note-toolbar` fo
 
 (If you installed via BRAT, simply renaming the folder and updating again with BRAT might work as well.)
 
-# Plugin support
+# Other plugin support
 
 If you're having an issue with commands or URIs for a particular plugin, please test outside of toolbar (to make sure they work), and double-check their help documentation first.
 
