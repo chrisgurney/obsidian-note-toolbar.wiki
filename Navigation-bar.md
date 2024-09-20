@@ -15,7 +15,7 @@ To add Note Toolbar to your navigation bar:
 
 ## Configure the ribbon icon
 
-In Note Toolbar's Settings in the _Other_ section, set the ribbon icon (on phones) to:
+In Note Toolbar's settings in the _Other_ section, set the ribbon icon (on phones) to:
 
 - Show all tools, which opens the [[Quick Tools]] window;
 - Show all toolbars, which opens the [[Quick Toolbars|Quick Tools]] window; or
