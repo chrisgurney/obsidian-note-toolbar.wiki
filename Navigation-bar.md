@@ -27,6 +27,6 @@ In Note Toolbar's settings in the _Other_ section, set the ribbon icon action to
 
 - You can still access your other navigation bar / ribbon items by holding your finger down on the Note Toolbar icon (i.e., long-press it).
   - Note that you might be able to add your ribbon items to your toolbar, depending on what commands they provide.
-- You can optionally set the toolbar's position to `Hidden / Navigation bar` which will _not_ show the toolbar within the note, for a cleaner experience.
+- You can optionally set the toolbar's position to `Hidden / Navigation bar` on mobile, which will _not_ show the toolbar within the note, for a cleaner experience.
 - Toolbar menu items use the icon and the label, or if that's not set, it shows the item's tooltip.
   - Note that setting the icon or label to `hidden` on mobile does not affect whether it's shown in the menu.
