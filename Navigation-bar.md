@@ -13,6 +13,16 @@ To add Note Toolbar to your navigation bar:
 1. In the mobile app, go to Obsidian settings: `Appearance > Ribbon menu > Manage`
 2. Set the `Quick access ribbon item` to `Note Toolbar`
 
+## Configure the ribbon icon
+
+Set the ribbon icon (on phones) to open:
+
+- the Quick Tools window
+- Quick Toolbars window; or
+- the current toolbar
+
+<img src="https://github.com/user-attachments/assets/59b52e45-66be-40f1-bad5-fb94e59ddbe3" width="700"/>
+
 ## 💡 Tips
 
 - You can still access your other navigation bar / ribbon items by holding your finger down on the Note Toolbar icon (i.e., long-press it).
