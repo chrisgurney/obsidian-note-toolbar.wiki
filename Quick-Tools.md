@@ -2,7 +2,7 @@ Quickly access tools and toolbars wherever you are with Quick Tools.
 
 Open with the `Note Toolbar: Open quick tools` or `Note Toolbar: Open quick toolbars` commands.
 
-> 💡 Tip: Map a hotkey to these commands, or add to your existing toolbars for access to the kitchen sink!
+> 💡 Tip: Map a hotkey to these commands, or add to your existing toolbars for access to all of your tools.
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/demo_quick_tools.gif?raw=1" width="800" alt="Demo of the Quick Toolbars and Quick Tools commands"/>
 
