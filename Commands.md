@@ -26,6 +26,8 @@ Opens the settings for the toolbar on the present note, if there is one.
 
 ## Tools access
 
+Read more about [[Quick Tools]]
+
 ### `Note Toolbar: Open quick tools`
 
 Opens a window with all of your tools across all of your toolbars. Select an item and it will use it as if you triggered it from the toolbar.
