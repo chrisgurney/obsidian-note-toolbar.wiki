@@ -12,6 +12,7 @@
   - [[Styling toolbars]]
     - [[Style Settings plugin support]]
 - [[Defining where to show toolbars]]
+- [[Quick Tools]]
 - [[Note Toolbar Callouts]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
