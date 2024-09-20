@@ -48,7 +48,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 - _Usage_ section in Settings [`1.9.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
 - _Don't wrap items_ style (mobile) [`1.9.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.9.1)
 - Use variables in labels and tooltips [`1.8.3`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8.3)
-- Settings UX improvements: expand/collapse and drag-and-drop within lists [`1.8.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8)
+- Settings UX improvements: expand/collapse and drag-and-drop [`1.8.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8)
 - _Fold properties_ command [`1.8.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.8)
 - _Auto-hide_ style (desktop) [`1.7.27`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.27)
 - Material floating button design (Android) [`1.7.27`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.7.27)
