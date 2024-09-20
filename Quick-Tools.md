@@ -6,6 +6,13 @@ Open with the `Note Toolbar: Open quick tools` or `Note Toolbar: Open quick tool
 
 ## How it works
 
+Quick Toolbars:
+
+- Simply select the toolbar from the list and it will open a _Quick Tools_ window showing only those items.
+- Pressing `←` or `Backspace` in the window when the search field is empty will navigate back to the Quick Toolbars window.
+
+Quick Tools:
+
 - Simply select the item and it will use it as if you triggered it from the toolbar.
 - Map a hotkey to the Quick Tools command, or add to your existing toolbars for access to the kitchen sink!
 - Set the ribbon icon (on phones) to open the Quick Tools window, or the Quick Toolbars window. Check the _Other_ section for the setting.
@@ -16,7 +23,6 @@ Open with the `Note Toolbar: Open quick tools` or `Note Toolbar: Open quick tool
 
 - Icons help identify File and URI item types; commands do not have icons.
 - Menus are not shown in the list.
-- Pressing `←` or `Backspace` in the window when the search field is empty will navigate back to the Quick Toolbars window.
 - Open File items in various views:
   - use a mouse and [modifier keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open in a new tab, split view, or window.
   - use the keyboard to open in a new tab (`cmd` / `ctrl` + `enter`) or in a split view (`cmd+option` / `ctrl+alt` + `enter`).
