@@ -58,7 +58,7 @@ Here's a complete list of style callout metadata you can use in Note Toolbar cal
 | `right` | `mrght` | Aligns items right |
 | `sticky` | `mstcky` | Sticks toolbar to top on scroll.<br/>⚠️ Note: Sticky Note Toolbar Callouts may disappear when scrolling through a long note; [see this note](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Troubleshooting#sticky-note-toolbar-callouts-disappear-when-scrolling-through-a-long-note) for details. |
 | `nosticky` | `mnstcky` | Turns off stickiness (default) |
-| n/a | `mnwrp` | _Mobile only:_ When set, all items will be on one line making the toolbar horizontally scrollable.<br/>⚠️ For this to work best, ensure your items are not centered or evenly spaced (i.e., left-align them). |
+| n/a | `mnwrp` | _Mobile only:_ When set, all items will be on one line making the toolbar horizontally scrollable.<br/>⚠️ For this to work best, ensure your items are left-aligned (i.e., not centered or evenly spaced). |
  
 > 💡 Tip: Hovering over a style in settings will show you the metadata to use in your callout, from the above list:
 > 
