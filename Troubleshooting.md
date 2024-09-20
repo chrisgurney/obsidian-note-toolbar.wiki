@@ -52,7 +52,9 @@ Three approaches:
 
 ## I was using a beta and my settings disappeared...
 
-When using a beta, please always remember to back stuff up.
+When using a beta, please always remember to back up the plugin's `data.json` first.
+
+Note Toolbar does not make changes to vault data, but it's always a good idea to have a backup of your vault when testing any plugin betas.
 
 ### Pre-1.3.0
 
