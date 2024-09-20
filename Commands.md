@@ -24,6 +24,16 @@ Opens the settings for the toolbar on the present note, if there is one.
 
 > 💡 Tip: Right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
 
+## Tools access
+
+### `Note Toolbar: Open quick tools`
+
+Opens a window with all of your tools across all of your toolbars. Select an item and it will use it as if you triggered it from the toolbar.
+
+### `Note Toolbar: Open quick toolbars`
+
+Opens a window with all of your toolbars. Select a toolbar and it will open a window with the tools in just that toolbar.
+
 ## Properties helpers
 
 ### `Note Toolbar: Toggle Properties`
