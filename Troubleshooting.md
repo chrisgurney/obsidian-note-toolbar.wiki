@@ -6,7 +6,7 @@ Unfortunately this is due to how the editor (which uses CodeMirror) manages the 
 
 There no known workaround, other than perhaps repeating your toolbar further down your note.
 
-If you're impacted by this, feel free to comment on [this issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues/121). I'm open to exploring other features (e.g., heading-level toolbars) that might address your use case.
+If you're impacted by this, feel free to comment on [issue #121](https://github.com/chrisgurney/obsidian-note-toolbar/issues/121). I'm open to exploring other features (e.g., heading-level toolbars) that might address your use case.
 
 ## Settings are not synchronizing between devices...
 
@@ -16,7 +16,7 @@ Unfortunately changes aren't synced in real-time at the moment. See issue [#21](
 
 ## Toolbar isn't sticking to the top of the note (or there's a gap)...
 
-In Reading mode, the `sticky` style does not work. See issue [#20](https://github.com/chrisgurney/obsidian-note-toolbar/issues/20) for any updates.
+In Reading mode, the `sticky` style does not work. See [issue #20](https://github.com/chrisgurney/obsidian-note-toolbar/issues/20) for any updates.
 
 Themes and CSS snippets can affect the placement of the toolbar. Consider trying [[Style Settings plugin|Style Settings plugin support]] to adjust the top offset. Or, if you would rather create a snippet to override the top position, search for "sticky" in [the CSS](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css).
 
