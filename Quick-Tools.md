@@ -2,7 +2,7 @@ Quickly access tools and toolbars wherever you are with Quick Tools.
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/demo_quick_tools.gif?raw=1" width="800" alt="Demo of the Quick Toolbars and Quick Tools commands"/>
 
-## How it works:
+## How it works
 
 - Open with the `Note Toolbar: Open quick tools` or `Note Toolbar: Open quick toolbars` commands.
 - Simply select the item and it will use it as if you triggered it from the toolbar.
@@ -11,7 +11,7 @@ Quickly access tools and toolbars wherever you are with Quick Tools.
 
 <img src="https://github.com/user-attachments/assets/59b52e45-66be-40f1-bad5-fb94e59ddbe3" width="700"/>
 
-## Notes about Quick Tools and Toolbars:
+## Notes
 
 - Icons help identify File and URI item types; commands do not have icons.
 - Menus are not shown in the list.
