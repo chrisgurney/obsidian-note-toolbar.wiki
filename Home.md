@@ -20,6 +20,7 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
   - [[Positioning toolbars]] • [[Navigation bar]]
   - [[Styling toolbars]] • [[Style Settings plugin support]]
 - [[Defining where to show toolbars]]
+- [[Quick Tools]]
 - [[Note Toolbar Callouts]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
