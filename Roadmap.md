@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- [CrowdIn](https://crowdin.com/) translation support
+- [CrowdIn](https://crowdin.com/) support (for localization)
 
 ## Planned ✏️
 
