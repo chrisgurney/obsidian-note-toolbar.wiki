@@ -44,7 +44,7 @@ First check out [[Troubleshooting]], to see if your issue is addressed.
 
 # Contribute
 
-- [[Help translate Note Toolbar 🌐]]
+[[Help translate Note Toolbar 🌐]]
 
 If you find this plugin useful, and wish to support me financially, I accept donations. Thank you!
 
