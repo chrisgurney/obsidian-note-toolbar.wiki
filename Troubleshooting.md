@@ -6,16 +6,6 @@ Unfortunately this is due to how the editor (which uses CodeMirror) manages the 
 
 There no known workaround. If you're impacted by this, feel free to comment on [this issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues/121). I'm open to exploring other features (e.g., heading-level toolbars) that might address your use case.
 
-## I'm using the Cyber Glow theme and the toolbar is being obscured by the note's filename...
-
-This is because the header is set to `position: absolute`. Try this CSS snippet:
-
-```
-.workspace-leaf-content[data-type="markdown"] .view-header {
-    position: inherit;
-}
-```
-
 ## Settings are not synchronizing between devices...
 
 Try disabling/enabling the plugin, or restarting the app, to pick up the latest changes.
@@ -41,6 +31,16 @@ As noted, toolbars are a special form of callout, designed to fit naturally with
 Please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues) if you think there’s a conflict with a theme, for example, that can be resolved in the plugin itself (e.g., missed a style that needs to be overridden). Pull requests are also welcome.
 
 If you prefer to workaround any issues in the short term, styling is handled in [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css) by `.callout[data-callout="note-toolbar"]`.
+
+## I'm using the Cyber Glow theme and the toolbar is being obscured by the note's filename...
+
+This is because the header is set to `position: absolute`. Try this CSS snippet:
+
+```
+.workspace-leaf-content[data-type="markdown"] .view-header {
+    position: inherit;
+}
+```
 
 ## I want to link a toolbar item to a note...
 
