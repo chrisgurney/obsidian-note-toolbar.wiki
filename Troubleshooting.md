@@ -4,7 +4,7 @@
 
 Unfortunately this is due to how the editor (which uses CodeMirror) manages the DOM when scrolling, probably in order to manage memory and performance.
 
-There no known workaround. If you're impacted by this, feel free to comment on [this issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues/121).
+There no known workaround. If you're impacted by this, feel free to comment on [this issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues/121). I'm open to exploring other features (e.g., heading-level toolbars) that might address your use case.
 
 ## I'm using the Cyber Glow theme and the toolbar is being obscured by the note's filename...
 
