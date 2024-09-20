@@ -26,7 +26,7 @@ Opens the settings for the toolbar on the present note, if there is one.
 
 ## Tools access
 
-Read more about [[Quick Tools]]
+Read more about [[Quick Tools]].
 
 ### `Note Toolbar: Open quick tools`
 
