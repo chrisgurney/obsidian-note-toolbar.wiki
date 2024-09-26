@@ -7,7 +7,7 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 | Field | What it does |
 | --- | --- |
 | Icon | (Optional) Choose an icon to use, from Obsidian's icon library. If a label is also set, the icon will be displayed to the left of the label. |
-| Label | (Optional) Set text to use for this item; if left blank, the icon will be used. 💡 Tip: If you'd rather use emojis, enter them in this in place of, or in addition to, a label. |
+| Label | (Optional) Set text to use for this item. 💡 Tip: If you'd rather use emojis, enter them in place of, or in addition to, a label. |
 | Tooltip | (Optional) Displayed on hovering over the item on the toolbar. Nothing is displayed if this is not set. 💡 Tip: If you choose not to use labels it's recommended that you set tooltips, as this text is used in menus. |
 | Item Type (dropdown) | Select the type of this item. See _Item Types_ below for more details. |
 | Change desktop visibility (desktop icon) | Click this icon to toggle icon and label visibility on desktop, or to completely hide this item on desktop. |
