@@ -19,15 +19,6 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 
 ## Item Types
 
-### Break (add via icon in lower left)
-
-Use the icon in the lower left to add a line break, which forces the toolbar to be displayed over multiple lines.
-
-Notes:
-- Breaks are displayed as separators within menus.
-- Visibility can be set to desktop/mobile/both.
-- If you use the `nowrap` style (on mobile) you will not see line breaks.
-
 ### Command
 
 After selecting `Commmand`, search for the command to execute when the toolbar item is clicked.
@@ -56,13 +47,6 @@ After selecting `Item Menu`, select an existing toolbar to add as a drop-down me
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/example_item_menu.png" title="Example of using a variable in a URI" width="800"/>
 
-### Separator (add via icon in lower left)
-
-Use the icon in the lower left to add a separator, which adds a small vertical line between toolbar items. This allows you to visually group items in the toolbar depending on their function, for example.
-
-Notes:
-- Separators can be styled via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support).
-
 ### URI
 
 URIs, which include URLs, can link to a website or any internal location.
@@ -74,5 +58,25 @@ Help on generating URIs for commands: [[How to get a URI with Advanced URI]]
 [[Variables]] let you substitute values like properties into URIs, which can include internal link to files within your vault.
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/4175144b-558b-4c9c-b306-fdb8ea70c80e" title="Example of using a variable in a URI" width="400"/>
+
+## Decoration
+
+Add via the icons in the lower left of the item list:
+
+### Break
+
+Use the icon in the lower left to add a line break, which forces the toolbar to be displayed over multiple lines.
+
+Notes:
+- Breaks are displayed as separators within menus.
+- Visibility can be set to desktop/mobile/both.
+- If you use the `nowrap` style (on mobile) you will not see line breaks.
+
+### Separator
+
+Use the icon in the lower left to add a separator, which adds a small vertical line between toolbar items. This allows you to visually group items in the toolbar depending on their function, for example.
+
+Notes:
+- Separators can be styled via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support).
 
 ### Read Next: [[Positioning toolbars]]
