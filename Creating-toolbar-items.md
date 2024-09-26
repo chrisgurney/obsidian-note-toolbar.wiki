@@ -65,7 +65,7 @@ Add via the icons in the lower left of the item list:
 
 ### Break
 
-Use the icon in the lower left to add a line break, which forces the toolbar to be displayed over multiple lines.
+Adds a line break, which forces the toolbar to be displayed over multiple lines.
 
 Notes:
 - Breaks are displayed as separators within menus.
@@ -74,7 +74,7 @@ Notes:
 
 ### Separator
 
-Use the icon in the lower left to add a separator, which adds a small vertical line between toolbar items. This allows you to visually group items in the toolbar depending on their function, for example.
+Adds a small vertical line between toolbar items. This allows you to visually group items in the toolbar depending on their function, for example.
 
 Notes:
 - Separators can be styled via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support).
