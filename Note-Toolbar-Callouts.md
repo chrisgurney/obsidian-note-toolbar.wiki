@@ -81,7 +81,7 @@ The [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin allo
 
 Two methods are available to add menus, execute commands, and focus on folders from callouts:
 
-### Via Note Toolbar URIs
+### Note Toolbar URIs
 
 [[Note Toolbar URIs]] can be used within links, like this:
 
@@ -97,7 +97,7 @@ Two methods are available to add menus, execute commands, and focus on folders f
 Note:
 - URIs don't appear to work in notes that were opened in a new window, as the focus is returned to the main window on click. If that's not suitable for you, use the next method.
 
-### Via data elements
+### Data elements
 
 Note Toolbar data elements are appended to the end of an empty link, like this:
 
