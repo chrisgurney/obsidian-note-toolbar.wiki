@@ -4,7 +4,7 @@ Convert toolbars to [[Note Toolbar Callouts]] for use within the body of your ow
 
 Right-click on a toolbar to see the export option, or use the export icon in the toolbar’s settings, just above the item list, and markdown will be copied to the clipboard.
 
-Below shows what items are supported on export. Read more about [[Note Toolbar Callouts]] for the markdown used.
+Features that are supported in callouts are shown below. Read more about [[Note Toolbar Callouts]] for the markdown used, or give it a try and paste one into your note.
 
 | Item Type or Component | Supported in Callouts? | Notes |
 | --- | --- | --- |
