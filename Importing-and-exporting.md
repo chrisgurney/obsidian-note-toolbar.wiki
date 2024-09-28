@@ -10,7 +10,7 @@ Here's how items are converted to markdown:
 | --- | --- | --- |
 | Breaks | ✅ | Output as `<br/>` |
 | Files/Folders | ✅ | Links to folders are preserved if the item links to a existing folder in your vault; otherwise an internal link is output. |
-| Icons | * | Output if [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) is enabled. Requires the Iconize setting `lucide-icons (Li) = Native` to ensure it's using the same version of the icon library that Obsidian uses. |
+| Icons | ✅* | Output if [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) is enabled. Requires the Iconize setting `lucide-icons (Li) = Native` to ensure it's using the same version of the icon library that Obsidian uses. |
 | Item Groups | ✅ | |
 | Labels | ✅ | |
 | Menus | ✅ | |
