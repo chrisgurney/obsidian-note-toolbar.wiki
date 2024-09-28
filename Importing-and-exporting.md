@@ -6,20 +6,20 @@ Right-click on a toolbar to see the export option, or use the export icon in the
 
 Here's how items are converted to markdown:
 
-| Item Type or Component | Output in Callouts |
-| --- | --- |
-| Breaks | _Supported_ |
-| Files/Folders | Supported. Links to folders are preserved if the item links to a existing folder in your vault; otherwise an internal link is output. |
-| Icons | Output if [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) is enabled. Requires the Iconize setting `lucide-icons (Li) = Native` to ensure it's using the same version of the icon library that Obsidian uses. |
-| Item Groups | _Supported_ |
-| Labels | _Supported_ |
-| Menus | _Supported_ |
-| Separators | _Supported_ |
-| Styles | _Supported_ |
-| Tooltips | _Not supported._ Output as comments, for reference. |
-| URIs | _Supported_ |
-| Variables | Output as-is. Variables are not replaced, in order to allow the export to be used by other users. _I’m open to adding a setting to replace variables if enabled._ |
-| Visibility | _Not supported._ |
+| Item Type or Component | Supported in Callouts? | Notes |
+| --- | --- | --- |
+| Breaks | ✅ | Output as `<br/>` |
+| Files/Folders | ✅ | Links to folders are preserved if the item links to a existing folder in your vault; otherwise an internal link is output. |
+| Icons | * | Output if [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) is enabled. Requires the Iconize setting `lucide-icons (Li) = Native` to ensure it's using the same version of the icon library that Obsidian uses. |
+| Item Groups | ✅ | |
+| Labels | ✅ | |
+| Menus | ✅ | |
+| Separators | ✅ | Output as `<hr/>` |
+| Styles | ✅ | |
+| Tooltips | ❌ | Links can't have tooltips, but they're output as comments, for reference. |
+| URIs | ✅ | |
+| Variables | ❌ | Output as-is. Variables are not replaced, in order to allow the export to be used by other users. _I’m open to adding a setting to replace variables if enabled._ |
+| Visibility | ❌ | _Not supported._ |
 
 Notes:
 - Items without a label or tooltip are replaced with a placeholder (e.g., “Item5”), unless you’re using the [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) plugin, in which case just the icon is output.
