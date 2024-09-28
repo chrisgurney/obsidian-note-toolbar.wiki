@@ -21,6 +21,6 @@ Here's how items are exported to markdown:
 | Visibility | _Not supported._ |
 
 Notes:
-- Items without a label or tooltip are replaced with a placeholder (e.g., “Item5”), unless you’re using the Iconize plugin, in which case just the icon is output.
+- Items without a label or tooltip are replaced with a placeholder (e.g., “Item5”), unless you’re using the [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) plugin, in which case just the icon is output.
 - Certain characters are automatically encoded, if there’s a potential for them to break markdown links.
 - The data elements variation of markdown links are used, so that exported callouts can be used in windows. See notes about this.
