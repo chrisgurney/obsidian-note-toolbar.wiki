@@ -23,4 +23,4 @@ Here's how items are exported to markdown:
 Notes:
 - Items without a label or tooltip are replaced with a placeholder (e.g., “Item5”), unless you’re using the [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) plugin, in which case just the icon is output.
 - Certain characters are automatically escaped or encoded, if there’s a potential for them to break markdown links. For example, `]` will become `\]`.
-- The [[data elements|Note-Toolbar-Callouts#data-elements]] variation for callout links are used, so that exported callouts can be used in new windows.
+- [[Data elements|Note-Toolbar-Callouts#data-elements]] are used to support menus, commands, and folders. This is due to URIs not working in notes that are opened in a new window.
