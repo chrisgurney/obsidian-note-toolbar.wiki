@@ -70,7 +70,7 @@ The [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin allo
 
 ```markdown
 >[!note-toolbar]
-> - [:LiPin: Pin note](obsidian://note-toolbar?commandid=workspace%3Atoggle-pin)
+> - [:LiPin: Pin note](<obsidian://note-toolbar?commandid=workspace:toggle-pin>)
 ```
 
 ...appears as:
