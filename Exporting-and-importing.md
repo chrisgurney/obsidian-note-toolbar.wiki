@@ -1,0 +1,26 @@
+## Exporting to markdown
+
+Convert toolbars to a Note Toolbar Callout for use within the body of your own notes, or for sharing with other users.
+
+Right-click on a toolbar to see the export option, or use the export icon in the toolbar’s settings, just above the item list.
+
+Here's how items are exported to markdown:
+
+| Feature | Output in Callouts |
+| --- | --- |
+| Breaks | _Supported_ |
+| Icons | Output if [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) is enabled. Requires the Iconize setting `lucide-icons (Li) = Native` to ensure the same version of the icon library Obsidian uses. |
+| File Item Type | Supported. Links to folders are preserved if the item links to a existing folder in your vault; otherwise an internal link is output. |
+| Item Groups | _Supported_ |
+| Labels | _Supported_ |
+| Menus | _Supported_ |
+| Separators | _Supported_ |
+| Tooltips | _Not supported._ Output as comments, for reference. |
+| URIs | _Supported_ |
+| Variables | Output as-is. Variables are not replaced, in order to allow the export to be used by other users. _I’m open to adding a setting to replace variables if enabled._ |
+| Visibility | _Not supported._ |
+
+Notes:
+- Items without a label or tooltip are replaced with a placeholder (e.g., “Item5”), unless you’re using the Iconize plugin.
+- Certain characters are automatically encoded, if there’s a potential for them to break markdown links.
+- The data elements variation of markdown links are used, so that exported callouts can be used in windows. See notes about this.
