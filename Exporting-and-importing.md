@@ -6,10 +6,10 @@ Right-click on a toolbar to see the export option, or use the export icon in the
 
 Here's how items are exported to markdown:
 
-| Feature | Output in Callouts |
+| Item Type or Component | Output in Callouts |
 | --- | --- |
 | Breaks | _Supported_ |
-| File Item Type | Supported. Links to folders are preserved if the item links to a existing folder in your vault; otherwise an internal link is output. |
+| Files/Folders | Supported. Links to folders are preserved if the item links to a existing folder in your vault; otherwise an internal link is output. |
 | Icons | Output if [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) is enabled. Requires the Iconize setting `lucide-icons (Li) = Native` to ensure it's using the same version of the icon library that Obsidian uses. |
 | Item Groups | _Supported_ |
 | Labels | _Supported_ |
