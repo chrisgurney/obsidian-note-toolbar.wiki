@@ -15,6 +15,7 @@ Here's how items are converted to markdown:
 | Labels | _Supported_ |
 | Menus | _Supported_ |
 | Separators | _Supported_ |
+| Styles | _Supported_ |
 | Tooltips | _Not supported._ Output as comments, for reference. |
 | URIs | _Supported_ |
 | Variables | Output as-is. Variables are not replaced, in order to allow the export to be used by other users. _I’m open to adding a setting to replace variables if enabled._ |
