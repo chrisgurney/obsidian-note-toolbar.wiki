@@ -4,18 +4,18 @@ Convert toolbars to [[Note Toolbar Callouts]] for use within the body of your ow
 
 Right-click on a toolbar to see the export option, or use the export icon in the toolbar’s settings, just above the item list, and markdown will be copied to the clipboard.
 
-Here's how items are converted to markdown in [[Note Toolbar Callouts]]:
+Here's what items are supported in [[Note Toolbar Callouts]]:
 
 | Item Type or Component | Supported in Callouts? | Notes |
 | --- | --- | --- |
-| Breaks | ✅ | Output as `<br/>` |
+| Breaks | ✅ | |
 | Commands | ✅ | |
 | Files/Folders | ✅ | Links to folders are preserved if the item links to an existing folder in your vault; otherwise an internal link is output. |
 | Icons | ✅* | *Output if [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) is enabled. Requires the Iconize setting `lucide-icons (Li) = Native` to ensure it's using the same version of the icon library that Obsidian uses. |
 | Item Groups | ✅ | |
 | Labels | ✅ | |
 | Menus | ✅ | |
-| Separators | ✅ | Output as `<hr/>` |
+| Separators | ✅ | |
 | Styles | ✅ | |
 | Tooltips | ❌ | Links can't have tooltips, but they're output as comments, for reference. |
 | URIs | ✅ | |
