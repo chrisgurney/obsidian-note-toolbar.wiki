@@ -9,7 +9,7 @@ Here's how items are exported to markdown:
 | Feature | Output in Callouts |
 | --- | --- |
 | Breaks | _Supported_ |
-| Icons | Output if [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) is enabled. Requires the Iconize setting `lucide-icons (Li) = Native` to ensure the same version of the icon library Obsidian uses. |
+| Icons | Output if [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) is enabled. Requires the Iconize setting `lucide-icons (Li) = Native` to ensure it's using the same version of the icon library that Obsidian uses. |
 | File Item Type | Supported. Links to folders are preserved if the item links to a existing folder in your vault; otherwise an internal link is output. |
 | Item Groups | _Supported_ |
 | Labels | _Supported_ |
