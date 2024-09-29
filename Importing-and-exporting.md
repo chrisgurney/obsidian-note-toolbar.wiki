@@ -19,7 +19,7 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 | Styles | ✅ | |
 | Tooltips | ❌ | Links can't have tooltips, but they're output as comments, for reference. |
 | URIs | ✅ | |
-| Variables | ＊ | If the toolbar uses variables, you'll be prompted if you want to replace them or not. Keep them as-is to allow the markdown to be used by other users.<br/>_I did experiment with replacing vars with Dataview expressions, but didn't find anything that worked well._ |
+| Variables | * | If the toolbar uses variables, you'll be prompted if you want to replace them or not. Keep them as-is to allow the markdown to be used by other users.<br/>_I did experiment with replacing vars with Dataview expressions, but didn't find anything that worked well._ |
 | Visibility | ❌ | _Not supported._ |
 
 Notes:
