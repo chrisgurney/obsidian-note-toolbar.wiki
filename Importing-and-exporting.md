@@ -19,7 +19,7 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 | Styles | ✅ | |
 | Tooltips | ❌ | Links can't have tooltips, but they're output as comments, for reference. |
 | URIs | ✅ | |
-| Variables | ❌ | Variables are not replaced, in order to allow the export to be used by other users. _I’m open to adding a setting to replace variables, if enabled._ |
+| Variables | * | If the toolbar uses variables, you'll be prompted if you want to replace them or not. Keep them as-is in order to allow the markdown to be used by other users. |
 | Visibility | ❌ | _Not supported._ |
 
 Notes:
