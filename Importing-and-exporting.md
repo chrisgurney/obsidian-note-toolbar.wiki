@@ -13,7 +13,7 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 | Files/Folders | ✅ | Links to folders are preserved if the item links to an existing folder in your vault; otherwise an internal link is output. |
 | Icons | ✅* | *Output if the [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin is enabled in your vault. Note that this requires that the Iconize setting _lucide-icons (Li)_ is set to `Native`, to ensure it's using the same version of the icon library that Obsidian (and Note Toolbar) uses. |
 | Item Groups | ✅ | |
-| Labels | ✅ | _I’m open to adding a setting to output tooltips as a fallback, if enabled._ |
+| Labels | ✅ | _If labels aren't set, I’m open to adding a setting to output tooltips as a fallback._ |
 | Menus | ✅ | |
 | Separators | ✅ | |
 | Styles | ✅ | |
