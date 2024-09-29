@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Export to callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113))
+- Export to callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113)) [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.14-beta-2)
 - Localization: [CrowdIn](https://crowdin.com/) support
 
 ## Planned ✏️
