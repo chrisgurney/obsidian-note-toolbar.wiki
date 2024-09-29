@@ -4,7 +4,7 @@ Convert toolbars to [[Note Toolbar Callouts]] for use within the body of your ow
 
 Right-click on a toolbar to see the export option, or use the export icon in the toolbar’s settings, just above the item list, and markdown will be copied to the clipboard.
 
-<img src="https://github.com/user-attachments/assets/6dade9da-2af4-4ea3-9f12-f548e3c18696" width="800"/>
+<img src="https://github.com/user-attachments/assets/132a944a-9e69-4280-980b-ac707b373ae8" width="800"/>
 
 Features that are supported in callouts are shown below. Read more about [[Note Toolbar Callouts]] for the markdown used, or give it a try and paste one into your note.
 
