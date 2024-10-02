@@ -13,7 +13,7 @@ Set the `notetoolbar` property on any note with the name of the toolbar you want
 
 Change the name of the property to use by by changing the `Property` setting.
 
-If you prefer not to use properties, try Folder Mappings. (Properties always override Folder Mappings.)
+If you prefer not to use properties, try Folder Mappings. (This property always overrides folder mappings.)
 
 ## Folder mappings
 
