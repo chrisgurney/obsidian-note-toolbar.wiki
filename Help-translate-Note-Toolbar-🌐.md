@@ -6,7 +6,7 @@ I'd love your help translating Note Toolbar into other languages, or at least re
 
 ## Instructions
 
-Want to help with translations?
+The basic process is to:
 
 1. Fork the repo, then update per the below.
 2. Submit a pull request.
