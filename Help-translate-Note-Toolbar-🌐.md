@@ -8,7 +8,7 @@ I'd love your help translating Note Toolbar into other languages, or at least re
 
 The basic process is to:
 
-1. Fork the repo, making sure you have the latest code.
+1. Fork the repo, and make sure you have the latest code (`git pull` if you have an older fork).
 2. Update per the below.
 3. Submit a pull request.
 
