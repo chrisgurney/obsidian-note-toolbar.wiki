@@ -8,8 +8,9 @@ I'd love your help translating Note Toolbar into other languages, or at least re
 
 The basic process is to:
 
-1. Fork the repo, then update per the below.
-2. Submit a pull request.
+1. Fork the repo, making sure you have the latest code.
+2. Update per the below.
+3. Submit a pull request.
 
 ### For UI string (i.e., settings, notifications) translations:
 
