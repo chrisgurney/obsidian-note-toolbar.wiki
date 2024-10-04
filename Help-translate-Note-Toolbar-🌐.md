@@ -1,4 +1,4 @@
-### _**Update: I'm currently not accepting new translations while I update the process to plug into [Crowdin](https://crowdin.com/). This should (hopefully) make translations even easier to review and contribute in the future.**_
+### _**Update: I'm currently NOT accepting new translations while I update the process to plug into [Crowdin](https://crowdin.com/). This should (hopefully) make translations even easier to review and contribute in the future.**_
 
 Thanks to the help of generous contributors, Note Toolbar is [available in a few languages](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#translations-).
 
