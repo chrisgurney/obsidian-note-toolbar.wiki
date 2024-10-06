@@ -2,7 +2,7 @@ Here's how Note Toolbar has evolved, and a preview of new features I'm thinking 
 
 See [Releases](https://github.com/chrisgurney/obsidian-note-toolbar/releases) for individual updates, and keep an eye out for betas to try out new features.
 
-Have an idea? Check out the [Ideas discussion category](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas)
+Have an idea? Check out the [Ideas discussion category](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas).
 
 ## In Development 👨‍💻
 
