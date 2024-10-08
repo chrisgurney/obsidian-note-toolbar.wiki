@@ -4,7 +4,7 @@
 
 Unfortunately this is due to how the editor (which uses CodeMirror) manages [the viewport ↗](https://docs.obsidian.md/Plugins/Editor/Viewport) when scrolling, in order to manage memory and performance. 
 
-There no known workaround, other than perhaps repeating your toolbar further down your note.
+There no known workaround, other than perhaps repeating your toolbar further down your note, or consider using non-callout toolbars instead (depending on your use case).
 
 If you're impacted by this, feel free to comment on [issue #121](https://github.com/chrisgurney/obsidian-note-toolbar/issues/121). I'm open to exploring other features (e.g., heading-level toolbars) that might address your use case.
 
