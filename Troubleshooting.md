@@ -2,7 +2,7 @@
 
 ## Sticky Note Toolbar Callouts disappear when scrolling through a long note...
 
-Unfortunately this is due to how the editor (which uses CodeMirror) manages the DOM when scrolling, probably in order to manage memory and performance.
+Unfortunately this is due to how the editor (which uses CodeMirror) manages [the viewport ↗](https://docs.obsidian.md/Plugins/Editor/Viewport) (DOM) when scrolling, in order to manage memory and performance. 
 
 There no known workaround, other than perhaps repeating your toolbar further down your note.
 
