@@ -1,4 +1,4 @@
-<a href="obsidian://note-toolbar?import=%3E%20%5B!note-toolbar%7Cright-sticky%5D%20Global%20Nav%0A%3E%20-%20%5B%3ALiArrowUpLeft%3A%20%7B%7Bprop_up%7D%7D%5D(%3C%7B%7Bprop_up%7D%7D%3E)%0A%3E%20-%20%5B%5BHome.md%7C%3ALiHome%3A%5D%5D%20%3C!--%20Home%20--%3E%0A%3E%20-%20%5B%3ALiCalendar%3A%20Today%5D()%3Cdata%20data-ntb-command%3D%22daily-notes%22%2F%3E%0A%3E%20-%20%5B%3ALiTableProperties%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Atoggle-properties%22%2F%3E%20%3C!--%20Toggle%20properties%20--%3E%0A%3E%20-%20%5B%3ALiPin%3A%5D()%3Cdata%20data-ntb-command%3D%22workspace%3Atoggle-pin%22%2F%3E%20%3C!--%20Toggle%20pin%20--%3E%0A">test import</a>
+<a href="https://chrisgurney.ca">test link</a>
 
 Convert toolbars to [[Note Toolbar Callouts]] for use within the body of your own notes, or for sharing your toolbars with other users.
 
