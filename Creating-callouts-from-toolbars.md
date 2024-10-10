@@ -1,4 +1,4 @@
-Convert toolbars to [[Note Toolbar Callouts]] for use within the body of your own notes, or for sharing your toolbars with other users.
+Use **Copy as callout** to convert toolbars to [[Note Toolbar Callouts]] for use within the body of your own notes, or for sharing your toolbars with other users.
 
 ## How it works
 
