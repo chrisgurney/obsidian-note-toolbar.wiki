@@ -1,10 +1,12 @@
 Convert toolbars to [[Note Toolbar Callouts]] for use within the body of your own notes, or for sharing your toolbars with other users.
 
+## How it works
+
 Right-click on a toolbar to see the export option, or use the export icon in the toolbar’s settings, just above the item list, and markdown will be copied to the clipboard.
 
 <img src="https://github.com/user-attachments/assets/91bfa3d8-d8d3-41ff-baa9-e70cf192b0be" width="700"/>
 
-### What's supported
+## What's supported
 
 Features that are supported in callouts are shown below. Read more about [[Note Toolbar Callouts]] for the markdown used, or give it a try and paste one into your note.
 
