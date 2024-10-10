@@ -29,4 +29,4 @@ Once confirmed:
 
 Notes:
 
-- When pasting long https:// links directly into Obsidian, the editor seems to divide the link into clickable parts (of 512 characters each). You'll have to put the URL in a markdown link, in order to make it clickable.
+- When pasting long `https://` links directly into Obsidian, the editor seems to divide the link into clickable parts (of 512 characters each). You'll have to put the URL in a markdown link, in order to make it clickable.
