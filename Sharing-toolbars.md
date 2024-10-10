@@ -4,7 +4,9 @@ Right-click on a toolbar and select the _Share_ option, or use the new "More" (.
 
 ## Share options
 
-Select either an `https://` or an `obsidian://` link.
+### Use Obsidian URI
+
+Toggle this option to change the link to either an `https://` or an `obsidian://` link.
 - `https://` links can be pasted into more places, including chats and discussion forums.
 - `obsidian://` links may have to be copied and pasted first. They can be pasted straight into a browser's address bar, or linked from an Obsidian note.
 
