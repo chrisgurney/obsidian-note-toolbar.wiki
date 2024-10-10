@@ -22,7 +22,7 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
 - [[Defining where to show toolbars]]
 - [[Quick Tools]]
 - [[Note Toolbar Callouts]]
-  - [[Copy as callout]] • [[Creating toolbars from callouts]]
+  - [[Creating callouts from toolbars]] • [[Creating toolbars from callouts]]
 - [[Sharing toolbars]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
