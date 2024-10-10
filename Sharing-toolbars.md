@@ -31,4 +31,4 @@ Once confirmed:
   - If the command looks valid, a link will be shown link to the plugin's Community Plugins page, so the recipient can review and install/enable it if they so choose.
 - Other items may be highlighted if they're invalid.
 
-_The toolbar will still need to be mapped, or its name added to a Note Toolbar property, in order to display the toolbar in their vault._
+_The toolbar will still need to be mapped, or its name added to a Note Toolbar property, in order to display the toolbar in their notes._
