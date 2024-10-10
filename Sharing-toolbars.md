@@ -1,6 +1,6 @@
 Share toolbars with a link that you can send to other users.
 
-Right-click on a toolbar in a note to see the Share toolbar option, or use the new "More" (...) menu in Settings when hovering over a toolbar in the toolbar list.
+Right-click on a toolbar and select the _Share_ option, or use the new "More" (...) menu in Settings when hovering over a toolbar in the toolbar list.
 
 - Select either an `https://` or an `obsidian://` link.
   - `https://` links can be pasted into more places, including chats and discussion forums.
