@@ -10,6 +10,7 @@ Right-click on a toolbar in a note to see the Share toolbar option, or use the n
 Notes:
 
 - How items are exported:
+  - See how Note Toolbar [[copies to callouts|Copy as callout]].
   - The toolbar's name and styles are retained.
   - Tooltips become comments, if they aren't used as a fallback for the link's text (missing a label).
   - Command items are flagged if the recipient does not have the plugin installed _and_ enabled, with a link to the plugin's Community Plugins page.
