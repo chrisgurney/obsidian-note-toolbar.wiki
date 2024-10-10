@@ -31,4 +31,4 @@ Notes:
 - Certain characters are automatically escaped or encoded, if there’s a potential for them to break markdown links. For example, `]` will become `\]`.
 - [[Data elements|Note-Toolbar-Callouts#data-elements]] are used to support menus, commands, and folders. This is due to URIs not working in notes that are opened in a new window, allowing these callouts to be used in more contexts.
 
-### Read Next: [[Create toolbars from callouts]]
+### Read Next: [[Creating toolbars from callouts]]
