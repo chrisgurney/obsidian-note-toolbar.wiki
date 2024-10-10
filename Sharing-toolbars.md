@@ -19,7 +19,7 @@ See how Note Toolbar [[copies to callouts|Copy as callout]], but there are minor
 
 ## What the recipient sees when clicking on a link
 
-- When users click on the link, they're prompted for confirmation and a preview of the toolbar.
+When users click on the link, they're prompted for confirmation and a preview of the toolbar.
 
 Once confirmed:
 
