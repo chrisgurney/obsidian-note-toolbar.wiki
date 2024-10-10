@@ -4,7 +4,7 @@ Use _**Copy as callout**_ to convert toolbars to [[Note Toolbar Callouts]] for u
 
 Right-click on a toolbar to see the export option, or use the export icon in the toolbar’s settings, just above the item list, and markdown will be copied to the clipboard.
 
-<img src="https://github.com/user-attachments/assets/0b82104e-f5f4-40f9-9880-3e9425c5f908" width="700"/>
+<img src="https://github.com/user-attachments/assets/f69ad45f-2b52-4c0d-a332-92c68e736c5d" width="700"/>
 
 ## What's supported
 
