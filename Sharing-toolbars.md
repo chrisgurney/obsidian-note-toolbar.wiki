@@ -14,6 +14,5 @@ Notes:
   - Tooltips become comments, if they aren't used as a fallback for the link's text (missing a label).
   - Command items are flagged if the recipient does not have the plugin installed _and_ enabled, with a link to the plugin's Community Plugins page.
   - Menu items are shared using their names (versus their IDs), to give the recipient more context as to what the menu was for.
-  - Watch [this page](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Importing-and-exporting) for detailed docs.
 - A warning message is displayed if the share link exceeds 2,048 characters (i.e., for larger toolbars), which some browsers apparently don't support; Chrome and Safari seem fine though.
 - Note that when pasting long https:// links directly into Obsidian, the editor seems to divide the link into clickable parts (of 512 characters each). You'll have to put the URL in a markdown link, in order to make it clickable.
