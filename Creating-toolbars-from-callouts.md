@@ -7,6 +7,8 @@ Create toolbars from [[Note Toolbar Callouts]] that you may have created, or may
 
 Use the import button (above the toolbar's item list).
 
+<img src="https://github.com/user-attachments/assets/0b82104e-f5f4-40f9-9880-3e9425c5f908" width="700"/>
+
 Notes:
 
 - The callout's heading is not required. If provided, styles, and the imported callout toolbar name, are ignored.
