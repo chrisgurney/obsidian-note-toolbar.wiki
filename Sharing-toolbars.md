@@ -25,7 +25,8 @@ When users click on the link, they're prompted for confirmation and a preview of
 
 Once confirmed:
 
-- Command items are flagged if the recipient does not have the plugin installed _and_ enabled, with a link to the plugin's Community Plugins page.
+- Command items are highlighted if the recipient does not already have the plugin installed _and_ enabled.
+  - If the command looks valid, a link will be shown link to the plugin's Community Plugins page, so the recipient can review and install/enable it if they so choose.
 
 Notes:
 
