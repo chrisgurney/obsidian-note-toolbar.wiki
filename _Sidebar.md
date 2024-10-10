@@ -14,7 +14,7 @@
 - [[Defining where to show toolbars]]
 - [[Quick Tools]]
 - [[Note Toolbar Callouts]]
-  - [[Creating callouts fromtoolbars]]
+  - [[Creating callouts from toolbars]]
   - [[Creating toolbars from callouts]]
 - [[Sharing toolbars]]
 - [[Note Toolbar URIs]]
