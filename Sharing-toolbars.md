@@ -18,6 +18,8 @@ See how Note Toolbar [[copies to callouts|Copy as callout]], but there are minor
 
 - Menu items are shared using their names (versus their IDs), to give the recipient more context as to what the menu was for.
 
+Other notes:
+
 - A warning message is displayed if the share link exceeds 2,048 characters (i.e., for larger toolbars), which some browsers apparently don't support; Chrome and Safari seem fine though.
 - Note that when pasting long https:// links directly into Obsidian, the editor seems to divide the link into clickable parts (of 512 characters each). You'll have to put the URL in a markdown link, in order to make it clickable.
 
