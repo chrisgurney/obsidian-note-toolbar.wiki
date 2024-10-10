@@ -5,7 +5,7 @@ Right-click on a toolbar in a note to see the Share toolbar option, or use the n
 - When users click on the link, they're prompted for confirmation and a preview of the toolbar.
 - Select either an `https://` or an `obsidian://` link.
   - `https://` links can be pasted into more places, including chats and discussion forums.
-  - `obsidian://` links may have to be copied and pasted first. They can be pasted stright into a browser's address bar, or linked from an Obsidian note.
+  - `obsidian://` links may have to be copied and pasted first. They can be pasted straight into a browser's address bar, or linked from an Obsidian note.
 
 Notes:
 
