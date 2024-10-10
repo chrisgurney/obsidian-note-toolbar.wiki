@@ -1,4 +1,4 @@
-Create toolbars from Note Toolbar Callouts in one of two ways:
+Create toolbars from [[Note Toolbar Callouts]] that you may have created, or may have been shared with you, in one of two ways:
 
 - Importing callout items into an existing toolbar; or
 - RIght-click on a callout and select _Create Note Toolbar from callout_
