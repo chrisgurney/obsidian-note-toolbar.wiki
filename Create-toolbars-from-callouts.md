@@ -15,5 +15,8 @@ Select some Note Toolbar Callout markdown in a note, then right-click and select
 Notes:    
 
 - The callout must start with `> [!note-toolbar]` in order to be recognized.
+
+# What's supported
+
 - Icons are imported if they're built-in to Obsidian (Lucide) and in [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) format (e.g., `:LiHome:`).
 - Note Toolbar Obsidian URIs can be imported for command/menu/folder items, and are translated into the appropriate item types.
