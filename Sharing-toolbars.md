@@ -18,6 +18,7 @@ See how Note Toolbar [[copies to callouts|Copy as callout]], but there are minor
 
 - Menu items are shared using their names (versus their IDs), to give the recipient more context as to what the menu was for.
 - A warning message is displayed if the share link exceeds 2,048 characters (i.e., for larger toolbars), which some browsers apparently don't support; Chrome and Safari seem fine though.
+  - When pasting long `https://` links directly into Obsidian, the editor seems to divide the link into clickable parts (of 512 characters each). You'll have to put the URL in a markdown link, in order to make it clickable.
 
 ## What the recipient sees when clicking on a link
 
@@ -25,9 +26,9 @@ When users click on the link, they're prompted for confirmation and a preview of
 
 Once confirmed:
 
+- The toolbar's settings window will appear.
 - Command items are highlighted if the recipient does not already have the plugin installed _and_ enabled.
   - If the command looks valid, a link will be shown link to the plugin's Community Plugins page, so the recipient can review and install/enable it if they so choose.
+- Other items may be highlighted if they're invalid.
 
-Notes:
-
-- When pasting long `https://` links directly into Obsidian, the editor seems to divide the link into clickable parts (of 512 characters each). You'll have to put the URL in a markdown link, in order to make it clickable.
+_The toolbar will still need to be mapped, or its name added to a Note Toolbar property, in order to display the toolbar in their vault._
