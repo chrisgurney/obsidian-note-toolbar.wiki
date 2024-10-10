@@ -15,7 +15,7 @@
 - [[Quick Tools]]
 - [[Note Toolbar Callouts]]
   - [[Copy as callout]]
-  - [[Create toolbars from callouts]]
+  - [[Creating toolbars from callouts]]
 - [[Sharing toolbars]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
