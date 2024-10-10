@@ -1,6 +1,6 @@
 ## Sharing toolbars
 
-Share toolbars with a link** that you can send to other users.
+Share toolbars with a link that you can send to other users.
 
 Right-click on a toolbar in a note to see the Share toolbar option, or use the new "More" (...) menu in Settings when hovering over a toolbar in the toolbar list.
 
