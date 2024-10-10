@@ -1,6 +1,6 @@
 Convert toolbars to [[Note Toolbar Callouts]] for use within the body of your own notes, or for sharing your toolbars with other users.
 
-## Exporting/Copying to markdown
+## Copy as markdown
 
 Right-click on a toolbar to see the export option, or use the export icon in the toolbar’s settings, just above the item list, and markdown will be copied to the clipboard.
 
