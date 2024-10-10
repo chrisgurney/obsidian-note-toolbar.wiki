@@ -16,6 +16,7 @@
 - [[Note Toolbar Callouts]]
   - [[Copy as callout]]
   - [[Create toolbars from callouts]]
+- [[Sharing toolbars]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
 - [[Accessibility]]
