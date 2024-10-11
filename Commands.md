@@ -29,7 +29,7 @@ Opens the settings for the toolbar on the present note, if there is one.
 > [!tip]
 > You can also right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
 
-## Tools access
+## Quick tools and toolbar access
 
 ### `Note Toolbar: Open quick tools`
 
@@ -42,6 +42,26 @@ Opens a window with all of your toolbars. Select a toolbar and it will open a wi
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/demo_quick_tools.gif?raw=1" width="800" alt="Demo of the Quick Toolbars and Quick Tools commands"/>
 
 Read more about how it works in [[Quick Tools]].
+
+## Note Toolbar Callout helpers
+
+### `Note Toolbar: Copy URI for command`
+
+Lets you select a command and then copies its URI to the clipboard. Example output:
+
+```markdown
+obsidian://note-toolbar?command=workspace:toggle-pin
+```
+
+### `Note Toolbar: Copy callout item for command`
+
+Lets you select a command, and then copies a Note Toolbar Callout line to the clipboard. Example output:
+
+```markdown
+[]()<data data-ntb-command="workspace:toggle-pin"/> <!-- Toggle pin -->
+```
+
+...then all you need to do is choose what the item should look like in the link's text ([]).
 
 ## Properties helpers
 
