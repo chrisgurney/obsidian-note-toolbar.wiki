@@ -52,6 +52,6 @@ Read more about [[Navigation bar]] access.
 Completely hide the toolbar on that platform.
 
 > [!tip]
-> Set your toolbar to Hidden and add Note Toolbar to the nav bar, for a more minimal way to access your toolbars.
+> Set your toolbar to `Hidden` and add Note Toolbar to the nav bar, for a more minimal way to access your toolbars.
 
 ### Read Next: [[Styling toolbars]]
