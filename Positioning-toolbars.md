@@ -11,7 +11,8 @@ Places the toolbar below the note's Properties.
 - If there are no Properties, the toolbar is placed where the properties would be (below your note's title, if they're configured to show).
 - Use this position, in combination with the "sticky" style (in Editing/Source mode), to stick the toolbar to the top of the editor view on scroll.
 
-> 💡 Tip: You can also right-click on a toolbar to toggle between `Top (fixed)` and `Below Properties` positions.
+> [!tip]
+> You can also right-click on a toolbar to toggle between `Top (fixed)` and `Below Properties` positions.
 
 ## Floating button
 
@@ -24,7 +25,9 @@ Adds a button that floats over your content in the lower left or right corner of
 - Optionally display a link to the toolbar's configuration in the menu, to more easily make changes.
 - How toolbar items are shown in the "toolbar menu":
   - Each item in the menu consists of the item’s icon, the label, or if the label’s blank, the tooltip.
-  - 💡 Tip: Even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.
+
+> [!tip]
+> Even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.
 
 ## Nav bar access (mobile only)
 
@@ -39,7 +42,8 @@ Notes:
 - Items completely hidden on mobile will _not_ appear in this menu.
 - You can change the icon in settings.
 
-> 💡 Tip: This allows you access to the toolbar from a canvas on mobile (based on where the canvas file is located and your folder mappings).
+> [!tip]
+> This allows you access to the toolbar from a canvas on mobile (based on where the canvas file is located and your folder mappings).
 
 Read more about [[Navigation bar]] access.
 
@@ -47,6 +51,7 @@ Read more about [[Navigation bar]] access.
 
 Completely hide the toolbar on that platform.
 
-> 💡 Tip: Use this with the nav bar for a more minimal way to access your toolbars.
+> [!tip]
+> Use this with the nav bar for a more minimal way to access your toolbars.
 
 ### Read Next: [[Styling toolbars]]
