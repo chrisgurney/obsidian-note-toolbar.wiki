@@ -4,7 +4,7 @@ Add toolbars within your notes using Note Toolbar Callouts:
 
 Note Toolbar Callouts allow for flexibility, and using other plugins (e.g., Templater, Dataview) to generate the contents of the toolbar.
 
-Learn about [[Creating callouts from toolbars]]. Or get started writing your own by creating a callout containing a list of links, like this:
+Learn about [[creating callouts from toolbars]], or get started writing your own by creating a callout containing a list of links, like this:
 ```markdown
 > [!note-toolbar]
 > - [Some Website](https://google.com)
