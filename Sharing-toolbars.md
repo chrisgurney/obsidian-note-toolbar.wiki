@@ -16,7 +16,7 @@ Toggle this option to change the link to either an `https://` or an `obsidian://
 
 Toolbars are shared as Note Toolbar Callouts, encoded in the link.
 
-See how Note Toolbar [[copies to callouts|Copy as callout]], but there are minor differences when sharing as a link:
+See how Note Toolbar [[copies to callouts|creating callouts from toolbars]], but there are minor differences when sharing as a link:
 
 - Menu items are shared using their names (versus their IDs), to give the recipient more context as to what the menu was for.
 - A warning message is displayed if the share link exceeds 2,048 characters (i.e., for larger toolbars), which some browsers apparently don't support; Chrome and Safari seem fine though.
