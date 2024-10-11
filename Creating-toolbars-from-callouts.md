@@ -17,9 +17,7 @@ Notes:
 
 Select some Note Toolbar Callout markdown in a note, then right-click and select _Create Note Toolbar from callout_. This will attempt to import the callout as a new toolbar.
 
-Notes:    
-
-- The callout must start with `> [!note-toolbar]` in order to be recognized.
+The callout must start with `> [!note-toolbar]` in order to be recognized.
 
 # What's supported
 
