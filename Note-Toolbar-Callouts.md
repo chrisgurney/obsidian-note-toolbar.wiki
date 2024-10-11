@@ -62,6 +62,7 @@ Here's a complete list of style callout metadata you can use in Note Toolbar cal
  
 > [!tip]
 > Hovering over a style in settings will show you the metadata to use in your callout, from the above list:
+> 
 > <img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/3a7dfcf9-65e1-4cfc-9533-8761b5bd0d51" alt="Hovering over a style shows a tooltip with the keyword" width="600"/>
 
 ## Adding icons
