@@ -28,7 +28,8 @@ After selecting `Commmand`, search for the command to execute when the toolbar i
 
 After selecting `File`, search for any file within your vault, including PDFs and images. You can also link to folders, which when selected in the toolbar, will reveal the folder in the file explorer (just like bookmarking the folder).
 
-> 💡 Tip: When clicking on a file item in the toolbar, you can use [these keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
+> [!tip]
+> When clicking on a file item in the toolbar, you can use [these keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
 
 ### Item Group
 
