@@ -43,7 +43,7 @@ Notes:
 - You can change the icon in settings.
 
 > [!tip]
-> This allows you access to the toolbar from a canvas on mobile (based on where the canvas file is located and your folder mappings).
+> Adding the toolbar to the nav bar might allow you access to the toolbar from a canvas on mobile (based on where the canvas file is located and your folder mappings).
 
 Read more about [[Navigation bar]] access.
 
@@ -52,6 +52,6 @@ Read more about [[Navigation bar]] access.
 Completely hide the toolbar on that platform.
 
 > [!tip]
-> Use this with the nav bar for a more minimal way to access your toolbars.
+> Set your toolbar to Hidden and add Note Toolbar to the nav bar, for a more minimal way to access your toolbars.
 
 ### Read Next: [[Styling toolbars]]
