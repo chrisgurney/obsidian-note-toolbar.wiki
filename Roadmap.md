@@ -6,10 +6,10 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Sharing toolbars `in beta`
-- Import from callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113)) `in beta`
-- Missing Settings UX [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.14-beta-7)
-- Export to callout / Copy to markdown ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113)) [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.14-beta-2)
+- Sharing toolbars [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/153)
+- Import from callout ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113)) [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/153)
+- Missing Settings UX [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/153)
+- Export to callout / Copy to markdown ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113)) [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/153)
 
 ## Planned ✏️
 
