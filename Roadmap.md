@@ -9,7 +9,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 - Sharing toolbars [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/153)
 - Creating toolbars from callouts ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113)) [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/153)
 - Missing Settings UX [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/153)
-- Export to callout / Copy to markdown ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113)) [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/153)
+- Creating callouts from toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/113)) [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/153)
 
 ## Planned ✏️
 
