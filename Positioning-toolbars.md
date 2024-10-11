@@ -27,7 +27,7 @@ Adds a button that floats over your content in the lower left or right corner of
   - Each item in the menu consists of the item’s icon, the label, or if the label’s blank, the tooltip.
 
 > [!tip]
-> Even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.
+> Use tooltips to add text to in menus, while keeping the toolbar simple, if you would prefer not to use labels. Note that even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.
 
 ## Nav bar access (mobile only)
 
