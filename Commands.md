@@ -25,7 +25,8 @@ Opens the main plugin configuration.
 
 Opens the settings for the toolbar on the present note, if there is one.
 
-> 💡 Tip: Right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
+> [!tip]
+> You can also right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
 
 ## Tools access
 
@@ -58,7 +59,8 @@ Notes:
 
 Folds the Properties section closed.
 
-> 💡 Tip: Use the `Note Toolbar: Show Properties` command to unfold the Properties heading.
+> [!tip]
+> Use the `Note Toolbar: Show Properties` command to _unfold_ the Properties heading.
 
 ### `Note Toolbar: Hide Properties`
 
