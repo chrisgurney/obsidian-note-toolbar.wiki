@@ -66,6 +66,8 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 > - [:LiFileClock:]()<data data-ntb-command="sync:view-version-history"/> <!-- Version history for current file -->
 ```
 
+🧩 Requires the [Obsidian Sync](https://obsidian.md/sync) service.
+
 ```markdown
 > [!note-toolbar] Vault Navigation
 > - [:LiArrowUpLeft: {{prop_up}}]({{prop_up}}) <!-- Go up -->
@@ -73,9 +75,10 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 > - [:LiBookmark:]()<data data-ntb-command="bookmarks:open"/> <!-- Show bookmarks -->
 ```
 
+More about [[Navigation]].
+
 Other ideas:
 
-- [[Navigation]]
 - Show [[Bookmarks]] in a toolbar with Dataview
 - Execute [[Shell Commands]] with the Shell Commands plugin
 - Insert [[Templates]] with Templater
