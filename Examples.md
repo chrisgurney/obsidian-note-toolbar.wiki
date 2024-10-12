@@ -3,6 +3,10 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 > [!tip]
 > Copy and then add any of these as new toolbars, or to an existing toolbar, using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/> in Note Toolbar's Settings.
 
+## Daily Notes
+
+🧩 Requires the core Daily Notes plugin. Alternately, you can use the Periodic Notes plugin to link to weekly and monthly notes.
+
 ```markdown
 > [!note-toolbar] Daily Notes
 > - [:LiArrowLeft:]()<data data-ntb-command="daily-notes:goto-prev"/> <!-- Previous daily note -->
@@ -10,12 +14,16 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 > - [:LiArrowRight:]()<data data-ntb-command="daily-notes:goto-next"/> <!-- Next daily note -->
 ```
 
+## Note tools
+
 ```markdown
 > [!note-toolbar] Note Tools
 > - [:LiShare:]()<data data-ntb-command="workspace:copy-url"/> <!-- Copy Obsidian URL -->
 > - [:LiTableProperties:]()<data data-ntb-command="note-toolbar:toggle-properties"/> <!-- Toggle Properties -->
 > - [:LiPin:]()<data data-ntb-command="workspace:toggle-pin"/> <!-- Toggle pin -->
 ```
+
+## Switch themes and views
 
 ```markdown
 > [!note-toolbar] Theme Tools
@@ -26,12 +34,16 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 > - [:LiCode2:]()<data data-ntb-command="editor:toggle-source"/> <!-- Toggle Live Preview/Source mode -->
 ```
 
+## Search
+
 ```markdown
 > [!note-toolbar] Search
 > - [:LiFileSearch:]()<data data-ntb-command="editor:open-search-replace"/> <!-- Search & replace in current file -->
 > - [:LiSearch:]()<data data-ntb-command="global-search:open"/> <!-- Search in all files -->
 > - [:LiBookmark:]()<data data-ntb-command="bookmarks:open"/> <!-- Show bookmarks -->
 ```
+
+## Note Toolbar shortcuts
 
 ```markdown
 > [!note-toolbar] Note Toolbar
@@ -40,6 +52,8 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 > - [:LiSettings2:]()<data data-ntb-command="note-toolbar:open-toolbar-settings"/> <!-- Open toolbar settings -->
 > - [:LiBook:](https://github.com/chrisgurney/obsidian-note-toolbar/wiki) <!-- Note Toolbar User Guide -->
 ```
+
+## Get help for Obsidian
 
 ```markdown
 > [!note-toolbar] Obsidian Help
@@ -51,6 +65,8 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 > - [:LiSettings:]()<data data-ntb-command="app:open-settings"/> <!-- Open settings -->
 ```
 
+## Insert items
+
 ```markdown
 > [!note-toolbar] Insert...
 > - [:LiPaperclip:]()<data data-ntb-command="editor:attach-file"/> <!-- Insert attachment -->
@@ -61,12 +77,16 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 > - [:LiTable2:]()<data data-ntb-command="editor:insert-table"/> <!-- Insert table -->
 ```
 
+## Obsidian Sync
+
+🧩 Requires the [Obsidian Sync](https://obsidian.md/sync) service.
+
 ```markdown
 > [!note-toolbar] Obsidian Sync
 > - [:LiFileClock:]()<data data-ntb-command="sync:view-version-history"/> <!-- Version history for current file -->
 ```
 
-🧩 Requires the [Obsidian Sync](https://obsidian.md/sync) service.
+## Vault Navigation
 
 ```markdown
 > [!note-toolbar] Vault Navigation
@@ -77,7 +97,7 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 
 More about [[Navigation]].
 
-Other ideas:
+## Other ideas
 
 - Show [[Bookmarks]] in a toolbar with Dataview
 - Execute [[Shell Commands]] with the Shell Commands plugin
