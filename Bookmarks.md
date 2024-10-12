@@ -1,10 +1,3 @@
-## EXAMPLE: Open the bookmarks view
-
-**Steps**
-
-1. Create a toolbar item of type `Command`. If you'd rather use `URI` here are [[instructions|How-to-get-a-URI-with-Advanced-URI]].
-2. Search for the command: `Bookmarks: Show bookmarks`
-
 ## EXAMPLE: Generate a toolbar callout containing your bookmarks (example)
 
 Using [[Note Toolbar Callouts]], you can dynamically generate a toolbar containing bookmarks. (This example works best if you have a small amount of bookmarks.)
