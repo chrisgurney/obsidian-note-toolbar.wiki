@@ -3,56 +3,6 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 > [!tip]
 > Copy and then add any of these as new toolbars, or to an existing toolbar, using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/> in Note Toolbar's Settings.
 
-## Daily Notes
-
-🧩 Requires the core Daily Notes plugin. You could also use the [Periodic Notes](https://obsidian.md/plugins?id=periodic-notes) plugin to link to weekly and monthly notes.
-
-```markdown
-> [!note-toolbar] Daily Notes
-> - [:LiArrowLeft:]()<data data-ntb-command="daily-notes:goto-prev"/> <!-- Previous daily note -->
-> - [:LiCalendarCheck:]()<data data-ntb-command="daily-notes"/> <!-- Today's daily note -->
-> - [:LiArrowRight:]()<data data-ntb-command="daily-notes:goto-next"/> <!-- Next daily note -->
-```
-
-## Note tools
-
-```markdown
-> [!note-toolbar] Note Tools
-> - [:LiShare:]()<data data-ntb-command="workspace:copy-url"/> <!-- Copy Obsidian URL -->
-> - [:LiTableProperties:]()<data data-ntb-command="note-toolbar:toggle-properties"/> <!-- Toggle Properties -->
-> - [:LiPin:]()<data data-ntb-command="workspace:toggle-pin"/> <!-- Toggle pin -->
-```
-
-## Switch themes and views
-
-```markdown
-> [!note-toolbar] Theme Tools
-> - [:LiSun:]()<data data-ntb-command="theme:use-light"/> <!-- Use light mode -->
-> - [:LiMoon:]()<data data-ntb-command="theme:use-dark"/> <!-- Use dark mode -->
-> - [:LiVenetianMask:]()<data data-ntb-command="theme:switch"/> <!-- Change theme -->
-> - [:LiBookOpen:]()<data data-ntb-command="markdown:toggle-preview"/> <!-- Toggle reading view -->
-> - [:LiCode2:]()<data data-ntb-command="editor:toggle-source"/> <!-- Toggle Live Preview/Source mode -->
-```
-
-## Search
-
-```markdown
-> [!note-toolbar] Search
-> - [:LiFileSearch:]()<data data-ntb-command="editor:open-search-replace"/> <!-- Search & replace in current file -->
-> - [:LiSearch:]()<data data-ntb-command="global-search:open"/> <!-- Search in all files -->
-> - [:LiBookmark:]()<data data-ntb-command="bookmarks:open"/> <!-- Show bookmarks -->
-```
-
-## Note Toolbar shortcuts
-
-```markdown
-> [!note-toolbar] Note Toolbar
-> - [:LiPackageSearch:]()<data data-ntb-command="note-toolbar:open-toolbar-suggester"/> <!-- Open quick toolbars -->
-> - [:LiRocket:]()<data data-ntb-command="note-toolbar:open-item-suggester"/> <!-- Open quick tools -->
-> - [:LiSettings2:]()<data data-ntb-command="note-toolbar:open-toolbar-settings"/> <!-- Open toolbar settings -->
-> - [:LiBook:](https://github.com/chrisgurney/obsidian-note-toolbar/wiki) <!-- Note Toolbar User Guide -->
-```
-
 ## Get help for Obsidian
 
 ```markdown
@@ -63,6 +13,17 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 > - [:LiMessagesSquare:](https://www.reddit.com/r/ObsidianMD/) <!-- Obsidian subreddit -->
 > - [:LiDiscord:](https://discord.gg/obsidianmd) <!-- Obsidian Discord -->
 > - [:LiSettings:]()<data data-ntb-command="app:open-settings"/> <!-- Open settings -->
+```
+
+## Daily Notes
+
+🧩 Requires the core Daily Notes plugin. You could also use the [Periodic Notes](https://obsidian.md/plugins?id=periodic-notes) plugin to link to weekly and monthly notes.
+
+```markdown
+> [!note-toolbar] Daily Notes
+> - [:LiArrowLeft:]()<data data-ntb-command="daily-notes:goto-prev"/> <!-- Previous daily note -->
+> - [:LiCalendarCheck:]()<data data-ntb-command="daily-notes"/> <!-- Today's daily note -->
+> - [:LiArrowRight:]()<data data-ntb-command="daily-notes:goto-next"/> <!-- Next daily note -->
 ```
 
 ## Insert items
@@ -77,6 +38,25 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 > - [:LiTable2:]()<data data-ntb-command="editor:insert-table"/> <!-- Insert table -->
 ```
 
+## Note Toolbar shortcuts
+
+```markdown
+> [!note-toolbar] Note Toolbar
+> - [:LiPackageSearch:]()<data data-ntb-command="note-toolbar:open-toolbar-suggester"/> <!-- Open quick toolbars -->
+> - [:LiRocket:]()<data data-ntb-command="note-toolbar:open-item-suggester"/> <!-- Open quick tools -->
+> - [:LiSettings2:]()<data data-ntb-command="note-toolbar:open-toolbar-settings"/> <!-- Open toolbar settings -->
+> - [:LiBook:](https://github.com/chrisgurney/obsidian-note-toolbar/wiki) <!-- Note Toolbar User Guide -->
+```
+
+## Note tools
+
+```markdown
+> [!note-toolbar] Note Tools
+> - [:LiShare:]()<data data-ntb-command="workspace:copy-url"/> <!-- Copy Obsidian URL -->
+> - [:LiTableProperties:]()<data data-ntb-command="note-toolbar:toggle-properties"/> <!-- Toggle Properties -->
+> - [:LiPin:]()<data data-ntb-command="workspace:toggle-pin"/> <!-- Toggle pin -->
+```
+
 ## Obsidian Sync
 
 🧩 Requires the [Obsidian Sync](https://obsidian.md/sync) service.
@@ -84,6 +64,26 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 ```markdown
 > [!note-toolbar] Obsidian Sync
 > - [:LiFileClock:]()<data data-ntb-command="sync:view-version-history"/> <!-- Version history for current file -->
+```
+
+## Search
+
+```markdown
+> [!note-toolbar] Search
+> - [:LiFileSearch:]()<data data-ntb-command="editor:open-search-replace"/> <!-- Search & replace in current file -->
+> - [:LiSearch:]()<data data-ntb-command="global-search:open"/> <!-- Search in all files -->
+> - [:LiBookmark:]()<data data-ntb-command="bookmarks:open"/> <!-- Show bookmarks -->
+```
+
+## Switch themes and views
+
+```markdown
+> [!note-toolbar] Theme Tools
+> - [:LiSun:]()<data data-ntb-command="theme:use-light"/> <!-- Use light mode -->
+> - [:LiMoon:]()<data data-ntb-command="theme:use-dark"/> <!-- Use dark mode -->
+> - [:LiVenetianMask:]()<data data-ntb-command="theme:switch"/> <!-- Change theme -->
+> - [:LiBookOpen:]()<data data-ntb-command="markdown:toggle-preview"/> <!-- Toggle reading view -->
+> - [:LiCode2:]()<data data-ntb-command="editor:toggle-source"/> <!-- Toggle Live Preview/Source mode -->
 ```
 
 ## Vault Navigation
