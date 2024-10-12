@@ -5,7 +5,7 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 
 ## Daily Notes
 
-🧩 Requires the core Daily Notes plugin. Alternately, you can use the Periodic Notes plugin to link to weekly and monthly notes.
+🧩 Requires the core Daily Notes plugin. You could also use the [Periodic Notes](https://obsidian.md/plugins?id=periodic-notes) plugin to link to weekly and monthly notes.
 
 ```markdown
 > [!note-toolbar] Daily Notes
