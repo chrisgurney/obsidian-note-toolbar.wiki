@@ -31,7 +31,7 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
 
 # Examples
 
-See [[Examples]] for ideas on items to put in your toolbars, including for [[Bookmarks]], [[Daily Notes]], [[Navigation]], and [[more|Examples]].
+See [[Examples]] for ideas on items to put in your toolbars.
 
 See the [Show and Tell](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell) discussion for examples of toolbars in practice.
 
