@@ -1,7 +1,7 @@
 Here are some ideas on how to use Note Toolbar. [Share your own examples](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell), and I'll add any interesting use cases here.
 
 > [!tip]
-> Add any of these as new toolbars or to an existing toolbar using the import button <img src="https://github.com/user-attachments/assets/b5278f56-de15-4d6c-a619-081864bfccc8" width="30"/> in Note Toolbar's Settings.
+> Add any of these as new toolbars or to an existing toolbar using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="30"/> in Note Toolbar's Settings.
 
 ```markdown
 > [!note-toolbar] Daily Notes
