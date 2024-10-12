@@ -1,10 +1,81 @@
 Here are some ideas on how to use Note Toolbar. [Share your own examples](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell), and I'll add any interesting use cases here.
 
-- [[Daily Notes]]
-- [[Navigation]]
+> [!tip]
+> Add any of these as new toolbars or to an existing toolbar using the import button in Note Toolbar's Settings.
+
+```markdown
+> [!note-toolbar] Daily Notes
+> - [:LiArrowLeft:]()<data data-ntb-command="daily-notes:goto-prev"/> <!-- Previous daily note -->
+> - [:LiCalendarCheck:]()<data data-ntb-command="daily-notes"/> <!-- Today's daily note -->
+> - [:LiArrowRight:]()<data data-ntb-command="daily-notes:goto-next"/> <!-- Next daily note -->
+```
+
+```markdown
+> [!note-toolbar] Note Tools
+> - [:LiShare:]()<data data-ntb-command="workspace:copy-url"/> <!-- Copy Obsidian URL -->
+> - [:LiTableProperties:]()<data data-ntb-command="note-toolbar:toggle-properties"/> <!-- Toggle Properties -->
+> - [:LiPin:]()<data data-ntb-command="workspace:toggle-pin"/> <!-- Toggle pin -->
+```
+
+```markdown
+> [!note-toolbar] Theme Tools
+> - [:LiSun:]()<data data-ntb-command="theme:use-light"/> <!-- Use light mode -->
+> - [:LiMoon:]()<data data-ntb-command="theme:use-dark"/> <!-- Use dark mode -->
+> - [:LiVenetianMask:]()<data data-ntb-command="theme:switch"/> <!-- Change theme -->
+> - [:LiBookOpen:]()<data data-ntb-command="markdown:toggle-preview"/> <!-- Toggle reading view -->
+> - [:LiCode2:]()<data data-ntb-command="editor:toggle-source"/> <!-- Toggle Live Preview/Source mode -->
+```
+
+```markdown
+> [!note-toolbar] Search
+> - [:LiFileSearch:]()<data data-ntb-command="editor:open-search-replace"/> <!-- Search & replace in current file -->
+> - [:LiSearch:]()<data data-ntb-command="global-search:open"/> <!-- Search in all files -->
+> - [:LiBookmark:]()<data data-ntb-command="bookmarks:open"/> <!-- Show bookmarks -->
+```
+
+```markdown
+> [!note-toolbar] Note Toolbar
+> - [:LiPackageSearch:]()<data data-ntb-command="note-toolbar:open-toolbar-suggester"/> <!-- Open quick toolbars -->
+> - [:LiRocket:]()<data data-ntb-command="note-toolbar:open-item-suggester"/> <!-- Open quick tools -->
+> - [:LiSettings2:]()<data data-ntb-command="note-toolbar:open-toolbar-settings"/> <!-- Open toolbar settings -->
+> - [:LiBook:](https://github.com/chrisgurney/obsidian-note-toolbar/wiki) <!-- Note Toolbar User Guide -->
+```
+
+```markdown
+> [!note-toolbar] Obsidian Help
+> - [:LiBook:](https://help.obsidian.md/) <!-- Obsidian help site -->
+> - [:LiBookDown:](https://help.obsidian.md/Editing+and+formatting/Basic+formatting+syntax) <!-- Markdown reference -->
+> - [:LiMessageCircle:](https://forum.obsidian.md/) <!-- Obsidian forum -->
+> - [:LiMessagesSquare:](https://www.reddit.com/r/ObsidianMD/) <!-- Obsidian subreddit -->
+> - [:LiDiscord:](https://discord.gg/obsidianmd) <!-- Obsidian Discord -->
+> - [:LiSettings:]()<data data-ntb-command="app:open-settings"/> <!-- Open settings -->
+```
+
+```markdown
+> [!note-toolbar] Insert...
+> - [:LiPaperclip:]()<data data-ntb-command="editor:attach-file"/> <!-- Insert attachment -->
+> - [:LiAlertTriangle:]()<data data-ntb-command="editor:insert-callout"/> <!-- Insert callout -->
+> - [:LiSquareCode:]()<data data-ntb-command="editor:insert-codeblock"/> <!-- Insert code block -->
+> - [:LiLineHorizontal:]()<data data-ntb-command="editor:insert-horizontal-rule"/> <!-- Insert horizontal rule -->
+> - [:LiFunctionSquare:]()<data data-ntb-command="editor:insert-mathblock"/> <!-- Insert math block -->
+> - [:LiTable2:]()<data data-ntb-command="editor:insert-table"/> <!-- Insert table -->
+```
+
+```markdown
+> [!note-toolbar] Obsidian Sync
+> - [:LiFileClock:]()<data data-ntb-command="sync:view-version-history"/> <!-- Version history for current file -->
+```
+
+```markdown
+> [!note-toolbar] Vault Navigation
+> - [:LiArrowUpLeft: {{prop_up}}]({{prop_up}}) <!-- Go up -->
+> - [[Home 🏡|:LiHome:]] <!-- Home -->
+> - [:LiBookmark:]()<data data-ntb-command="bookmarks:open"/> <!-- Show bookmarks -->
+```
 
 Other ideas:
 
+- [[Navigation]]
 - Show [[Bookmarks]] in a toolbar with Dataview
 - Execute [[Shell Commands]] with the Shell Commands plugin
 - Insert [[Templates]] with Templater
