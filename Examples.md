@@ -97,7 +97,7 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 
 More about [[Navigation]].
 
-## Other ideas
+## More ideas
 
 - Show [[Bookmarks]] in a toolbar with Dataview
 - Execute [[Shell Commands]] with the Shell Commands plugin
