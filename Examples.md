@@ -88,10 +88,12 @@ Here are some ideas on how to use Note Toolbar. [Share your own examples](https:
 
 ## Vault Navigation
 
+This one uses [[variables]] to add an item that links to another note, as defined by the property `Up` in this case. This toolbar also links to a _Home_ note. You might also consider adding the `Navigate back` and `Navigate forward` commands for convenient access.
+
 ```markdown
 > [!note-toolbar] Vault Navigation
 > - [:LiArrowUpLeft: {{prop_up}}]({{prop_up}}) <!-- Go up -->
-> - [[Home 🏡|:LiHome:]] <!-- Home -->
+> - [[Home|:LiHome:]] <!-- Home -->
 > - [:LiBookmark:]()<data data-ntb-command="bookmarks:open"/> <!-- Show bookmarks -->
 ```
 
