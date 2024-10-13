@@ -1,9 +1,9 @@
 Here are some ideas on how to use Note Toolbar. All use built-in commands, unless otherwise mentioned.
 
-[Share your own examples!](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell)
-
 > [!tip]
 > Copy and then add any of these as new toolbars, or to an existing toolbar, using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/> in Note Toolbar's Settings.
+
+[Share your own examples!](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell)
 
 ## Get help for Obsidian
 
