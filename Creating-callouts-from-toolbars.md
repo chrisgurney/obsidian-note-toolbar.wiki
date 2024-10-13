@@ -19,6 +19,7 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 | Item Groups | ✅ | |
 | Labels | ✅ | Tooltips are output as a fallback, if: (1) labels aren't set and (2) there are no icons, or if there are, but the [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin is not enabled. |
 | Menus | ✅ | |
+| Name | ✅ | |
 | Separators | ✅ | |
 | Styles | ✅ | |
 | Tooltips | ❌ | Links can't have tooltips, but they're output as comments, for reference. |
