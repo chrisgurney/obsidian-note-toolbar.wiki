@@ -60,13 +60,14 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Note tools
 
-![CleanShot 2024-10-14 at 08 41 08@2x](https://github.com/user-attachments/assets/8e7c05d9-d051-45b4-9e5f-bd5e23a9a0c4)
+![CleanShot 2024-10-14 at 14 03 53@2x](https://github.com/user-attachments/assets/99c259c2-5892-4679-b77f-cb27627181fc)
 
 ```markdown
 > [!note-toolbar] Note Tools
-> - [:LiShare:]()<data data-ntb-command="workspace:copy-url"/> <!-- Copy Obsidian URL -->
+> - [:LiFile:]()<data data-ntb-command="file-explorer:new-file"/> <!-- New note -->
 > - [:LiTableProperties:]()<data data-ntb-command="note-toolbar:toggle-properties"/> <!-- Toggle Properties -->
 > - [:LiPin:]()<data data-ntb-command="workspace:toggle-pin"/> <!-- Toggle pin -->
+> - [:LiShare:]()<data data-ntb-command="workspace:copy-url"/> <!-- Copy Obsidian URL -->
 ```
 
 ## Obsidian Sync
