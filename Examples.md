@@ -103,7 +103,7 @@ If you're an Obsidian Sync user, see the change history of your current note.
 
 🧩 Requires the [Obsidian Sync](https://obsidian.md/sync) service.
 
-![CleanShot 2024-10-14 at 08 42 00@2x](https://github.com/user-attachments/assets/80b7dee1-135f-4393-b62f-c7ee81d150f2)
+![CleanShot 2024-10-14 at 17 46 01](https://github.com/user-attachments/assets/a1801a43-cad7-4ced-82e5-e9290581c30e)
 
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Obsidian%20Sync%0A%3E%20-%20%5B%3ALiFileClock%3A%5D()%3Cdata%20data-ntb-command%3D%22sync%3Aview-version-history%22%2F%3E%20%3C!--%20Version%20history%20for%20current%20file%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
