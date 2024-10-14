@@ -18,13 +18,13 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 | Icons | ✅* | *Output if the [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin is installed _and enabled_ in your vault. Note that this requires that the Iconize setting _lucide-icons (Li)_ is set to `Native`, to ensure it's using the same version of the icon library that Obsidian (and Note Toolbar) uses. |
 | Item Groups | ✅ | |
 | Labels | ✅ | Tooltips are output as a fallback, if: (1) labels aren't set and (2) there are no icons, or if there are, but the [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin is not enabled. |
-| Menus | ✅ | |
+| Menus | ✅ | By default, callouts use the ID of the menu's toolbar, so that menus continue to work if the toolbar's renamed. In settings you can choose to use the menu's name instead, which would help other users if you choose to share your callout with them. |
 | Name | ✅ | |
 | Separators | ✅ | |
 | Styles | ✅ | |
 | Tooltips | ❌ | Links can't have tooltips, but they're output as comments, for reference. |
 | URIs | ✅ | |
-| Variables | * | *If the toolbar uses variables, you'll be prompted if you want to replace them or not. Keep them as-is to allow the markdown to be used by other users.<br/>_I did experiment with replacing vars with Dataview expressions, but didn't find anything that worked well; I'm open to ideas here._ |
+| Variables | * | *In settings you can choose to keep variables as-is to allow the markdown to be used by other users, or replace variables with values from the current note (default).* |
 | Visibility | ❌ | _Not supported._ |
 
 Notes:
