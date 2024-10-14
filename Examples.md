@@ -10,7 +10,9 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 ## Get help for Obsidian
 
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Obsidian%20Help%0A%3E%20-%20%5B%3ALiBook%3A%5D(%3Chttps%3A%2F%2Fhelp.obsidian.md%2F%3E)%20%3C!--%20Obsidian%20help%20site%20--%3E%0A%3E%20-%20%5B%3ALiBookDown%3A%5D(%3Chttps%3A%2F%2Fhelp.obsidian.md%2FEditing%2Band%2Bformatting%2FBasic%2Bformatting%2Bsyntax%3E)%20%3C!--%20Markdown%20reference%20--%3E%0A%3E%20-%20%5B%3ALiMessageCircle%3A%5D(%3Chttps%3A%2F%2Fforum.obsidian.md%2F%3E)%20%3C!--%20Obsidian%20forum%20--%3E%0A%3E%20-%20%5B%3ALiMessagesSquare%3A%5D(%3Chttps%3A%2F%2Fwww.reddit.com%2Fr%2FObsidianMD%2F%3E)%20%3C!--%20Obsidian%20subreddit%20--%3E%0A%3E%20-%20%5B%3ALiDiscord%3A%5D(%3Chttps%3A%2F%2Fdiscord.gg%2Fobsidianmd%3E)%20%3C!--%20Obsidian%20Discord%20--%3E%0A%3E%20-%20%5B%3ALiSettings%3A%5D()%3Cdata%20data-ntb-command%3D%22app%3Aopen-settings%22%2F%3E%20%3C!--%20Open%20settings%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
-" title="Add this toolbar to Obsidian"/></a> Get quick access to Obsidian's help documention, Markdown reference, other resources, and settings.
+" title="Add this toolbar to Obsidian"/></a>
+
+Get quick access to Obsidian's help documention, Markdown reference, other resources, and settings.
 
 ![CleanShot 2024-10-14 at 08 41 52@2x](https://github.com/user-attachments/assets/55488682-d8a6-4969-9f77-09822704f875)
 
