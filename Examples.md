@@ -84,7 +84,7 @@ Access to the Quick Tools window, the current toolbar's settings, and help docum
 
 A few tools you might want in most notes. Mix and match with other tools from other toolbars.
 
-![CleanShot 2024-10-14 at 14 03 53@2x](https://github.com/user-attachments/assets/99c259c2-5892-4679-b77f-cb27627181fc)
+![CleanShot 2024-10-14 at 17 44 46](https://github.com/user-attachments/assets/fce77f8c-03da-46da-9f3a-d817ee67d751)
 
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Note%20Tools%0A%3E%20-%20%5B%3ALiFile%3A%5D()%3Cdata%20data-ntb-command%3D%22file-explorer%3Anew-file%22%2F%3E%20%3C!--%20New%20note%20--%3E%0A%3E%20-%20%5B%3ALiTableProperties%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Atoggle-properties%22%2F%3E%20%3C!--%20Toggle%20Properties%20--%3E%0A%3E%20-%20%5B%3ALiPin%3A%5D()%3Cdata%20data-ntb-command%3D%22workspace%3Atoggle-pin%22%2F%3E%20%3C!--%20Toggle%20pin%20--%3E%0A%3E%20-%20%5B%3ALiShare%3A%5D()%3Cdata%20data-ntb-command%3D%22workspace%3Acopy-url%22%2F%3E%20%3C!--%20Copy%20Obsidian%20URL%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
