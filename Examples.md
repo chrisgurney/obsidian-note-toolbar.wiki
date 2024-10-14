@@ -21,9 +21,9 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Daily Notes
 
-![CleanShot 2024-10-14 at 08 40 59@2x](https://github.com/user-attachments/assets/71ef5b2a-b21f-4d57-8ece-d2cab353d28a)
-
 🧩 Requires the core Daily Notes plugin. You could also use the [Periodic Notes](https://obsidian.md/plugins?id=periodic-notes) plugin to link to weekly and monthly notes.
+
+![CleanShot 2024-10-14 at 08 40 59@2x](https://github.com/user-attachments/assets/71ef5b2a-b21f-4d57-8ece-d2cab353d28a)
 
 ```markdown
 > [!note-toolbar] Daily Notes
@@ -72,9 +72,9 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Obsidian Sync
 
-![CleanShot 2024-10-14 at 08 42 00@2x](https://github.com/user-attachments/assets/80b7dee1-135f-4393-b62f-c7ee81d150f2)
-
 🧩 Requires the [Obsidian Sync](https://obsidian.md/sync) service.
+
+![CleanShot 2024-10-14 at 08 42 00@2x](https://github.com/user-attachments/assets/80b7dee1-135f-4393-b62f-c7ee81d150f2)
 
 ```markdown
 > [!note-toolbar] Obsidian Sync
@@ -107,9 +107,9 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Templater
 
-![CleanShot 2024-10-14 at 13 56 29@2x](https://github.com/user-attachments/assets/0939cb29-2c4f-442e-8087-46c70902a8c6)
-
 🧩 Requires the [Templater](https://obsidian.md/plugins?id=templater-obsidian) plugin.
+
+![CleanShot 2024-10-14 at 13 56 29@2x](https://github.com/user-attachments/assets/0939cb29-2c4f-442e-8087-46c70902a8c6)
 
 ```markdown
 > [!note-toolbar] Templater
