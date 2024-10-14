@@ -20,6 +20,7 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 | Labels | ✅ | Tooltips are output as a fallback, if: (1) labels aren't set and (2) there are no icons, or if there are, but the [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin is not enabled. |
 | Menus | ✅ | By default, callouts use the ID of the menu's toolbar, so that menus continue to work if the toolbar's renamed. In settings you can choose to use the menu's name instead, which would help other users if you choose to share your callout with them. |
 | Name | ✅ | |
+| Position | ❌ | |
 | Separators | ✅ | |
 | Styles | ✅ | |
 | Tooltips | ❌ | Links can't have tooltips, but they're output as comments, for reference. |
