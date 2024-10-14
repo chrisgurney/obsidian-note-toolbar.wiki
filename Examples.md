@@ -21,6 +21,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Daily Notes
 
+![CleanShot 2024-10-14 at 08 40 59@2x](https://github.com/user-attachments/assets/71ef5b2a-b21f-4d57-8ece-d2cab353d28a)
+
 🧩 Requires the core Daily Notes plugin. You could also use the [Periodic Notes](https://obsidian.md/plugins?id=periodic-notes) plugin to link to weekly and monthly notes.
 
 ```markdown
@@ -31,6 +33,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 ```
 
 ## Insert items
+
+![CleanShot 2024-10-14 at 08 42 09@2x](https://github.com/user-attachments/assets/99155ed2-5e5f-4dbe-b18e-a6cf2e591c11)
 
 ```markdown
 > [!note-toolbar] Insert...
@@ -44,6 +48,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Note Toolbar shortcuts
 
+![CleanShot 2024-10-14 at 08 41 44@2x](https://github.com/user-attachments/assets/bb112ed8-e154-406a-99c5-5abdcf08da7e)
+
 ```markdown
 > [!note-toolbar] Note Toolbar
 > - [:LiPackageSearch:]()<data data-ntb-command="note-toolbar:open-toolbar-suggester"/> <!-- Open quick toolbars -->
@@ -54,6 +60,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Note tools
 
+![CleanShot 2024-10-14 at 08 41 08@2x](https://github.com/user-attachments/assets/8e7c05d9-d051-45b4-9e5f-bd5e23a9a0c4)
+
 ```markdown
 > [!note-toolbar] Note Tools
 > - [:LiShare:]()<data data-ntb-command="workspace:copy-url"/> <!-- Copy Obsidian URL -->
@@ -62,6 +70,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 ```
 
 ## Obsidian Sync
+
+![CleanShot 2024-10-14 at 08 42 00@2x](https://github.com/user-attachments/assets/80b7dee1-135f-4393-b62f-c7ee81d150f2)
 
 🧩 Requires the [Obsidian Sync](https://obsidian.md/sync) service.
 
@@ -72,6 +82,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Search
 
+![CleanShot 2024-10-14 at 08 41 34@2x](https://github.com/user-attachments/assets/b41de76d-9247-46c0-9b46-5dcef9cc31b6)
+
 ```markdown
 > [!note-toolbar] Search
 > - [:LiFileSearch:]()<data data-ntb-command="editor:open-search-replace"/> <!-- Search & replace in current file -->
@@ -80,6 +92,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 ```
 
 ## Switch themes and views
+
+![CleanShot 2024-10-14 at 08 41 15@2x](https://github.com/user-attachments/assets/343fbba2-3984-434f-b550-bfb9f1a2f917)
 
 ```markdown
 > [!note-toolbar] Theme Tools
@@ -91,6 +105,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 ```
 
 ## Vault Navigation
+
+![CleanShot 2024-10-14 at 08 42 16@2x](https://github.com/user-attachments/assets/c0bba7b7-4904-424f-9618-9c04ff2f8ce9)
 
 Shortcuts to get around your vault: Use [[variables]] to use a property (`Up` in this case) to move to a related note. This toolbar also links to a _Home_ note. You might also consider adding the `Navigate back` and `Navigate forward` commands for convenient access.
 
