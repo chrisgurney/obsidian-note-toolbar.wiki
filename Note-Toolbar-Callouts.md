@@ -78,9 +78,6 @@ The [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin allo
 
 <img src="https://github.com/user-attachments/assets/1af43091-41fe-494f-b3eb-a4515802ae7b" alt="Example of an Iconize icon in a Note Toolbar Callout item" width="150"/>
 
-> [!tip]
-> If you don't know the name of the icon you want to use, create a toolbar in Settings and then copy and paste it as a callout. See: [[creating callouts from toolbars]].
-
 ## Open menus, execute commands, focus on folders
 
 Two methods are available to add menus, execute commands, and focus on folders from callouts:
