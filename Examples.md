@@ -164,7 +164,7 @@ Insert and create new notes from templates. You can also add specific templates 
 > - [:LiPercentSquare:]()<data data-ntb-command="templater-obsidian:create-new-note-from-template"/> <!-- New note from template -->
 ```
 
-## Vault Navigation
+## Vault navigation
 
 Get around your vault quickly: Use [[variables]] to use a property (`Up` in this case) to move to a related note. Add a shortcut back to your _Home_ note or dashboard. Consider adding the `Navigate back` and `Navigate forward` commands for convenient access, or the `Go to... tab` commands for quicker access on mobile.
 
