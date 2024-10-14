@@ -67,7 +67,7 @@ Insert attachments, callouts, tables, and other items into your notes.
 
 Access to the Quick Tools window, the current toolbar's settings, and help documentation.
 
-![CleanShot 2024-10-14 at 08 41 44@2x](https://github.com/user-attachments/assets/bb112ed8-e154-406a-99c5-5abdcf08da7e)
+![CleanShot 2024-10-14 at 17 43 31](https://github.com/user-attachments/assets/933af86d-31da-44ab-9958-590b43918da0)
 
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Note%20Toolbar%0A%3E%20-%20%5B%3ALiPackageSearch%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Aopen-toolbar-suggester%22%2F%3E%20%3C!--%20Open%20quick%20toolbars%20--%3E%0A%3E%20-%20%5B%3ALiRocket%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Aopen-item-suggester%22%2F%3E%20%3C!--%20Open%20quick%20tools%20--%3E%0A%3E%20-%20%5B%3ALiSettings2%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Aopen-toolbar-settings%22%2F%3E%20%3C!--%20Open%20toolbar%20settings%20--%3E%0A%3E%20-%20%5B%3ALiBook%3A%5D(%3Chttps%3A%2F%2Fgithub.com%2Fchrisgurney%2Fobsidian-note-toolbar%2Fwiki%3E)%20%3C!--%20Note%20Toolbar%20User%20Guide%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
