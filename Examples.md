@@ -7,6 +7,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Get help for Obsidian
 
+![CleanShot 2024-10-14 at 08 41 52@2x](https://github.com/user-attachments/assets/55488682-d8a6-4969-9f77-09822704f875)
+
 ```markdown
 > [!note-toolbar] Obsidian Help
 > - [:LiBook:](https://help.obsidian.md/) <!-- Obsidian help site -->
