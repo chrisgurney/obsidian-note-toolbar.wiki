@@ -2,6 +2,9 @@ Share toolbars with a link that you can send to other users.
 
 Right-click on a toolbar and select the _Share_ option, or use the new "More" (...) menu in Settings when hovering over a toolbar in the toolbar list.
 
+> [!tip]
+> If you prefer, you can also [[create callouts from toolbars|Creating callouts from toolbars]] and share those with other users. Just review the settings prior to sharing.
+
 <img src="https://github.com/user-attachments/assets/a1d59acb-729c-4017-83d9-99985a920cf9" width="700"/>
 
 ## Share options
