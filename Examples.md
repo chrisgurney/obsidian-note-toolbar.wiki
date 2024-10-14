@@ -2,6 +2,7 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 > [!tip]
 > Copy the markdown below, then add it as a new toolbar, or to an existing toolbar, using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/> in Note Toolbar's Settings.
+> Remember you can also add any toolbar as a menu to another toolbar.
 
 [Share your own examples!](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell)
 
