@@ -8,8 +8,8 @@ Using [[Note Toolbar Callouts]], you can dynamically generate a toolbar containi
 
 **Example Note Toolbar Callout**
 
-```
-> [!note-toolbar|even]
+```markdown
+> [!note-toolbar]
 > ```dataview
 > LIST 
 > WHERE file.starred
