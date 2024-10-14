@@ -34,6 +34,9 @@ Quickly navigate between daily notes.
 
 ![CleanShot 2024-10-14 at 08 40 59@2x](https://github.com/user-attachments/assets/71ef5b2a-b21f-4d57-8ece-d2cab353d28a)
 
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Daily%20Notes%0A%3E%20-%20%5B%3ALiArrowLeft%3A%5D()%3Cdata%20data-ntb-command%3D%22daily-notes%3Agoto-prev%22%2F%3E%20%3C!--%20Previous%20daily%20note%20--%3E%0A%3E%20-%20%5B%3ALiCalendarCheck%3A%5D()%3Cdata%20data-ntb-command%3D%22daily-notes%22%2F%3E%20%3C!--%20Today's%20daily%20note%20--%3E%0A%3E%20-%20%5B%3ALiArrowRight%3A%5D()%3Cdata%20data-ntb-command%3D%22daily-notes%3Agoto-next%22%2F%3E%20%3C!--%20Next%20daily%20note%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
+" title="Add this toolbar to Obsidian"/></a>
+
 ```markdown
 > [!note-toolbar] Daily Notes
 > - [:LiArrowLeft:]()<data data-ntb-command="daily-notes:goto-prev"/> <!-- Previous daily note -->
