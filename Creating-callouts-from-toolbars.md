@@ -23,9 +23,9 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 | Position | ❌ | |
 | Separators | ✅ | |
 | Styles | ✅ | |
-| Tooltips | ❌ | Links can't have tooltips, but they're output as comments, for reference. |
+| Tooltips | * | Callouts can't use tooltips. They're output as comments, which serves as a reference, but also allows tooltips to be imported as part of the callout. |
 | URIs | ✅ | |
-| Variables | * | In settings you can choose to keep variables as-is to allow the markdown to be used by other users, or replace variables with values from the current note (default). |
+| Variables | * | Callouts can't use variables, so they're replaced with values from the current note by default. For sharing, in settings you can choose to keep variables as-is. |
 | Visibility | ❌ | _Not supported._ |
 
 Notes:
