@@ -24,7 +24,6 @@
 [[Examples]]
 - [[Bookmarks]]
 - [[Shell Commands]]
-- [[Templates]]
 
 [[Support]]
 - [[Troubleshooting]]
