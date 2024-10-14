@@ -50,6 +50,9 @@ Insert attachments, callouts, tables, and other items into your notes.
 
 ![CleanShot 2024-10-14 at 08 42 09@2x](https://github.com/user-attachments/assets/99155ed2-5e5f-4dbe-b18e-a6cf2e591c11)
 
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Insert...%0A%3E%20-%20%5B%3ALiPaperclip%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Aattach-file%22%2F%3E%20%3C!--%20Insert%20attachment%20--%3E%0A%3E%20-%20%5B%3ALiAlertTriangle%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-callout%22%2F%3E%20%3C!--%20Insert%20callout%20--%3E%0A%3E%20-%20%5B%3ALiSquareCode%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-codeblock%22%2F%3E%20%3C!--%20Insert%20code%20block%20--%3E%0A%3E%20-%20%5B%3ALiLineHorizontal%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-horizontal-rule%22%2F%3E%20%3C!--%20Insert%20horizontal%20rule%20--%3E%0A%3E%20-%20%5B%3ALiFunctionSquare%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-mathblock%22%2F%3E%20%3C!--%20Insert%20math%20block%20--%3E%0A%3E%20-%20%5B%3ALiTable2%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-table%22%2F%3E%20%3C!--%20Insert%20table%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
+" title="Add this toolbar to Obsidian"/></a>
+
 ```markdown
 > [!note-toolbar] Insert...
 > - [:LiPaperclip:]()<data data-ntb-command="editor:attach-file"/> <!-- Insert attachment -->
