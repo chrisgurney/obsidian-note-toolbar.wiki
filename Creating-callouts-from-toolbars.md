@@ -31,6 +31,6 @@ Notes:
 - Items without anything to output (i.e., no label or tooltip, and icons are not available) are replaced with a placeholder (e.g., “Item5”).
 - Certain characters are automatically escaped or encoded, if there’s a potential for them to break markdown links. For example, `]` will become `\]`.
 - [[Data elements|Note-Toolbar-Callouts#data-elements]] are used by default to support menus, commands, and folders. This is due to URIs not working in notes that are opened in a new window, allowing these callouts to be used in more contexts.
-  - In settings, you can turn data elements off and URIs will be used instead, resulting in cleaner markdown.
+  - In settings, you can turn data elements off and URIs will be used instead, resulting in cleaner-looking markdown.
 
 ### Read Next: [[Creating toolbars from callouts]]
