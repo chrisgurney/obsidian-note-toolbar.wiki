@@ -9,6 +9,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Get help for Obsidian
 
+Get quick access to Obsidian's help documention, Markdown reference, other resources, and settings.
+
 ![CleanShot 2024-10-14 at 08 41 52@2x](https://github.com/user-attachments/assets/55488682-d8a6-4969-9f77-09822704f875)
 
 ```markdown
@@ -23,6 +25,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Daily Notes
 
+Quickly navigate between daily notes.
+
 🧩 Requires the core Daily Notes plugin. You could also use the [Periodic Notes](https://obsidian.md/plugins?id=periodic-notes) plugin to link to weekly and monthly notes.
 
 ![CleanShot 2024-10-14 at 08 40 59@2x](https://github.com/user-attachments/assets/71ef5b2a-b21f-4d57-8ece-d2cab353d28a)
@@ -35,6 +39,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 ```
 
 ## Insert items
+
+Insert attachments, callouts, tables, and other items into your notes.
 
 ![CleanShot 2024-10-14 at 08 42 09@2x](https://github.com/user-attachments/assets/99155ed2-5e5f-4dbe-b18e-a6cf2e591c11)
 
@@ -50,6 +56,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Note Toolbar shortcuts
 
+Access to the Quick Tools window, the current toolbar's settings, and help documentation.
+
 ![CleanShot 2024-10-14 at 08 41 44@2x](https://github.com/user-attachments/assets/bb112ed8-e154-406a-99c5-5abdcf08da7e)
 
 ```markdown
@@ -61,6 +69,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 ```
 
 ## Note tools
+
+A few tools you might want in most notes. Mix and match with other tools from other toolbars.
 
 ![CleanShot 2024-10-14 at 14 03 53@2x](https://github.com/user-attachments/assets/99c259c2-5892-4679-b77f-cb27627181fc)
 
@@ -74,6 +84,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Obsidian Sync
 
+If you're an Obsidian Sync user, see the change history of your current note.
+
 🧩 Requires the [Obsidian Sync](https://obsidian.md/sync) service.
 
 ![CleanShot 2024-10-14 at 08 42 00@2x](https://github.com/user-attachments/assets/80b7dee1-135f-4393-b62f-c7ee81d150f2)
@@ -85,6 +97,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Search
 
+Search across all files or the current file. Open the bookmarks panel.
+
 ![CleanShot 2024-10-14 at 08 41 34@2x](https://github.com/user-attachments/assets/b41de76d-9247-46c0-9b46-5dcef9cc31b6)
 
 ```markdown
@@ -95,6 +109,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 ```
 
 ## Switch themes and views
+
+Move between different themes and modes.
 
 ![CleanShot 2024-10-14 at 08 41 15@2x](https://github.com/user-attachments/assets/343fbba2-3984-434f-b550-bfb9f1a2f917)
 
@@ -109,6 +125,8 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Templater
 
+Insert and create new notes from templates. You can also add specific templates to a toolbar, after binding that template to a hotkey in Templater's settings.
+
 🧩 Requires the [Templater](https://obsidian.md/plugins?id=templater-obsidian) plugin.
 
 ![CleanShot 2024-10-14 at 13 56 29@2x](https://github.com/user-attachments/assets/0939cb29-2c4f-442e-8087-46c70902a8c6)
@@ -121,7 +139,7 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Vault Navigation
 
-Shortcuts to get around your vault. Use [[variables]] to use a property (`Up` in this case) to move to a related note. This toolbar also links to a _Home_ note. You might also consider adding the `Navigate back` and `Navigate forward` commands for convenient access.
+Get around your vault quickly: Use [[variables]] to use a property (`Up` in this case) to move to a related note. Add a shortcut back to your _Home_ note or dashboard. Consider adding the `Navigate back` and `Navigate forward` commands for convenient access, or the `Go to... tab` commands for quicker access on mobile.
 
 ![CleanShot 2024-10-14 at 08 42 16@2x](https://github.com/user-attachments/assets/c0bba7b7-4904-424f-9618-9c04ff2f8ce9)
 
