@@ -19,10 +19,10 @@ For separators use `<hr>` and for line breaks use `<br>`:
 ```markdown
 > [!note-toolbar]
 > - [Item before line break](...)
-> - <br>
+> - <br/>
 > - [Item after line break](...)
 > - [Item before separator](...)
-> - <hr>
+> - <hr/>
 > - [Item after separator](...)
 ```
 
