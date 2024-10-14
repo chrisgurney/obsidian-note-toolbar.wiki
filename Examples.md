@@ -104,6 +104,18 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 > - [:LiCode2:]()<data data-ntb-command="editor:toggle-source"/> <!-- Toggle Live Preview/Source mode -->
 ```
 
+## Templater
+
+![CleanShot 2024-10-14 at 13 56 29@2x](https://github.com/user-attachments/assets/0939cb29-2c4f-442e-8087-46c70902a8c6)
+
+🧩 Requires the [Templater](https://obsidian.md/plugins?id=templater-obsidian) plugin.
+
+```markdown
+> [!note-toolbar]
+> - [:LiTemplaterIcon:]()<data data-ntb-command="templater-obsidian:insert-templater"/> <!-- Insert template -->
+> - [:LiPercentSquare:]()<data data-ntb-command="templater-obsidian:create-new-note-from-template"/> <!-- New note from template -->
+```
+
 ## Vault Navigation
 
 ![CleanShot 2024-10-14 at 08 42 16@2x](https://github.com/user-attachments/assets/c0bba7b7-4904-424f-9618-9c04ff2f8ce9)
