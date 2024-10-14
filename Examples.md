@@ -111,7 +111,7 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 🧩 Requires the [Templater](https://obsidian.md/plugins?id=templater-obsidian) plugin.
 
 ```markdown
-> [!note-toolbar]
+> [!note-toolbar] Templater
 > - [:LiTemplaterIcon:]()<data data-ntb-command="templater-obsidian:insert-templater"/> <!-- Insert template -->
 > - [:LiPercentSquare:]()<data data-ntb-command="templater-obsidian:create-new-note-from-template"/> <!-- New note from template -->
 ```
