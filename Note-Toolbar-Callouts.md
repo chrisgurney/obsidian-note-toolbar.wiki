@@ -14,7 +14,7 @@ Read on for the syntax.
 
 ## Line breaks and separators
 
-For separators use `<hr>` and for line breaks use `<br>`:
+For separators use `<hr/>` and for line breaks use `<br/>`:
 
 ```markdown
 > [!note-toolbar]
