@@ -119,9 +119,9 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Vault Navigation
 
-![CleanShot 2024-10-14 at 08 42 16@2x](https://github.com/user-attachments/assets/c0bba7b7-4904-424f-9618-9c04ff2f8ce9)
+Shortcuts to get around your vault. Use [[variables]] to use a property (`Up` in this case) to move to a related note. This toolbar also links to a _Home_ note. You might also consider adding the `Navigate back` and `Navigate forward` commands for convenient access.
 
-Shortcuts to get around your vault: Use [[variables]] to use a property (`Up` in this case) to move to a related note. This toolbar also links to a _Home_ note. You might also consider adding the `Navigate back` and `Navigate forward` commands for convenient access.
+![CleanShot 2024-10-14 at 08 42 16@2x](https://github.com/user-attachments/assets/c0bba7b7-4904-424f-9618-9c04ff2f8ce9)
 
 ```markdown
 > [!note-toolbar] Vault Navigation
