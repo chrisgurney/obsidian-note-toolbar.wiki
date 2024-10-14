@@ -95,6 +95,9 @@ Two methods are available to add menus, execute commands, and focus on folders f
 > - [Menu URI with ID](obsidian://note-toolbar?menu=7fb30215-d92c-43ce-8158-b79096672bd1)
 ```
 
+> [!tip]
+> Get a Note Toolbar URI for a command using the `Note Toolbar: Copy URI for command` command.
+
 Note:
 - URIs don't appear to work in notes that were opened in a new window, as the focus is returned to the main window on click. If that's not suitable for you, use the next method.
 
@@ -110,6 +113,9 @@ Note Toolbar data elements are appended to the end of an empty link, like this:
 > - [Menu]()<data data-ntb-menu="Tools"/>
 > - [Menu with ID]()<data data-ntb-menu="7fb30215-d92c-43ce-8158-b79096672bd1"/>
 ```
+
+> [!tip]
+> Get a callout item for a command using the `Note Toolbar: Copy callout item for command` command.
 
 *Demo:*
 
@@ -127,10 +133,9 @@ Notes:
 - For commands:
   - You can use either `command=` or `commandid=` as both work the same.
   - URIs must be encoded (e.g., `:` becomes `%3A`) or you can surround the Obsidian URL with `<` and `>`.
-  - You will have to figure out command IDs on your own in order for this to work. I will very likely add a _Copy URI for command_ helper/command in the future, but for now there's a number of ways to do this:
-    - add a command item to a toolbar and inspect it
-    - use a Templater script: `<% (await tp.system.suggester((item) => item.name, app.commands.listCommands(f => f.name))).id %>` _Thanks [@Moyf](https://github.com/Moyf)!_
-    - [use Advanced URI](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI)
+  - Use one of the commands mentioned to easily get the URI or data element:
+    - `Note Toolbar: Copy URI for command`
+    - `Note Toolbar: Copy callout item for command`
 
 ## Examples
 
