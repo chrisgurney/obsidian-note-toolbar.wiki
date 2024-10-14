@@ -12,7 +12,7 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 
 | Item Type or Component | Supported in Callouts? | Notes |
 | --- | --- | --- |
-| Breaks | ✅ | |
+| Breaks | ✅ | Becomes `<br/>`. |
 | Commands | ✅ | |
 | Files/Folders | ✅ | Links to folders are preserved if the item links to an existing folder in your vault; otherwise an internal link is output. |
 | Icons | ✅* | Icons are added to callouts by default, but can only be seen in your notes if the [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin is installed _and enabled_ in your vault. Note that this requires that the Iconize setting _lucide-icons (Li)_ is set to `Native`, to ensure it's using the same version of the icon library that Obsidian (and Note Toolbar).<br/>If you would prefer not to use icons, you can disable this in settings; tooltips will be used as a fallback, if the label is empty. Other users can import icons from callouts into toolbars, even if they don't have Iconize installed. |
@@ -21,7 +21,7 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 | Menus | ✅ | By default, callouts use the ID of the menu's toolbar, so that menus continue to work if the toolbar's renamed. In settings you can choose to use the menu's name instead, which would help other users if you choose to share your callout with them. |
 | Name | ✅ | |
 | Position | ❌ | |
-| Separators | ✅ | |
+| Separators | ✅ | Becomes `<hr/>`. |
 | Styles | ✅ | |
 | Tooltips | ❌* | Callouts can't use tooltips. They're output as comments, which serves as a reference, but also allows tooltips to be imported as part of the callout. |
 | URIs | ✅ | |
