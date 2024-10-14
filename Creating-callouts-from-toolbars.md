@@ -24,12 +24,12 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 | Styles | ✅ | |
 | Tooltips | ❌ | Links can't have tooltips, but they're output as comments, for reference. |
 | URIs | ✅ | |
-| Variables | * | *In settings you can choose to keep variables as-is to allow the markdown to be used by other users, or replace variables with values from the current note (default).* |
+| Variables | * | In settings you can choose to keep variables as-is to allow the markdown to be used by other users, or replace variables with values from the current note (default). |
 | Visibility | ❌ | _Not supported._ |
 
 Notes:
 - Items without anything to output (i.e., no label or tooltip, and icons are not available) are replaced with a placeholder (e.g., “Item5”).
 - Certain characters are automatically escaped or encoded, if there’s a potential for them to break markdown links. For example, `]` will become `\]`.
-- [[Data elements|Note-Toolbar-Callouts#data-elements]] are used to support menus, commands, and folders. This is due to URIs not working in notes that are opened in a new window, allowing these callouts to be used in more contexts.
+- [[Data elements|Note-Toolbar-Callouts#data-elements]] are used by default to support menus, commands, and folders. This is due to URIs not working in notes that are opened in a new window, allowing these callouts to be used in more contexts. In settings, you can turn data elements off and URIs will be used instead.
 
 ### Read Next: [[Creating toolbars from callouts]]
