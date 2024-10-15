@@ -8,7 +8,7 @@ Here are some ideas on how to use Note Toolbar. All use built-in commands, unles
 
 ## Obsidian Help
 
-Get quick access to Obsidian's help documentation, Markdown reference, other resources, and settings.
+Items that give you quick access to Obsidian's help documentation, Markdown reference, other resources, and settings.
 
 ![CleanShot 2024-10-14 at 17 40 33](https://github.com/user-attachments/assets/5dba051d-341f-4971-a947-0178441b464b)
 
