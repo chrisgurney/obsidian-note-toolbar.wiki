@@ -22,7 +22,7 @@ The callout must start with `> [!note-toolbar]` in order to be recognized.
 # What's supported
 
 - Icons are imported if they're built-in to Obsidian (Lucide) and in [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) format (e.g., `:LiHome:`).
-- Note Toolbar Obsidian URIs can be imported for command/menu/folder items, and are translated into the appropriate item types.
+- Data elements and Note Toolbar Obsidian URIs can be imported for command/menu/folder items, and are translated into the appropriate item types.
 - See [[creating callouts from toolbars]] to see how toolbars can be exported to callouts. All of the supported features noted there can be imported again. 
 
 ### Read Next: [[Sharing toolbars]]
