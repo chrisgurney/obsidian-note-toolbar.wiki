@@ -68,7 +68,7 @@ Access to the Quick Tools window, the current toolbar's settings, and help docum
 
 ![CleanShot 2024-10-14 at 17 43 31](https://github.com/user-attachments/assets/933af86d-31da-44ab-9958-590b43918da0)
 
-<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Note%20Toolbar%0A%3E%20-%20%5B%3ALiPackageSearch%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Aopen-toolbar-suggester%22%2F%3E%20%3C!--%20Open%20quick%20toolbars%20--%3E%0A%3E%20-%20%5B%3ALiRocket%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Aopen-item-suggester%22%2F%3E%20%3C!--%20Open%20quick%20tools%20--%3E%0A%3E%20-%20%5B%3ALiSettings2%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Aopen-toolbar-settings%22%2F%3E%20%3C!--%20Open%20toolbar%20settings%20--%3E%0A%3E%20-%20%5B%3ALiBook%3A%5D(%3Chttps%3A%2F%2Fgithub.com%2Fchrisgurney%2Fobsidian-note-toolbar%2Fwiki%3E)%20%3C!--%20Note%20Toolbar%20User%20Guide%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Note%20Toolbar%0A%3E%20-%20%5B%3ALiPackageSearch%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Aopen-toolbar-suggester%22%2F%3E%20%3C!--%20Open%20quick%20toolbars%20--%3E%0A%3E%20-%20%5B%3ALiRocket%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Aopen-item-suggester%22%2F%3E%20%3C!--%20Open%20quick%20tools%20--%3E%0A%3E%20-%20%5B%3ALiSettings2%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Aopen-toolbar-settings%22%2F%3E%20%3C!--%20Open%20toolbar%20settings%20--%3E%0A%3E%20-%20%5B%3ALiBook%3A%5D(%3Chttps%3A%2F%2Fgithub.com%2Fchrisgurney%2Fobsidian-note-toolbar%2Fwiki%3E)%20%3C!--%20Note%20Toolbar%20User%20Guide%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
 ```markdown
@@ -85,7 +85,7 @@ A few tools you might want in most notes. Mix and match with other tools from ot
 
 ![CleanShot 2024-10-14 at 17 44 46](https://github.com/user-attachments/assets/fce77f8c-03da-46da-9f3a-d817ee67d751)
 
-<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Note%20Tools%0A%3E%20-%20%5B%3ALiFile%3A%5D()%3Cdata%20data-ntb-command%3D%22file-explorer%3Anew-file%22%2F%3E%20%3C!--%20New%20note%20--%3E%0A%3E%20-%20%5B%3ALiTableProperties%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Atoggle-properties%22%2F%3E%20%3C!--%20Toggle%20Properties%20--%3E%0A%3E%20-%20%5B%3ALiPin%3A%5D()%3Cdata%20data-ntb-command%3D%22workspace%3Atoggle-pin%22%2F%3E%20%3C!--%20Toggle%20pin%20--%3E%0A%3E%20-%20%5B%3ALiShare%3A%5D()%3Cdata%20data-ntb-command%3D%22workspace%3Acopy-url%22%2F%3E%20%3C!--%20Copy%20Obsidian%20URL%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Note%20Tools%0A%3E%20-%20%5B%3ALiFile%3A%5D()%3Cdata%20data-ntb-command%3D%22file-explorer%3Anew-file%22%2F%3E%20%3C!--%20New%20note%20--%3E%0A%3E%20-%20%5B%3ALiTableProperties%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Atoggle-properties%22%2F%3E%20%3C!--%20Toggle%20Properties%20--%3E%0A%3E%20-%20%5B%3ALiPin%3A%5D()%3Cdata%20data-ntb-command%3D%22workspace%3Atoggle-pin%22%2F%3E%20%3C!--%20Toggle%20pin%20--%3E%0A%3E%20-%20%5B%3ALiShare%3A%5D()%3Cdata%20data-ntb-command%3D%22workspace%3Acopy-url%22%2F%3E%20%3C!--%20Copy%20Obsidian%20URL%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
 ```markdown
@@ -104,7 +104,7 @@ If you're an Obsidian Sync user, see the change history of your current note.
 
 ![CleanShot 2024-10-14 at 17 46 01](https://github.com/user-attachments/assets/a1801a43-cad7-4ced-82e5-e9290581c30e)
 
-<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Obsidian%20Sync%0A%3E%20-%20%5B%3ALiFileClock%3A%5D()%3Cdata%20data-ntb-command%3D%22sync%3Aview-version-history%22%2F%3E%20%3C!--%20Version%20history%20for%20current%20file%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Obsidian%20Sync%0A%3E%20-%20%5B%3ALiFileClock%3A%5D()%3Cdata%20data-ntb-command%3D%22sync%3Aview-version-history%22%2F%3E%20%3C!--%20Version%20history%20for%20current%20file%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
 ```markdown
@@ -118,7 +118,7 @@ Search across all files or the current file. Open the bookmarks panel.
 
 ![CleanShot 2024-10-14 at 17 46 51](https://github.com/user-attachments/assets/69b0b402-0f62-40fd-bb9f-7c85f03bdfb9)
 
-<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Search%0A%3E%20-%20%5B%3ALiFileSearch%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Aopen-search-replace%22%2F%3E%20%3C!--%20Search%20%26%20replace%20in%20current%20file%20--%3E%0A%3E%20-%20%5B%3ALiSearch%3A%5D()%3Cdata%20data-ntb-command%3D%22global-search%3Aopen%22%2F%3E%20%3C!--%20Search%20in%20all%20files%20--%3E%0A%3E%20-%20%5B%3ALiBookmark%3A%5D()%3Cdata%20data-ntb-command%3D%22bookmarks%3Aopen%22%2F%3E%20%3C!--%20Show%20bookmarks%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Search%0A%3E%20-%20%5B%3ALiFileSearch%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Aopen-search-replace%22%2F%3E%20%3C!--%20Search%20%26%20replace%20in%20current%20file%20--%3E%0A%3E%20-%20%5B%3ALiSearch%3A%5D()%3Cdata%20data-ntb-command%3D%22global-search%3Aopen%22%2F%3E%20%3C!--%20Search%20in%20all%20files%20--%3E%0A%3E%20-%20%5B%3ALiBookmark%3A%5D()%3Cdata%20data-ntb-command%3D%22bookmarks%3Aopen%22%2F%3E%20%3C!--%20Show%20bookmarks%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
 ```markdown
@@ -134,7 +134,7 @@ Move between different themes and modes.
 
 ![CleanShot 2024-10-14 at 17 47 18](https://github.com/user-attachments/assets/ed3a72a1-adc2-4940-853f-3615ef7b2fbc)
 
-<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Theme%20Tools%0A%3E%20-%20%5B%3ALiSun%3A%5D()%3Cdata%20data-ntb-command%3D%22theme%3Ause-light%22%2F%3E%20%3C!--%20Use%20light%20mode%20--%3E%0A%3E%20-%20%5B%3ALiMoon%3A%5D()%3Cdata%20data-ntb-command%3D%22theme%3Ause-dark%22%2F%3E%20%3C!--%20Use%20dark%20mode%20--%3E%0A%3E%20-%20%5B%3ALiVenetianMask%3A%5D()%3Cdata%20data-ntb-command%3D%22theme%3Aswitch%22%2F%3E%20%3C!--%20Change%20theme%20--%3E%0A%3E%20-%20%5B%3ALiBookOpen%3A%5D()%3Cdata%20data-ntb-command%3D%22markdown%3Atoggle-preview%22%2F%3E%20%3C!--%20Toggle%20reading%20view%20--%3E%0A%3E%20-%20%5B%3ALiCode2%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-source%22%2F%3E%20%3C!--%20Toggle%20Live%20Preview%2FSource%20mode%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Theme%20Tools%0A%3E%20-%20%5B%3ALiSun%3A%5D()%3Cdata%20data-ntb-command%3D%22theme%3Ause-light%22%2F%3E%20%3C!--%20Use%20light%20mode%20--%3E%0A%3E%20-%20%5B%3ALiMoon%3A%5D()%3Cdata%20data-ntb-command%3D%22theme%3Ause-dark%22%2F%3E%20%3C!--%20Use%20dark%20mode%20--%3E%0A%3E%20-%20%5B%3ALiVenetianMask%3A%5D()%3Cdata%20data-ntb-command%3D%22theme%3Aswitch%22%2F%3E%20%3C!--%20Change%20theme%20--%3E%0A%3E%20-%20%5B%3ALiBookOpen%3A%5D()%3Cdata%20data-ntb-command%3D%22markdown%3Atoggle-preview%22%2F%3E%20%3C!--%20Toggle%20reading%20view%20--%3E%0A%3E%20-%20%5B%3ALiCode2%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-source%22%2F%3E%20%3C!--%20Toggle%20Live%20Preview%2FSource%20mode%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
 ```markdown
@@ -154,7 +154,7 @@ Insert and create new notes from templates. You can also add specific templates 
 
 ![CleanShot 2024-10-14 at 17 47 47](https://github.com/user-attachments/assets/69cd3af6-84e8-43b3-af8c-2efd364fb6cb)
 
-<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Templater%0A%3E%20-%20%5B%3ALiTemplaterIcon%3A%5D()%3Cdata%20data-ntb-command%3D%22templater-obsidian%3Ainsert-templater%22%2F%3E%20%3C!--%20Insert%20template%20--%3E%0A%3E%20-%20%5B%3ALiPercentSquare%3A%5D()%3Cdata%20data-ntb-command%3D%22templater-obsidian%3Acreate-new-note-from-template%22%2F%3E%20%3C!--%20New%20note%20from%20template%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Templater%0A%3E%20-%20%5B%3ALiTemplaterIcon%3A%5D()%3Cdata%20data-ntb-command%3D%22templater-obsidian%3Ainsert-templater%22%2F%3E%20%3C!--%20Insert%20template%20--%3E%0A%3E%20-%20%5B%3ALiPercentSquare%3A%5D()%3Cdata%20data-ntb-command%3D%22templater-obsidian%3Acreate-new-note-from-template%22%2F%3E%20%3C!--%20New%20note%20from%20template%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
 ```markdown
@@ -169,7 +169,7 @@ Get around your vault quickly: Use [[variables]] to use a property (`Up` in this
 
 ![CleanShot 2024-10-14 at 17 48 12](https://github.com/user-attachments/assets/37f33231-3d9c-473f-84bd-a71ad9fec9d7)
 
-<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Vault%20Navigation%0A%3E%20-%20%5B%3ALiArrowUpLeft%3A%20%7B%7Bprop_up%7D%7D%5D(%3C%7B%7Bprop_up%7D%7D%3E)%20%3C!--%20Go%20up%20--%3E%0A%3E%20-%20%5B%5BHome.md%7C%3ALiHome%3A%5D%5D%20%3C!--%20Home%20--%3E%0A%3E%20-%20%5B%3ALiBookmark%3A%5D()%3Cdata%20data-ntb-command%3D%22bookmarks%3Aopen%22%2F%3E%20%3C!--%20Show%20bookmarks%20--%3E%0A"><img src="https://img.shields.io/badge/Get%20this%20toolbar-8A5CF5?style=plastic
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Vault%20Navigation%0A%3E%20-%20%5B%3ALiArrowUpLeft%3A%20%7B%7Bprop_up%7D%7D%5D(%3C%7B%7Bprop_up%7D%7D%3E)%20%3C!--%20Go%20up%20--%3E%0A%3E%20-%20%5B%5BHome.md%7C%3ALiHome%3A%5D%5D%20%3C!--%20Home%20--%3E%0A%3E%20-%20%5B%3ALiBookmark%3A%5D()%3Cdata%20data-ntb-command%3D%22bookmarks%3Aopen%22%2F%3E%20%3C!--%20Show%20bookmarks%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
 ```markdown
