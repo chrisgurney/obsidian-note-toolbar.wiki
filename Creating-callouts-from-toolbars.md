@@ -34,4 +34,13 @@ Notes:
 - [[Data elements|Note-Toolbar-Callouts#data-elements]] are used by default to support menus, commands, and folders. This is due to URIs not working in notes that are opened in a new window, allowing these callouts to be used in more contexts.
   - In settings, you can turn data elements off and URIs will be used instead, resulting in cleaner-looking markdown.
 
+## Settings
+
+Several settings, under the `Save as callout` section, let you customize the output, and optimize callouts for sharing with other users:
+
+- **Include icons**: Add icon placeholders to callouts. (Example: :LiHome:) The Iconize plugin must be installed and enabled to see icons. If disabled, tooltips will be used if labels are not set. Icons can be imported by other users.
+- **Replace variables**: Any variables used in the toolbar will be replaced with values from the note you're currently viewing. Example: `{{note_title}}` → My Note
+- **Use IDs in menu items**: This ensures menu items still work for you if the menu toolbar's renamed. If you want to share callouts, turn this off, and the toolbar's name will be used instead.
+- **Use data elements**: Data elements allow toolbars opened in new windows to still work. If disabled, Note Toolbar URIs will be used instead of data elements, and also provide cleaner-looking markdown.
+
 ### Read Next: [[Creating toolbars from callouts]]
