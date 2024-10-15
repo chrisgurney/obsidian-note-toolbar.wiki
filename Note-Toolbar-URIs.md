@@ -12,7 +12,7 @@ Make sure URIs are wrapped in angle brackets `<` `>` (when used within Obsidian)
 ```
 
 > [!tip]
-> All URIs support a `vault` parameter, which you can use to specify the vault to open, before executing the URI. For example, `obsidian://note-toolbar?vault=Personal&command=...` opens the Personal vault before executing the command.
+> All URIs support a `vault` parameter, which you can use to specify the vault to open, before executing a commmand. For example, `obsidian://note-toolbar?vault=Personal&command=...` opens the Personal vault before executing the command.
 
 Options available:
 
