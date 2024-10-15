@@ -5,9 +5,6 @@ These are just examples. Mix and match these to create a toolbar that's uniquely
 > [!tip]
 > In v1.14 or later, use the buttons below to add each toolbar directly to Obsidian. Or review and copy the markdown shown, then add it as a new or existing toolbar, using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/> in Note Toolbar's Settings.
 
-> [!tip]
-> Add any of these toolbars as a menu in another toolbar.
-
 ## Obsidian Help
 
 Items that give you quick access to Obsidian's help documentation, Markdown reference, other resources, and settings.
