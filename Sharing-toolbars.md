@@ -38,13 +38,4 @@ Once confirmed:
 
 _The toolbar will still need to be mapped, or its name added to a Note Toolbar property, in order to display the toolbar in their notes._
 
-## Settings
-
-Several settings, under the `Save as callout` section, let you customize the output, and optimize callouts for sharing with other users:
-
-- **Include icons**: Add icon placeholders to callouts. (Example: :LiHome:) The Iconize plugin must be installed and enabled to see icons. If disabled, tooltips will be used if labels are not set. Icons can be imported by other users.
-- **Replace variables**: Any variables used in the toolbar will be replaced with values from the note you're currently viewing. Example: `{{note_title}}` → My Note
-- **Use IDs in menu items**: This ensures menu items still work for you if the menu toolbar's renamed. If you want to share callouts, turn this off, and the toolbar's name will be used instead.
-- **Use data elements**: Data elements allow toolbars opened in new windows to still work. If disabled, Note Toolbar URIs will be used instead of data elements, and also provide cleaner-looking markdown.
-
 ### Read Next: [[Note Toolbar URIs]]
