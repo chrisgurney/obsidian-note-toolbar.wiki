@@ -39,12 +39,12 @@ Notes:
 Several settings, under the `Save as callout` section, let you customize the output, and optimize callouts for sharing with other users:
 
 - **Include icons**: Adds icon placeholders to callouts. (Example: `:LiHome:`) The [Iconize ↗](https://obsidian.md/plugins?id=obsidian-icon-folder) plugin must be installed and enabled to see icons. If disabled, tooltips will be used if labels are not set. Icons can be imported by other users.
-  - _Enabled by default; leave on for sharing._
+  - _Enabled by default; leave ON for sharing._
 - **Replace variables**: Any variables used in the toolbar will be replaced with values from the note you're currently viewing. Example: `{{note_title}} → My Note`.
   - _Enabled by default; turn OFF for sharing if you think the recipient will use [[variables]]._
 - **Use IDs in menu items**: This ensures menu items still work for you if the menu toolbar's renamed. If you want to share callouts, turn this off, and the toolbar's name will be used instead.
   - _Enabled by default; turn OFF for sharing._
 - **Use data elements**: Data elements allow toolbars opened in new windows to still work. If disabled, Note Toolbar URIs will be used instead of data elements, and also provide cleaner-looking markdown.
-  - _Enabled by default; leave on for sharing._
+  - _Enabled by default; leave ON for sharing._
 
 ### Read Next: [[Creating toolbars from callouts]]
