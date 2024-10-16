@@ -46,7 +46,7 @@ Several settings, under the `Save as callout` section, let you customize the out
 - **Use IDs in menu items**: This ensures menu items still work for you if the menu toolbar's renamed.
   - If disabled, the toolbar's name will be used instead.
   - _Enabled by default; turn OFF for sharing._
-- **Use data elements**: Data elements allow toolbars opened in new windows to still work.
+- **Use data elements**: [[Data elements|Note-Toolbar-Callouts#data-elements]] allow toolbars opened in new windows to still work.
   - If disabled, Note Toolbar URIs will be used instead of data elements, and also provide cleaner-looking markdown.
   - _Enabled by default; leave ON for sharing._
 
