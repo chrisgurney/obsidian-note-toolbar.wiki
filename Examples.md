@@ -5,25 +5,6 @@ These are just examples. Mix and match these to create a toolbar that's uniquely
 > [!tip]
 > In v1.14 or later, use the buttons below to add each toolbar directly to Obsidian. Alternately, copy the markdown shown, then add it as a new or existing toolbar, using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/> in Note Toolbar's Settings.
 
-## Obsidian Help
-
-Items that give you quick access to Obsidian's help documentation, Markdown reference, other resources, and settings.
-
-![CleanShot 2024-10-14 at 17 40 33](https://github.com/user-attachments/assets/5dba051d-341f-4971-a947-0178441b464b)
-
-<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Obsidian%20Help%0A%3E%20-%20%5B%3ALiBook%3A%5D(%3Chttps%3A%2F%2Fhelp.obsidian.md%2F%3E)%20%3C!--%20Obsidian%20help%20site%20--%3E%0A%3E%20-%20%5B%3ALiBookDown%3A%5D(%3Chttps%3A%2F%2Fhelp.obsidian.md%2FEditing%2Band%2Bformatting%2FBasic%2Bformatting%2Bsyntax%3E)%20%3C!--%20Markdown%20reference%20--%3E%0A%3E%20-%20%5B%3ALiMessageCircle%3A%5D(%3Chttps%3A%2F%2Fforum.obsidian.md%2F%3E)%20%3C!--%20Obsidian%20forum%20--%3E%0A%3E%20-%20%5B%3ALiMessagesSquare%3A%5D(%3Chttps%3A%2F%2Fwww.reddit.com%2Fr%2FObsidianMD%2F%3E)%20%3C!--%20Obsidian%20subreddit%20--%3E%0A%3E%20-%20%5B%3ALiDiscord%3A%5D(%3Chttps%3A%2F%2Fdiscord.gg%2Fobsidianmd%3E)%20%3C!--%20Obsidian%20Discord%20--%3E%0A%3E%20-%20%5B%3ALiSettings%3A%5D()%3Cdata%20data-ntb-command%3D%22app%3Aopen-settings%22%2F%3E%20%3C!--%20Open%20settings%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
-" title="Add this toolbar to Obsidian"/></a>
-
-```markdown
-> [!note-toolbar] Obsidian Help
-> - [:LiBook:](https://help.obsidian.md/) <!-- Obsidian help site -->
-> - [:LiBookDown:](https://help.obsidian.md/Editing+and+formatting/Basic+formatting+syntax) <!-- Markdown reference -->
-> - [:LiMessageCircle:](https://forum.obsidian.md/) <!-- Obsidian forum -->
-> - [:LiMessagesSquare:](https://www.reddit.com/r/ObsidianMD/) <!-- Obsidian subreddit -->
-> - [:LiDiscord:](https://discord.gg/obsidianmd) <!-- Obsidian Discord -->
-> - [:LiSettings:]()<data data-ntb-command="app:open-settings"/> <!-- Open settings -->
-```
-
 ## Daily Notes
 
 Quickly navigate between daily notes.
@@ -93,6 +74,25 @@ A few tools you might want in most notes. Mix and match with other tools from ot
 > - [:LiTableProperties:]()<data data-ntb-command="note-toolbar:toggle-properties"/> <!-- Toggle Properties -->
 > - [:LiPin:]()<data data-ntb-command="workspace:toggle-pin"/> <!-- Toggle pin -->
 > - [:LiShare:]()<data data-ntb-command="workspace:copy-url"/> <!-- Copy Obsidian URL -->
+```
+
+## Obsidian Help
+
+Items that give you quick access to Obsidian's help documentation, Markdown reference, other resources, and settings.
+
+![CleanShot 2024-10-14 at 17 40 33](https://github.com/user-attachments/assets/5dba051d-341f-4971-a947-0178441b464b)
+
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Obsidian%20Help%0A%3E%20-%20%5B%3ALiBook%3A%5D(%3Chttps%3A%2F%2Fhelp.obsidian.md%2F%3E)%20%3C!--%20Obsidian%20help%20site%20--%3E%0A%3E%20-%20%5B%3ALiBookDown%3A%5D(%3Chttps%3A%2F%2Fhelp.obsidian.md%2FEditing%2Band%2Bformatting%2FBasic%2Bformatting%2Bsyntax%3E)%20%3C!--%20Markdown%20reference%20--%3E%0A%3E%20-%20%5B%3ALiMessageCircle%3A%5D(%3Chttps%3A%2F%2Fforum.obsidian.md%2F%3E)%20%3C!--%20Obsidian%20forum%20--%3E%0A%3E%20-%20%5B%3ALiMessagesSquare%3A%5D(%3Chttps%3A%2F%2Fwww.reddit.com%2Fr%2FObsidianMD%2F%3E)%20%3C!--%20Obsidian%20subreddit%20--%3E%0A%3E%20-%20%5B%3ALiDiscord%3A%5D(%3Chttps%3A%2F%2Fdiscord.gg%2Fobsidianmd%3E)%20%3C!--%20Obsidian%20Discord%20--%3E%0A%3E%20-%20%5B%3ALiSettings%3A%5D()%3Cdata%20data-ntb-command%3D%22app%3Aopen-settings%22%2F%3E%20%3C!--%20Open%20settings%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
+" title="Add this toolbar to Obsidian"/></a>
+
+```markdown
+> [!note-toolbar] Obsidian Help
+> - [:LiBook:](https://help.obsidian.md/) <!-- Obsidian help site -->
+> - [:LiBookDown:](https://help.obsidian.md/Editing+and+formatting/Basic+formatting+syntax) <!-- Markdown reference -->
+> - [:LiMessageCircle:](https://forum.obsidian.md/) <!-- Obsidian forum -->
+> - [:LiMessagesSquare:](https://www.reddit.com/r/ObsidianMD/) <!-- Obsidian subreddit -->
+> - [:LiDiscord:](https://discord.gg/obsidianmd) <!-- Obsidian Discord -->
+> - [:LiSettings:]()<data data-ntb-command="app:open-settings"/> <!-- Open settings -->
 ```
 
 ## Obsidian Sync
