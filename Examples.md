@@ -1,4 +1,6 @@
-Here are some ideas on how to use Note Toolbar. Review the markdown to see what each icon does. All use built-in commands, unless otherwise mentioned.
+Here are some ideas on how to use Note Toolbar.
+
+Review the markdown to see what each icon does. All use built-in commands, unless otherwise mentioned.
 
 These are just examples. Mix and match these to create a toolbar that's uniquely yours. [Share your own examples](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell) and help me make this even better.
 
