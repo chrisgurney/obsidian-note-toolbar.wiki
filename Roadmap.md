@@ -21,6 +21,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
     - Note: This can sort of be accomplished today by changing the `notetoolbar` property to tags in settings, assuming you name your toolbars according to your tags.
   - `File Pattern` mapping type, so that those who name their folders based on dates for example (e.g., daily notes are in 2024/06) will be able to map a toolbar to a regular expression pattern.
 - Onboarding experience: Tutorial / Getting Started note/view
+- Onboarding experience: Mapping CTA (possibly as a modal), to help get newly-imported toolbars into notes quickly
 - Note Toolbar API ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 
 ## Released 🎉
