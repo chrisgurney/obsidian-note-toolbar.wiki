@@ -13,6 +13,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 > _The order and content in this list is subject to change at any time._ 
 
 - Localization: [CrowdIn](https://crowdin.com/) support
+- Bottom-positioned toolbars
 - Expandable Mappings Settings UX
 - Multiple toolbars
 - Finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
