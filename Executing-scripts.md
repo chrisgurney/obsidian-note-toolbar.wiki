@@ -21,7 +21,7 @@ Assuming the corresponding plugins are installed and enabled, you should have th
   - Executes the provided query and renders the result.
   - Uses the `queryMarkdown` API method.
 - Execute script 
-  - Similar to `dv.view`
+  - This is a version of `dv.view()`.
 - Evaluate Dataview expression
   - Interprets the provided Dataview expression and returns the result.
   - Uses the `evaluateInline` API method.
@@ -40,7 +40,7 @@ Assuming the corresponding plugins are installed and enabled, you should have th
 
 ### Templater
 
-Search for Templates are in the _Template folder location_ setting.
+When selecting templates, files listed are from the _Template folder location_ setting.
 
 - Insert template
   - Inserts the provided template in the current file, and the current cursor position.
