@@ -1,4 +1,4 @@
-> Beta release. Install via BRAT. [Instructions](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#installation)
+> In beta release. Install via BRAT. [Instructions](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#installation)
 
 Note Toolbar now supports execution of Dataview, JS Engine, and Templater queries, expressions, and scripts.
 
