@@ -9,7 +9,7 @@ In Note Toolbar’s settings, toggle the _Scripting_ setting (under _Other_) to 
 > [!note]
 > Reset the toggle if you need to install any of those plugins, in order for them to become available. Don’t forget to enable them.
 
-## New item types
+## Script item types
 
 Assuming the corresponding plugins are installed and enabled, you should have the item types below available. Each type has a number of functions to choose from, each of which behaves differently. Read on for how output can be handled.
 
