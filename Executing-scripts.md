@@ -50,6 +50,7 @@ Search for Templates are in the _Template folder location_ setting.
   - _I’ll be adding support for an output file parameter._
   - Uses the `create_new_note_from_template` API method.
 - Evaluate Templater expression
+  - Executes the provided Templater expression and returns the result.
   - Uses the `parse_template` API function.
 - Evaluate Templater file
   - Executes the provided file and returns the result.
