@@ -94,7 +94,7 @@ Errors with scripts are returned as results where possible (e.g., in output cont
 - [ ] Support for scripting items from Note Toolbar Callouts (+ Sharing and importing).
 - [ ] String localization
 
-# Please provide feedback!
+# Please provide feedback
 
 1. How do your existing scripts work as expected?
     - If not, what changes did you have to make in order for it to work as desired?
