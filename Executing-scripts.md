@@ -44,7 +44,8 @@ Functions available:
 
 ### Templater
 
-When selecting templates, files listed are from the _Template folder location_ setting.
+> [!note]
+> When selecting templates, files listed are based on Templater's _Template folder location_ setting.
 
 Functions available:
 
