@@ -94,4 +94,4 @@ The content in these callout containers is temporary, and disappears after a tim
 
 - How do your existing scripts work?
 - Did it work as expected?
-- Does the language make sense?
+- Does the documentation and help text make sense?
