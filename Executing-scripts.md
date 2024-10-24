@@ -21,7 +21,7 @@ Assuming the corresponding plugins are installed and enabled, you should have th
   - Executes the provided query and renders the result.
   - Uses the `queryMarkdown` API method.
 - Execute script 
-  - This is a version of `dv.view()`.
+  - Executes the provided script, much like `dv.view()` (but missing the CSS features).
 - Evaluate Dataview expression
   - Interprets the provided Dataview expression and returns the result.
   - Uses the `evaluateInline` API method.
