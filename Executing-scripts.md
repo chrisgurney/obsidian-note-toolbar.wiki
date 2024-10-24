@@ -11,7 +11,7 @@ In Note Toolbar’s settings, toggle the _Scripting_ setting (under _Other_) to 
 
 ## New item types
 
-Assuming the corresponding plugins are installed and enabled, you should have the item types below available. Each type has a number of functions to choose from, each of which behaves differently.
+Assuming the corresponding plugins are installed and enabled, you should have the item types below available. Each type has a number of functions to choose from, each of which behaves differently. Read on for how output can be handled.
 
 (Under the covers, the API function noted below is wrapped in order to make sure it has the correct parameters and the results are properly returned, and errors are handled consistently.)
 
