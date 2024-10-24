@@ -74,15 +74,15 @@ For those functions that accept a _Container ID_ parameter.
 > [!note-toolbar-script|idgoeshere]
 ```
 
-### Errors
-
-Errors with scripts are returned as results where possible (e.g., in output containers), and/or reported to the development console.
-
 2. Provide the ID (i.e., `idgoeshere`) in the _Container ID_ field.
 
 The container’s previous content is replaced.
 
 The content in these callout containers is temporary, and disappears after a time. I may replace this feature with inserting content directly into the callout. I’d like feedback on this.
+
+### Errors
+
+Errors with scripts are returned as results where possible (e.g., in output containers), and/or reported to the development console.
 
 ## To Do
 
