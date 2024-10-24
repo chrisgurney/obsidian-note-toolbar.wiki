@@ -74,6 +74,10 @@ For those functions that accept a _Container ID_ parameter.
 > [!note-toolbar-script|idgoeshere]
 ```
 
+### Errors
+
+Errors with scripts are returned as results where possible (e.g., in output containers), and/or reported to the development console.
+
 2. Provide the ID (i.e., `idgoeshere`) in the _Container ID_ field.
 
 The container’s previous content is replaced.
@@ -92,7 +96,8 @@ The content in these callout containers is temporary, and disappears after a tim
 
 # Please provide feedback!
 
-- How do your existing scripts work as expected?
+1. How do your existing scripts work as expected?
   - If not, what changes did you have to make in order for it to work as desired?
-- Does configuration make sense?
-- Does the documentation and help text make sense?
+2. Does configuration make sense?
+3. Try out the Note Toolbar Script components for output, and let me know what you think.
+4. Does the documentation and help text make sense?
