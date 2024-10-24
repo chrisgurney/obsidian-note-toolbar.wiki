@@ -63,7 +63,7 @@ Functions available:
   - Executes the provided file and returns the result.
   - Uses the `read_and_parse_template` API method.
 
-## How does output work?
+## Where does output go?
 
 Unless otherwise mentioned, output returned or rendered in the script (e.g., via Dataview’s `dv.paragraph()`, JS Engine’s `engine.markdown.create()`) are returned and:
 
