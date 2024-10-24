@@ -82,7 +82,7 @@ The content in these callout containers is temporary, and disappears after a tim
 
 ## To Do
 
-- [ ] Documentation to be written: [Executing scripts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts) • [Dataview](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Dataview) • [JS Engine](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/JS-Engine) • [Templater](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater)
+- [ ] Documentation to be written: [Executing scripts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts) (this page) • [Dataview](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Dataview) • [JS Engine](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/JS-Engine) • [Templater](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater)
 - [ ] Sample scripts
 - [ ] Parameters: I’m going to look at removing the need for brackets and potentially the quotes.
 - [ ] Templater: Create new note from template: Output file parameter.
