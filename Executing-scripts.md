@@ -83,21 +83,3 @@ The content in these callout containers is temporary, and disappears after a tim
 ### Errors
 
 Errors with scripts are returned as results where possible (e.g., in output containers), and/or reported to the development console.
-
-## To Do
-
-- [ ] Documentation to be written: [Executing scripts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts) (this page) • [Dataview](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Dataview) • [JS Engine](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/JS-Engine) • [Templater](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater)
-- [ ] Sample scripts
-- [ ] Parameters: I’m going to look at removing the need for brackets and potentially the quotes.
-- [ ] Templater: Create new note from template: Output file parameter.
-- [ ] Support for Dataview + Templater expressions in fields. For example, for the output filename field for creating new templates.
-- [ ] Support for scripting items from Note Toolbar Callouts (+ Sharing and importing).
-- [ ] String localization
-
-# Please provide feedback
-
-1. How do your existing scripts work as expected?
-    - If not, what changes did you have to make in order for it to work as desired?
-2. Does configuration make sense?
-3. Try out the Note Toolbar Script components for output, and let me know what you think.
-4. Does the documentation and help text make sense?
