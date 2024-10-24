@@ -17,6 +17,8 @@ Assuming the corresponding plugins are installed and enabled, you should have th
 
 ### Dataview
 
+Functions available:
+
 - Execute query
   - Executes the provided query and renders the result.
   - Uses the `queryMarkdown` API method.
@@ -31,6 +33,8 @@ Assuming the corresponding plugins are installed and enabled, you should have th
 
 ### JS Engine
 
+Functions available:
+
 - Import and execute
   - Imports the provided script, then executes a function within it, with optional arguments.
   - Uses the `importJs` API method.
@@ -41,6 +45,8 @@ Assuming the corresponding plugins are installed and enabled, you should have th
 ### Templater
 
 When selecting templates, files listed are from the _Template folder location_ setting.
+
+Functions available:
 
 - Insert template
   - Inserts the provided template in the current file, and the current cursor position.
