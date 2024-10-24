@@ -1,5 +1,7 @@
 > In beta release. Install via BRAT. [Instructions](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#installation)
 
+> Recommended that you use this feature in a sandbox vault.
+
 Note Toolbar now supports execution of Dataview, JS Engine, and Templater queries, expressions, and scripts.
 
 ## Enable scripting
@@ -92,6 +94,7 @@ The content in these callout containers is temporary, and disappears after a tim
 
 # Please provide feedback!
 
-- How do your existing scripts work?
-- Did it work as expected?
+- How do your existing scripts work as expected?
+  - If not, what changes did you have to make in order for it to work as desired?
+- Does configuration make sense?
 - Does the documentation and help text make sense?
