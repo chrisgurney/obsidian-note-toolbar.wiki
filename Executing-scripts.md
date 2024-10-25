@@ -21,28 +21,32 @@ Each type has a number of functions to choose from, each of which behaves differ
 
 Functions available:
 
-- **Execute query**
-  - Executes the provided query and renders the result.
-  - Uses the `queryMarkdown` API method.
-- **Execute script**
-  - Executes the provided script, much like `dv.view()` (but missing the CSS features).
-- **Evaluate Dataview expression**
-  - Interprets the provided Dataview expression and returns the result.
-  - Uses the `evaluateInline` API method.
-- **Evaluate Dataview JS expression**
-  - Interprets the provided Dataview JS expression and returns the result.
-  - Uses the `executeJs` API method.
+**Execute query**
+- Executes the provided query and renders the result.
+- Uses the `queryMarkdown` API method.
+
+**Execute script**
+- Executes the provided script, much like `dv.view()` (but missing the CSS features).
+
+**Evaluate Dataview expression**
+- Interprets the provided Dataview expression and returns the result.
+- Uses the `evaluateInline` API method.
+
+**Evaluate Dataview JS expression**
+- Interprets the provided Dataview JS expression and returns the result.
+- Uses the `executeJs` API method.
 
 ### JS Engine
 
 Functions available:
 
-- **Import and execute**
-  - Imports the provided script, then executes a function within it, with optional arguments.
-  - Uses the `importJs` API method.
-- **Execute**
-  - Executes the provided script, optionally putting output in the provided container.
-  - Use the `internal.executeFile` API method.
+**Import and execute**
+- Imports the provided script, then executes a function within it, with optional arguments.
+- Uses the `importJs` API method.
+
+**Execute**
+- Executes the provided script, optionally putting output in the provided container.
+- Use the `internal.executeFile` API method.
 
 ### Templater
 
@@ -51,20 +55,34 @@ Functions available:
 
 Functions available:
 
-- **Insert template**
-  - Inserts the provided template in the current file, at the current cursor position.
-  - Uses the `append_template_to_active_file` API method.
-- **Create new note from template**
-  - Creates a new note from the provided template.
-  - _I’ll be adding support for an output file parameter._
-  - Uses the `create_new_note_from_template` API method.
-- **Evaluate Templater expression**
-  - Executes the provided Templater expression and returns the result.
-  - Example: `<%tp.file.creation_date()%>`
-  - Uses the `parse_template` API function.
-- **Evaluate Templater file**
-  - Executes the provided file and returns the result.
-  - Uses the `read_and_parse_template` API method.
+**Insert template**
+- Inserts the provided template in the current file, at the current cursor position.
+- Uses the `append_template_to_active_file` API method.
+
+**Create new note from template**
+- Creates a new note from the provided template.
+- _I’ll be adding support for an output file parameter._
+- Uses the `create_new_note_from_template` API method.
+
+**Evaluate Templater expression**
+- Executes the provided Templater expression and returns the result.
+- Uses the `parse_template` API function.
+
+_Example expression:_
+```
+<%tp.file.creation_date()%>
+```
+
+**Evaluate Templater file**
+- Executes the provided file and returns the result.
+- Uses the `read_and_parse_template` API method.
+
+_Example file:_
+```
+<%
+tp.file.creation_date()
+%>
+```
 
 ## Where does output go?
 
