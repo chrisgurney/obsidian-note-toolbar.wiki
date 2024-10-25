@@ -15,7 +15,7 @@ Assuming the corresponding plugins are installed and enabled, you should have th
 
 Each type has a number of functions to choose from, each of which behaves differently. Read further on for how output can be handled.
 
-(Under the covers, the API function noted below is wrapped in order to make sure it has the correct parameters and the results are properly returned, and errors are handled consistently.)
+(Under the covers, the API functions noted below are wrapped in order to make sure it has the correct parameters and the results are properly returned, and errors are handled consistently.)
 
 ### Dataview
 
