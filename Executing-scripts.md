@@ -75,7 +75,7 @@ Unless otherwise mentioned, output returned or rendered in the script (e.g., via
 ### Output containers (Note Toolbar Script callouts)
 
 > [!warning]
-> This is an experimental feature, which means it may disappear or change. I would love to hear your feedback!
+> This is an experimental feature, which means it may disappear or change. I would love to hear your feedback on whether this is useful or not!
 
 For those functions that accept a _Container ID_ parameter.
 
