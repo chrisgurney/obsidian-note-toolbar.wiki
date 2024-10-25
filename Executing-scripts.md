@@ -152,7 +152,7 @@ Unless otherwise mentioned, output returned or rendered in the script (e.g., via
 - inserted where the cursor is located; or
 - (optionally, depending on function selected) put in the provided Output Callout.
 
-### Output callout (Note Toolbar Script)
+### Output Callout (Note Toolbar Script)
 
 > [!warning]
 > This is an experimental feature, which means it may disappear or change. I would love to hear your feedback on whether this is useful or not!
