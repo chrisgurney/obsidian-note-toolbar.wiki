@@ -206,6 +206,7 @@ On script execution:
 
 - The Output callout’s previous content is replaced with the script's output.
 - Note that the content in these callouts is temporary, and disappears after a time.
+- _I believe in longer notes the callout needs to be within view when clicking your button, in order for Note Toolbar to be able to find the callout (due to how Obsidian [displays longer notes ↗](https://docs.obsidian.md/Plugins/Editor/Viewport)). 
 - If the provided ID does not match a callout in the note, a message will be displayed. _I'm wondering if output should fallback to cursor output in these cases?_
 
 _I may replace this feature with inserting content directly into the callout. I’d love feedback on this._
