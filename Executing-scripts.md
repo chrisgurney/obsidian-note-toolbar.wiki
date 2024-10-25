@@ -111,7 +111,7 @@ dv.el('p', dv.current().file.mtime)
 ## JS Engine
 
 > [!tip]
-> [Example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
+> Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
 
 Functions available:
 
