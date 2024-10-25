@@ -90,6 +90,6 @@ The content in these callout containers is temporary, and disappears after a tim
 
 _I may replace this feature with inserting content directly into the callout. I’d like feedback on this._
 
-### Errors
+## How are errors handled?
 
 Errors with scripts are returned as results where possible (e.g., as a summary at the cursor, or in output containers), and/or reported to the development console.
