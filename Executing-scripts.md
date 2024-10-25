@@ -39,7 +39,7 @@ SORT file.mtime DESC
 
 _Example JavaScript file:_
 ```javascript
-dv.paragraph("👋 Hello note!"); // must use Output callout ID for this to appear
+dv.paragraph("👋 Hello note!"); // must use output callout ID for this to appear
 console.log("👋 Hello console!");
 new Notice("👋 Hello notice!");
 ```
@@ -94,7 +94,7 @@ dv.el('p', dv.current().file.mtime)
 Functions available:
 
 ### Execute
-- Executes the provided script, optionally putting output in the provided Output callout.
+- Executes the provided script, optionally putting output in the provided Output Callout.
 - Use the `internal.executeFile` API method.
 
 _Example JavaScript file:_
@@ -150,7 +150,7 @@ tp.file.creation_date()
 Unless otherwise mentioned, output returned or rendered in the script (e.g., via Dataview’s `dv.paragraph()`, JS Engine’s `engine.markdown.create()`) are returned and:
 
 - inserted where the cursor is located; or
-- (optionally, depending on function selected) put in the provided Output callout.
+- (optionally, depending on function selected) put in the provided Output Callout.
 
 ### Output callout (Note Toolbar Script)
 
@@ -168,7 +168,7 @@ For those functions that accept a _Output callout ID_ parameter:
 
 On script execution:
 
-- The output callout’s previous content is replaced with the script's output.
+- The Output Callout’s previous content is replaced with the script's output.
 - Note that the content in these callouts is temporary, and disappears after a time.
 - If the provided ID does not match a callout in the note, a message will be displayed. _I'm wondering if output should fallback to cursor output in these cases?_
 
@@ -176,4 +176,4 @@ _I may replace this feature with inserting content directly into the callout. I�
 
 ## How are errors handled?
 
-Errors with scripts are returned as results where possible (e.g., as a summary at the cursor, or in output callouts), and/or reported to the development console.
+Errors with scripts are returned as results where possible (e.g., as a summary at the cursor, or in Output Callouts), and/or reported to the development console.
