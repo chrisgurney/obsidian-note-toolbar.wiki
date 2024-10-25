@@ -83,7 +83,8 @@ FileList(input)
 Functions available:
 
 **Import and execute**
-- Imports the provided script, then executes a function within it, with optional arguments.
+- Imports the provided JavaScript file, then executes a function within it, with optional arguments.
+- ⚠️ Note that JavaScript file is only imported once. You may have to restart Obsidian in order to pick up changes.
 - Uses the `importJs` API method.
 
 **Execute**
