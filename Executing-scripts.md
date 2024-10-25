@@ -17,11 +17,12 @@ Each type has a number of functions to choose from, each of which behaves differ
 
 (Under the covers, the API functions noted below are wrapped in order to make sure it has the correct parameters and the results are properly returned, and errors are handled consistently.)
 
-### Dataview
+## Dataview
 
 Functions available:
 
-**Execute query**
+### Execute query
+
 - Executes the provided query and renders the result.
 - Uses the `queryMarkdown` API method.
 
@@ -32,7 +33,7 @@ FROM "SomeFolder"
 SORT file.mtime DESC
 ```
 
-**Execute script**
+### Execute script
 - Executes the provided script file, much like `dv.view()` (but missing the CSS features).
 - Parameters can be passed in (in the case of the example below: 
 
@@ -70,7 +71,7 @@ function FileList(input) {
 FileList(input)
 ```
 
-**Evaluate Dataview expression**
+### Evaluate Dataview expression
 - Interprets the provided Dataview expression and returns the result.
 - Uses the `evaluateInline` API method.
 
@@ -79,7 +80,7 @@ _Example Dataview expression:_
 dateformat(this.file.mtime, "yyyy.MM.dd - HH:mm")
 ```
 
-**Evaluate Dataview JS expression**
+### Evaluate Dataview JS expression
 - Interprets the provided Dataview JS expression and returns the result.
 - Uses the `executeJs` API method.
 
@@ -88,11 +89,11 @@ _Example Dataview JS expression:_
 dv.el('p', dv.current().file.mtime)
 ```
 
-### JS Engine
+## JS Engine
 
 Functions available:
 
-**Execute**
+### Execute
 - Executes the provided script, optionally putting output in the provided container.
 - Use the `internal.executeFile` API method.
 
@@ -103,28 +104,28 @@ new Notice("👋 Hello notice!");
 return "👋 Hello note!";
 ```
 
-**Import and execute**
+### Import and execute
 - Imports the provided JavaScript file, then executes a function within it, with optional arguments.
 - ⚠️ Note that JavaScript file is only imported _once_. You may have to restart Obsidian in order to pick up changes.
 - Uses the `importJs` API method.
 
-### Templater
+## Templater
 
 > [!note]
 > When selecting templates, files listed are based on Templater's _Template folder location_ setting.
 
 Functions available:
 
-**Insert template**
+### Insert template
 - Inserts the provided template in the current file, at the current cursor position.
 - Uses the `append_template_to_active_file` API method.
 
-**Create new note from template**
+### Create new note from template
 - Creates a new note from the provided template.
 - _I’ll be adding support for an output file parameter._
 - Uses the `create_new_note_from_template` API method.
 
-**Evaluate Templater expression**
+### Evaluate Templater expression
 - Executes the provided Templater expression and returns the result.
 - Uses the `parse_template` API function.
 
@@ -133,7 +134,7 @@ _Example expression:_
 <%tp.file.creation_date()%>
 ```
 
-**Evaluate Templater file**
+### Evaluate Templater file
 - Executes the provided file and returns the result.
 - Uses the `read_and_parse_template` API method.
 
