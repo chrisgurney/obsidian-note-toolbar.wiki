@@ -114,6 +114,14 @@ return engine.markdown.create('*test*'); // must use Output callout ID for this 
 - ⚠️ Note that JavaScript file is only imported _once_. You may have to restart Obsidian in order to pick up changes.
 - Uses the `importJs` API method.
 
+_Example JavaScript file with function and arguments:_
+```javascript
+export function Hello(engine, args) {
+    console.log(`👋 Hello ${args['name']}`);
+    new Notice(`👋 Hello ${args['name']}`);
+}
+```
+
 ## Templater
 
 > [!note]
