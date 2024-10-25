@@ -36,14 +36,14 @@ SORT file.mtime DESC
 - Executes the provided script file, much like `dv.view()` (but missing the CSS features).
 - Parameters can be passed in (in the case of the example below: 
 
-_Example:_
+_Example JavaScript file:_
 ```javascript
 dv.paragraph("👋 Hello note!"); // must use Output callout ID for this to appear
 console.log("👋 Hello console!");
 new Notice("👋 Hello notice!");
 ```
 
-_Example with parameters:_
+_Example JavaScript file with parameters:_
 ```javascript
 function FileList(input) {
     let fileFolder
@@ -89,6 +89,13 @@ Functions available:
 **Execute**
 - Executes the provided script, optionally putting output in the provided container.
 - Use the `internal.executeFile` API method.
+
+_Example JavaScript file:_
+```javascript
+console.log("👋 Hello console!");
+new Notice("👋 Hello notice!");
+return "👋 Hello note!";
+```
 
 ### Templater
 
