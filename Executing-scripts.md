@@ -157,14 +157,14 @@ Unless otherwise mentioned, output returned or rendered in the script (e.g., via
 > [!warning]
 > This is an experimental feature, which means it may disappear or change. I would love to hear your feedback on whether this is useful or not!
 
-For those functions that accept a _Container ID_ parameter:
+For those functions that accept a _Output callout ID_ parameter:
 
 1. Create a `note-toolbar-script` callout somewhere in your note, and put the ID you want to use in the meta field, like so:
 ```markdown
 > [!note-toolbar-script|idgoeshere]
 ```
 
-2. Provide the ID (i.e., `idgoeshere`) in the _Container ID_ field.
+2. Provide the ID (i.e., `idgoeshere`) in the _Output callout ID_ field.
 
 On script execution:
 
