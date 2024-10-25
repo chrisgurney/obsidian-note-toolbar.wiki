@@ -86,9 +86,11 @@ For those functions that accept a _Container ID_ parameter:
 
 2. Provide the ID (i.e., `idgoeshere`) in the _Container ID_ field.
 
-The container’s previous content is replaced.
+On script execution:
 
-The content in these callout containers is temporary, and disappears after a time.
+- The container’s previous content is replaced with the script's output.
+- Note that the content in these callout containers is temporary, and disappears after a time.
+- If the provided ID does not match a container in the note, a message will be displayed. _I'm wondering if output should fallback to cursor output in these cases?_
 
 _I may replace this feature with inserting content directly into the callout. I’d like feedback on this._
 
