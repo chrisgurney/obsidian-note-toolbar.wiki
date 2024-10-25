@@ -181,6 +181,10 @@ For those functions that accept a _Output callout ID_ parameter:
 
 2. Provide the ID (i.e., `idgoeshere`) in the _Output callout ID_ field.
 
+This is what an empty `note-toolbar-output` callout looks like in your note:
+
+<img src="https://github.com/user-attachments/assets/8ed36bea-0b75-41dd-9c3d-264182361e75" width="700"/>
+
 On script execution:
 
 - The Output callout’s previous content is replaced with the script's output.
