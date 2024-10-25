@@ -21,7 +21,8 @@ Each type has a number of functions to choose from, each of which behaves differ
 
 ## Dataview
 
-[Example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview)
+> [!example]
+> [Example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview)
 
 Functions available:
 
