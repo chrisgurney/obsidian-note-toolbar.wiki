@@ -60,6 +60,7 @@ Functions available:
   - Uses the `create_new_note_from_template` API method.
 - **Evaluate Templater expression**
   - Executes the provided Templater expression and returns the result.
+  - Example: `<%tp.file.creation_date()%>`
   - Uses the `parse_template` API function.
 - **Evaluate Templater file**
   - Executes the provided file and returns the result.
