@@ -25,8 +25,50 @@ Functions available:
 - Executes the provided query and renders the result.
 - Uses the `queryMarkdown` API method.
 
+_Example query:_
+```sql
+TABLE file.mtime AS "Last Modified" 
+FROM "SomeFolder" 
+SORT file.mtime DESC
+```
+
 **Execute script**
-- Executes the provided script, much like `dv.view()` (but missing the CSS features).
+- Executes the provided script file, much like `dv.view()` (but missing the CSS features).
+- Parameters can be passed in (in the case of the example below: 
+
+_Example:_
+```javascript
+dv.paragraph("👋 Hello note!"); // must use Output callout ID for this to appear
+console.log("👋 Hello console!");
+new Notice("👋 Hello notice!");
+```
+
+_Example with parameters:_
+```javascript
+function FileList(input) {
+    let fileFolder
+
+    if (input) {
+        ({fileFolder} = input)
+    }
+    /* if fileFolder is not provided... */
+    else {
+        /* ...default to the folder of the calling note */
+        fileFolder = dv.current().file.folder
+    }
+
+    const files = app.vault.getFiles()
+        .filter(file => file.path.startsWith(
+            fileFolder.endsWith("/") ? fileFolder : fileFolder + `/`) && 
+            (file.path !== dv.current().file.path))
+        .sort((a, b) => a.name.localeCompare(b.name))
+
+    dv.paragraph("📂 `" + fileFolder + "`:")
+    dv.list(files.map(file => dv.fileLink(file.path)))
+}
+
+FileList(input)
+```
 
 **Evaluate Dataview expression**
 - Interprets the provided Dataview expression and returns the result.
@@ -69,7 +111,7 @@ Functions available:
 - Uses the `parse_template` API function.
 
 _Example expression:_
-```
+```javascript
 <%tp.file.creation_date()%>
 ```
 
@@ -78,7 +120,7 @@ _Example expression:_
 - Uses the `read_and_parse_template` API method.
 
 _Example file:_
-```
+```javascript
 <%
 tp.file.creation_date()
 %>
@@ -99,7 +141,7 @@ Unless otherwise mentioned, output returned or rendered in the script (e.g., via
 For those functions that accept a _Container ID_ parameter:
 
 1. Create a `note-toolbar-script` callout somewhere in your note, and put the ID you want to use in the meta field, like so:
-```
+```markdown
 > [!note-toolbar-script|idgoeshere]
 ```
 
