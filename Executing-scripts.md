@@ -92,7 +92,7 @@ On script execution:
 - Note that the content in these callout containers is temporary, and disappears after a time.
 - If the provided ID does not match a container in the note, a message will be displayed. _I'm wondering if output should fallback to cursor output in these cases?_
 
-_I may replace this feature with inserting content directly into the callout. I’d like feedback on this._
+_I may replace this feature with inserting content directly into the callout. I’d love feedback on this._
 
 ## How are errors handled?
 
