@@ -17,7 +17,7 @@ Each type has a number of functions to choose from, each of which behaves differ
 
 (Under the covers, the API functions noted below are wrapped in order to make sure it has the correct parameters and the results are properly returned, and errors are handled consistently.)
 
-<img src="https://github.com/user-attachments/assets/d94ad537-b7b5-4812-81b4-2eea8931a543" width="600"/>
+<img src="https://github.com/user-attachments/assets/56225123-145d-4500-aaf1-7b438d299a52" width="600"/>
 
 ## Dataview
 
