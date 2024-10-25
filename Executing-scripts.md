@@ -72,7 +72,7 @@ Unless otherwise mentioned, output returned or rendered in the script (e.g., via
 
 ### Output containers (Note Toolbar Script callouts)
 
-> [!help]
+> [!warning]
 > This is an experimental feature. I would love to hear your feedback!
 
 For those functions that accept a _Container ID_ parameter.
