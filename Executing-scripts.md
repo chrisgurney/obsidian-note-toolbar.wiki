@@ -60,6 +60,8 @@ _JavaScript file with parameters:_
 
 _JavaScript file with parameters, with Dataview output:_
 ```javascript
+// Shows a list of files in the specified folder (and subfolders).
+// Excludes the current file. Defaults to current folder if folder not provided.  Sorts alphabetically.
 function FileList(input) {
     let fileFolder
 
