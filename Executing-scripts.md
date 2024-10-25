@@ -26,7 +26,7 @@ Functions available:
 - Executes the provided query and renders the result.
 - Uses the `queryMarkdown` API method.
 
-_Example query:_
+_Query example:_
 ```sql
 TABLE file.mtime AS "Last Modified" 
 FROM "SomeFolder" 
@@ -37,14 +37,14 @@ SORT file.mtime DESC
 - Executes the provided script file, much like `dv.view()` (but missing the CSS features).
 - Parameters can be passed in (in the case of the example below: 
 
-_Example JavaScript file:_
+_JavaScript file example:_
 ```javascript
 dv.paragraph("👋 Hello note!"); // must use Output callout ID for this to appear
 console.log("👋 Hello console!");
 new Notice("👋 Hello notice!");
 ```
 
-_Example JavaScript file with parameters:_
+_JavaScript file with parameters:_
 ```javascript
 function FileList(input) {
     let fileFolder
@@ -75,7 +75,7 @@ FileList(input)
 - Interprets the provided Dataview expression and returns the result.
 - Uses the `evaluateInline` API method.
 
-_Example Dataview expression:_
+_Dataview expression example:_
 ```javascript
 dateformat(this.file.mtime, "yyyy.MM.dd - HH:mm")
 ```
@@ -84,7 +84,7 @@ dateformat(this.file.mtime, "yyyy.MM.dd - HH:mm")
 - Interprets the provided Dataview JS expression and returns the result.
 - Uses the `executeJs` API method.
 
-_Example Dataview JS expression:_
+_Dataview JS expression example:_
 ```javascript
 dv.el('p', dv.current().file.mtime)
 ```
@@ -97,24 +97,26 @@ Functions available:
 - Executes the provided script, optionally putting output in the provided Output callout.
 - Use the `internal.executeFile` API method.
 
-_Example JavaScript file:_
+_JavaScript file example:_
 ```javascript
 console.log("👋 Hello console!");
 new Notice("👋 Hello notice!");
 return "👋 Hello note!";
 ```
 
-_Example JavaScript file with markdown rendering:_
+_JavaScript file with markdown rendering:_
 ```javascript
 return engine.markdown.create('*test*'); // must use Output callout ID for this to render into
 ```
+
+The JS Engine Markdown Builder works as well. See the [JS Engine documentation ↗](https://github.com/mProjectsCode/obsidian-js-engine-plugin#examples)
 
 ### Import and execute
 - Imports the provided JavaScript file, then executes a function within it, with optional arguments.
 - ⚠️ Note that JavaScript file is only imported _once_. You may have to restart Obsidian in order to pick up changes.
 - Uses the `importJs` API method.
 
-_Example JavaScript file with function and arguments:_
+_JavaScript file with function and arguments example:_
 ```javascript
 export function Hello(engine, args) {
     console.log(`👋 Hello ${args['name']}`);
