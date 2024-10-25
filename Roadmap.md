@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Scripting support [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/171)
+- Dataview, JavaScript (via JS Engine), and Templater support [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/171)
 
 ## Planned ✏️
 
