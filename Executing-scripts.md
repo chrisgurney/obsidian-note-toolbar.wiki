@@ -67,8 +67,8 @@ Functions available:
 
 Unless otherwise mentioned, output returned or rendered in the script (e.g., via Dataview’s `dv.paragraph()`, JS Engine’s `engine.markdown.create()`) are returned and:
 
-- put in the provided container (see below); or
-- inserted where the cursor is located.
+- inserted where the cursor is located; or
+- (optionally, depending on function selected) put in the provided container.
 
 ### Output containers (Note Toolbar Script callouts)
 
