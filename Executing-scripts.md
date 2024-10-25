@@ -155,7 +155,7 @@ Unless otherwise mentioned, output returned or rendered in the script (e.g., via
 ### Output callout
 
 > [!warning]
-> This is an experimental feature, which means it may disappear or change. I would love to hear your feedback on whether this is useful or not!
+> Output callouts are an experimental feature, which means it may disappear or change. I would love to hear your feedback on whether this is useful or not!
 
 For those functions that accept a _Output callout ID_ parameter:
 
