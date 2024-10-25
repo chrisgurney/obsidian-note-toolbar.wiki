@@ -92,4 +92,4 @@ _I may replace this feature with inserting content directly into the callout. Iâ
 
 ### Errors
 
-Errors with scripts are returned as results where possible (e.g., in output containers), and/or reported to the development console.
+Errors with scripts are returned as results where possible (e.g., as a summary at the cursor, or in output containers), and/or reported to the development console.
