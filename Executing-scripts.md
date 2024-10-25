@@ -41,7 +41,7 @@ Functions available:
   - Imports the provided script, then executes a function within it, with optional arguments.
   - Uses the `importJs` API method.
 - Execute
-  - Executes the provided script, putting output in the provided container.
+  - Executes the provided script, optionally putting output in the provided container.
   - Use the `internal.executeFile` API method.
 
 ### Templater
@@ -52,7 +52,7 @@ Functions available:
 Functions available:
 
 - Insert template
-  - Inserts the provided template in the current file, and the current cursor position.
+  - Inserts the provided template in the current file, at the current cursor position.
   - Uses the `append_template_to_active_file` API method.
 - Create new note from template
   - Creates a new note from the provided template.
