@@ -22,7 +22,7 @@ Each type has a number of functions to choose from, each of which behaves differ
 ## Dataview
 
 > [!tip]
-> [Example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview)
+> Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview)
 
 Functions available:
 
