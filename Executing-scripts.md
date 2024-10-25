@@ -104,6 +104,11 @@ new Notice("👋 Hello notice!");
 return "👋 Hello note!";
 ```
 
+_Example JavaScript file with markdown rendering:_
+```javascript
+return engine.markdown.create('*test*'); // must use Output callout ID for this to render into
+```
+
 ### Import and execute
 - Imports the provided JavaScript file, then executes a function within it, with optional arguments.
 - ⚠️ Note that JavaScript file is only imported _once_. You may have to restart Obsidian in order to pick up changes.
