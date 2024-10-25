@@ -82,11 +82,6 @@ FileList(input)
 
 Functions available:
 
-**Import and execute**
-- Imports the provided JavaScript file, then executes a function within it, with optional arguments.
-- ⚠️ Note that JavaScript file is only imported once. You may have to restart Obsidian in order to pick up changes.
-- Uses the `importJs` API method.
-
 **Execute**
 - Executes the provided script, optionally putting output in the provided container.
 - Use the `internal.executeFile` API method.
@@ -97,6 +92,11 @@ console.log("👋 Hello console!");
 new Notice("👋 Hello notice!");
 return "👋 Hello note!";
 ```
+
+**Import and execute**
+- Imports the provided JavaScript file, then executes a function within it, with optional arguments.
+- ⚠️ Note that JavaScript file is only imported _once_. You may have to restart Obsidian in order to pick up changes.
+- Uses the `importJs` API method.
 
 ### Templater
 
