@@ -21,7 +21,7 @@ Each type has a number of functions to choose from, each of which behaves differ
 
 ## Dataview
 
-> [!example]
+> [!tip]
 > [Example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview)
 
 Functions available:
@@ -110,7 +110,8 @@ dv.el('p', dv.current().file.mtime)
 
 ## JS Engine
 
-[Example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
+> [!tip]
+> [Example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
 
 Functions available:
 
