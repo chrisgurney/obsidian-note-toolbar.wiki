@@ -86,7 +86,9 @@ For those functions that accept a _Container ID_ parameter.
 
 The container’s previous content is replaced.
 
-The content in these callout containers is temporary, and disappears after a time. I may replace this feature with inserting content directly into the callout. I’d like feedback on this.
+The content in these callout containers is temporary, and disappears after a time.
+
+_I may replace this feature with inserting content directly into the callout. I’d like feedback on this._
 
 ### Errors
 
