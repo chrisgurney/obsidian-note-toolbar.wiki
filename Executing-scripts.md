@@ -48,6 +48,18 @@ new Notice("👋 Hello notice!");
 
 _JavaScript file with parameters:_
 ```javascript
+(async () => {
+    let name
+    if (input) {
+        ({name} = input)
+    }
+    console.log(`👋 Hello ${name}`);
+    new Notice(`👋 Hello ${name}`);
+})();
+```
+
+_JavaScript file with parameters, with Dataview output:_
+```javascript
 function FileList(input) {
     let fileFolder
 
