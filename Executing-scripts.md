@@ -74,9 +74,19 @@ FileList(input)
 - Interprets the provided Dataview expression and returns the result.
 - Uses the `evaluateInline` API method.
 
+_Example Dataview expression:_
+```javascript
+dateformat(this.file.mtime, "yyyy.MM.dd - HH:mm")
+```
+
 **Evaluate Dataview JS expression**
 - Interprets the provided Dataview JS expression and returns the result.
 - Uses the `executeJs` API method.
+
+_Example Dataview JS expression:_
+```javascript
+dv.el('p', dv.current().file.mtime)
+```
 
 ### JS Engine
 
