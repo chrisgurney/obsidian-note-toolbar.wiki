@@ -174,16 +174,16 @@ Unless otherwise mentioned, output returned or rendered in the script (e.g., via
 
 For those functions that accept a _Output callout ID_ parameter:
 
-1. Create a `note-toolbar-output` callout somewhere in your note, and put the ID you want to use in the meta field, like so:
+1. **Create a `note-toolbar-output` callout** somewhere in your note, and put the ID you want to use in the meta field, like so:
 ```markdown
 > [!note-toolbar-output|idgoeshere]
 ```
 
-2. Provide the ID (i.e., `idgoeshere`) in the _Output callout ID_ field.
-
 This is what an empty `note-toolbar-output` callout looks like in your note:
 
 <img src="https://github.com/user-attachments/assets/8ed36bea-0b75-41dd-9c3d-264182361e75" width="700"/>
+
+2. **Provide the ID (i.e., `idgoeshere`) in the _Output callout ID_ field.**
 
 On script execution:
 
