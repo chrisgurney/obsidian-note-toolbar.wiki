@@ -1,4 +1,4 @@
-Use Templater with Note Toolbar to insert templates, and create new notes from templates.
+Use [Templater ↗](https://obsidian.md/plugins?id=templater-obsidian) with Note Toolbar to insert templates, and create new notes from templates.
 
 See below for the functions available. For how output and errors are handled, see [[Executing scripts]].
 
