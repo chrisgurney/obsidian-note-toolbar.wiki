@@ -1,9 +1,9 @@
+Use Dataview with Note Toolbar to run queries, evaluate expressions, and execute scripts (like with `dv.view`).
+
+See below for the functions available. For how output and errors are handled, see [[Executing scripts]].
+
 > [!tip]
 > Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview)
-
-For how output and errors are handled, see [[Executing scripts]].
-
-Functions available:
 
 ## Execute query
 
