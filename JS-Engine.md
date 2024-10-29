@@ -1,11 +1,9 @@
 JavaScript can be executed with the [JS Engine ↗](https://obsidian.md/plugins?id=js-engine) plugin.
 
-For how output and errors are handled, see [[Executing scripts]].
+See below for the functions available. For how output and errors are handled, see [[Executing scripts]].
 
 > [!tip]
 > Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
-
-Functions available:
 
 ## Execute
 - Executes the provided script, optionally putting output in the provided Output callout.
