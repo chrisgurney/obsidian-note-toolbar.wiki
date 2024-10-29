@@ -5,6 +5,9 @@ See below for the functions available. For how output and errors are handled, se
 > [!note]
 > When selecting templates, files listed are based on Templater's _Template folder location_ setting.
 
+> [!tip]
+> Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Templater)
+
 ## Insert template
 - Inserts the provided template in the current file, at the current cursor position.
 - Uses the `append_template_to_active_file` API method.
