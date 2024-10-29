@@ -3,7 +3,7 @@
 
 Functions available:
 
-### Execute
+## Execute
 - Executes the provided script, optionally putting output in the provided Output callout.
 - Use the `internal.executeFile` API method.
 
@@ -21,7 +21,7 @@ return engine.markdown.create('*test*'); // must use Output callout ID for this 
 
 The JS Engine Markdown Builder works as well. See the [JS Engine documentation ↗](https://github.com/mProjectsCode/obsidian-js-engine-plugin#examples)
 
-### Import and execute
+## Import and execute
 - Imports the provided JavaScript file, then executes a function within it.
 - Parameters can be passed in JSON format, e.g., `{ "name": "Chris" }`
 - ⚠️ Note that JavaScript file is only imported _once_. You may have to restart Obsidian in order to pick up changes.
