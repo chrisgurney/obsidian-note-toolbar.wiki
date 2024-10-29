@@ -1,1 +1,37 @@
-Documentation TBD. See: [[Executing scripts]]
+> [!note]
+> When selecting templates, files listed are based on Templater's _Template folder location_ setting.
+
+Functions available:
+
+## Insert template
+- Inserts the provided template in the current file, at the current cursor position.
+- Uses the `append_template_to_active_file` API method.
+
+## Create new note from template
+- Creates a new note from the provided template.
+- _I’ll be adding support for an output file parameter._
+- Uses the `create_new_note_from_template` API method.
+
+## Execute Templater command
+- Executes the provided Templater command and returns the result.
+- The tags `<%` and `%>` are optional.
+- Execute user scripts with `tp.user...`
+- Uses the `parse_template` API function.
+
+_Example command:_
+```javascript
+tp.file.creation_date()
+```
+
+## Execute Templater file
+- Executes the provided file and returns the result.
+- Uses the `read_and_parse_template` API method.
+
+_Example file:_
+```javascript
+<%
+tp.file.creation_date()
+%>
+```
+
+### Return to [[Executing scripts]]
