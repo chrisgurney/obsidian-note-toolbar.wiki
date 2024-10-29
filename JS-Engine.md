@@ -1,6 +1,6 @@
 JavaScript can be executed from Note Toolbar with the [JS Engine ↗](https://obsidian.md/plugins?id=js-engine) plugin.
 
-See below for the functions available. For how output and errors are handled, see [[Executing scripts]].
+See below for the functions available.
 
 > [!tip]
 > Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
@@ -36,5 +36,9 @@ export function Hello(engine, args) {
     new Notice(`👋 Hello ${args['name']}`);
 }
 ```
+
+## Where does output go, and where are errors reported?
+
+For how output and errors are handled, see [[Executing scripts]].
 
 ### Return To: [[Executing scripts]]
