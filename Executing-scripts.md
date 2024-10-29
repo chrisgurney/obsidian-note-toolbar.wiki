@@ -163,8 +163,10 @@ Functions available:
 - _I’ll be adding support for an output file parameter._
 - Uses the `create_new_note_from_template` API method.
 
-### Evaluate Templater expression
-- Executes the provided Templater expression and returns the result.
+### Execute Templater command
+- Executes the provided Templater command and returns the result.
+- The tags `<%` and `%>` are optional.
+- Execute user scripts with `tp.user...`
 - Uses the `parse_template` API function.
 
 _Example expression:_
@@ -172,7 +174,7 @@ _Example expression:_
 <%tp.file.creation_date()%>
 ```
 
-### Evaluate Templater file
+### Execute Templater file
 - Executes the provided file and returns the result.
 - Uses the `read_and_parse_template` API method.
 
