@@ -25,6 +25,7 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
   - [[Creating callouts from toolbars]]
   - [[Creating toolbars from callouts]]
 - [[Sharing toolbars]]
+- [[Executing scripts]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
 - [[Accessibility]]
