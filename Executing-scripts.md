@@ -171,7 +171,7 @@ Functions available:
 
 _Example command:_
 ```javascript
-<%tp.file.creation_date()%>
+tp.file.creation_date()
 ```
 
 ### Execute Templater file
