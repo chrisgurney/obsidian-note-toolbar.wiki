@@ -13,23 +13,16 @@ In Note Toolbar’s settings, toggle the _Other → Scripting_ setting to _ON_, 
 
 Assuming the corresponding plugins are installed and enabled, you should have the item types below available.
 
+- [[Dataview]]
+- [[JS Engine]]
+- [[Templater]]
+
+
 Each type has a number of functions to choose from, each of which behaves differently. Read further on for how output can be handled.
 
 (Under the covers, the API functions noted below are wrapped in order to make sure it has the correct parameters and the results are properly returned, and errors are handled consistently.)
 
 <img src="https://github.com/user-attachments/assets/56225123-145d-4500-aaf1-7b438d299a52" width="600"/>
-
-## Dataview
-
-See [[Dataview]].
-
-## JS Engine
-
-See [[JS Engine]].
-
-## Templater
-
-See [[Templater]].
 
 ## Where does output go?
 
