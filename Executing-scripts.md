@@ -169,7 +169,7 @@ Functions available:
 - Execute user scripts with `tp.user...`
 - Uses the `parse_template` API function.
 
-_Example expression:_
+_Example command:_
 ```javascript
 <%tp.file.creation_date()%>
 ```
