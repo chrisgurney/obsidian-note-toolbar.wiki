@@ -1,7 +1,9 @@
-> [!tip]
-> Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
+JavaScript can be executed with the [JS Engine ↗](https://obsidian.md/plugins?id=js-engine) plugin.
 
 For how output and errors are handled, see [[Executing scripts]].
+
+> [!tip]
+> Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
 
 Functions available:
 
