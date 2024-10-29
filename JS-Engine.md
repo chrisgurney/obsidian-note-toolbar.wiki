@@ -1,4 +1,4 @@
-JavaScript can be executed with the [JS Engine ↗](https://obsidian.md/plugins?id=js-engine) plugin.
+JavaScript can be executed from Note Toolbar with the [JS Engine ↗](https://obsidian.md/plugins?id=js-engine) plugin.
 
 See below for the functions available. For how output and errors are handled, see [[Executing scripts]].
 
