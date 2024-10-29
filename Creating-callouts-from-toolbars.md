@@ -22,7 +22,7 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 | Name | ✅ | |
 | Position | ❌ | |
 | Separators | ✅ | Becomes `<hr/>`. |
-| Scripts | ❌ | [[Scripts|Executing scripts]] are not yet supported when sharing, copying as callout, or when importing callouts with script items. Callouts do not yet execute scripts. |
+| Scripts | ❌ | [Scripts](Executing scripts) are not yet supported when sharing, copying as callout, or when importing callouts with script items. Callouts do not yet execute scripts. |
 | Styles | ✅ | |
 | Tooltips | ❌* | Callouts can't use tooltips. They're output as comments, which serves as a reference, but also allows tooltips to be imported as part of the callout. |
 | URIs | ✅ | |
