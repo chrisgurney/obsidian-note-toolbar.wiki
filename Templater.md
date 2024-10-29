@@ -1,6 +1,8 @@
 > [!note]
 > When selecting templates, files listed are based on Templater's _Template folder location_ setting.
 
+For how output and errors are handled, see [[Executing scripts]].
+
 Functions available:
 
 ## Insert template
