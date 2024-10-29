@@ -1,6 +1,8 @@
 > [!tip]
 > Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
 
+For how output and errors are handled, see [[Executing scripts]].
+
 Functions available:
 
 ## Execute
