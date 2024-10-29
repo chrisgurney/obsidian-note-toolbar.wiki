@@ -1,6 +1,6 @@
 Use [Dataview ↗](https://obsidian.md/plugins?id=dataview) with Note Toolbar to run queries, evaluate expressions, and execute scripts (like with `dv.view`).
 
-See below for the functions available. For how output and errors are handled, see [[Executing scripts]].
+See below for the functions available.
 
 > [!tip]
 > Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview)
@@ -86,5 +86,9 @@ _Dataview JS expression example:_
 ```javascript
 dv.el('p', dv.current().file.mtime)
 ```
+
+## Where does output go, and where are errors reported?
+
+For how output and errors are handled, see [[Executing scripts]].
 
 ### Return To: [[Executing scripts]]
