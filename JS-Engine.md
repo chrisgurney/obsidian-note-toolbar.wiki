@@ -39,6 +39,6 @@ export function Hello(engine, args) {
 
 ## Where does output go, and where are errors reported?
 
-For how output and errors are handled, see [[Executing scripts#where-does-output-go]].
+For how output and errors are handled, see [[Executing scripts|Executing scripts#where-does-output-go]].
 
 ### Return To: [[Executing scripts]]
