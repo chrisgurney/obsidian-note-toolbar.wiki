@@ -1,1 +1,90 @@
-Documentation TBD. See: [[Executing scripts]]
+## Dataview
+
+> [!tip]
+> Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview)
+
+Functions available:
+
+### Execute query
+
+- Executes the provided query and renders the result.
+- Uses the `queryMarkdown` API method.
+
+_Query example:_
+```sql
+TABLE file.mtime AS "Last Modified" 
+FROM "SomeFolder" 
+SORT file.mtime DESC
+```
+
+### Execute script
+- Executes the provided script file, much like `dv.view()` (but missing the CSS features).
+- Parameters can be passed in JSON format, e.g., `{ "name": "Chris" }`
+
+_JavaScript file example:_
+```javascript
+dv.paragraph("👋 Hello note!"); // must use Output callout ID for this to appear
+console.log("👋 Hello console!");
+new Notice("👋 Hello notice!");
+```
+
+_JavaScript file with parameters:_
+```javascript
+(async () => {
+    let name
+    if (input) {
+        ({name} = input)
+    }
+    console.log(`👋 Hello ${name}`);
+    new Notice(`👋 Hello ${name}`);
+})();
+```
+
+_JavaScript file with parameters, with Dataview output:_
+```javascript
+// Shows a list of files in the specified folder (and subfolders).
+// Excludes the current file. Defaults to current folder if folder not provided. Sorts alphabetically.
+function FileList(input) {
+    let fileFolder
+
+    if (input) {
+        ({fileFolder} = input)
+    }
+    /* if fileFolder is not provided... */
+    else {
+        /* ...default to the folder of the calling note */
+        fileFolder = dv.current().file.folder
+    }
+
+    const files = app.vault.getFiles()
+        .filter(file => file.path.startsWith(
+            fileFolder.endsWith("/") ? fileFolder : fileFolder + `/`) && 
+            (file.path !== dv.current().file.path))
+        .sort((a, b) => a.name.localeCompare(b.name))
+
+    dv.paragraph("📂 `" + fileFolder + "`:")
+    dv.list(files.map(file => dv.fileLink(file.path)))
+}
+
+FileList(input)
+```
+
+### Evaluate Dataview expression
+- Interprets the provided Dataview expression and returns the result.
+- Uses the `evaluateInline` API method.
+
+_Dataview expression example:_
+```javascript
+dateformat(this.file.mtime, "yyyy.MM.dd - HH:mm")
+```
+
+### Evaluate Dataview JS expression
+- Interprets the provided Dataview JS expression and returns the result.
+- Uses the `executeJs` API method.
+
+_Dataview JS expression example:_
+```javascript
+dv.el('p', dv.current().file.mtime)
+```
+
+## Return to [[Executing scripts]]
