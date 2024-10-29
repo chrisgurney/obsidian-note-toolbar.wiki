@@ -1,9 +1,9 @@
+Use Templater with Note Toolbar to insert templates, and create new notes from templates.
+
+See below for the functions available. For how output and errors are handled, see [[Executing scripts]].
+
 > [!note]
 > When selecting templates, files listed are based on Templater's _Template folder location_ setting.
-
-For how output and errors are handled, see [[Executing scripts]].
-
-Functions available:
 
 ## Insert template
 - Inserts the provided template in the current file, at the current cursor position.
