@@ -69,7 +69,7 @@ Lets you select a command, and then copies a Note Toolbar Callout line to the cl
 
 Completely expands/collapses the Properties section. _Works great when added to a toolbar!_
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_properties_buttons.gif" title="Demo of the Toggle Properties command, and the new button style" width="800"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_properties_buttons.gif" title="Demo of the Toggle Properties command, and the new button style" width="700"/>
 
 Notes:
 - When expanding Properties, the command also completely unfolds the Properties heading (by emulating a click on it).
