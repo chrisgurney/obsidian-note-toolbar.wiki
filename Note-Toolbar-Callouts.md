@@ -141,7 +141,7 @@ Notes:
 
 Use Note Toolbar Callouts anywhere in your notes, including within other callouts. Below is an example with the styles that are applied:
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/callout_examples.png" title="Examples of toolbars placed in notes" width="800"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/callout_examples.png" title="Examples of toolbars placed in notes" width="800"/>
 
 [[Here's another example|Bookmarks]] that shows your bookmarks, thanks to Dataview.
 
