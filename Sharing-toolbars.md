@@ -38,4 +38,4 @@ Once confirmed:
 
 _The toolbar will still need to be mapped, or its name added to a Note Toolbar property, in order to display the toolbar in their notes._
 
-### Read Next: [[Note Toolbar URIs]]
+### Read Next: [[Executing Scripts]]
