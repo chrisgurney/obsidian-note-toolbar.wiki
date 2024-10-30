@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/readme_banner.png" title="Note Toolbar Obsidian Plugin"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/readme_banner.png" title="Note Toolbar Obsidian Plugin"/>
 
 # Overview
 
