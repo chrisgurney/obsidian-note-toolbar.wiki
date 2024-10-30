@@ -2,7 +2,7 @@ Choose the position of the toolbar, on desktop and mobile (i.e., phone and table
 
 ## Top (fixed)
 
-Fixes the toolbar to the top of the editor window, regardless of scroll position.
+Fixes the toolbar to the top of the editor window, above properties, regardless of scroll position.
 
 ## Below Properties
 
