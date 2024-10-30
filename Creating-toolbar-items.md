@@ -14,6 +14,7 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 | Item Type (dropdown) | Select the type of this item. See _Item Types_ below for more details. |
 | Change desktop visibility (desktop icon) | Click this icon to toggle icon and label visibility on desktop, or to completely hide this item on desktop. |
 | Change mobile visibility (mobile icon)  | Click this icon to toggle icon and label visibility on mobile (phone and tablet), or to completely hide this item on mobile. 💡 Tip: Use this to hide items that just don't work on mobile (e.g., [[Shell Commands]]). |
+| Duplicate this item | Makes a copy of the item. |
 
 > [!tip]
 > Visibility settings work well when accessing toolbars from the [[floating button and nav bar|Positioning toolbars]], where you will probably want to display text labels (or tooltips if label is not set) next to icons in the menu.
