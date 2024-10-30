@@ -1,4 +1,4 @@
-> ⚠️ This feature is available in the latest beta. Install via BRAT ([instructions](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#installation)). [Please leave feedback!](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/171)
+> ⚠️ This feature is available in the latest beta. Install via BRAT ([instructions](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#installation)). [Please leave feedback!](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/171) ⚠️
 
 Note Toolbar supports items that execute [[Dataview]], JavaScript (via [[JS Engine]]), and [[Templater]] queries, commands, expressions, and scripts.
 
