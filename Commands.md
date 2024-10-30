@@ -9,7 +9,7 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 
 Puts keyboard focus within the toolbar. You can then navigate between items using the arrow keys, and click using `enter` or `spacebar`.
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/focus_command.gif" alt="Demo of the focus command, which allows keyboard navigation within the toolbar" width="800"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_focus_command.gif" alt="Demo of the focus command, which allows keyboard navigation within the toolbar" width="800"/>
 
 > [!tip]
 > Open File items via keyboard in various views, but only if these hotkeys are not already mapped in Obsidian's settings:
