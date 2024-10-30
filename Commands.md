@@ -39,7 +39,7 @@ Opens a window with all of your tools across all of your toolbars. Select an ite
 
 Opens a window with all of your toolbars. Select a toolbar and it will open a window with the tools in just that toolbar.
 
-<img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/demo_quick_tools.gif?raw=1" width="800" alt="Demo of the Quick Toolbars and Quick Tools commands"/>
+<img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/images/demo_quick_tools.gif?raw=1" width="800" alt="Demo of the Quick Toolbars and Quick Tools commands"/>
 
 Read more about how it works in [[Quick Tools]].
 
@@ -69,7 +69,7 @@ Lets you select a command, and then copies a Note Toolbar Callout line to the cl
 
 Completely expands/collapses the Properties section. _Works great when added to a toolbar!_
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/demo_properties_buttons.gif" title="Demo of the Toggle Properties command, and the new button style" width="800"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_properties_buttons.gif" title="Demo of the Toggle Properties command, and the new button style" width="800"/>
 
 Notes:
 - When expanding Properties, the command also completely unfolds the Properties heading (by emulating a click on it).
