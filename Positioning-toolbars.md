@@ -11,6 +11,8 @@ Places the toolbar below the note's Properties.
 - If there are no Properties, the toolbar is placed where the properties would be (below your note's title, if they're configured to show).
 - Use this position, in combination with the "sticky" style (in Editing/Source mode), to stick the toolbar to the top of the editor view on scroll.
 
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/note_toolbar_demo.gif" width="600"/>
+
 > [!tip]
 > Right-click on a toolbar to toggle between `Top (fixed)` and `Below Properties` positions.
 
