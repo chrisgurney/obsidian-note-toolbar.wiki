@@ -19,7 +19,7 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 > [!tip]
 > Visibility settings work well when accessing toolbars from the [[floating button and nav bar|Positioning toolbars]], where you will probably want to display text labels (or tooltips if label is not set) next to icons in the menu.
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/demo_visibility.gif" width="600"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_visibility.gif" width="600"/>
 
 ## Item Types
 
@@ -54,7 +54,7 @@ Notes:
 
 After selecting `Item Menu`, select an existing toolbar to add as a drop-down menu to your toolbar.
 
-<img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/example_item_menu.png" title="Example of using a variable in a URI" width="800"/>
+<img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/images/example_item_menu.png" title="Example of using a variable in a URI" width="800"/>
 
 ### URI
 
