@@ -4,7 +4,7 @@ Alternately [[import callout markdown|Creating-toolbars-from-callouts]] using th
 
 To add separators and line breaks, use the buttons/icons in the lower left.
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/settings_edit_toolbar_item.png" title="Edit Toolbar item form, showing icon, label, tooltip, type, and visibility controls" width="800"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_edit_toolbar_item.png" title="Edit Toolbar item form, showing icon, label, tooltip, type, and visibility controls" width="800"/>
 
 | Field | What it does |
 | --- | --- |
