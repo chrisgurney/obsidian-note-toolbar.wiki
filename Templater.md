@@ -14,7 +14,7 @@ See below for the functions available.
 
 ## Create new note from template
 - Creates a new note from the provided template.
-- _I’ll be adding support for an output file parameter._
+- Optionally specify an output folder and filename (without the `.md` extension). Use a Templater command in this field to create a dynamic filename.
 - Uses the `create_new_note_from_template` API method.
 
 ## Execute Templater command
