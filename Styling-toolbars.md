@@ -16,7 +16,7 @@ Style individual toolbars using this section of the settings. Here's how it work
 
 In the example below, on mobile the toolbar will _not_ have a border, and _not_ be sticky, but the items will stay as right aligned.  
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/styles_settings.png" title="Styles settings example showing how default styles can be overridden" width="800"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/styles_settings.png" title="Styles settings example showing how default styles can be overridden" width="800"/>
 
 ## How styles are applied
 
