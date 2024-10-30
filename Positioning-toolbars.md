@@ -18,7 +18,7 @@ Places the toolbar below the note's Properties.
 
 ## Floating button
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_floating_button.gif" width="400px"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_floating_button.gif" width="400px"/>
 
 Adds a button that floats over your content in the lower left or right corner of the editor. 
 
