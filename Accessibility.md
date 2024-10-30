@@ -5,7 +5,7 @@ I'm committed to ensuring that Note Toolbar is implemented in an accessible way.
 Use the command: `Note Toolbar: Focus` to put keyboard focus within the toolbar. You can then navigate between items using the arrow keys, and click using `enter` or `spacebar`.
 - Note: You can assign a keyboard shortcut to this command in Obsidian: `Settings > Hotkeys`.
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/focus_command.gif" title="Demo of the focus command, which allows keyboard navigation within the toolbar" width="800"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/focus_command.gif" title="Demo of the focus command, which allows keyboard navigation within the toolbar" width="800"/>
 
 Note Toolbar's settings UI is also designed to be fully keyboard navigable.
 
