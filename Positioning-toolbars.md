@@ -4,6 +4,8 @@ Choose the position of the toolbar, on desktop and mobile (i.e., phone and table
 
 Fixes the toolbar to the top of the editor window, above the note's title, regardless of scroll position.
 
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_top_fixed.gif" width="600"/>
+
 ## Below Properties
 
 Places the toolbar below the note's Properties.
