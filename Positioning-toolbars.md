@@ -33,7 +33,7 @@ Adds a button that floats over your content in the lower left or right corner of
 
 ## Nav bar access (mobile only)
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/mobile_nav_ribbon_bar.png" width="400px"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_mobile_nav_ribbon_bar.png" width="400px"/>
 
 Your toolbars are also available from the nav bar (ribbon) on mobile. To add Note Toolbar to your navigation bar:
 
