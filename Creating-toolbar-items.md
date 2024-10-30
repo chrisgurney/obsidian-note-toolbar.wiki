@@ -1,5 +1,7 @@
 After setting a Name for the toolbar, in the **Items** section, click the `+ Add toolbar item` button to start add items to it.
 
+Alternately [[import callout markdown|Creating-toolbars-from-callouts]] using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/> in Note Toolbar's Settings.
+
 To add separators and line breaks, use the buttons/icons in the lower left.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/settings_edit_toolbar_item.png" title="Edit Toolbar item form, showing icon, label, tooltip, type, and visibility controls" width="800"/>
