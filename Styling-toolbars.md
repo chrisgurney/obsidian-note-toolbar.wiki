@@ -25,7 +25,7 @@ In the example below, on mobile the toolbar will _not_ have a border, and _not_ 
 | auto-hide 🖥️ | Hides the toolbar until you hover over it.<br/>⚠️ Only applies on desktop.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_auto_hide.gif" width="600"/> |
 | border | Adds a border to the top and bottom of the toolbar.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_border_even.png" width="600"/> |
 | no border 📱  | Simply remove the `border` style if you don't want a border; use `no border` if you don't want a border specifically on mobile.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_noborder.png" width="600"/> |
-| button | Styles items to look like buttons.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/style_button.png" width="600"/> |
+| button | Styles items to look like buttons.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_button.png" width="600"/> |
 | center items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_center.png" width="600"/> |
 | space between items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_border_between.png" width="600"/> |
 | space items evenly | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_border_even.png" width="600"/> |
