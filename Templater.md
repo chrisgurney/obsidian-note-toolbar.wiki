@@ -2,6 +2,9 @@
 
 Use [Templater ↗](https://obsidian.md/plugins?id=templater-obsidian) with Note Toolbar to insert templates, and create new notes from templates.
 
+> [!tip]
+> Example user scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Templater)
+
 ## Use Templater commands in any toolbar item
 
 Use Templater commands in labels, tooltips, and URIs, to create dynamic toolbars.
@@ -14,9 +17,6 @@ See below for the functions available.
 
 > [!note]
 > When selecting templates, files listed are based on Templater's _Template folder location_ setting.
-
-> [!tip]
-> Example user scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Templater)
 
 ### Insert template
 - Inserts the provided template in the current file, at the current cursor position.
