@@ -1,3 +1,5 @@
+> ⚠️ This feature is available in the latest beta. Install via BRAT ([instructions](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#installation)). [Please leave feedback!](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/171) ⚠️
+
 Use [Dataview ↗](https://obsidian.md/plugins?id=dataview) with Note Toolbar to run queries, evaluate expressions, and execute scripts (like with `dv.view`).
 
 See below for the functions available.
