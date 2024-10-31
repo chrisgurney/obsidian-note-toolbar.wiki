@@ -2,6 +2,9 @@ Variables let you substitute the note's title or properties into labels, tooltip
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/4175144b-558b-4c9c-b306-fdb8ea70c80e" title="Example of using a variable in a URI" width="400"/>
 
+> [!tip]
+> Tooltips, labels, and URIs also support the use of [[Dataview]] expressions, and [[Templater]] commands, if you need even more dynamic values in your toolbars like dates.
+
 ### Supported variables
 
 The following variables are supported within labels, tooltips, and URIs:
