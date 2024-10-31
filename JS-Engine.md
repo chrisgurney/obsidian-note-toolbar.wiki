@@ -2,12 +2,14 @@
 
 JavaScript can be executed from Note Toolbar with the [JS Engine ↗](https://obsidian.md/plugins?id=js-engine) plugin.
 
-See below for the functions available.
-
 > [!tip]
 > Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
 
-## Execute
+## Functions available
+
+See below for the functions available.
+
+### Execute
 - Executes the provided script, optionally putting output in the provided Output callout.
 - Use the `internal.executeFile` API method.
 
@@ -25,7 +27,7 @@ return engine.markdown.create('*test*'); // must use Output callout ID for this 
 
 The JS Engine Markdown Builder works as well. See the [JS Engine documentation ↗](https://github.com/mProjectsCode/obsidian-js-engine-plugin#examples)
 
-## Import and execute
+### Import and execute
 - Imports the provided JavaScript file, then executes a function within it.
 - Parameters can be passed in JSON format, e.g., `{ "name": "Chris" }`
 - ⚠️ Note that JavaScript file is only imported _once_. You may have to restart Obsidian in order to pick up changes.
