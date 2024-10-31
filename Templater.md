@@ -13,7 +13,7 @@ For example, set your label to `<%tp.date.now("MMM Do")%>` to show today's date.
 
 ## Functions available
 
-See below for the functions available.
+After creating a new `Templater` toolbar item, select from one of the below functions.
 
 > [!note]
 > When selecting templates, files listed are based on Templater's _Template folder location_ setting.
