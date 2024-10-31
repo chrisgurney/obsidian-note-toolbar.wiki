@@ -2,6 +2,9 @@
 
 Use [Dataview ↗](https://obsidian.md/plugins?id=dataview) with Note Toolbar to run queries, evaluate expressions, and execute scripts (like with `dv.view`).
 
+> [!tip]
+> Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview)
+
 ## Use Dataview expressions in any toolbar item
 
 Use Dataview expressions in labels, tooltips, and URIs, to create dynamic toolbars.
@@ -9,9 +12,6 @@ Use Dataview expressions in labels, tooltips, and URIs, to create dynamic toolba
 ## Functions available
 
 See below for the functions available.
-
-> [!tip]
-> Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview)
 
 ### Execute query
 
