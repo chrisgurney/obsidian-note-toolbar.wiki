@@ -2,6 +2,14 @@
 
 Use [Templater ↗](https://obsidian.md/plugins?id=templater-obsidian) with Note Toolbar to insert templates, and create new notes from templates.
 
+## Use Templater commands in any toolbar item
+
+Use Templater commands in labels, tooltips, and URIs, to create dynamic toolbars.
+
+For example, set your label to `<%tp.date.now("MMM Do")%>` to show today's date.
+
+## Functions available
+
 See below for the functions available.
 
 > [!note]
@@ -10,16 +18,16 @@ See below for the functions available.
 > [!tip]
 > Example user scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Templater)
 
-## Insert template
+### Insert template
 - Inserts the provided template in the current file, at the current cursor position.
 - Uses the `append_template_to_active_file` API method.
 
-## Create new note from template
+### Create new note from template
 - Creates a new note from the provided template.
 - Optionally specify an output folder and filename (without the `.md` extension). Use a Templater command in this field to create a dynamic filename.
 - Uses the `create_new_note_from_template` API method.
 
-## Execute Templater command
+### Execute Templater command
 - Executes the provided Templater command and returns the result.
 - The tags `<%` and `%>` are optional.
 - Execute user scripts with `tp.user...`
@@ -30,7 +38,7 @@ _Example command:_
 tp.file.creation_date()
 ```
 
-## Execute Templater file
+### Execute Templater file
 - Executes the provided file and returns the result.
 - Uses the `read_and_parse_template` API method.
 
