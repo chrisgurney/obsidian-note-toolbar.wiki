@@ -11,7 +11,7 @@ Use Dataview expressions in labels, tooltips, and URIs, to create dynamic toolba
 
 ## Functions available
 
-See below for the functions available.
+After creating a new `Dataview` toolbar item, select from one of the below functions.
 
 ### Execute query
 
