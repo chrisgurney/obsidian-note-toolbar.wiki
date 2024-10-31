@@ -2,12 +2,20 @@
 
 Use [Dataview ↗](https://obsidian.md/plugins?id=dataview) with Note Toolbar to run queries, evaluate expressions, and execute scripts (like with `dv.view`).
 
+## Use Dataview in fields
+
+Use Dataview expressions in labels, tooltips, and URIs, to create dynamic toolbars.
+
+For example, set your label to `<%tp.date.now("MMM Do")%>` to show today's date.
+
+## Functions available
+
 See below for the functions available.
 
 > [!tip]
 > Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview)
 
-## Execute query
+### Execute query
 
 - Executes the provided query and renders the result.
 - Uses the `queryMarkdown` API method.
@@ -19,7 +27,7 @@ FROM "SomeFolder"
 SORT file.mtime DESC
 ```
 
-## Execute script
+### Execute script
 - Executes the provided script file, much like `dv.view()` (but missing the CSS features).
 - Parameters can be passed in JSON format, e.g., `{ "name": "Chris" }`
 
@@ -71,7 +79,7 @@ function FileList(input) {
 FileList(input)
 ```
 
-## Evaluate Dataview expression
+### Evaluate Dataview expression
 - Interprets the provided Dataview expression and returns the result.
 - Uses the `evaluateInline` API method.
 
@@ -80,7 +88,7 @@ _Dataview expression example:_
 dateformat(this.file.mtime, "yyyy.MM.dd - HH:mm")
 ```
 
-## Evaluate Dataview JS expression
+### Evaluate Dataview JS expression
 - Interprets the provided Dataview JS expression and returns the result.
 - Uses the `executeJs` API method.
 
