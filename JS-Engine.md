@@ -7,7 +7,7 @@ JavaScript can be executed from Note Toolbar with the [JS Engine ↗](https://ob
 
 ## Functions available
 
-See below for the functions available.
+After creating a new `Js Engine` toolbar item, select from one of the below functions.
 
 ### Execute
 - Executes the provided script, optionally putting output in the provided Output callout.
