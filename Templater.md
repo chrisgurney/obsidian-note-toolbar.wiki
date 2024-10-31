@@ -1,3 +1,5 @@
+> ⚠️ This feature is available in the latest beta. Install via BRAT ([instructions](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#installation)). [Please leave feedback!](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/171) ⚠️
+
 Use [Templater ↗](https://obsidian.md/plugins?id=templater-obsidian) with Note Toolbar to insert templates, and create new notes from templates.
 
 See below for the functions available.
