@@ -11,7 +11,7 @@ After creating a new `JS Engine` toolbar item, select from one of the below func
 
 ### Execute
 - Executes the provided script, optionally putting output in the provided Output callout.
-- Use the `internal.executeFile` API method.
+- Uses the `internal.executeFile` API method.
 
 _JavaScript file example:_
 ```javascript
