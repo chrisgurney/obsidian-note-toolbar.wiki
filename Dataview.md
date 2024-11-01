@@ -27,7 +27,7 @@ SORT file.mtime DESC
 
 ### Execute script
 - Executes the provided script file, much like `dv.view()` (but missing the CSS features).
-- Parameters can be passed in JSON format, e.g., `{ "name": "Chris" }`
+- Parameters can be passed in JSON format, e.g., `"name": "Chris"`
 
 _JavaScript file example:_
 ```javascript
