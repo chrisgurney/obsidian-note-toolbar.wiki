@@ -9,7 +9,7 @@ Use [Dataview ↗](https://obsidian.md/plugins?id=dataview) with Note Toolbar to
 
 You can use Dataview expressions in labels, tooltips, and URIs, to create dynamic toolbars.
 
-For example: `=dateformat(date(today), "MMM d")` will show `Nov 2`.
+For example: `=dateformat(date(today), "MMM d")`.
 
 ## Functions available
 
