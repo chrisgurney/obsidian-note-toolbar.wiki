@@ -97,7 +97,7 @@ _Dataview JS expression example:_
 dv.el('p', dv.current().file.mtime)
 ```
 
-## Note Toolbar Callouts
+## Note Toolbar Callout support
 
 For Note Toolbar Callouts, use these data attributes:
 
