@@ -101,12 +101,12 @@ dv.el('p', dv.current().file.mtime)
 
 For Note Toolbar Callouts, use these data attributes:
 
-|Function|`data-dataview`|`-args`|`-callout`|`-dest`|`-expr`|`-src`|
+|Function|`data-dataview`|`-args`|`-callout`|`-expr`|`-src`|
 |---|---|---|---|---|---|---|
-|Execute query|`query`||_optional_||✅||
-|Execute script|`exec`|_optional_|_optional_|||✅|
-|Evaluate Dataview expression|`evaluate`||_optional_||✅||
-|Evaluate Dataview JS expression|`executeJs`||_optional_||✅||
+|Execute query|`query`||_optional_|✅||
+|Execute script|`exec`|_optional_|_optional_||✅|
+|Evaluate Dataview expression|`evaluate`||_optional_|✅||
+|Evaluate Dataview JS expression|`executeJs`||_optional_|✅||
 
 ## Where does output go, and where are errors reported?
 
