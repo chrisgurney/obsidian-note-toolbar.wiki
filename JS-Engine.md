@@ -41,7 +41,7 @@ export function Hello(engine, args) {
 }
 ```
 
-## Note Toolbar Callouts
+## Note Toolbar Callout support
 
 For Note Toolbar Callouts, use these data attributes:
 
