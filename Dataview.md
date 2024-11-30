@@ -103,10 +103,10 @@ For Note Toolbar Callouts, use these data attributes:
 
 |Function|`data-dataview`|`-expr`|`-src`|`-args`|`-callout`|
 |---|---|---|---|---|---|
-|Execute query|`query`|expression/query|_n/a_|_n/a_|callout ID (_optional_)|
+|Execute query|`query`|query|_n/a_|_n/a_|callout ID (_optional_)|
 |Execute script|`exec`|_n/a_|source file|_optional_|callout ID (_optional_)|
-|Evaluate Dataview expression|`evaluate`|✅|||callout ID (_optional_)|
-|Evaluate Dataview JS expression|`executeJs`|✅|||callout ID (_optional_)|
+|Evaluate Dataview expression|`evaluate`|expression|_n/a_|_n/a_|callout ID (_optional_)|
+|Evaluate Dataview JS expression|`executeJs`|expression|_n/a_|_n/a_|callout ID (_optional_)|
 
 ## Where does output go, and where are errors reported?
 
