@@ -19,6 +19,7 @@ After creating a new `Dataview` toolbar item, select from one of the below funct
 
 - Executes the provided query and renders the result.
 - Uses the `queryMarkdown` API method.
+- For Note Toolbar Callouts, use: `data-dataview="query"`
 
 _Query example:_
 ```sql
