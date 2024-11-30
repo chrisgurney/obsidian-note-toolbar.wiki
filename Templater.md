@@ -49,6 +49,17 @@ tp.file.creation_date()
 %>
 ```
 
+## Note Toolbar Callouts
+
+For Note Toolbar Callouts, use these data attributes:
+
+|Function|`data-templater-obsidian`|`data-src`|`data-expr`|`data-dest`|
+|---|---|---|---|---|
+|Insert template|`appendTemplate`|template filename|_n/a_|_n/a_|
+|Create new note from template|`createFrom`|template filename|output filename|_n/a_|
+|Execute Templater command|`parseTemplate`|_n/a_|templater command|_n/a_|
+|Execute Templater file|`parseTemplateFile`|_template filename_|_n/a_|_n/a_|
+
 ## Where does output go, and where are errors reported?
 
 For how output and errors are handled, see [[Executing scripts|Executing scripts#where-does-output-go]].
