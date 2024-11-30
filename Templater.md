@@ -58,7 +58,7 @@ For Note Toolbar Callouts, use these data attributes:
 |Insert template|`appendTemplate`|template filename|_n/a_|_n/a_|
 |Create new note from template|`createFrom`|template filename|output filename|_n/a_|
 |Execute Templater command|`parseTemplate`|_n/a_|templater command|_n/a_|
-|Execute Templater file|`parseTemplateFile`|_template filename_|_n/a_|_n/a_|
+|Execute Templater file|`parseTemplateFile`|template filename|_n/a_|_n/a_|
 
 ## Where does output go, and where are errors reported?
 
