@@ -19,7 +19,6 @@ After creating a new `Dataview` toolbar item, select from one of the below funct
 
 - Executes the provided query and renders the result.
 - Uses the `queryMarkdown` API method.
-- For Note Toolbar Callouts, use: `data-dataview="query"`
 
 _Query example:_
 ```sql
@@ -97,6 +96,16 @@ _Dataview JS expression example:_
 ```javascript
 dv.el('p', dv.current().file.mtime)
 ```
+
+## Note Toolbar Callouts
+
+For Note Toolbar Callouts, use these data attributes:
+
+|Function|data-dataview|
+|Execute query|`query`|
+|Execute script|`exec`|
+|Evaluate Dataview expression|`evaluate`|
+|Evaluate Dataview JS expression|`executeJs`|
 
 ## Where does output go, and where are errors reported?
 
