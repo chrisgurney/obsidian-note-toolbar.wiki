@@ -56,7 +56,7 @@ For Note Toolbar Callouts, use these data attributes:
 |Function|`data-templater-obsidian`|`data-src`|`data-expr`|`data-dest`|
 |---|---|---|---|---|
 |Insert template|`appendTemplate`|template filename|_n/a_|_n/a_|
-|Create new note from template|`createFrom`|template filename|output filename|_n/a_|
+|Create new note from template|`createFrom`|template filename|_n/a_|output filename|
 |Execute Templater command|`parseTemplate`|_n/a_|templater command|_n/a_|
 |Execute Templater file|`parseTemplateFile`|template filename|_n/a_|_n/a_|
 
