@@ -103,8 +103,8 @@ For Note Toolbar Callouts, use these data attributes:
 
 |Function|`data-dataview`|`-expr`|`-src`|`-args`|`-callout`|
 |---|---|---|---|---|---|
-|Execute query|`query`|expression/query|n/a|n/a|_optional_|
-|Execute script|`exec`||✅|_optional_|_optional_|
+|Execute query|`query`|expression/query|_n/a_|_n/a_|_optional_|
+|Execute script|`exec`|_n/a_|source file|_optional_|_optional_|
 |Evaluate Dataview expression|`evaluate`|✅|||_optional_|
 |Evaluate Dataview JS expression|`executeJs`|✅|||_optional_|
 
