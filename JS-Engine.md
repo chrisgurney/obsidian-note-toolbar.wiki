@@ -41,6 +41,15 @@ export function Hello(engine, args) {
 }
 ```
 
+## Note Toolbar Callouts
+
+For Note Toolbar Callouts, use these data attributes:
+
+|Function|`data-js-engine`|`data-src`|`data-func`|`data-args`|`data-callout`|
+|---|---|---|---|---|---|
+|Execute JavaScript|`exec`|JavaScript filename|query||_n/a_|callout ID (_optional_)|
+|Import and execute JavaScript|`importExec`|JavaScript filename|_n/a_|_n/a_|callout ID (_optional_)|
+
 ## Where does output go, and where are errors reported?
 
 For how output and errors are handled, see [[Executing scripts|Executing scripts#where-does-output-go]].
