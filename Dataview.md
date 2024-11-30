@@ -101,7 +101,7 @@ dv.el('p', dv.current().file.mtime)
 
 For Note Toolbar Callouts, use these data attributes:
 
-|Function|`data-dataview`|`-expr`|`-src`|`-args`|`-callout`|
+|Function|`data-dataview`|`data-expr`|`data-src`|`data-args`|`data-callout`|
 |---|---|---|---|---|---|
 |Execute query|`query`|query|_n/a_|_n/a_|callout ID (_optional_)|
 |Execute script|`exec`|_n/a_|script filename|_optional_|callout ID (_optional_)|
