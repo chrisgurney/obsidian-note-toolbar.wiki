@@ -108,6 +108,13 @@ For Note Toolbar Callouts, use these data attributes:
 |Evaluate Dataview expression|`evaluate`|expression|_n/a_|_n/a_|callout ID (_optional_)|
 |Evaluate Dataview JS expression|`executeJs`|expression|_n/a_|_n/a_|callout ID (_optional_)|
 
+Example:
+
+```markdown
+> [!note-toolbar] Dataview Toolbar
+> - [Dataview Query Example]()<data data-dataview="query" data-expr="TABLE file.mtime AS &quot;Last Modified&quot; FROM &quot;Templater&quot; SORT file.mtime DESC" data-callout="asf"/>
+```
+
 ## Where does output go, and where are errors reported?
 
 For how output and errors are handled, see [[Executing scripts|Executing scripts#where-does-output-go]].
