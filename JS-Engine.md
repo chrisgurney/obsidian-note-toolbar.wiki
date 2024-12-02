@@ -50,6 +50,11 @@ For Note Toolbar Callouts, use these data attributes:
 |Execute JavaScript|`exec`|JavaScript filename|_n/a_|_n/a_|callout ID (_optional_)|
 |Import and execute JavaScript|`importExec`|JavaScript filename|function name (_optional_)|arguments (_optional_)|_n/a_|
 
+Example:
+
+> [!note-toolbar] JS Engine Toolbar
+> - [Hello World with JS Engine]()<data data-js-engine="exec" data-src="Scripts/JsEngine/HelloWorld.js"/>
+
 ## Where does output go, and where are errors reported?
 
 For how output and errors are handled, see [[Executing scripts|Executing scripts#where-does-output-go]].
