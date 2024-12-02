@@ -60,6 +60,13 @@ For Note Toolbar Callouts, use these data attributes:
 |Execute Templater command|`parseTemplate`|_n/a_|templater command|_n/a_|
 |Execute Templater file|`parseTemplateFile`|template filename|_n/a_|_n/a_|
 
+Example:
+
+```markdown
+> [!note-toolbar] Templater Toolbar
+> - [Create from Template]()<data data-templater-obsidian="createFrom" data-src="Templater/Basic Template.md" data-dest="&lt;%&quot;Basic &quot; + tp.file.last_modified_date(&quot;yyyy-MM-dd&quot;)%&gt;"/>
+```
+
 ## Where does output go, and where are errors reported?
 
 For how output and errors are handled, see [[Executing scripts|Executing scripts#where-does-output-go]].
