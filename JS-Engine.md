@@ -52,8 +52,10 @@ For Note Toolbar Callouts, use these data attributes:
 
 Example:
 
+```markdown
 > [!note-toolbar] JS Engine Toolbar
 > - [Hello World with JS Engine]()<data data-js-engine="exec" data-src="Scripts/JsEngine/HelloWorld.js"/>
+```
 
 ## Where does output go, and where are errors reported?
 
