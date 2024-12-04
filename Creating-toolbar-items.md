@@ -65,11 +65,11 @@ After selecting `Item Menu`, select an existing toolbar to add as a drop-down me
 
 ### JS Engine
 
-If the JS Engine plugin is installed _and enabled_, after selecting `JS Engine` you can execute JavaScript via [JS Engine].
+If the JS Engine plugin is installed _and enabled_, after selecting `JS Engine` you can execute JavaScript via [[JS Engine]].
 
 ### Templater
 
-If the Templater plugin is installed _and enabled_, after selecting `Templater` you can add templates and execute [Templater] commands.
+If the Templater plugin is installed _and enabled_, after selecting `Templater` you can add templates and execute [[Templater]] commands.
 
 ### URI
 
