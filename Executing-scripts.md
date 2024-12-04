@@ -1,5 +1,3 @@
-> I would really appreciate your questions or feedback about scripting in [this discussion thread](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/171), or using [this Google feedback form ↗](https://docs.google.com/forms/d/e/1FAIpQLSeVWHVnookJr8HVQywk5TwupU-p7vkRkSt83Q5jscR6VwpZEQ/viewform?usp=sf_link).
-
 Note Toolbar supports items that execute [[Dataview]], JavaScript (via [[JS Engine]]), and [[Templater]] queries, commands, expressions, and scripts.
 
 ## Enable scripting
