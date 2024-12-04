@@ -32,7 +32,7 @@ After selecting `Commmand`, search for the command to execute when the toolbar i
 
 ### Dataview
 
-If the Dataview plugin is installed _and enabled_, after selecting `Dataview` you can execute [Dataview] expressions and scripts.
+If the Dataview plugin is installed _and enabled_, after selecting `Dataview` you can execute [[Dataview]] expressions and scripts.
 
 ### File
 
