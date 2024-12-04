@@ -1,4 +1,4 @@
-JavaScript can be executed from Note Toolbar with the [JS Engine ↗](https://obsidian.md/plugins?id=js-engine) plugin.
+Install and enable the [JS Engine plugin ↗](https://obsidian.md/plugins?id=js-engine) to execute JavaScript from Note Toolbar.
 
 > [!tip]
 > Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
