@@ -1,5 +1,3 @@
-> ⚠️ This feature is in beta. Install the latest beta via BRAT ([instructions](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#installation)). [Please leave feedback!](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/171) ⚠️
-
 JavaScript can be executed from Note Toolbar with the [JS Engine ↗](https://obsidian.md/plugins?id=js-engine) plugin.
 
 > [!tip]
