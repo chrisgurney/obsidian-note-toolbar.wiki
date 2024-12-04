@@ -1,4 +1,4 @@
-Use [Dataview ↗](https://obsidian.md/plugins?id=dataview) with Note Toolbar to run queries, evaluate expressions, and execute scripts (like with `dv.view`).
+Install and enable the [Dataview plugin ↗](https://obsidian.md/plugins?id=dataview) with Note Toolbar to run queries, evaluate expressions, and execute scripts (like with `dv.view`).
 
 > [!tip]
 > Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview)
