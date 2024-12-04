@@ -28,9 +28,6 @@ Unless otherwise mentioned, output returned or rendered in the script (e.g., via
 
 ### Output callout
 
-> [!warning]
-> Output callouts are an experimental feature, which means it may disappear or change. I would love to hear your feedback on whether this is useful or not!
-
 For those functions that accept a _Output callout ID_ parameter:
 
 1. **Create a `note-toolbar-output` callout** somewhere in your note, and put the ID you want to use in the meta field, like so:
