@@ -69,7 +69,7 @@ If the JS Engine plugin is installed _and enabled_, after selecting `JS Engine` 
 
 ### Templater
 
-If the Templater plugin is installed _and enabled_, after selecting `Templater` you can add templates and execute [[Templater]] commands.
+If the Templater plugin is installed _and enabled_, after selecting `Templater` you insert templates, create new notes from templates, and execute [[Templater]] commands.
 
 ### URI
 
