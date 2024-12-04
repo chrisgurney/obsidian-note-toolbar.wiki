@@ -30,6 +30,10 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 
 After selecting `Commmand`, search for the command to execute when the toolbar item is clicked.
 
+### Dataview
+
+If the Dataview plugin is installed _and enabled_, after selecting `Dataview` you can execute [Dataview] expressions and scripts.
+
 ### File
 
 After selecting `File`, search for any file within your vault, including PDFs and images. You can also link to folders, which when selected in the toolbar, will reveal the folder in the file explorer (just like bookmarking the folder).
@@ -58,6 +62,14 @@ Notes:
 After selecting `Item Menu`, select an existing toolbar to add as a drop-down menu to your toolbar.
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/images/example_item_menu.png" title="Example of using a variable in a URI" width="800"/>
+
+### JS Engine
+
+If the JS Engine plugin is installed _and enabled_, after selecting `JS Engine` you can execute JavaScript via [JS Engine].
+
+### Templater
+
+If the Templater plugin is installed _and enabled_, after selecting `Templater` you can add templates and execute [Templater] commands.
 
 ### URI
 
