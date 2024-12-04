@@ -83,7 +83,7 @@ Help on generating URIs for commands: [[How to get a URI with Advanced URI]]
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/4175144b-558b-4c9c-b306-fdb8ea70c80e" title="Example of using a variable in a URI" width="400"/>
 
-## Decoration
+## Toolbar decoration
 
 Add via the icons in the lower left of the item list:
 
