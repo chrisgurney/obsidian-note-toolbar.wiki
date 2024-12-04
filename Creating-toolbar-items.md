@@ -32,7 +32,7 @@ After selecting `Commmand`, search for the command to execute when the toolbar i
 
 ### Dataview
 
-If the Dataview plugin is installed _and enabled_, after selecting `Dataview` you can execute [[Dataview]] queries, expressions, and scripts.
+If the Dataview plugin is installed _and enabled_, after selecting `Dataview` you can configure an item to execute [[Dataview]] queries, expressions, and scripts.
 
 ### File
 
@@ -65,11 +65,11 @@ After selecting `Item Menu`, select an existing toolbar to add as a drop-down me
 
 ### JS Engine
 
-If the JS Engine plugin is installed _and enabled_, after selecting `JS Engine` you can execute JavaScript via [[JS Engine]].
+If the JS Engine plugin is installed _and enabled_, after selecting `JS Engine` you can configure an item to execute JavaScript via [[JS Engine]].
 
 ### Templater
 
-If the Templater plugin is installed _and enabled_, after selecting `Templater` you insert templates, create new notes from templates, and execute [[Templater]] commands.
+If the Templater plugin is installed _and enabled_, after selecting `Templater` you can configure an item to insert templates, create new notes from templates, and execute [[Templater]] commands.
 
 ### URI
 
