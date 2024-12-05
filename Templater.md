@@ -11,6 +11,12 @@ For example, set your label to `<%tp.date.now("MMM Do")%>` to show today's date.
 
 Note that the entire label/tooltip/URI must start with a `<%` and end with a `%>`. If you wish to include a fixed string as part of the output, the expression must output that string.
 
+For example, this will not work:
+`Daily Notes/<% tp.date.now("YYYY-MM-DD", "P-1Y") %>`
+
+Instead, the command will need to append the string:
+`<% "Daily Notes/" + tp.date.now("YYYY-MM-DD", "P-1Y") %>`
+
 ## Functions available
 
 After creating a new `Templater` toolbar item, select from one of the below functions.
