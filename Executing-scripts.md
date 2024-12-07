@@ -41,7 +41,7 @@ This is what an empty `note-toolbar-output` callout looks like in your note:
 
 2. **Provide the ID (i.e., `idgoeshere`) in the _Output callout ID_ field.**
 
-On script execution:
+Then, on script execution:
 
 - The Output callout’s previous content is replaced with the script's output.
 - If the provided ID does not match a callout in the note, a message will be displayed.
