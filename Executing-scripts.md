@@ -21,7 +21,7 @@ Each type has a number of functions to choose from, each of which behaves differ
 
 ## Where does output go?
 
-Unless otherwise mentioned, output returned or rendered in the script (e.g., via Dataview’s `dv.paragraph()`, JS Engine’s `engine.markdown.create()`) are returned and:
+Unless otherwise mentioned, if output is returned or rendered in the script (e.g., via Dataview’s `dv.paragraph()`, JS Engine’s `engine.markdown.create()`) it is:
 
 - inserted where the cursor is located; or
 - (optionally, depending on function selected) put in the provided Output callout.
