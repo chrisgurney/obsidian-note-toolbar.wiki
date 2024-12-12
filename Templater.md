@@ -21,16 +21,16 @@ After creating a new `Templater` toolbar item, select from one of the below func
 > [!note]
 > When selecting templates, files listed are based on Templater's _Template folder location_ setting.
 
-### Insert template
+### `Insert template`
 - Inserts the provided template in the current file, at the current cursor position.
 - Uses the `append_template_to_active_file` API method.
 
-### Create new note from template
+### `Create new note from template`
 - Creates a new note from the provided template.
 - Optionally specify an output folder and filename (without the `.md` extension). Use a Templater command in this field to create a dynamic filename.
 - Uses the `create_new_note_from_template` API method.
 
-### Execute Templater command
+### `Execute Templater command`
 - Executes the provided Templater command and returns the result.
 - The tags `<%` and `%>` are optional.
 - Execute user scripts with `tp.user...`
@@ -41,7 +41,7 @@ _Example command:_
 tp.file.creation_date()
 ```
 
-### Execute Templater file
+### `Execute Templater file`
 - Executes the provided file and returns the result.
 - Uses the `read_and_parse_template` API method.
 
