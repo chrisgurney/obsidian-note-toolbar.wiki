@@ -13,7 +13,7 @@ For example, set your label to `=dateformat(date(today), "MMM d")` to show today
 
 After creating a new `Dataview` toolbar item, select from one of the below functions.
 
-### Execute query
+### `Execute query`
 
 - Executes the provided query and renders the result.
 - Uses the `queryMarkdown` API method.
@@ -25,7 +25,7 @@ FROM "SomeFolder"
 SORT file.mtime DESC
 ```
 
-### Execute script
+### `Execute script`
 - Executes the provided script file, much like `dv.view()` (but missing the CSS features).
 - Parameters can be passed in JSON format, e.g., `"name": "Chris"`
 
@@ -77,7 +77,7 @@ function FileList(input) {
 FileList(input)
 ```
 
-### Evaluate Dataview expression
+### `Evaluate Dataview expression`
 - Interprets the provided Dataview expression and returns the result.
 - Uses the `evaluateInline` API method.
 
@@ -86,7 +86,7 @@ _Dataview expression example:_
 dateformat(this.file.mtime, "yyyy.MM.dd - HH:mm")
 ```
 
-### Evaluate Dataview JS expression
+### `Evaluate Dataview JS expression`
 - Interprets the provided Dataview JS expression and returns the result.
 - Uses the `executeJs` API method.
 
