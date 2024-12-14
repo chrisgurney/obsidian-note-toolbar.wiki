@@ -42,4 +42,11 @@ Notes on the order in which styles are applied:
 - Styles are applied in the order you add them. Per how CSS works, styles later in the lists take precedence.
 - In case it helps, styles are defined alphabetically in [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css) (with the exception of `float` which is at the top).
 
+## Styling menus
+
+To style menus:
+
+1. Obsidian's native menus must be _disabled_: Settings → Appearance → Native Menus. 
+2. Use the [[Style Settings Plugin|Style Settings Plugin Support]] or CSS snippets.
+
 ### Read Next: [[Defining where to show toolbars]]
