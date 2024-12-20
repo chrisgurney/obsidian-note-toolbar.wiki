@@ -1,7 +1,7 @@
 Install and enable the [JS Engine plugin ↗](https://obsidian.md/plugins?id=js-engine) to execute JavaScript from Note Toolbar.
 
 > [!tip]
-> Example scripts can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
+> Example scripts that work with Note Toolbar can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
 
 ## Functions available
 
