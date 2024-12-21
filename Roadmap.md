@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-
+- Fixes for scripting (Dataview, JS Engine, Templater) support, and various quality of life updates. `In beta`
 
 ## Planned ✏️
 
