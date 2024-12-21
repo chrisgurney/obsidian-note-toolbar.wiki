@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Dataview, JavaScript (via JS Engine), and Templater support [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/171)
+
 
 ## Planned ✏️
 
@@ -28,6 +28,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
+- Dataview, JavaScript (via JS Engine), and Templater support [`1.15.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.15.0)
 - Sharing toolbars [`1.14.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.14.0)
 - Creating toolbars from callouts [`1.14.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.14.0)
 - Creating callouts from toolbars [`1.14.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.14.0)
