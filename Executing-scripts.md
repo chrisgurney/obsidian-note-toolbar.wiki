@@ -2,7 +2,7 @@ Note Toolbar supports items that execute [[Dataview]], JavaScript (via [[JS Engi
 
 ## Enable scripting
 
-In Note Toolbar’s settings, toggle the _Other → Scripting_ setting to _ON_. Any plugins (Dataview, JS Engine, and/or Templater) you have installed _and enabled_ will show in the _Item Type_ list, when creating new items.
+To get started, in Note Toolbar’s settings, toggle the _Other → Scripting_ setting to _ON_. Any plugins (Dataview, JS Engine, and/or Templater) you have installed _and enabled_ will show in the _Item Type_ list, when creating new items.
 
 ## Script item types
 
