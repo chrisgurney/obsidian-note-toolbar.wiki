@@ -16,7 +16,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 - Bottom-positioned toolbars
 - Individual toolbar styling with custom CSS classes
 - Expandable Mappings Settings UX
-- Multiple toolbars
+- Multiple toolbars in one note
 - Finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
   - For other file types, including canvases ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/104))
   - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
