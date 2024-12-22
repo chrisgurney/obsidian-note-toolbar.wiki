@@ -47,7 +47,7 @@ Then, on script execution:
 - If the provided ID does not match a callout in the note, a message will be displayed.
 - ⚠️ In longer notes I believe the callout needs to be within view when using your button, in order for Note Toolbar to be able to find the callout, due to how Obsidian [displays longer notes ↗](https://docs.obsidian.md/Plugins/Editor/Viewport).
 
-Note that the content in these callouts is temporary, and disappears after a time.
+Note that the content in these callouts is temporary, and may disappear after a time.
 
 _I may replace this feature with inserting content directly into the callout. I’d love feedback on this._
 
