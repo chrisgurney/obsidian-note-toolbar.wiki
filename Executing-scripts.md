@@ -6,7 +6,7 @@ To get started, in Note Toolbar’s settings, toggle the _Other → Scripting_ s
 
 ## Script item types
 
-Assuming the corresponding plugins are installed and enabled, you should now have the below item types available:
+Assuming the corresponding plugins are installed and enabled, you should now have these item types available:
 
 - [[Dataview]]
 - [[JS Engine]]
