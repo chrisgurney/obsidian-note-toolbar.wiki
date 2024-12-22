@@ -14,6 +14,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 - Localization: [CrowdIn](https://crowdin.com/) support
 - Bottom-positioned toolbars
+- Individual toolbar styling with custom CSS classes
 - Expandable Mappings Settings UX
 - Multiple toolbars
 - Finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
