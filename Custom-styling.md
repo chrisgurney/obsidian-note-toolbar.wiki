@@ -9,7 +9,7 @@ Notes:
 
 ## Apply styling to specific toolbars
 
-Using **Custom** styles section with a CSS snippet, you can define custom classes that you can apply to one or more _specific_ toolbars. Here's how:
+Using the **Custom** styles section with a CSS snippet, you can define custom classes that you can apply to one or more _specific_ toolbars. Here's how:
 
 1. Create a new snippet file in your vault's snippets folder (e.g., `NoteToolbarSnippets.css`). Confirm this file is available _and enabled_, in Obsidian's settings, under **Appearance → CSS snippets**.
 
