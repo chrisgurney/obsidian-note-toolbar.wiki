@@ -43,7 +43,7 @@ Using the **Custom** styles section with a CSS snippet, you can define custom cl
 }
 ```
 
-4. Back in your toolbar's settings, add one or more of the above classes to a toolbar's **Styles → Custom** setting separated by spaces. _Refer also the above screenshot._
+4. Back in your toolbar's settings, add one or more of the above classes to a toolbar's **Styles → Custom** setting separated by spaces. _Refer also to the above screenshot._
 
 ```
 my-custom-class my-other-custom-class
