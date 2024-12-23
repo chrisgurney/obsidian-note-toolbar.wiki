@@ -30,13 +30,16 @@ Using the **Custom** styles section with a CSS snippet, you can define custom cl
 
 ```css
 .callout[data-callout="note-toolbar"] {
+
   &.my-custom-class {
     background-color: red !important;
   }
+
   &.my-other-custom-class {
     border-radius: 0.5rem;
     border-color: blue;
   }
+
 }
 ```
 
