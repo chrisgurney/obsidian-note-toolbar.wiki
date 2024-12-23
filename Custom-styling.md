@@ -16,7 +16,7 @@ Using the **Custom** styles section with a CSS snippet, you can define custom cl
 
 ### How to use Custom styles
 
-1. Create a new snippet file in your vault's snippets folder (e.g., `NoteToolbarSnippets.css`). Confirm this file is available _and enabled_, in Obsidian's settings, under **Appearance → CSS snippets**.
+1. Create a new [CSS snippet file ↗](https://help.obsidian.md/Extending+Obsidian/CSS+snippets) in your vault's snippets folder (e.g., `NoteToolbarSnippets.css`). Confirm this file is available _and enabled_, in Obsidian's settings, under **Appearance → CSS snippets**.
 
 2. In the CSS file, make sure it starts with the below, in order to target the toolbar element:
 
