@@ -6,6 +6,8 @@ Any modifications done in a CSS snippet will apply to all toolbars, unless you'r
 
 Read about [styling tips](#-tips).
 
+If you're not confortable with CSS, consider using the [[Style Settings plugin|Style Settings plugin support]].
+
 ## Apply styling to specific toolbars
 
 > ⚠️ This feature is [in beta](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16-beta-08).
