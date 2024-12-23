@@ -2,9 +2,9 @@
 
 If you're comfortable with CSS, you can override any aspect of Note Toolbar's styling with [CSS snippets ↗](https://help.obsidian.md/Extending+Obsidian/CSS+snippets).
 
-Any modifications done in a snippet will apply to all toolbars.
+Any modifications done in a CSS snippet will apply to all toolbars, unless you're applying specific classes (see below).
 
-Read [styling tips](#-Styling-tips).
+Read about [styling tips](#-tips).
 
 ## Apply styling to specific toolbars
 
@@ -51,7 +51,7 @@ my-custom-class my-other-custom-class
 
 Any changes you make to the CSS should be immediately visible on your toolbars.
 
-## 💡 Styling tips
+## 💡 Tips
 
 - Refer to [`styles.css`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css), particularly the `body` section, for the core set of variables that can be easily overridden.
 - Some rules may require `!important` to take effect (e.g., `background-color: red !important;`).
