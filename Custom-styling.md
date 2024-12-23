@@ -15,7 +15,7 @@ Read about [styling tips](#-tips).
 Using the **Custom** styles section with a CSS snippet, you can define custom classes that you can apply to one or more _specific_ toolbars. 
 
 >[!note]
-> Custom styles are not included in [[shared toolbars or copied to callouts|Sharing-toolbars]].
+> Custom styles are _not_ included in [[shared toolbars or copied to callouts|Sharing-toolbars]].
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/styles_settings_custom.png" title="Styles settings example highlighting the Custom styles section" width="800"/>
 
