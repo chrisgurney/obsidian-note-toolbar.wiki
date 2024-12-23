@@ -71,9 +71,11 @@ Add your own styles to [[Note Toolbar Callouts]]:
 
 ```css
 .callout[data-callout="note-toolbar"] {
+
   &[data-callout-metadata*="customcallout"] {
     background-color: green !important;
   }
+
 }
 ```
 
