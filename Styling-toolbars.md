@@ -49,6 +49,6 @@ To style menus:
 1. First, Obsidian's native menus option must be _disabled_: Settings → Appearance → Native Menus
 2. Use the [[Style Settings Plugin|Style Settings Plugin Support]] or CSS snippets.
 
-### Learn More: [[Style Settings plugin]]
+### Learn More: [[Style Settings plugin support]]
 
 ### Read Next: [[Defining where to show toolbars]]
