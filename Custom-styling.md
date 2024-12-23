@@ -1,8 +1,14 @@
+## Using CSS snippets
+
+If you're comfortable with CSS, you can override any aspect of Note Toolbar with [CSS snippets ↗](https://help.obsidian.md/Extending+Obsidian/CSS+snippets).
+
+Refer to [`styles.css`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css), particularly the `body` section, for the core set of variables that can be easily overridden.
+
 ## Apply classes to specific toolbars
 
-In a CSS snippet, you can define custom classes that you can apply to one or more toolbars. Here's how:
+Using **Custom** styles section with a CSS snippet, you can define custom classes that you can apply to one or more specific toolbars. Here's how:
 
-1. Create a new snippet file in your vault's snippets folder (e.g., `NoteToolbarSnippets.css`). Confirm this file is available _and enabled_, in Obsidian's settings, under **Appearance → CSS snippets**. (Read more about this feature in [Obsidian's help ↗](https://help.obsidian.md/Extending+Obsidian/CSS+snippets))
+1. Create a new snippet file in your vault's snippets folder (e.g., `NoteToolbarSnippets.css`). Confirm this file is available _and enabled_, in Obsidian's settings, under **Appearance → CSS snippets**.
 
 2. In the CSS file, make sure it starts with the below, in order to target the toolbar element:
 
@@ -34,8 +40,7 @@ my-custom-class my-other-custom-class
 
 Notes:
 
-- Refer to `styles.css`, particularly the `body` section, for the core set of variables that can be overridden.
-  - https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css
+- Refer to [`styles.css`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css), particularly the `body` section, for the core set of variables that can be easily overridden.
 - Some rules may require `!important` to take effect. (Using `!important` was necessary in Note Toolbar's default CSS to override some theme styles.)
 - Consider creating classes that you can apply to more than one toolbar with common styling.
 
