@@ -67,7 +67,7 @@ Add your own styles to [[Note Toolbar Callouts]]:
 }
 ```
 
-3. Add one or more custom callout styles to your CSS, e.g., `customcallout`. Note there should be no space between the `&` and new style.
+3. Add one or more custom callout styles to your CSS, e.g., `customcallout`. Note there should be no space between the `&` and the new style.
 
 ```css
 .callout[data-callout="note-toolbar"] {
