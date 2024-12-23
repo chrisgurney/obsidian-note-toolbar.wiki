@@ -10,6 +10,7 @@
   - [[Positioning toolbars]]
     - [[Navigation bar]]
   - [[Styling toolbars]]
+    - [[Custom styling]]
     - [[Style Settings plugin support]]
 - [[Defining where to show toolbars]]
 - [[Quick Tools]]
