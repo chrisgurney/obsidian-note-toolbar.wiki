@@ -49,7 +49,7 @@ Using the **Custom** styles section with a CSS snippet, you can define custom cl
 my-custom-class my-other-custom-class
 ```
 
-Any changes you make to the CSS snippet classes should be immediately visible on your toolbars.
+Any changes you make to the CSS snippet classes should now be immediately visible on your toolbars.
 
 ## 💡 Tips
 
