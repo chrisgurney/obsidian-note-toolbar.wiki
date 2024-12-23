@@ -2,7 +2,7 @@ If you're comfortable writing CSS, read on; if you're not, consider using the [[
 
 ## Using CSS snippets
 
-If you're comfortable with CSS, you can override any aspect of Note Toolbar's styling with [CSS snippets ↗](https://help.obsidian.md/Extending+Obsidian/CSS+snippets).
+Override any aspect of Note Toolbar's styling with [CSS snippets ↗](https://help.obsidian.md/Extending+Obsidian/CSS+snippets).
 
 Any modifications done in a CSS snippet will apply to all toolbars, unless you're applying specific classes (see below).
 
