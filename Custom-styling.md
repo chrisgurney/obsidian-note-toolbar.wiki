@@ -55,7 +55,6 @@ Any changes you make to the CSS should be immediately visible on your toolbars.
 
 - Refer to [`styles.css`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css), particularly the `body` section, for the core set of variables that can be easily overridden.
 - Some rules may require `!important` to take effect (e.g., `background-color: red !important;`).
-  - _Using `!important` was necessary in Note Toolbar's default CSS to override some theme styles._
 - Consider creating classes that you can apply to more than one toolbar with common styling.
 
 ### Return To: [[Styling toolbars]]
