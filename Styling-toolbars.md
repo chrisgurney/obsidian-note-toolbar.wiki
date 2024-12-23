@@ -3,7 +3,7 @@ There are several ways to organize and style toolbars, depending on what look yo
 - Add separators and line breaks when [[creating toolbar items]].
 - Using Note Toolbar's [[Styles|Styling toolbars#Styles]] section of settings: This allows you to individually style toolbars, and define their behavior.
 - Using the [[Style Settings Plugin|Style Settings Plugin Support]]: Applies styles globally to all toolbars, overriding the defaults (which are designed to adapt to the theme). You can use this to fix certain issues you encounter with your theme.
-- Using CSS snippets, if you wish to make even more specific changes. See [styles.css](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css).
+- Using Custom styling and CSS snippets, if you wish to make even more specific changes. See [[Custom styling]].
 
 See [[Note Toolbar Callouts]] for how to apply styles in callouts specifically.
 
@@ -49,6 +49,6 @@ To style menus:
 1. First, Obsidian's native menus option must be _disabled_: Settings → Appearance → Native Menus
 2. Use the [[Style Settings Plugin|Style Settings Plugin Support]] or CSS snippets.
 
-### Learn More: [[Style Settings plugin support]]
+### Learn More: [[Custom styling]] • [[Style Settings plugin support]]
 
 ### Read Next: [[Defining where to show toolbars]]
