@@ -1,0 +1,42 @@
+## Apply classes to specific toolbars
+
+In a CSS snippet, you can define custom classes that you can apply to one or more toolbars. Here's how:
+
+1. Create a new snippet file in your vault's snippets folder (e.g., `NoteToolbarSnippets.css`). Confirm this file is available _and enabled_, in Obsidian's settings, under **Appearance → CSS snippets**. (Read more about this feature in [Obsidian's help ↗](https://help.obsidian.md/Extending+Obsidian/CSS+snippets))
+
+2. In the CSS file, make sure it starts with the below, in order to target the toolbar element:
+
+```css
+.callout[data-callout="note-toolbar"] {
+
+}
+```
+
+3. Add one or more classes to your CSS. Note there should be no space between the `&` and each class name.
+
+```css
+.callout[data-callout="note-toolbar"] {
+  &.my-custom-class {
+    background-color: red !important;
+  }
+  &.my-other-custom-class {
+    border-radius: 0.5rem;
+    border-color: blue;
+  }
+}
+```
+
+4. Add one or more classes to a toolbar's **Styles → Custom** setting separated by spaces.
+
+```
+my-custom-class my-other-custom-class
+```
+
+Notes:
+
+- Refer to `styles.css`, particularly the `body` section, for the core set of variables that can be overridden.
+  - https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css
+- Some rules may require `!important` to take effect. (Using `!important` was necessary in Note Toolbar's default CSS to override some theme styles.)
+- Consider creating classes that you can apply to more than one toolbar with common styling.
+
+### Return To: [[Styling toolbars]]
