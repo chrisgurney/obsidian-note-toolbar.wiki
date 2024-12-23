@@ -27,7 +27,7 @@ How callouts are translated back into toolbars:
 - Toolbar _styles_ (except custom styles) are imported if they're valid, unless you are importing a callout into an existing toolbar.
 - _Icons_ are imported if they're built-in to Obsidian (Lucide) and in [Iconize](https://github.com/FlorianWoelki/obsidian-iconize) format (e.g., `:LiHome:`).
 - _Tooltips_ are imported from comments at the end of each line.
-- _Data elements_ and [[_Note Toolbar URIs]_] can be imported for command/menu/folder items, and are translated into the appropriate item types.
+- _Data elements_ and _[[Note Toolbar URIs]]_ can be imported for command/menu/folder items, and are translated into the appropriate item types.
 
 See [[creating callouts from toolbars]] to see how toolbars can be exported to callouts. All of the supported features noted there can be imported again. 
 
