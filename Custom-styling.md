@@ -1,6 +1,6 @@
-If you're comfortable writing CSS, read on; if not, consider using the [[Style Settings plugin|Style Settings plugin support]].
+If you're comfortable writing CSS, read on; if not, consider using the [[Style Settings plugin|Style Settings plugin support]] to further style your toolbars.
 
-## Using CSS snippets
+## Apply styling to all toolbars
 
 Override any aspect of Note Toolbar's styling with [CSS snippets ↗](https://help.obsidian.md/Extending+Obsidian/CSS+snippets).
 
@@ -53,9 +53,9 @@ my-custom-class my-other-custom-class
 
 In addition, any changes you make to the CSS snippet classes should now be immediately visible on your toolbars.
 
-## Apply styling to specific callouts
+## Apply styling to callouts
 
-Add your own styles to [[Note Toolbar Callouts]]:
+Add your own styles to [[Note Toolbar Callouts]] with CSS snippets:
 
 1. Create a new [CSS snippet file ↗](https://help.obsidian.md/Extending+Obsidian/CSS+snippets) in your vault's snippets folder, or use the same one in the above example.
 
@@ -79,7 +79,7 @@ Add your own styles to [[Note Toolbar Callouts]]:
 }
 ```
 
-4. In your callout, use the style name:
+4. In any callout, just add the style name in the first line of the callout:
 
 ```markdown
 > [!note-toolbar|border-even-customcallout]
