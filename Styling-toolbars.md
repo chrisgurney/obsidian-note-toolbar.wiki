@@ -46,7 +46,7 @@ Notes on the order in which styles are applied:
 
 To style menus:
 
-1. First, Obsidian's native menus option must be _disabled_: Settings → Appearance → Native Menus
+1. First, Obsidian's native menus option must be _disabled_: **Settings → Appearance → Native Menus**
 2. Use the [[Style Settings Plugin|Style Settings Plugin Support]] or CSS snippets.
 
 ### Learn More: [[Custom styling]] • [[Style Settings plugin support]]
