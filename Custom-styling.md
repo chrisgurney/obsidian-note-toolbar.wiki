@@ -49,6 +49,8 @@ Using the **Custom** styles section with a CSS snippet, you can define custom cl
 my-custom-class my-other-custom-class
 ```
 
+Any changes you make to the CSS should be immediately visible on your toolbars.
+
 ## 💡 Styling tips
 
 - Refer to [`styles.css`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css), particularly the `body` section, for the core set of variables that can be easily overridden.
