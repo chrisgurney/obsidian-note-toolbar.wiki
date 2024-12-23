@@ -6,6 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
+- Individual toolbar styling with custom CSS classes [`1.16-beta-08`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16-beta-08)
 - Fixes for scripting (Dataview, JS Engine, Templater) support, and various quality of life updates. [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
 
 ## Planned ✏️
@@ -14,7 +15,6 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 - Localization: [CrowdIn](https://crowdin.com/) support
 - Bottom-positioned toolbars
-- Individual toolbar styling with custom CSS classes
 - Expandable Mappings Settings UX
 - Multiple toolbars in one note
 - Finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
