@@ -23,7 +23,7 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 | Position | ❌ | |
 | Separators | ✅ | Becomes `<hr/>`. |
 | Scripts | ❌ | [Scripts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts) are _not yet supported_ when sharing, copying as callout, or when importing callouts with script items. Callouts do not yet execute scripts. |
-| Styles | ✅ | |
+| Styles | ✅ | Custom styles are _not_ included. |
 | Tooltips | ❌* | Callouts can't use tooltips. They're output as comments, which serves as a reference, but also allows tooltips to be imported as part of the callout. |
 | URIs | ✅ | |
 | Variables | ❌* | Callouts can't use variables, so they're replaced with values from the current note by default. For sharing, in settings you can choose to keep variables as-is. |
