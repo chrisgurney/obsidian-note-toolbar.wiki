@@ -53,6 +53,38 @@ my-custom-class my-other-custom-class
 
 In addition, any changes you make to the CSS snippet classes should now be immediately visible on your toolbars.
 
+## Apply styling to specific callouts
+
+Add your own styles to [[Note Toolbar Callouts]]:
+
+1. Create a new [CSS snippet file ↗](https://help.obsidian.md/Extending+Obsidian/CSS+snippets) in your vault's snippets folder, or use the same one in the above example.
+
+2. In the CSS file, make sure it starts with the below, in order to target toolbar callouts:
+
+```css
+.callout[data-callout="note-toolbar"] {
+
+}
+```
+
+3. Add one or more custom callout styles to your CSS, e.g., `customcallout`. Note there should be no space between the `&` and new style.
+
+```css
+.callout[data-callout="note-toolbar"] {
+  &[data-callout-metadata*="customcallout"] {
+    background-color: green !important;
+  }
+}
+```
+
+4. In your callout, use the style name:
+
+```markdown
+> [!note-toolbar|border-even-customcallout]
+> - [[Home]]
+> - [Today]() <data data-ntb-command="daily-notes"/> <!-- Today's daily note -->
+```
+
 ## 💡 Tips
 
 - Refer to [`styles.css`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css), particularly the `body` section, for the core set of variables that can be easily overridden.
