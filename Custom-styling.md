@@ -1,4 +1,4 @@
-If you're comfortable writing CSS, read on. If you're not, consider using the [[Style Settings plugin|Style Settings plugin support]].
+If you're comfortable writing CSS, read on; if you're not, consider using the [[Style Settings plugin|Style Settings plugin support]].
 
 ## Using CSS snippets
 
