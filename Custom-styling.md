@@ -8,7 +8,7 @@ Read [styling tips](#-Styling-tips).
 
 ## Apply styling to specific toolbars
 
-> This feature is in beta.
+> ⚠️ This feature is in beta.
 
 Using the **Custom** styles section with a CSS snippet, you can define custom classes that you can apply to one or more _specific_ toolbars. Here's how:
 
