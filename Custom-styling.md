@@ -84,7 +84,7 @@ Add your own styles to [[Note Toolbar Callouts]] with CSS snippets:
 ```markdown
 > [!note-toolbar|border-even-customcallout]
 > - [[Home]]
-> - [Today]() <data data-ntb-command="daily-notes"/> <!-- Today's daily note -->
+> - ...
 ```
 
 ## 💡 Tips
