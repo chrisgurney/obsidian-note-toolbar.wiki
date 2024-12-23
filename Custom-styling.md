@@ -45,13 +45,13 @@ Using the **Custom** styles section with a CSS snippet, you can define custom cl
 }
 ```
 
-4. Back in your toolbar's settings, add one or more of the above classes to a toolbar's **Styles → Custom** setting separated by spaces. _Refer also to the above screenshot._
+4. Back in your toolbar's settings, add one or more of the above classes to a toolbar's **Styles → Custom** setting separated by spaces. _Refer also to the above screenshot._ Your changes should now be visible on your toolbar.
 
 ```
 my-custom-class my-other-custom-class
 ```
 
-Any changes you make to the CSS snippet classes should now be immediately visible on your toolbars.
+In addition, any changes you make to the CSS snippet classes should now be immediately visible on your toolbars.
 
 ## 💡 Tips
 
