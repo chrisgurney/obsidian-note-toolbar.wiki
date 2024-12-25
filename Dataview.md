@@ -2,7 +2,7 @@ Install and enable the [Dataview plugin ↗](https://obsidian.md/plugins?id=data
 
 > [!tip]
 > Example scripts that work with Note Toolbar can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview).
-> See also the [Example Vault for Dataview Queries ↗](https://github.com/s-blu/obsidian_dataview_example_vault).
+> See also this [Example Vault for Dataview Queries ↗](https://github.com/s-blu/obsidian_dataview_example_vault).
 
 ## Use Dataview expressions in any toolbar item
 
