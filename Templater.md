@@ -2,7 +2,7 @@ Install and enable the [Templater plugin ↗](https://obsidian.md/plugins?id=tem
 
 > [!tip]
 > Example user scripts that work with Note Toolbar can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Templater).
-> See also [Zach Young's Templater Snippets](https://zachyoung.dev/posts/templater-snippets/)
+> See also [Zach Young's Templater Snippets](https://zachyoung.dev/posts/templater-snippets/).
 
 ## Use Templater commands in any toolbar item
 
