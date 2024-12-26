@@ -27,6 +27,8 @@ Quickly navigate between daily notes.
 
 ## Formatting
 
+Add a bunch of note formatting commands. 
+
 🧩 Some items require [Dataview ↗](https://obsidian.md/plugins?id=dataview), [Templater ↗](https://obsidian.md/plugins?id=templater-obsidian), [JS Engine ↗](https://obsidian.md/plugins?id=js-engine), and scripts from the [examples folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts).
 
 ![CleanShot 2024-12-26 at 10 36 00@2x](https://github.com/user-attachments/assets/48cd46e0-e412-4eee-b97f-b46ad4bdfda4)
