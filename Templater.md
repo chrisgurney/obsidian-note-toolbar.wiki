@@ -1,7 +1,7 @@
 Install and enable the [Templater plugin ↗](https://obsidian.md/plugins?id=templater-obsidian) and use Note Toolbar to insert templates, create new notes from templates, and to execute Templater commands.
 
 > [!tip]
-> Example user scripts that work with Note Toolbar can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Templater).
+> See the examples folder for [user scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Templater) and [templates ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Templates) that work with Note Toolbar.
 > See also [Zach Young's Templater Snippets ↗](https://zachyoung.dev/posts/templater-snippets/).
 
 ## Use Templater commands in any toolbar item
