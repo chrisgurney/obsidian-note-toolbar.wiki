@@ -1,7 +1,7 @@
 Install and enable the [Dataview plugin ↗](https://obsidian.md/plugins?id=dataview) and use Note Toolbar to run queries, evaluate expressions, and execute scripts (like with `dv.view`).
 
 > [!tip]
-> Example scripts that work with Note Toolbar can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview).
+> See the `examples` folder in this repo for [example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview) that work with Note Toolbar.
 > See also this [Example Vault for Dataview Queries ↗](https://github.com/s-blu/obsidian_dataview_example_vault).
 
 ## Use Dataview expressions in any toolbar item
