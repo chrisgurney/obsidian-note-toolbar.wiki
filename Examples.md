@@ -25,6 +25,12 @@ Quickly navigate between daily notes.
 > - [:LiArrowRight:]()<data data-ntb-command="daily-notes:goto-next"/> <!-- Next daily note -->
 ```
 
+## Formatting
+
+🧩 Some items require [Dataview ↗](https://obsidian.md/plugins?id=dataview), [Templater ↗](https://obsidian.md/plugins?id=templater-obsidian), [JS Engine ↗](https://obsidian.md/plugins?id=js-engine), and scripts from the [examples folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts).
+
+![CleanShot 2024-12-26 at 10 36 00@2x](https://github.com/user-attachments/assets/48cd46e0-e412-4eee-b97f-b46ad4bdfda4)
+
 ## Insert items
 
 Insert attachments, callouts, tables, and other items into your notes.
@@ -101,7 +107,7 @@ Items that give you quick access to Obsidian's help documentation, Markdown refe
 
 If you're an Obsidian Sync user, see the change history of your current note.
 
-🧩 Requires the [Obsidian Sync](https://obsidian.md/sync) service.
+🧩 Requires the [Obsidian Sync ↗](https://obsidian.md/sync) service.
 
 ![CleanShot 2024-10-14 at 17 46 01](https://github.com/user-attachments/assets/a1801a43-cad7-4ced-82e5-e9290581c30e)
 
@@ -153,7 +159,7 @@ Insert and create new notes from templates. You can also add specific templates 
 
 Execute commands per the below, or use the [[Templater]] item type.
 
-🧩 Requires the [Templater](https://obsidian.md/plugins?id=templater-obsidian) plugin.
+🧩 Requires the [Templater ↗](https://obsidian.md/plugins?id=templater-obsidian) plugin.
 
 ![CleanShot 2024-10-14 at 17 47 47](https://github.com/user-attachments/assets/69cd3af6-84e8-43b3-af8c-2efd364fb6cb)
 
