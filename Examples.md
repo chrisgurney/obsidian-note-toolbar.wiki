@@ -4,6 +4,8 @@ Review the markdown to see what each icon does. All use built-in commands, unles
 
 These are just ideas. Mix and match these to create a toolbar that's uniquely yours. [Share your own examples](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell) and help me make this even better.
 
+For example scripts, check out the [examples folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts).
+
 > [!tip]
 > With Note Toolbar v1.14 or later, you can use the buttons below to easily add each toolbar directly to Obsidian. Alternately, copy the markdown shown, then add it as a new or existing toolbar, using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/> in Note Toolbar's Settings.
 
