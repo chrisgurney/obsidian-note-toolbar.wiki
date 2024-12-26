@@ -31,6 +31,49 @@ Quickly navigate between daily notes.
 
 ![CleanShot 2024-12-26 at 10 36 00@2x](https://github.com/user-attachments/assets/48cd46e0-e412-4eee-b97f-b46ad4bdfda4)
 
+```markdown
+
+> [!note-toolbar] Formatting
+> - [:LiCopy:]()<data data-dataview="exec" data-src="Scripts/Dataview/Copy.js"/> <!-- Copy -->
+> - [:LiCopy:]()<data data-js-engine="importExec" data-src="Scripts/JsEngine/Clipboard.js" data-func="copy"/> <!-- Copy -->
+> - [:LiScissors:]()<data data-dataview="exec" data-src="Scripts/Dataview/Cut.js"/> <!-- Cut -->
+> - [:LiScissors:]()<data data-js-engine="importExec" data-src="Scripts/JsEngine/Clipboard.js" data-func="cut"/> <!-- Cut -->
+> - [:LiClipboardPaste:]()<data data-dataview="exec" data-src="Scripts/Dataview/Paste.js"/> <!-- Paste -->
+> - [:LiClipboardPaste:]()<data data-js-engine="importExec" data-src="Scripts/JsEngine/Clipboard.js" data-func="paste"/> <!-- Paste -->
+> - [:LiUndo2:]()<data data-dataview="executeJs" data-expr="app.workspace.activeLeaf.view?.editor.undo()"/> <!-- Undo -->
+> - [:LiUndo2:]()<data data-templater-obsidian="parseTemplate" data-expr="app.workspace.activeLeaf.view?.editor.undo()"/> <!-- Undo -->
+> - [:LiRedo2:]()<data data-dataview="executeJs" data-expr="app.workspace.activeLeaf.view?.editor.redo()"/> <!-- Redo -->
+> - [:LiRedo2:]()<data data-templater-obsidian="parseTemplate" data-expr="app.workspace.activeLeaf.view?.editor.redo()"/> <!-- Redo -->
+> - [:LiEraser:]()<data data-ntb-command="editor:clear-formatting"/> <!-- Clear formatting -->
+> - [:LiBold:]()<data data-ntb-command="editor:toggle-bold"/> <!-- Toggle bold -->
+> - [:LiItalic:]()<data data-ntb-command="editor:toggle-italics"/> <!-- Toggle italics -->
+> - [:LiStrikethrough:]()<data data-ntb-command="editor:toggle-strikethrough"/> <!-- Toggle strikethrough -->
+> - [:LiCode:]()<data data-ntb-command="editor:toggle-code"/> <!-- Toggle code -->
+> - [:LiCodeSquare:]()<data data-ntb-command="editor:insert-codeblock"/> <!-- Insert code block -->
+> - [:LiQuote:]()<data data-ntb-command="editor:insert-callout"/> <!-- Insert callout -->
+> - [:LiTextQuote:]()<data data-ntb-command="editor:toggle-blockquote"/> <!-- Toggle blockquote -->
+> - [:LiIndent:]()<data data-dataview="executeJs" data-expr="app.workspace.activeLeaf.view?.editor.indentList()"/> <!-- Indent -->
+> - [:LiIndent:]()<data data-templater-obsidian="parseTemplate" data-expr="app.workspace.activeLeaf.view?.editor.indentList()"/> <!-- Indent -->
+> - [:LiIndentDecrease:]()<data data-dataview="executeJs" data-expr="app.workspace.activeLeaf.view?.editor.unindentList()"/> <!-- Unindent -->
+> - [:LiIndentDecrease:]()<data data-templater-obsidian="parseTemplate" data-expr="app.workspace.activeLeaf.view?.editor.unindentList()"/> <!-- Unindent -->
+> - [:LiHighlighter:]()<data data-ntb-command="editor:toggle-highlight"/> <!-- Toggle highlight -->
+> - [:LiStickyNote:]()<data data-ntb-command="editor:insert-embed"/> <!-- Add embed -->
+> - [:LiLink:]()<data data-ntb-command="editor:insert-link"/> <!-- Insert markdown link -->
+> - [:LiTag:]()<data data-ntb-command="editor:insert-tag"/> <!-- Add tag -->
+> - [:LiBrackets:]()<data data-ntb-command="editor:insert-wikilink"/> <!-- Add internal link -->
+> - [:LiList:]()<data data-ntb-command="editor:toggle-bullet-list"/> <!-- Toggle bullet -->
+> - [:LiListChecks:]()<data data-ntb-command="editor:toggle-checklist-status"/> <!-- Toggle checkbox status -->
+> - [:LiPercent:]()<data data-ntb-command="editor:toggle-comments"/> <!-- Toggle comment -->
+> - [:LiListOrdered:]()<data data-ntb-command="editor:toggle-numbered-list"/> <!-- Toggle numbered list -->
+> - [:LiSigmaSquare:]()<data data-ntb-command="editor:insert-mathblock"/> <!-- Insert math block -->
+> - [:LiSigma:]()<data data-ntb-command="editor:toggle-inline-math"/> <!-- Toggle inline math -->
+> - [:LiTable:]()<data data-ntb-command="editor:insert-table"/> <!-- Insert table -->
+> - [:LiCornerRightUp:]()<data data-ntb-command="editor:swap-line-up"/> <!-- Move line up -->
+> - [:LiCornerRightDown:]()<data data-ntb-command="editor:swap-line-down"/> <!-- Move line down -->
+> - [:LiPaperclip:]()<data data-ntb-command="editor:attach-file"/> <!-- Insert attachment -->
+> - [:LiCheckSquare:]()<data data-ntb-command="editor:cycle-list-checklist"/> <!-- Cycle bullet/checkbox -->
+```
+
 ## Insert items
 
 Insert attachments, callouts, tables, and other items into your notes.
