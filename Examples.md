@@ -207,7 +207,7 @@ Move between different themes and modes.
 
 Insert and create new notes from templates. You can also add specific templates to a toolbar, after binding that template to a hotkey in Templater's settings.
 
-Execute commands per the below, or use the [[Templater]] item type.
+Execute Templater commands per the below, or use the [[Templater]] item type.
 
 🧩 Requires the [Templater ↗](https://obsidian.md/plugins?id=templater-obsidian) plugin.
 
