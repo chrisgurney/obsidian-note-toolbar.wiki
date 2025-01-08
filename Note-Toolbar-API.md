@@ -1,7 +1,7 @@
 The first Note Toolbar APIs allow you to show suggester and prompt modals, enabling Dataview JS or JS Engine scripts to prompt the user for information.
 
 >[!note]
-> The API will be considered BETA beyond this plugin beta release, until more functions are added in the future (e.g., manipulating toolbars, and other UI components) and I consider naming and organization of the methods available. Provide feedback on the [release announcement](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/207).
+> The API will be considered BETA beyond this plugin beta release, until more functions are added in the future (e.g., manipulating toolbars, and other UI components) and I consider naming and organization of the methods available. Functions may change. Provide feedback on the [release announcement](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/207).
 
 ## Open a Suggester modal
 
