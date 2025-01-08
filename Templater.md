@@ -29,6 +29,7 @@ After creating a new `Templater` toolbar item, select from one of the below func
 ### `Create new note from template`
 - Creates a new note from the provided template.
 - Optionally specify an output folder and filename (without the `.md` extension). Use a Templater command in this field to create a dynamic filename.
+- Optionally select a command to run after execution, for example: `Files: Reveal current file in navigation`.
 - Uses the `create_new_note_from_template` API method.
 
 ### `Execute Templater command`
