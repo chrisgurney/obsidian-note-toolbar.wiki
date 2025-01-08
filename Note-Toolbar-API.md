@@ -3,7 +3,7 @@ The first Note Toolbar APIs allow you to show suggester and prompt modals, enabl
 >[!warning]
 > The API will be considered BETA beyond this plugin beta release, until more functions are added in the future (e.g., manipulating toolbars, and other UI components) and I consider naming and organization of the methods available. Provide feedback on the [release announcement](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/207).
 
-### Open a Suggester modal
+## Open a Suggester modal
 
 `NoteToolbarApi.suggester()`: Shows a suggester modal and returns the user's selection.
 
@@ -33,7 +33,7 @@ const selection = await NoteToolbarApi.suggester((item) => item, options, false,
 console.log(selection);
 ```
 
-### Open a prompt modal
+## Open a prompt modal
  
 `NoteToolbarApi.prompt()`: Shows a prompt modal and returns the user's input.
 
@@ -44,6 +44,6 @@ console.log(selection);
   - `multiline`: If set to true, the input field will be a multiline textarea. Defaults to false.
 - Returns the user's input.
 
-### Return clipboard contents
+## Return clipboard contents
 
 `NoteToolbarApi.clipboard()`: Returns the clipboard's contents.
