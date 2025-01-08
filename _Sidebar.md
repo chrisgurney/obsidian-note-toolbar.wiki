@@ -22,6 +22,7 @@
   - [[Dataview]]
   - [[JS Engine]]
   - [[Templater]]
+  - [[Note Toolbar API]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
 - [[Accessibility]]
