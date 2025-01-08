@@ -16,7 +16,7 @@ Places the toolbar below the note's Properties.
 - Use this position, in combination with the `sticky` style (in Editing/Source mode), to stick the toolbar to the top of the editor view on scroll.
 
 > [!tip]
-> Right-click on a toolbar to toggle between `Top (fixed)` and `Below Properties` positions.
+> Right-click on a toolbar to toggle between positions.
 
 ## Floating button
 
