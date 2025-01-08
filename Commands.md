@@ -5,7 +5,7 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 
 ## Keyboard accessibility
 
-### `Note Toolbar: Focus`
+### `Focus`
 
 Puts keyboard focus within the toolbar. You can then navigate between items using the arrow keys, and click using `enter` or `spacebar`.
 
@@ -18,11 +18,11 @@ Puts keyboard focus within the toolbar. You can then navigate between items usin
 
 ## Settings access
 
-### `Note Toolbar: Open Plugin Settings`
+### `Open Plugin Settings`
 
 Opens the main plugin configuration.
 
-### `Note Toolbar: Open Toolbar Settings`
+### `Open Toolbar Settings`
 
 Opens the settings for the toolbar on the present note, if there is one.
 
@@ -31,11 +31,11 @@ Opens the settings for the toolbar on the present note, if there is one.
 
 ## Quick tools and toolbar access
 
-### `Note Toolbar: Open quick tools`
+### `Open quick tools`
 
 Opens a window with all of your tools across all of your toolbars. Select an item and it will use it as if you triggered it from the toolbar.
 
-### `Note Toolbar: Open quick toolbars`
+### `Open quick toolbars`
 
 Opens a window with all of your toolbars. Select a toolbar and it will open a window with the tools in just that toolbar.
 
@@ -45,7 +45,7 @@ Read more about how it works in [[Quick Tools]].
 
 ## Note Toolbar Callout helpers
 
-### `Note Toolbar: Copy URI for command`
+### `Copy URI for command`
 
 Lets you select a command and then copies its URI to the clipboard. Example output:
 
@@ -53,7 +53,7 @@ Lets you select a command and then copies its URI to the clipboard. Example outp
 obsidian://note-toolbar?command=workspace:toggle-pin
 ```
 
-### `Note Toolbar: Copy callout item for command`
+### `Copy callout item for command`
 
 Lets you select a command, and then copies a Note Toolbar Callout line to the clipboard. Example output:
 
@@ -65,7 +65,7 @@ Lets you select a command, and then copies a Note Toolbar Callout line to the cl
 
 ## Properties helpers
 
-### `Note Toolbar: Toggle Properties`
+### `Toggle Properties`
 
 Completely expands/collapses the Properties section. _Works great when added to a toolbar!_
 
@@ -76,18 +76,18 @@ Notes:
 - Closed properties seem to stay maintained if operating within the same tab. Opening a new tab requires the close to be run again.
   - Note that vanilla Obsidian remembers your fold preference on save (which includes Properties), though this only seems to work in Reading/Preview mode (as of Obsidian v1.5.12).
 
-### `Note Toolbar: Fold Properties`
+### `Fold Properties`
 
 Folds the Properties section closed.
 
 > [!tip]
 > Use the `Note Toolbar: Show Properties` command to _unfold_ the Properties heading.
 
-### `Note Toolbar: Hide Properties`
+### `Hide Properties`
 
 Completely hides the Properties section from view.
 
-### `Note Toolbar: Show Properties`
+### `Show Properties`
 
 Shows (if hidden) and expands/unfolds the Properties heading, if it's closed.
 
