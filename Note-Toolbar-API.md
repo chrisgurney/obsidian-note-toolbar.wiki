@@ -5,7 +5,7 @@ The first Note Toolbar APIs allow you to show suggester and prompt modals, enabl
 
 ## Open a Suggester modal
 
-`NoteToolbarApi.suggester()`: Shows a suggester modal and returns the user's selection.
+`NoteToolbar.suggester()`: Shows a suggester modal and returns the user's selection.
 
 - The parameters are the same as Templater's function that does the same thing, accepting: 
   - `text_items`: Array of strings representing the text that will be displayed for each item in the suggester prompt. This can also be a function that maps an item to its text representation.
@@ -29,13 +29,13 @@ See an example below that works with both Dataview and JS Engine:
  */
 
 const options = ["option 1", "option 2"];
-const selection = await NoteToolbarApi.suggester((item) => item, options, false, "Select an option:");
+const selection = await NoteToolbar.suggester((item) => item, options, false, "Select an option:");
 console.log(selection);
 ```
 
 ## Open a prompt modal
  
-`NoteToolbarApi.prompt()`: Shows a prompt modal and returns the user's input.
+`ntb.prompt()`: Shows a prompt modal and returns the user's input.
 
 - The parameters are the same as Templater's function that does the same thing, accepting:
   - `prompt_text`: Text placed above the input field.
@@ -46,4 +46,4 @@ console.log(selection);
 
 ## Return clipboard contents
 
-`NoteToolbarApi.clipboard()`: Returns the clipboard's contents.
+`NoteToolbar.clipboard()`: Returns the clipboard's contents.
