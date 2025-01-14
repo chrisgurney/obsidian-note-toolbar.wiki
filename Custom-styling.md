@@ -10,8 +10,6 @@ Read about [styling tips](#-tips).
 
 ## Apply styling to specific toolbars
 
-> ⚠️ This feature is [in beta](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16-beta-08).
-
 Using the **Custom** styles section with a CSS snippet, you can define custom classes that you can apply to one or more _specific_ toolbars. 
 
 >[!note]
