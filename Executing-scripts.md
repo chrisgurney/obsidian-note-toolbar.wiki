@@ -1,7 +1,7 @@
 Note Toolbar supports items that execute [[Dataview]], JavaScript (via [[JS Engine]]), and [[Templater]] queries, commands, expressions, and scripts.
 
 >[!tip]
-> Need help with scripting? Start a [Scripting discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/scripting), take a look at the [examples folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples) or look at the resources linked from each of the script pages below. 
+> Need help with scripting? Start a [Scripting discussion ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/scripting), take a look at the [examples folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples) or look at the resources linked from each of the script pages below. 
 
 ## Enable scripting
 
