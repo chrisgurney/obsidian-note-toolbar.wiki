@@ -35,7 +35,7 @@ console.log(selection);
 
 ## Open a prompt modal
  
-`ntb.prompt()`: Shows a prompt modal and returns the user's input.
+`NoteToolbar.prompt()`: Shows a prompt modal and returns the user's input.
 
 - The parameters are the same as Templater's function that does the same thing, accepting:
   - `prompt_text`: Text placed above the input field.
