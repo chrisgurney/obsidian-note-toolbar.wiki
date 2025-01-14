@@ -1,5 +1,8 @@
 Note Toolbar supports items that execute [[Dataview]], JavaScript (via [[JS Engine]]), and [[Templater]] queries, commands, expressions, and scripts.
 
+>[!tip]
+> Need help with scripting? Start a [Scripting discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/scripting), take a look at the [examples folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples) or look at the resources linked from each of the script pages below. 
+
 ## Enable scripting
 
 To get started, in Note Toolbar’s settings, toggle the _Other → Scripting_ setting to _ON_. Any plugins (Dataview, JS Engine, and/or Templater) you have installed _and enabled_ will show in the _Item Type_ list, when creating new items.
@@ -11,7 +14,6 @@ Assuming the corresponding plugins are installed and enabled, you should now hav
 - [[Dataview]]
 - [[JS Engine]]
 - [[Templater]]
-
 
 Each type has a number of functions to choose from, each of which behaves differently. Read further on for how output can be handled.
 
