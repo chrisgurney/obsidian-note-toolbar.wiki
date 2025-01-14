@@ -6,8 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Individual toolbar styling with custom CSS classes [`1.16-beta-08`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16-beta-08)
-- Fixes for scripting (Dataview, JS Engine, Templater) support, and various quality of life updates. [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
+- TBD
 
 ## Planned ✏️
 
@@ -29,6 +28,8 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
+- Note Toolbar API: Suggesters & Prompts [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
+- Custom CSS classes [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
 - Dataview, JavaScript (via JS Engine), and Templater support [`1.15.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.15.0)
 - Sharing toolbars [`1.14.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.14.0)
 - Creating toolbars from callouts [`1.14.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.14.0)
