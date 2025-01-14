@@ -29,7 +29,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 ## Released 🎉
 
 - Note Toolbar API: Suggesters & Prompts [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
-- Custom CSS classes [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
+- Custom styles (CSS classes) [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
 - Dataview, JavaScript (via JS Engine), and Templater support [`1.15.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.15.0)
 - Sharing toolbars [`1.14.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.14.0)
 - Creating toolbars from callouts [`1.14.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.14.0)
