@@ -4,7 +4,7 @@ Install and enable the [Templater plugin ↗](https://obsidian.md/plugins?id=tem
 > See the `examples` folder in this repo for [user scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Templater) and [templates ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Templates) that work with Note Toolbar.
 > See also [Zach Young's Templater Snippets ↗](https://zachyoung.dev/posts/templater-snippets/).
 
-## Use Templater commands in any toolbar item
+## Use Templater commands in toolbar item fields
 
 Use Templater commands in labels, tooltips, and URIs, to create dynamic toolbars.
 
