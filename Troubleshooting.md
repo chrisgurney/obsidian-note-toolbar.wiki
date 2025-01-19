@@ -71,6 +71,8 @@ I changed the ID of the plugin from `obsidian-note-toolbar` to `note-toolbar` fo
 
 If you're having an issue with commands or URIs for a particular plugin, please test outside of toolbar (to make sure they work), and double-check their help documentation first.
 
+I am interested in any conflicts with themes (and plugins), so feel free to [submit specifics here](https://github.com/chrisgurney/obsidian-note-toolbar/issues/new?template=bug_report.md).
+
 # Still need help? 🛟
 
 [Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) or [request a feature](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas)! If you run into something that looks like a bug, please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues). If you don't have a GitHub account, use this [Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8).
