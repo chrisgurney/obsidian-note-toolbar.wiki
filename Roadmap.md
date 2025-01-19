@@ -23,7 +23,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 - Onboarding experience improvements
 - [Datacore ↗](https://github.com/blacksmithgu/datacore) support (_though I'm not sure what this will look like, yet_)
 - Note Toolbar API ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
-  - More UI Components (_to compliment what was introduced in [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)_)
+  - More UI Components (_to compliment what was introduced [so far](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-API)_)
 
 ## Released 🎉
 
