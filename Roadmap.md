@@ -6,14 +6,13 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- TBD
+- Bottom-positioned toolbars `In beta`
 
 ## Planned ✏️
 
 > _The order and content in this list is subject to change at any time._ 
 
 - Localization: [CrowdIn](https://crowdin.com/) support
-- Bottom-positioned toolbars
 - Expandable Mappings Settings UX
 - Multiple toolbars in one note
 - Finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
@@ -24,6 +23,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 - Onboarding experience improvements
 - Datacore support
 - Note Toolbar API ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
+  - UI Components
 
 ## Released 🎉
 
