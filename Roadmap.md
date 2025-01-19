@@ -13,8 +13,8 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 > _The order and content in this list is subject to change at any time._ 
 
 - Localization: [CrowdIn](https://crowdin.com/) support
-- Expandable Mappings Settings UX
 - Multiple toolbars in one note
+- Expandable Mappings Settings UX (required to do the below)
 - Finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
   - For other file types, including canvases ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/104))
   - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
