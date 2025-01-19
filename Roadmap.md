@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Bottom-positioned toolbars `In beta`
+- Bottom-positioned toolbars `In 1.17 beta`
 
 ## Planned ✏️
 
