@@ -3,7 +3,7 @@ The first Note Toolbar APIs allow you to show suggester and prompt modals, enabl
 >[!warning]
 > The API is considered BETA, until more functions are added in the future (e.g., manipulating toolbars, and other UI components) and I consider naming and organization of the methods available. Functions may change.
 > 
-> Provide feedback on the [release announcement](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/214).
+> I would appreciate your feedback on the [release announcement](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/214).
 
 ## Open a Suggester modal
 
