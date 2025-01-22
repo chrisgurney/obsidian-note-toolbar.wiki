@@ -27,6 +27,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
+- Toolbar rendering improvements [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
 - Note Toolbar API: Suggesters & Prompts [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
 - Custom styles (CSS classes) [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
 - Dataview, JavaScript (via JS Engine), and Templater support [`1.15.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.15.0)
