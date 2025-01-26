@@ -5,9 +5,9 @@ The first Note Toolbar APIs allow you to show suggester and prompt modals, enabl
 > 
 > I would appreciate your feedback, which you can leave on the [release announcement](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/214).
 
-## Open a Suggester modal
+## `NoteToolbar.suggester()`
 
-`NoteToolbar.suggester()`: Shows a suggester modal and returns the user's selection.
+Shows a suggester modal and returns the user's selection.
 
 - The parameters are the same as Templater's function that does the same thing, accepting: 
   - `text_items`: Array of strings representing the text that will be displayed for each item in the suggester prompt. This can also be a function that maps an item to its text representation.
@@ -35,9 +35,9 @@ const selection = await NoteToolbar.suggester((item) => item, options, false, "S
 console.log(selection);
 ```
 
-## Open a prompt modal
+## `NoteToolbar.prompt()`
  
-`NoteToolbar.prompt()`: Shows a prompt modal and returns the user's input.
+Shows a prompt modal and returns the user's input.
 
 - The parameters are the same as Templater's function that does the same thing, accepting:
   - `prompt_text`: Text placed above the input field.
