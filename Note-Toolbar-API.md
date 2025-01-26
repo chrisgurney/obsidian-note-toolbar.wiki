@@ -5,6 +5,21 @@ The first Note Toolbar APIs allow you to show suggester and prompt modals, enabl
 > 
 > I would appreciate your feedback, which you can leave on the [release announcement](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/214).
 
+## `NoteToolbar.clipboard()`
+
+Returns the clipboard's contents.
+
+## `NoteToolbar.prompt()`
+ 
+Shows a prompt modal and returns the user's input.
+
+- The parameters are the same as Templater's function that does the same thing, accepting:
+  - `prompt_text`: Text placed above the input field.
+  - `default_value`: A default value for the input field.
+  - `throw_on_cancel`: Throws an error if the prompt is canceled, instead of returning a null value.
+  - `multiline`: If set to true, the input field will be a multiline textarea. Defaults to false.
+- Returns the user's input.
+
 ## `NoteToolbar.suggester()`
 
 Shows a suggester modal and returns the user's selection.
@@ -34,18 +49,3 @@ const options = ["option 1", "option 2"];
 const selection = await NoteToolbar.suggester((item) => item, options, false, "Select an option:");
 console.log(selection);
 ```
-
-## `NoteToolbar.prompt()`
- 
-Shows a prompt modal and returns the user's input.
-
-- The parameters are the same as Templater's function that does the same thing, accepting:
-  - `prompt_text`: Text placed above the input field.
-  - `default_value`: A default value for the input field.
-  - `throw_on_cancel`: Throws an error if the prompt is canceled, instead of returning a null value.
-  - `multiline`: If set to true, the input field will be a multiline textarea. Defaults to false.
-- Returns the user's input.
-
-## Return clipboard contents
-
-`NoteToolbar.clipboard()`: Returns the clipboard's contents.
