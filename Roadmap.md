@@ -7,7 +7,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 ## In Development 👨‍💻
 
 - Bottom-positioned toolbars [`1.17 beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/218)
-- API refinements for `prompt` and `suggester` [`1.17 beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/218)
+- Note Toolbar API: Prompt & Suggester refinements [`1.17 beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/218)
 
 ## Planned ✏️
 
