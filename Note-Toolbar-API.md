@@ -13,7 +13,9 @@ Defines the functions that can be accessed from scripts (Dataview, Templater, Ja
 
 #### Type Parameters
 
-• **T**
+| Type Parameter |
+| ------ |
+| `T` |
 
 #### Properties
 
@@ -39,33 +41,13 @@ Shows the prompt modal and waits for the user's input.
 
 ###### Parameters
 
-###### options?
-
-Optional display options.
-
-###### default
-
-`string`
-
-Optional default value for text field; if not provided, no default value is set.
-
-###### label
-
-`string`
-
-Optional text shown above the text field, rendered as markdown; default none.
-
-###### large
-
-`boolean`
-
-If set to true, the input field will be a multiline textarea. If not provided, defaults to false.
-
-###### placeholder
-
-`string`
-
-Optional text inside text field; defaults to preset message.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `options`? | \{ `default`: `string`; `label`: `string`; `large`: `boolean`; `placeholder`: `string`; \} | Optional display options. |
+| `options.default`? | `string` | Optional default value for text field; if not provided, no default value is set. |
+| `options.label`? | `string` | Optional text shown above the text field, rendered as markdown; default none. |
+| `options.large`? | `boolean` | If set to true, the input field will be a multiline textarea. If not provided, defaults to false. |
+| `options.placeholder`? | `string` | Optional text inside text field; defaults to preset message. |
 
 ###### Returns
 
@@ -96,33 +78,13 @@ Shows a suggester modal and waits for the user's selection.
 
 ###### Parameters
 
-###### values
-
-Array of strings representing the text that will be displayed for each item in the suggester prompt. This can also be a function that maps an item to its text representation. Rendered as markdown.
-
-`string`[] | (`value`) => `string`
-
-###### keys?
-
-`T`[]
-
-Optional array containing the keys of each item in the correct order. If not provided, values are returned on selection.
-
-###### options?
-
-Optional display options.
-
-###### limit
-
-`number`
-
-Optional limit of the number of items rendered at once (useful to improve performance when displaying large lists).
-
-###### placeholder
-
-`string`
-
-Optional text inside text field; defaults to preset message.
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `values` | `string`[] \| (`value`) => `string` | Array of strings representing the text that will be displayed for each item in the suggester prompt. This can also be a function that maps an item to its text representation. Rendered as markdown. |
+| `keys`? | `T`[] | Optional array containing the keys of each item in the correct order. If not provided, values are returned on selection. |
+| `options`? | \{ `limit`: `number`; `placeholder`: `string`; \} | Optional display options. |
+| `options.limit`? | `number` | Optional limit of the number of items rendered at once (useful to improve performance when displaying large lists). |
+| `options.placeholder`? | `string` | Optional text inside text field; defaults to preset message. |
 
 ###### Returns
 
