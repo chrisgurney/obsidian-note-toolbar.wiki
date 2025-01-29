@@ -9,17 +9,7 @@ The first Note Toolbar APIs allow you to show suggester and prompt modals, enabl
 
 ---
 
-Defines the functions that can be accessed from scripts (Dataview, Templater, JavaScript via JS Engine) -- that are executed from Note Toolbar items -- using the `ntb` object.
-
-#### Type Parameters
-
-| Type Parameter |
-| ------ |
-| `T` |
-
-#### Properties
-
-##### clipboard()
+#### clipboard()
 
 > **clipboard**: () => `Promise`\<`null` \| `string`\>
 
@@ -27,35 +17,35 @@ Defined in: [INoteToolbarApi.ts:51](https://github.com/chrisgurney/obsidian-note
 
 Gets the clipboard value.
 
-###### Returns
+##### Returns
 
 `Promise`\<`null` \| `string`\>
 
-##### prompt()
+#### prompt()
 
 > **prompt**: (`options`?) => `Promise`\<`null` \| `string`\>
 
-Defined in: [INoteToolbarApi.ts:68](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L68)
+Defined in: [INoteToolbarApi.ts:70](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L70)
 
 Shows the prompt modal and waits for the user's input.
 
-###### Parameters
+##### Parameters
 
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `options`? | \{ `default`: `string`; `label`: `string`; `large`: `boolean`; `placeholder`: `string`; \} | Optional display options. |
-| `options.default`? | `string` | Optional default value for text field; if not provided, no default value is set. |
-| `options.label`? | `string` | Optional text shown above the text field, rendered as markdown; default none. |
-| `options.large`? | `boolean` | If set to true, the input field will be a multiline textarea. If not provided, defaults to false. |
-| `options.placeholder`? | `string` | Optional text inside text field; defaults to preset message. |
+| `options.default`? | `string` | Optional default value for text field. If not provided, no default value is set. |
+| `options.label`? | `string` | Optional text shown above the text field, rendered as markdown. Default is no label. |
+| `options.large`? | `boolean` | If set to true, the input field will be multi line. If not provided, defaults to false. |
+| `options.placeholder`? | `string` | Optional text inside text field. Defaults to a preset message. |
 
-###### Returns
+##### Returns
 
 `Promise`\<`null` \| `string`\>
 
 The user's input.
 
-###### Example
+##### Example
 
 ```ts
 // default (one-line) prompt with message, overridden placeholder, and default value 
@@ -68,15 +58,15 @@ const result = await ntb.prompt({
 new Notice(result);
 ```
 
-##### suggester()
+#### suggester()
 
 > **suggester**: (`values`, `keys`?, `options`?) => `Promise`\<`null` \| `T`\>
 
-Defined in: [INoteToolbarApi.ts:91](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L91)
+Defined in: [INoteToolbarApi.ts:95](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L95)
 
 Shows a suggester modal and waits for the user's selection.
 
-###### Parameters
+##### Parameters
 
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
@@ -86,17 +76,17 @@ Shows a suggester modal and waits for the user's selection.
 | `options.limit`? | `number` | Optional limit of the number of items rendered at once (useful to improve performance when displaying large lists). |
 | `options.placeholder`? | `string` | Optional text inside text field; defaults to preset message. |
 
-###### Returns
+##### Returns
 
 `Promise`\<`null` \| `T`\>
 
-The selected item.
+The selected value, or corresponding key if keys are provided.
 
-###### Example
+##### Example
 
 ```ts
-// values are shown in the selector; optionally mix in Obsidian and 
-// plugin markdown (e.g., Iconize) to have it rendered
+// values are shown in the selector; optionally mix in Obsidian 
+// and plugin markdown (e.g., Iconize) to have it rendered
 const values = ["value `1`", "value `2`"];
 // keys are optional, but can be used to return a key corresponding to the selected value
 const keys = ["key1", "key2"];
