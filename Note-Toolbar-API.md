@@ -9,7 +9,7 @@ The first Note Toolbar APIs allow you to show suggester and prompt modals, enabl
 
 ---
 
-#### clipboard()
+### clipboard()
 
 > **clipboard**: () => `Promise`\<`null` \| `string`\>
 
@@ -17,19 +17,21 @@ Defined in: [INoteToolbarApi.ts:51](https://github.com/chrisgurney/obsidian-note
 
 Gets the clipboard value.
 
-##### Returns
+#### Returns
 
 `Promise`\<`null` \| `string`\>
 
-#### prompt()
+***
+
+### prompt()
 
 > **prompt**: (`options`?) => `Promise`\<`null` \| `string`\>
 
-Defined in: [INoteToolbarApi.ts:70](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L70)
+Defined in: [INoteToolbarApi.ts:72](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L72)
 
 Shows the prompt modal and waits for the user's input.
 
-##### Parameters
+#### Parameters
 
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
@@ -39,13 +41,13 @@ Shows the prompt modal and waits for the user's input.
 | `options.large`? | `boolean` | If set to true, the input field will be multi line. If not provided, defaults to false. |
 | `options.placeholder`? | `string` | Optional text inside text field. Defaults to a preset message. |
 
-##### Returns
+#### Returns
 
 `Promise`\<`null` \| `string`\>
 
 The user's input.
 
-##### Example
+#### Example
 
 ```ts
 // default (one-line) prompt with message, overridden placeholder, and default value 
@@ -58,15 +60,21 @@ const result = await ntb.prompt({
 new Notice(result);
 ```
 
-#### suggester()
+#### See
+
+[Script examples](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts)
+
+***
+
+### suggester()
 
 > **suggester**: (`values`, `keys`?, `options`?) => `Promise`\<`null` \| `T`\>
 
-Defined in: [INoteToolbarApi.ts:95](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L95)
+Defined in: [INoteToolbarApi.ts:99](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L99)
 
 Shows a suggester modal and waits for the user's selection.
 
-##### Parameters
+#### Parameters
 
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
@@ -76,13 +84,13 @@ Shows a suggester modal and waits for the user's selection.
 | `options.limit`? | `number` | Optional limit of the number of items rendered at once (useful to improve performance when displaying large lists). |
 | `options.placeholder`? | `string` | Optional text inside text field; defaults to preset message. |
 
-##### Returns
+#### Returns
 
 `Promise`\<`null` \| `T`\>
 
 The selected value, or corresponding key if keys are provided.
 
-##### Example
+#### Example
 
 ```ts
 // values are shown in the selector; optionally mix in Obsidian 
@@ -98,3 +106,8 @@ const result = await ntb.suggester(values, keys, {
 
 new Notice(result);
 ```
+
+#### See
+
+[Script examples](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts)
+
