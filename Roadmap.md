@@ -28,7 +28,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
-- 🚩 Runner up in the _Gems of the Year 2024_ (New plugins category)
+- 🚩 Runner up in the [_Gems of the Year 2024_](https://obsidian.md/blog/2024-goty-winners/) (New plugins category)
 - Toolbar rendering improvements [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
 - Note Toolbar API: Suggesters & Prompts [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
 - Custom styles (CSS classes) [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
