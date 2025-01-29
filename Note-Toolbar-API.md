@@ -7,11 +7,9 @@ The first Note Toolbar APIs allow you to show suggester and prompt modals, enabl
 > 
 > I would appreciate your feedback, which you can leave on the [release announcement](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/214).
 
-### INoteToolbarApi\<T\>
+---
 
-Defined in: [INoteToolbarApi.ts:37](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L37)
-
-This interface defines the functions that can be accessed from scripts (Dataview, Templater, JavaScript via JS Engine) -- that are executed from Note Toolbar items -- using the `ntb` object.
+Defines the functions that can be accessed from scripts (Dataview, Templater, JavaScript via JS Engine) -- that are executed from Note Toolbar items -- using the `ntb` object.
 
 #### Type Parameters
 
@@ -23,7 +21,7 @@ This interface defines the functions that can be accessed from scripts (Dataview
 
 > **clipboard**: () => `Promise`\<`null` \| `string`\>
 
-Defined in: [INoteToolbarApi.ts:44](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L44)
+Defined in: [INoteToolbarApi.ts:51](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L51)
 
 Gets the clipboard value.
 
@@ -35,7 +33,7 @@ Gets the clipboard value.
 
 > **prompt**: (`options`?) => `Promise`\<`null` \| `string`\>
 
-Defined in: [INoteToolbarApi.ts:51](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L51)
+Defined in: [INoteToolbarApi.ts:68](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L68)
 
 Shows the prompt modal and waits for the user's input.
 
@@ -43,9 +41,31 @@ Shows the prompt modal and waits for the user's input.
 
 ###### options?
 
-[`NtbPromptOptions`](index.md#ntbpromptoptions)
-
 Optional display options.
+
+###### default
+
+`string`
+
+Optional default value for text field; if not provided, no default value is set.
+
+###### label
+
+`string`
+
+Optional text shown above the text field, rendered as markdown; default none.
+
+###### large
+
+`boolean`
+
+If set to true, the input field will be a multiline textarea. If not provided, defaults to false.
+
+###### placeholder
+
+`string`
+
+Optional text inside text field; defaults to preset message.
 
 ###### Returns
 
@@ -53,11 +73,24 @@ Optional display options.
 
 The user's input.
 
+###### Example
+
+```ts
+// default (one-line) prompt with message, overridden placeholder, and default value 
+const result = await ntb.prompt({
+  label: "Enter some text",
+  placeholder: "Placeholder",
+  default: "Default"
+});
+
+new Notice(result);
+```
+
 ##### suggester()
 
 > **suggester**: (`values`, `keys`?, `options`?) => `Promise`\<`null` \| `T`\>
 
-Defined in: [INoteToolbarApi.ts:60](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L60)
+Defined in: [INoteToolbarApi.ts:91](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L91)
 
 Shows a suggester modal and waits for the user's selection.
 
@@ -77,9 +110,19 @@ Optional array containing the keys of each item in the correct order. If not pro
 
 ###### options?
 
-[`NtbSuggesterOptions`](index.md#ntbsuggesteroptions)
-
 Optional display options.
+
+###### limit
+
+`number`
+
+Optional limit of the number of items rendered at once (useful to improve performance when displaying large lists).
+
+###### placeholder
+
+`string`
+
+Optional text inside text field; defaults to preset message.
 
 ###### Returns
 
@@ -87,66 +130,19 @@ Optional display options.
 
 The selected item.
 
-***
+###### Example
 
-### NtbPromptOptions
+```ts
+// values are shown in the selector; optionally mix in Obsidian and 
+// plugin markdown (e.g., Iconize) to have it rendered
+const values = ["value `1`", "value `2`"];
+// keys are optional, but can be used to return a key corresponding to the selected value
+const keys = ["key1", "key2"];
 
-Defined in: [INoteToolbarApi.ts:4](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L4)
+// returns a key corresponding to the selected value, overrides placeholder text
+const result = await ntb.suggester(values, keys, {
+  placeholder: "Pick something"
+});
 
-#### Properties
-
-##### default?
-
-> `optional` **default**: `string`
-
-Defined in: [INoteToolbarApi.ts:20](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L20)
-
-Optional default value for text field; if not provided, no default value is set.
-
-##### label?
-
-> `optional` **label**: `string`
-
-Defined in: [INoteToolbarApi.ts:8](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L8)
-
-Optional text shown above the text field, rendered as markdown; default none.
-
-##### large?
-
-> `optional` **large**: `boolean`
-
-Defined in: [INoteToolbarApi.ts:12](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L12)
-
-If set to true, the input field will be a multiline textarea. If not provided, defaults to false.
-
-##### placeholder?
-
-> `optional` **placeholder**: `string`
-
-Defined in: [INoteToolbarApi.ts:16](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L16)
-
-Optional text inside text field; defaults to preset message.
-
-***
-
-### NtbSuggesterOptions
-
-Defined in: [INoteToolbarApi.ts:23](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L23)
-
-#### Properties
-
-##### limit?
-
-> `optional` **limit**: `number`
-
-Defined in: [INoteToolbarApi.ts:31](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L31)
-
-Optional limit of the number of items rendered at once (useful to improve performance when displaying large lists).
-
-##### placeholder?
-
-> `optional` **placeholder**: `string`
-
-Defined in: [INoteToolbarApi.ts:27](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L27)
-
-Optional text inside text field; defaults to preset message.
+new Notice(result);
+```
