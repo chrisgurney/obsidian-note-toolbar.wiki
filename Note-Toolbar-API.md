@@ -13,8 +13,6 @@ The first Note Toolbar APIs allow you to show suggester and prompt modals, enabl
 
 > **clipboard**: () => `Promise`\<`null` \| `string`\>
 
-Defined in: [INoteToolbarApi.ts:51](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L51)
-
 Gets the clipboard value.
 
 #### Returns
@@ -26,8 +24,6 @@ Gets the clipboard value.
 ### prompt()
 
 > **prompt**: (`options`?) => `Promise`\<`null` \| `string`\>
-
-Defined in: [INoteToolbarApi.ts:72](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L72)
 
 Shows the prompt modal and waits for the user's input.
 
@@ -70,8 +66,6 @@ new Notice(result);
 
 > **suggester**: (`values`, `keys`?, `options`?) => `Promise`\<`null` \| `T`\>
 
-Defined in: [INoteToolbarApi.ts:99](https://github.com/chrisgurney/obsidian-note-toolbar/blob/82f50ae992da024fd4d9ff3888bc4cb02ec6466f/src/Api/INoteToolbarApi.ts#L99)
-
 Shows a suggester modal and waits for the user's selection.
 
 #### Parameters
@@ -110,4 +104,3 @@ new Notice(result);
 #### See
 
 [Script examples](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts)
-
