@@ -11,10 +11,6 @@ The first Note Toolbar APIs allow you to show suggester and prompt modals, enabl
 
 Defines the functions that can be accessed from scripts (Dataview, Templater, JavaScript via JS Engine) -- that are executed from Note Toolbar items -- using the `ntb` object.
 
-#### Type Parameters
-
-• **T**
-
 #### Properties
 
 ##### clipboard()
