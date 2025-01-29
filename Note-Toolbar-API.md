@@ -5,9 +5,9 @@ Using the `ntb` object, below are the functions that can be called in scripts (D
 >[!warning]
 > Documentation is for version [v1.17](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/218).
 > 
-> The API is considered BETA, until more functions are added in the future (e.g., manipulating toolbars, and other UI components) and I consider naming and organization of the methods available. Functions may change.
+> This API is considered BETA, until more functions are added in the future (e.g., manipulating toolbars, and other UI components) and I consider naming and organization of the methods available. Functions may change.
 > 
-> I would appreciate your feedback, which you can leave on the [release announcement](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/214).
+> I would appreciate your feedback, which you can leave on the [release announcement](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/218).
 
 ---
 
