@@ -6,8 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Bottom-positioned toolbars [`1.17 beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/218)
-- Note Toolbar API: Suggesters & Prompts refinements [`1.17 beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/218)
+- TBD
 
 ## Planned ✏️
 
@@ -28,6 +27,8 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
+- Bottom-positioned toolbars [`1.17.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.17.0)
+- Note Toolbar API: Suggesters & Prompts refinements [`1.17.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.17.0)
 - 🏆 _Runner up in the [Gems of the Year 2024](https://obsidian.md/blog/2024-goty-winners/) New plugins category: January 21, 2025_
 - Toolbar rendering improvements [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
 - Note Toolbar API: Suggesters & Prompts [`1.16.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.16.0)
