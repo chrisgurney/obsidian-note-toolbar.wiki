@@ -59,9 +59,10 @@ await ntb.modal("_Hello_ world!");
 ```
 
 ```ts
-// shows a modal with the content of a file
+// shows a modal with the rendered contents of a file
 const filename = "Welcome.md";
 const file = app.vault.getAbstractFileByPath(filename);
+
 if (file) {
   await ntb.modal(file, {
     title: `**${file.basename}**`
@@ -150,6 +151,7 @@ The selected value, or corresponding key if keys are provided.
 ```ts
 // shows a suggester that returns the selected value 
 const values = ["value `1`", "value `2`"];
+
 const selectedValue = await ntb.suggester(values);
 
 new Notice(selectedValue);
