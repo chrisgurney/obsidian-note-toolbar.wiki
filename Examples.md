@@ -20,12 +20,16 @@ Quickly navigate between daily notes.
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Daily%20Notes%0A%3E%20-%20%5B%3ALiArrowLeft%3A%5D()%3Cdata%20data-ntb-command%3D%22daily-notes%3Agoto-prev%22%2F%3E%20%3C!--%20Previous%20daily%20note%20--%3E%0A%3E%20-%20%5B%3ALiCalendarCheck%3A%5D()%3Cdata%20data-ntb-command%3D%22daily-notes%22%2F%3E%20%3C!--%20Today's%20daily%20note%20--%3E%0A%3E%20-%20%5B%3ALiArrowRight%3A%5D()%3Cdata%20data-ntb-command%3D%22daily-notes%3Agoto-next%22%2F%3E%20%3C!--%20Next%20daily%20note%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
+<details>
+<summary>View callout markdown</summary>
+
 ```markdown
 > [!note-toolbar] Daily Notes
 > - [:LiArrowLeft:]()<data data-ntb-command="daily-notes:goto-prev"/> <!-- Previous daily note -->
 > - [:LiCalendarCheck:]()<data data-ntb-command="daily-notes"/> <!-- Today's daily note -->
 > - [:LiArrowRight:]()<data data-ntb-command="daily-notes:goto-next"/> <!-- Next daily note -->
 ```
+</details>
 
 ## Formatting
 
@@ -37,6 +41,9 @@ Add a bunch of note formatting commands.
 
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%7Cborder-even-sticky%5D%20Formatting%0A%3E%20-%20%5B%3ALiCopy%3A%5D()%3Cdata%20data-dataview%3D%22exec%22%20data-src%3D%22Scripts%2FDataview%2FCopy.js%22%2F%3E%20%3C!--%20Copy%20--%3E%0A%3E%20-%20%5B%3ALiCopy%3A%5D()%3Cdata%20data-js-engine%3D%22importExec%22%20data-src%3D%22Scripts%2FJsEngine%2FClipboard.js%22%20data-func%3D%22copy%22%2F%3E%20%3C!--%20Copy%20--%3E%0A%3E%20-%20%5B%3ALiScissors%3A%5D()%3Cdata%20data-dataview%3D%22exec%22%20data-src%3D%22Scripts%2FDataview%2FCut.js%22%2F%3E%20%3C!--%20Cut%20--%3E%0A%3E%20-%20%5B%3ALiScissors%3A%5D()%3Cdata%20data-js-engine%3D%22importExec%22%20data-src%3D%22Scripts%2FJsEngine%2FClipboard.js%22%20data-func%3D%22cut%22%2F%3E%20%3C!--%20Cut%20--%3E%0A%3E%20-%20%5B%3ALiClipboardPaste%3A%5D()%3Cdata%20data-dataview%3D%22exec%22%20data-src%3D%22Scripts%2FDataview%2FPaste.js%22%2F%3E%20%3C!--%20Paste%20--%3E%0A%3E%20-%20%5B%3ALiClipboardPaste%3A%5D()%3Cdata%20data-js-engine%3D%22importExec%22%20data-src%3D%22Scripts%2FJsEngine%2FClipboard.js%22%20data-func%3D%22paste%22%2F%3E%20%3C!--%20Paste%20--%3E%0A%3E%20-%20%5B%3ALiUndo2%3A%5D()%3Cdata%20data-dataview%3D%22executeJs%22%20data-expr%3D%22app.workspace.activeLeaf.view%3F.editor.undo()%22%2F%3E%20%3C!--%20Undo%20--%3E%0A%3E%20-%20%5B%3ALiUndo2%3A%5D()%3Cdata%20data-templater-obsidian%3D%22parseTemplate%22%20data-expr%3D%22app.workspace.activeLeaf.view%3F.editor.undo()%22%2F%3E%20%3C!--%20Undo%20--%3E%0A%3E%20-%20%5B%3ALiRedo2%3A%5D()%3Cdata%20data-dataview%3D%22executeJs%22%20data-expr%3D%22app.workspace.activeLeaf.view%3F.editor.redo()%22%2F%3E%20%3C!--%20Redo%20--%3E%0A%3E%20-%20%5B%3ALiRedo2%3A%5D()%3Cdata%20data-templater-obsidian%3D%22parseTemplate%22%20data-expr%3D%22app.workspace.activeLeaf.view%3F.editor.redo()%22%2F%3E%20%3C!--%20Redo%20--%3E%0A%3E%20-%20%5B%3ALiEraser%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Aclear-formatting%22%2F%3E%20%3C!--%20Clear%20formatting%20--%3E%0A%3E%20-%20%5B%3ALiBold%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-bold%22%2F%3E%20%3C!--%20Toggle%20bold%20--%3E%0A%3E%20-%20%5B%3ALiItalic%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-italics%22%2F%3E%20%3C!--%20Toggle%20italics%20--%3E%0A%3E%20-%20%5B%3ALiStrikethrough%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-strikethrough%22%2F%3E%20%3C!--%20Toggle%20strikethrough%20--%3E%0A%3E%20-%20%5B%3ALiCode%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-code%22%2F%3E%20%3C!--%20Toggle%20code%20--%3E%0A%3E%20-%20%5B%3ALiCodeSquare%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-codeblock%22%2F%3E%20%3C!--%20Insert%20code%20block%20--%3E%0A%3E%20-%20%5B%3ALiQuote%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-callout%22%2F%3E%20%3C!--%20Insert%20callout%20--%3E%0A%3E%20-%20%5B%3ALiTextQuote%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-blockquote%22%2F%3E%20%3C!--%20Toggle%20blockquote%20--%3E%0A%3E%20-%20%5B%3ALiIndent%3A%5D()%3Cdata%20data-dataview%3D%22executeJs%22%20data-expr%3D%22app.workspace.activeLeaf.view%3F.editor.indentList()%22%2F%3E%20%3C!--%20Indent%20--%3E%0A%3E%20-%20%5B%3ALiIndent%3A%5D()%3Cdata%20data-templater-obsidian%3D%22parseTemplate%22%20data-expr%3D%22app.workspace.activeLeaf.view%3F.editor.indentList()%22%2F%3E%20%3C!--%20Indent%20--%3E%0A%3E%20-%20%5B%3ALiIndentDecrease%3A%5D()%3Cdata%20data-dataview%3D%22executeJs%22%20data-expr%3D%22app.workspace.activeLeaf.view%3F.editor.unindentList()%22%2F%3E%20%3C!--%20Unindent%20--%3E%0A%3E%20-%20%5B%3ALiIndentDecrease%3A%5D()%3Cdata%20data-templater-obsidian%3D%22parseTemplate%22%20data-expr%3D%22app.workspace.activeLeaf.view%3F.editor.unindentList()%22%2F%3E%20%3C!--%20Unindent%20--%3E%0A%3E%20-%20%5B%3ALiHighlighter%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-highlight%22%2F%3E%20%3C!--%20Toggle%20highlight%20--%3E%0A%3E%20-%20%5B%3ALiStickyNote%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-embed%22%2F%3E%20%3C!--%20Add%20embed%20--%3E%0A%3E%20-%20%5B%3ALiLink%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-link%22%2F%3E%20%3C!--%20Insert%20markdown%20link%20--%3E%0A%3E%20-%20%5B%3ALiTag%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-tag%22%2F%3E%20%3C!--%20Add%20tag%20--%3E%0A%3E%20-%20%5B%3ALiBrackets%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-wikilink%22%2F%3E%20%3C!--%20Add%20internal%20link%20--%3E%0A%3E%20-%20%5B%3ALiList%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-bullet-list%22%2F%3E%20%3C!--%20Toggle%20bullet%20--%3E%0A%3E%20-%20%5B%3ALiListChecks%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-checklist-status%22%2F%3E%20%3C!--%20Toggle%20checkbox%20status%20--%3E%0A%3E%20-%20%5B%3ALiPercent%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-comments%22%2F%3E%20%3C!--%20Toggle%20comment%20--%3E%0A%3E%20-%20%5B%3ALiListOrdered%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-numbered-list%22%2F%3E%20%3C!--%20Toggle%20numbered%20list%20--%3E%0A%3E%20-%20%5B%3ALiSigmaSquare%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-mathblock%22%2F%3E%20%3C!--%20Insert%20math%20block%20--%3E%0A%3E%20-%20%5B%3ALiSigma%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-inline-math%22%2F%3E%20%3C!--%20Toggle%20inline%20math%20--%3E%0A%3E%20-%20%5B%3ALiTable%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-table%22%2F%3E%20%3C!--%20Insert%20table%20--%3E%0A%3E%20-%20%5B%3ALiCornerRightUp%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Aswap-line-up%22%2F%3E%20%3C!--%20Move%20line%20up%20--%3E%0A%3E%20-%20%5B%3ALiCornerRightDown%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Aswap-line-down%22%2F%3E%20%3C!--%20Move%20line%20down%20--%3E%0A%3E%20-%20%5B%3ALiPaperclip%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Aattach-file%22%2F%3E%20%3C!--%20Insert%20attachment%20--%3E%0A%3E%20-%20%5B%3ALiCheckSquare%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Acycle-list-checklist%22%2F%3E%20%3C!--%20Cycle%20bullet%2Fcheckbox%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
+
+<details>
+<summary>View callout markdown</summary>
 
 ```markdown
 
@@ -81,6 +88,8 @@ Add a bunch of note formatting commands.
 > - [:LiCheckSquare:]()<data data-ntb-command="editor:cycle-list-checklist"/> <!-- Cycle bullet/checkbox -->
 ```
 
+</details>
+
 ## Insert items
 
 Insert attachments, callouts, tables, and other items into your notes.
@@ -89,6 +98,9 @@ Insert attachments, callouts, tables, and other items into your notes.
 
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Insert...%0A%3E%20-%20%5B%3ALiPaperclip%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Aattach-file%22%2F%3E%20%3C!--%20Insert%20attachment%20--%3E%0A%3E%20-%20%5B%3ALiAlertTriangle%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-callout%22%2F%3E%20%3C!--%20Insert%20callout%20--%3E%0A%3E%20-%20%5B%3ALiSquareCode%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-codeblock%22%2F%3E%20%3C!--%20Insert%20code%20block%20--%3E%0A%3E%20-%20%5B%3ALiLineHorizontal%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-horizontal-rule%22%2F%3E%20%3C!--%20Insert%20horizontal%20rule%20--%3E%0A%3E%20-%20%5B%3ALiFunctionSquare%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-mathblock%22%2F%3E%20%3C!--%20Insert%20math%20block%20--%3E%0A%3E%20-%20%5B%3ALiTable2%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Ainsert-table%22%2F%3E%20%3C!--%20Insert%20table%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
+
+<details>
+<summary>View callout markdown</summary>
 
 ```markdown
 > [!note-toolbar] Insert...
@@ -100,6 +112,8 @@ Insert attachments, callouts, tables, and other items into your notes.
 > - [:LiTable2:]()<data data-ntb-command="editor:insert-table"/> <!-- Insert table -->
 ```
 
+</details>
+
 ## Note Toolbar shortcuts
 
 Access to the Quick Tools window, the current toolbar's settings, and help documentation.
@@ -109,6 +123,9 @@ Access to the Quick Tools window, the current toolbar's settings, and help docum
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Note%20Toolbar%0A%3E%20-%20%5B%3ALiPackageSearch%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Aopen-toolbar-suggester%22%2F%3E%20%3C!--%20Open%20quick%20toolbars%20--%3E%0A%3E%20-%20%5B%3ALiRocket%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Aopen-item-suggester%22%2F%3E%20%3C!--%20Open%20quick%20tools%20--%3E%0A%3E%20-%20%5B%3ALiSettings2%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Aopen-toolbar-settings%22%2F%3E%20%3C!--%20Open%20toolbar%20settings%20--%3E%0A%3E%20-%20%5B%3ALiBook%3A%5D(%3Chttps%3A%2F%2Fgithub.com%2Fchrisgurney%2Fobsidian-note-toolbar%2Fwiki%3E)%20%3C!--%20Note%20Toolbar%20User%20Guide%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
+<details>
+<summary>View callout markdown</summary>
+
 ```markdown
 > [!note-toolbar] Note Toolbar
 > - [:LiPackageSearch:]()<data data-ntb-command="note-toolbar:open-toolbar-suggester"/> <!-- Open quick toolbars -->
@@ -116,6 +133,8 @@ Access to the Quick Tools window, the current toolbar's settings, and help docum
 > - [:LiSettings2:]()<data data-ntb-command="note-toolbar:open-toolbar-settings"/> <!-- Open toolbar settings -->
 > - [:LiBook:](https://github.com/chrisgurney/obsidian-note-toolbar/wiki) <!-- Note Toolbar User Guide -->
 ```
+
+</details>
 
 ## Note tools
 
@@ -126,6 +145,9 @@ A few tools you might want in most notes. Mix and match with other tools from ot
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Note%20Tools%0A%3E%20-%20%5B%3ALiFile%3A%5D()%3Cdata%20data-ntb-command%3D%22file-explorer%3Anew-file%22%2F%3E%20%3C!--%20New%20note%20--%3E%0A%3E%20-%20%5B%3ALiTableProperties%3A%5D()%3Cdata%20data-ntb-command%3D%22note-toolbar%3Atoggle-properties%22%2F%3E%20%3C!--%20Toggle%20Properties%20--%3E%0A%3E%20-%20%5B%3ALiPin%3A%5D()%3Cdata%20data-ntb-command%3D%22workspace%3Atoggle-pin%22%2F%3E%20%3C!--%20Toggle%20pin%20--%3E%0A%3E%20-%20%5B%3ALiShare%3A%5D()%3Cdata%20data-ntb-command%3D%22workspace%3Acopy-url%22%2F%3E%20%3C!--%20Copy%20Obsidian%20URL%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
+<details>
+<summary>View callout markdown</summary>
+
 ```markdown
 > [!note-toolbar] Note Tools
 > - [:LiFile:]()<data data-ntb-command="file-explorer:new-file"/> <!-- New note -->
@@ -133,6 +155,8 @@ A few tools you might want in most notes. Mix and match with other tools from ot
 > - [:LiPin:]()<data data-ntb-command="workspace:toggle-pin"/> <!-- Toggle pin -->
 > - [:LiShare:]()<data data-ntb-command="workspace:copy-url"/> <!-- Copy Obsidian URL -->
 ```
+
+</details>
 
 ## Obsidian Help
 
@@ -143,6 +167,9 @@ Items that give you quick access to Obsidian's help documentation, Markdown refe
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Obsidian%20Help%0A%3E%20-%20%5B%3ALiBook%3A%5D(%3Chttps%3A%2F%2Fhelp.obsidian.md%2F%3E)%20%3C!--%20Obsidian%20help%20site%20--%3E%0A%3E%20-%20%5B%3ALiBookDown%3A%5D(%3Chttps%3A%2F%2Fhelp.obsidian.md%2FEditing%2Band%2Bformatting%2FBasic%2Bformatting%2Bsyntax%3E)%20%3C!--%20Markdown%20reference%20--%3E%0A%3E%20-%20%5B%3ALiMessageCircle%3A%5D(%3Chttps%3A%2F%2Fforum.obsidian.md%2F%3E)%20%3C!--%20Obsidian%20forum%20--%3E%0A%3E%20-%20%5B%3ALiMessagesSquare%3A%5D(%3Chttps%3A%2F%2Fwww.reddit.com%2Fr%2FObsidianMD%2F%3E)%20%3C!--%20Obsidian%20subreddit%20--%3E%0A%3E%20-%20%5B%3ALiDiscord%3A%5D(%3Chttps%3A%2F%2Fdiscord.gg%2Fobsidianmd%3E)%20%3C!--%20Obsidian%20Discord%20--%3E%0A%3E%20-%20%5B%3ALiSettings%3A%5D()%3Cdata%20data-ntb-command%3D%22app%3Aopen-settings%22%2F%3E%20%3C!--%20Open%20settings%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
+<details>
+<summary>View callout markdown</summary>
+
 ```markdown
 > [!note-toolbar] Obsidian Help
 > - [:LiBook:](https://help.obsidian.md/) <!-- Obsidian help site -->
@@ -152,6 +179,8 @@ Items that give you quick access to Obsidian's help documentation, Markdown refe
 > - [:LiDiscord:](https://discord.gg/obsidianmd) <!-- Obsidian Discord -->
 > - [:LiSettings:]()<data data-ntb-command="app:open-settings"/> <!-- Open settings -->
 ```
+
+</details>
 
 ## Obsidian Sync
 
@@ -164,10 +193,15 @@ If you're an Obsidian Sync user, see the change history of your current note.
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Obsidian%20Sync%0A%3E%20-%20%5B%3ALiFileClock%3A%5D()%3Cdata%20data-ntb-command%3D%22sync%3Aview-version-history%22%2F%3E%20%3C!--%20Version%20history%20for%20current%20file%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
+<details>
+<summary>View callout markdown</summary>
+
 ```markdown
 > [!note-toolbar] Obsidian Sync
 > - [:LiFileClock:]()<data data-ntb-command="sync:view-version-history"/> <!-- Version history for current file -->
 ```
+
+</details>
 
 ## Search
 
@@ -178,12 +212,17 @@ Search across all files or the current file. Open the bookmarks panel.
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Search%0A%3E%20-%20%5B%3ALiFileSearch%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Aopen-search-replace%22%2F%3E%20%3C!--%20Search%20%26%20replace%20in%20current%20file%20--%3E%0A%3E%20-%20%5B%3ALiSearch%3A%5D()%3Cdata%20data-ntb-command%3D%22global-search%3Aopen%22%2F%3E%20%3C!--%20Search%20in%20all%20files%20--%3E%0A%3E%20-%20%5B%3ALiBookmark%3A%5D()%3Cdata%20data-ntb-command%3D%22bookmarks%3Aopen%22%2F%3E%20%3C!--%20Show%20bookmarks%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
+<details>
+<summary>View callout markdown</summary>
+
 ```markdown
 > [!note-toolbar] Search
 > - [:LiFileSearch:]()<data data-ntb-command="editor:open-search-replace"/> <!-- Search & replace in current file -->
 > - [:LiSearch:]()<data data-ntb-command="global-search:open"/> <!-- Search in all files -->
 > - [:LiBookmark:]()<data data-ntb-command="bookmarks:open"/> <!-- Show bookmarks -->
 ```
+
+</details>
 
 ## Switch themes and views
 
@@ -194,6 +233,9 @@ Move between different themes and modes.
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Theme%20Tools%0A%3E%20-%20%5B%3ALiSun%3A%5D()%3Cdata%20data-ntb-command%3D%22theme%3Ause-light%22%2F%3E%20%3C!--%20Use%20light%20mode%20--%3E%0A%3E%20-%20%5B%3ALiMoon%3A%5D()%3Cdata%20data-ntb-command%3D%22theme%3Ause-dark%22%2F%3E%20%3C!--%20Use%20dark%20mode%20--%3E%0A%3E%20-%20%5B%3ALiVenetianMask%3A%5D()%3Cdata%20data-ntb-command%3D%22theme%3Aswitch%22%2F%3E%20%3C!--%20Change%20theme%20--%3E%0A%3E%20-%20%5B%3ALiBookOpen%3A%5D()%3Cdata%20data-ntb-command%3D%22markdown%3Atoggle-preview%22%2F%3E%20%3C!--%20Toggle%20reading%20view%20--%3E%0A%3E%20-%20%5B%3ALiCode2%3A%5D()%3Cdata%20data-ntb-command%3D%22editor%3Atoggle-source%22%2F%3E%20%3C!--%20Toggle%20Live%20Preview%2FSource%20mode%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
+<details>
+<summary>View callout markdown</summary>
+
 ```markdown
 > [!note-toolbar] Theme Tools
 > - [:LiSun:]()<data data-ntb-command="theme:use-light"/> <!-- Use light mode -->
@@ -202,6 +244,8 @@ Move between different themes and modes.
 > - [:LiBookOpen:]()<data data-ntb-command="markdown:toggle-preview"/> <!-- Toggle reading view -->
 > - [:LiCode2:]()<data data-ntb-command="editor:toggle-source"/> <!-- Toggle Live Preview/Source mode -->
 ```
+
+</details>
 
 ## Templater
 
@@ -216,11 +260,16 @@ Use the [[Templater item type|Templater]], or bind your template to a hotkey in 
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Templater%0A%3E%20-%20%5B%3ALiTemplaterIcon%3A%5D()%3Cdata%20data-ntb-command%3D%22templater-obsidian%3Ainsert-templater%22%2F%3E%20%3C!--%20Insert%20template%20--%3E%0A%3E%20-%20%5B%3ALiPercentSquare%3A%5D()%3Cdata%20data-ntb-command%3D%22templater-obsidian%3Acreate-new-note-from-template%22%2F%3E%20%3C!--%20New%20note%20from%20template%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
+<details>
+<summary>View callout markdown</summary>
+
 ```markdown
 > [!note-toolbar] Templater
 > - [:LiTemplaterIcon:]()<data data-ntb-command="templater-obsidian:insert-templater"/> <!-- Insert template -->
 > - [:LiPercentSquare:]()<data data-ntb-command="templater-obsidian:create-new-note-from-template"/> <!-- New note from template -->
 ```
+
+</details>
 
 ## Vault navigation
 
@@ -231,12 +280,17 @@ Get around your vault quickly: Use [[variables]] to use a property (`Up` in this
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20%5B!note-toolbar%5D%20Vault%20Navigation%0A%3E%20-%20%5B%3ALiArrowUpLeft%3A%20%7B%7Bprop_up%7D%7D%5D(%3C%7B%7Bprop_up%7D%7D%3E)%20%3C!--%20Go%20up%20--%3E%0A%3E%20-%20%5B%5BHome.md%7C%3ALiHome%3A%5D%5D%20%3C!--%20Home%20--%3E%0A%3E%20-%20%5B%3ALiBookmark%3A%5D()%3Cdata%20data-ntb-command%3D%22bookmarks%3Aopen%22%2F%3E%20%3C!--%20Show%20bookmarks%20--%3E%0A"><img src="https://img.shields.io/badge/Add%20this%20toolbar-8A5CF5?style=plastic
 " title="Add this toolbar to Obsidian"/></a>
 
+<details>
+<summary>View callout markdown</summary>
+
 ```markdown
 > [!note-toolbar] Vault Navigation
 > - [:LiArrowUpLeft: {{prop_up}}]({{prop_up}}) <!-- Go up -->
 > - [[Home|:LiHome:]] <!-- Home -->
 > - [:LiBookmark:]()<data data-ntb-command="bookmarks:open"/> <!-- Show bookmarks -->
 ```
+
+</details>
 
 More about [[Navigation]].
 
