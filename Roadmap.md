@@ -6,7 +6,8 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Toolbar on empty tab view
+- Toolbar for New tab view
+- Open individual toolbars with a command
 
 ## Planned ✏️
 
