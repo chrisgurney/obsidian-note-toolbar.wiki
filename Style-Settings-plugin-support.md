@@ -16,8 +16,10 @@ Styles are grouped under these headings in the Style Settings plugin:
 - Floating Button
 - Items
 - Menus
+- Quick tools
 - Separators
 - Toolbars
+- Toolbars (bottom)
 
 ## 💡 Tips
 
