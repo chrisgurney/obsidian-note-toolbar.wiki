@@ -33,7 +33,14 @@ Opens the settings for the toolbar on the present note, if there is one.
 
 ### `Open quick tools`
 
-Opens a window with all of your tools across all of your toolbars. Select an item and it will use it as if you triggered it from the toolbar.
+Opens a [Quick Tools](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Quick-Tools) window with all of your tools across all of your toolbars. Select an item and it will use it as if you triggered it from the toolbar.
+
+### `Open Quick Tools (for current toolbar)`
+
+Opens a [Quick Tools](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Quick-Tools) window that shows the items in the toolbar associated with the current note.
+
+> [!tip]
+> On mobile, consider adding this command to the editor toolbar: _Settings → Toolbar → scroll to the bottom of Manage toolbar options → Add global command_
 
 ### `Open quick toolbars`
 
