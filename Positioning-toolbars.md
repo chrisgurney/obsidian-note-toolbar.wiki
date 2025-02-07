@@ -28,6 +28,10 @@ Fixes the toolbar at the bottom of the editor window, regardless of the scroll p
 > [!tip]
 > Adjust distance from the bottom, left/right padding, and border radius using the [[Style Settings plugin|Style Settings plugin support]] or by changing CSS variables.
 
+Limitations / Known issues:
+1. Toolbars with breaks have a gap on the right side (equivalent to the size of the wrapped items).
+2. Bottom toolbars + Floating buttons: On mobile, the built-in toolbar disappearing makes it hard to use certain toolbar items (e.g., select text → bold).
+
 ## Floating button
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_mobile_floating_button.gif" width="400px"/>
