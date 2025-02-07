@@ -10,7 +10,7 @@ Choose the position of the toolbar, on desktop and mobile (i.e., phone and table
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_top_fixed.gif" width="600"/>
 
-Fixes the toolbar to the top of the editor window, above the note's title, regardless of scroll position.
+Fixes the toolbar to the top of the editor window, above the note's title, regardless of the scroll position.
 
 ## Below Properties
 
@@ -20,6 +20,13 @@ Places the toolbar below the note's Properties.
 
 - If there are no Properties, the toolbar is placed where the properties would be (below your note's title, if they're configured to show).
 - Use this position, in combination with the `sticky` style (in Editing/Source mode), to stick the toolbar to the top of the editor view on scroll.
+
+## Bottom
+
+Fixes the toolbar at the bottom of the editor window, regardless of the scroll position.
+
+> [!tip]
+> Adjustments to the toolbar's position can be done with [[Style Settings|Style Settings plugin support]] or by changing CSS variables. 
 
 ## Floating button
 
