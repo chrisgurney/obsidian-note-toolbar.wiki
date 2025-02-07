@@ -1,10 +1,10 @@
-Choose the position of the toolbar, on desktop and mobile (i.e., phone and tablet):
+Choose the position of the toolbar, on desktop and mobile (i.e., phone and tablet).
 
 > [!tip]
 > Right-click on a toolbar to quickly toggle between positions.
 
 > [!note]
-> Positioning items left and right within a toolbar are done when [[styling toolbars]].
+> Positioning items left/right/center within a toolbar are done when [[styling toolbars]].
 
 ## Top (fixed)
 
