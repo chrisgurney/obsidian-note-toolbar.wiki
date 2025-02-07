@@ -42,6 +42,8 @@ Opens a [[Quick Tools]] window that shows the items in the toolbar associated wi
 > [!tip]
 > On mobile, consider adding this command to the editor toolbar: _Settings → Toolbar → scroll to the bottom of Manage toolbar options → Add global command_
 
+<img src="https://github.com/user-attachments/assets/6a801ce2-62a8-4930-a880-e1f36f5ee3b7" width="600"/>
+
 ### `Open quick toolbars`
 
 Opens a [[Quick Tools]] window with all of your toolbars. Select a toolbar and it will open a window with the tools in just that toolbar.
