@@ -26,7 +26,7 @@ Places the toolbar below the note's Properties.
 Fixes the toolbar at the bottom of the editor window, regardless of the scroll position.
 
 > [!tip]
-> Adjustments to the toolbar's position can be done with [[Style Settings|Style Settings plugin support]] or by changing CSS variables. 
+> Adjust distance from the bottom, left/right padding, and border radius using the [[Style Settings plugin|Style Settings plugin support]] or by changing CSS variables.
 
 ## Floating button
 
