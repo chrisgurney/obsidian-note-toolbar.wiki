@@ -1,4 +1,4 @@
-Quickly access tools and toolbars wherever you are with the [[commands|Quick Tools commands]].
+Quickly access tools and toolbars wherever you are with the [[Quick Tools commands|Commands]].
 
 > 💡 Tip: Map a hotkey to these commands, or add to your existing toolbars for access to all of your tools.
 
