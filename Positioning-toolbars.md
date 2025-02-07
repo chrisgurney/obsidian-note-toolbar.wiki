@@ -3,6 +3,9 @@ Choose the position of the toolbar, on desktop and mobile (i.e., phone and table
 > [!tip]
 > Right-click on a toolbar to quickly toggle between positions.
 
+> ![note]
+> Positioning items left and right within a toolbar are done with [[Styling-toolbars|styles]].
+
 ## Top (fixed)
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_top_fixed.gif" width="600"/>
