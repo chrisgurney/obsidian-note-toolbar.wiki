@@ -7,15 +7,16 @@ Quickly access tools and toolbars wherever you are with the [[Quick Tools comman
 
 ## How it works
 
-Use a [[Quick Tools command|Commands#quick-tools-and-toolbar-access]] to open:
+Use a [[Quick Tools command|Commands#quick-tools-and-toolbar-access]] to open one of:
 
 ### Quick Toolbars window
 
-- Simply select the toolbar from the list and it will open a _Quick Tools_ window showing only the items in that toolbar.
+In this window, select the toolbar from the list and it will open a _Quick Tools_ window showing only the items in that toolbar.
 
 ### Quick Tools window
 
-- Simply select the item and it will use it as if you triggered it from the toolbar.
+In this window, select the item and it will use it as if you triggered it from the toolbar.
+
 - Pressing `←` or `Backspace` when the search field is empty will navigate back to the Quick Toolbars window.
 - Open File items in various views:
   - use a mouse and [modifier keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open in a new tab, split view, or window.
