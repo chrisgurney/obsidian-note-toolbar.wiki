@@ -9,7 +9,9 @@ See [[Note Toolbar Callouts]] for how to apply styles in callouts specifically.
 
 ## Styles section
 
-Style individual toolbars using this section of the settings. Here's how it works:
+Style individual toolbars using this section of the settings, or right-click on a toolbar (long-press on mobile) and select _Style..._.
+
+Here's how it works:
 
 - Styles added to the _Defaults_ section apply to both desktop and mobile (i.e., phone and tablet), unless they're overridden...
 - ...in the _Mobile_ section. Here you can add equivalent styles that allow you to override the defaults.
