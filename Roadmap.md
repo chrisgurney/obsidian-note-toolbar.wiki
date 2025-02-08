@@ -6,8 +6,8 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Toolbar for New tab view
-- Open individual toolbars with a command
+- Toolbar for New tab view [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/232)
+- Open individual toolbars with a command [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/232)
 
 ## Planned ✏️
 
