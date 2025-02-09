@@ -43,4 +43,12 @@ The order in which mappings are listed here matters:
 
 Drag a mapping up or down to change where it is in the list.
 
+## Show a toolbar in the New tab view
+
+Enable **Show toolbar in New tab view** then select a toolbar to display in the _New tab_ view.
+
+- Any references to files or properties in variables or script commands won't work.
+- If the toolbar is in the `Below Properties` position, it will be shown at the top instead.
+- Supports the [Home Tab ↗](https://github.com/olrenso/obsidian-home-tab) and [Beautitab ↗](https://github.com/andrewmcgivery/obsidian-beautitab) plugins.
+
 ### Read Next: [[Note Toolbar Callouts]]
