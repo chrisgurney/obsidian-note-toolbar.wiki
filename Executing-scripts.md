@@ -58,4 +58,4 @@ _I may replace this feature with inserting content directly into the callout. I�
 Errors with scripts are returned as results where possible (e.g., as a summary at the cursor, or in Output callouts), and/or reported to the development console.
 
 ### Learn More: [[Dataview]] • [[JS Engine]] • [[Templater]]
-### Read Next: [[Note Toolbar URIs]]
+### Read Next: [[Other settings]]
