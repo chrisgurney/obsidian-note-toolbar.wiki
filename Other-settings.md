@@ -4,7 +4,7 @@ This page covers features and settings that aren't categorized elsewhere.
 
 When the **Show toolbar for the linked note in the File menu** setting is enabled (under _Note Toolbar settings → Other_), when right-clicking on an internal link, the toolbar for the linked note is accessible in Obsidian's File menu.
 
-This allows you to execute actions on linked notes, like updating their properties, without actually opening them.
+This allows you to execute actions on linked notes, such as updating their properties, without actually opening them.
 
 <img src="https://github.com/user-attachments/assets/2066c677-128a-466f-bb99-d4a508f14630" width="600"/>
 
