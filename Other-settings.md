@@ -14,4 +14,4 @@ Notes:
 - On desktop, the items are within a sub-menu that shows the toolbar's name (next to Note Toolbar's icon). On mobile, the items are added directly to the menu.
 - Toolbars are _not_ shown in the File menu for the active file.
 
-### Read Next: [[Accessibility]]
+### Read Next: [[Note Toolbar URIs]]
