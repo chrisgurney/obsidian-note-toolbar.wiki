@@ -26,6 +26,7 @@
 - [[Note Toolbar URIs]]
 - [[Commands]]
 - [[Accessibility]]
+- [[Other settings]]
 
 [[Examples]]
 - [[Bookmarks]]
