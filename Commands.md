@@ -18,11 +18,11 @@ Puts keyboard focus within the toolbar. You can then navigate between items usin
 
 ## Settings access
 
-### `Open Plugin Settings`
+### `Plugin settings`
 
 Opens the main plugin configuration.
 
-### `Open Toolbar Settings`
+### `Toolbar settings`
 
 Opens the settings for the toolbar on the present note, if there is one.
 
