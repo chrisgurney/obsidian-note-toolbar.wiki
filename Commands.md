@@ -31,9 +31,18 @@ Opens the settings for the toolbar on the present note, if there is one.
 
 ## Quick tools and toolbar access
 
+### `Open: YOURTOOLBARNAME`
+
+For fast access to a specific toolbar, open any toolbar's settings, and enable **Add toolbar command**.
+
+A new command will be added (`Note Toolbar: Open: YOURTOOLBARNAME`) that will let you open that toolbar in a [[Quick Tools]] window.
+
+> [!tip
+> Next, assign a hot key to that command for convenient access to that toolbar.
+
 ### `Open quick tools`
 
-Opens a [[Quick Tools]] window with all of your tools across all of your toolbars. Select an item and it will use it as if you triggered it from the toolbar.
+Opens a [[Quick Tools]] window with **all** of your tools across all of your toolbars. Select an item and it will use it as if you triggered it from the toolbar.
 
 ### `Open Quick Tools (for current toolbar)`
 
