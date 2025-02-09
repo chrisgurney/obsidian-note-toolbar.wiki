@@ -31,6 +31,7 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
 - [[Note Toolbar URIs]]
 - [[Commands]]
 - [[Accessibility]]
+- [[Other settings]]
 
 # Examples
 
