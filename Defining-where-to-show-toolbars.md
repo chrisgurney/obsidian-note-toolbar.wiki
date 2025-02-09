@@ -3,6 +3,8 @@ The **Display rules** section tells the plugin which notes to display toolbars o
 - based on a property; or 
 - based on the folder the note is in.
 
+You can also choose a toolbar to show on the _New tab_ view.
+
 >[!note]
 > For positioning of a toolbar within a note, read about [[Positioning toolbars]].
 
