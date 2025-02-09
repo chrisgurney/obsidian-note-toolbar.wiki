@@ -40,11 +40,11 @@ A new command will be added (`Note Toolbar: Open: YOURTOOLBARNAME`) that will le
 > [!tip
 > Next, assign a hot key to that command for convenient access to that toolbar.
 
-### `Open quick tools`
+### `Quick tools`
 
 Opens a [[Quick Tools]] window with **all** of your tools across all of your toolbars. Select an item and it will use it as if you triggered it from the toolbar.
 
-### `Open Quick Tools (for current toolbar)`
+### `Quick tools (for current toolbar)`
 
 Opens a [[Quick Tools]] window that shows the items in the toolbar associated with the current note.
 
@@ -53,7 +53,7 @@ Opens a [[Quick Tools]] window that shows the items in the toolbar associated wi
 
 <img src="https://github.com/user-attachments/assets/6a801ce2-62a8-4930-a880-e1f36f5ee3b7" width="600"/>
 
-### `Open quick toolbars`
+### `Quick toolbars`
 
 Opens a [[Quick Tools]] window with all of your toolbars. Select a toolbar and it will open a window with the tools in just that toolbar.
 
