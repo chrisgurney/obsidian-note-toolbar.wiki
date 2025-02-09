@@ -23,9 +23,9 @@
   - [[JS Engine]]
   - [[Templater]]
   - [[Note Toolbar API]]
+- [[Other settings]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
-- [[Other settings]]
 - [[Accessibility]]
 
 [[Examples]]
