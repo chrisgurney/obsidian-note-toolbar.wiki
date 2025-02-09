@@ -109,4 +109,4 @@ Completely hides the Properties section from view.
 
 Shows (if hidden) and expands/unfolds the Properties heading, if it's closed.
 
-### Read Next: [[Other settings]]
+### Read Next: [[Accessibility]]
