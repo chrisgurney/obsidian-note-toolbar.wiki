@@ -28,10 +28,10 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
 - [[Executing scripts]]
   - [[Dataview]] • [[JS Engine]] • [[Templater]]
   - [[Note Toolbar API]]
+- [[Other settings]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
 - [[Accessibility]]
-- [[Other settings]]
 
 # Examples
 
