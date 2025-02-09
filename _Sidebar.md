@@ -25,8 +25,8 @@
   - [[Note Toolbar API]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
-- [[Accessibility]]
 - [[Other settings]]
+- [[Accessibility]]
 
 [[Examples]]
 - [[Bookmarks]]
