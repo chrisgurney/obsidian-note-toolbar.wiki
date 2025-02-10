@@ -28,7 +28,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 ## Released 🎉
 
 - Toolbar for New tab view [`1.18.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.18.1)
-- Open individual toolbars with a command [`1.18.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.18.1)
+- Commands for individual toolbars [`1.18.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.18.1)
 - Note Toolbar API: Modals [`1.17.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.17.1)
 - Bottom-positioned toolbars [`1.17.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.17.0)
 - Note Toolbar API: Suggesters & Prompts refinements [`1.17.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.17.0)
