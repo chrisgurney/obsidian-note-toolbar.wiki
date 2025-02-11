@@ -47,7 +47,7 @@ Adds a button that floats over your content in the lower left or right corner of
 > [!tip]
 > Use tooltips to add text to in menus, while keeping the toolbar simple, if you would prefer not to use labels. Note that even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.
 
-## Nav bar access (mobile only)
+## Nav bar access (mobile only) 📱
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_bar.png" width="400px"/>
 
@@ -64,6 +64,17 @@ Notes:
 > Adding the toolbar to the nav bar might allow you access to the toolbar from a canvas on mobile (based on where the canvas file is located and your folder mappings).
 
 Read more about [[Navigation bar]] access.
+
+## Editing bar access (mobile only) 📱
+
+On mobile, you can also access the current toolbar from Obsidian's mobile toolbar. Here's how to set it up:
+
+1. **Settings → Toolbar → scroll to the bottom of Manage toolbar options → Add global command**
+2. Select the `Note Toolbar: Open Quick Tools (for current toolbar)` command.
+
+When using that item, it will open a [Quick Tools](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Quick-Tools) window that shows the items in the toolbar associated with the current note.
+
+<img src="https://github.com/user-attachments/assets/6a801ce2-62a8-4930-a880-e1f36f5ee3b7" width="600"/>
 
 ## Hidden
 
