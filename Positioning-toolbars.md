@@ -53,8 +53,8 @@ Adds a button that floats over your content in the lower left or right corner of
 
 Your toolbars are also available from the nav bar (ribbon) on mobile. To add Note Toolbar to your navigation bar:
 
-1. In the mobile app, go to Obsidian settings: `Appearance > Ribbon menu > Manage`
-2. Set the `Quick access ribbon item` to `Note Toolbar`.
+1. In the mobile app, go to Obsidian settings: **Appearance → Ribbon menu → Manage**
+2. Set the **Quick access ribbon item** to **Note Toolbar**.
 
 Notes: 
 - Items completely hidden on mobile will _not_ appear in this menu.
