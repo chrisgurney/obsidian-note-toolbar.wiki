@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Edit items via right-click
+- Edit items via right-click (long-press on mobile)
 - Default item for floating buttons
 
 ## Planned ✏️
