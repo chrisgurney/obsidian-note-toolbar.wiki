@@ -6,8 +6,6 @@ Choose the position of the toolbar, on desktop and mobile (i.e., phone and table
 > [!note]
 > Positioning items left/right/center within a toolbar are done when [[styling toolbars]].
 
-[[Top (fixed)|#Top (fixed)]]
-
 ## Top (fixed)
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_top_fixed.gif" width="600"/>
