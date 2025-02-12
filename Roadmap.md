@@ -25,7 +25,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 - Onboarding experience improvements
 - [Datacore ↗](https://github.com/blacksmithgu/datacore) support (_though I'm not sure what this will look like, yet_)
 - Note Toolbar API
-  - APIs for interacting with the toolbar ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/233))
+  - APIs for interacting with toolbars and items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/233))
   - More UI Components (_to compliment what was introduced [so far](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-API)_)
   - Potentially other ideas from ([this discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 
