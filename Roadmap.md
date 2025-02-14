@@ -8,6 +8,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 - Edit items via right-click (long-press on mobile) [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.19-beta-01)
 - Default item for floating buttons [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.19-beta-01)
+- Settings improvements [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.19-beta-01)
 
 ## Planned ✏️
 
