@@ -8,7 +8,7 @@ Install and enable the [Templater plugin ↗](https://obsidian.md/plugins?id=tem
 
 Use Templater commands in labels, tooltips, and URIs, to create dynamic toolbars.
 
-For example, set your label to `<%tp.date.now("MMM Do")%>` to show today's date.
+For example, set your label to `<%tp.date.now("MMM Do")%>` to show today's date. Alternately use this syntax: `{{tp: tp.date.now("MMM Do")}}`
 
 Note that the _entire_ label/tooltip/URI must start with a `<%` and end with a `%>`. If you wish to include a fixed string as part of the output, the expression must output that string.
 
