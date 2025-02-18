@@ -11,8 +11,10 @@ The following variables are supported within labels, tooltips, and URIs:
 
 | Variable | What it is |
 | --- | --- |
+| `{{dv: ... }}` | Dataview expression (or you can use Dataview's prefix, which defaults to `=`). |
 | `{{note_title}}` | The name of the current note, without the file extension. |
 | `{{prop_NAME}}` | Property in the current note with the given name. e.g., if you have a property called "date" use `{{prop_date}}` Notes:  If the property does not exist, the variable will be blank. List properties become comma-separated lists. |
+| `{{tp: ... }}` | Templater expression (or you can use Templater tags: `<%` and `%>`). |
 
 Notes:
 
