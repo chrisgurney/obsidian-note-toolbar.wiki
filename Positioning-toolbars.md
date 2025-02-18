@@ -54,7 +54,7 @@ Notes:
 Set a **Floating button default item** to show an item which will execute when clicked/tapped. To get access to the toolbar's items, right-click on the button (or long-press on mobile).
 
 > [!tip]
-> Consider using this with a floating button in the ["New tab" view](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Defining-where-to-show-toolbars#show-a-toolbar-in-the-new-tab-view) and scripting, to create a convenient launching point for your vault.
+> Consider using this with a floating button in the [["New tab" view|Defining-where-to-show-toolbars#show-a-toolbar-in-the-new-tab-view]] and scripting, to create a convenient launching point for your vault.
 
 Notes:
 
