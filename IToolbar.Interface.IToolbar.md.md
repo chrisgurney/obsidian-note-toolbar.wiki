@@ -1,5 +1,3 @@
-[obsidian-note-toolbar](index.md) / [IToolbar](IToolbar.md) / IToolbar
-
 Toolbar API.
 
 ## Properties
