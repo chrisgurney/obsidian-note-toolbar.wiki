@@ -36,7 +36,7 @@ Limitations / Known issues:
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_mobile_floating_button.gif" width="400px"/>
 
-Adds a button that floats over your content in the lower left or right corner of the editor. When clicked it displays a menu containing the items in your toolbar. Alternately, you can set a **Floating button default item** to show which will execute that item when clicked/tapped. To get access to the toolbar's items, right-click on the button (or long-press on mobile).
+Adds a button that floats over your content in the lower left or right corner of the editor. When clicked it displays a menu containing the items in your toolbar. 
 
 Notes:
 
@@ -44,10 +44,22 @@ Notes:
 - Make adjustments to the button with the [[Style Settings plugin|Style Settings plugin support]], including the precise position of the button.
 - How toolbar items are shown in the "toolbar menu":
   - Each item in the menu consists of the item’s icon, the label, or if the label’s blank, the tooltip.
-  - Optionally display a link to the toolbar's configuration in the menu, to more easily make changes.
+  - Remember that the **Show "Edit toolbar" link in toolbar menus** setting can be enabled to add an item to edit the toolbar, if needed.
 
 > [!tip]
 > Use tooltips to add text to in menus, while keeping the toolbar simple, if you would prefer not to use labels. Note that even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.
+
+### Floating button default item
+
+Set a **Floating button default item** to show an item which will execute when clicked/tapped. To get access to the toolbar's items, right-click on the button (or long-press on mobile).
+
+> 💡 Tip: Consider using this with a floating button in the ["New tab" view](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Defining-where-to-show-toolbars#show-a-toolbar-in-the-new-tab-view) and scripting, to create a convenient launching point for your vault.
+
+Notes:
+
+- The setting appears only when a floating button position is set for either the desktop or mobile.
+- The icon for the item will be shown if one is set, otherwise it will use the toolbar's icon.
+- Remember that the **Show "Edit toolbar" link in toolbar menus** setting can be enabled to add an item to edit the toolbar, if needed.
 
 ## Nav bar access (mobile only) 📱
 
