@@ -1,4 +1,4 @@
-After setting a Name for the toolbar, in the **Items** section, click the `+ Add toolbar item` button to start to add items to it.
+After setting a Name for the toolbar, in the **Items** section, click the **+ Add toolbar item** button to start to add items to it.
 
 Alternately import items by [[importing callout markdown|Creating-toolbars-from-callouts]] using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/>.
 
