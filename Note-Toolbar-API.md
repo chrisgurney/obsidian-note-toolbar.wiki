@@ -1,7 +1,5 @@
 The first Note Toolbar APIs allow you to show suggesters, prompts, and modals, enabling Dataview JS, JS Engine, or Templater scripts to ask for information, or to show helpful text.
 
-[Test](Toolbar.Class.Toolbar.md)
-
 Using the `ntb` object, below are the functions that can be called in scripts that are [executed from Note Toolbar items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts).
 
 >[!warning]
