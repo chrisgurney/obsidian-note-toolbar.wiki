@@ -22,7 +22,7 @@ Features that are supported in callouts are shown below. Read more about [[Note 
 | Name | ✅ | |
 | Position | ❌ | |
 | Separators | ✅ | Becomes `<hr/>`. |
-| Scripts | ❌ | [Scripts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts) are _not yet supported_ when sharing, copying as callout, or when importing callouts with script items. Callouts do not yet execute scripts. |
+| Scripts | ✅* | [Scripts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts) are supported when sharing, copying as callout, and when importing callouts with script items. Callouts can execute scripts. Expressions used in labels, tooltips, and URIs are _not_ resolved and are left as-is, shown in a variable (e.g., `{{dv: ... }}`) notation. |
 | Styles | ✅* | Custom styles are _not_ included. |
 | Tooltips | ❌* | Callouts can't use tooltips. They're output as comments, which serves as a reference, but also allows tooltips to be imported as part of the callout. |
 | URIs | ✅ | |
