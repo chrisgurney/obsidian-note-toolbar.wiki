@@ -1,4 +1,4 @@
-_This documentation is for version 1.18._
+_This documentation is for version 1.19._
 
 The first Note Toolbar APIs allow you basic toolbar access, and to show UI (suggesters, prompts, and modals). The latter enables Dataview JS, JS Engine, or Templater scripts to ask for information, or to show helpful text.
 
