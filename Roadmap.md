@@ -30,8 +30,9 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
-- Edit items via right-click (long-press on mobile) [`1.19.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.19.1)
+- Edit items via toolbar context menu [`1.19.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.19.1)
 - Default item for floating buttons [`1.19.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.19.1)
+- Canvas support [`1.19.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.19.1)
 - Toolbar for New tab view [`1.18.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.18.1)
 - Commands for individual toolbars [`1.18.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.18.1)
 - Note Toolbar API: Modals [`1.17.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.17.1)
