@@ -19,7 +19,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 - Multiple toolbars in one note
 - Expandable Mappings Settings UX (_required to do the below_)
 - Finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
-  - For other file types, including canvases ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/104))
+  - For other file types ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/104))
   - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
     - Note: This can sort of be accomplished today by changing the `notetoolbar` property to tags in settings, assuming you name your toolbars according to your tags.
   - `File Pattern` mapping type, so that those who name their folders based on dates for example (e.g., daily notes are in 2024/06) will be able to map a toolbar to a regular expression pattern.
