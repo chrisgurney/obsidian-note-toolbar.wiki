@@ -75,7 +75,7 @@ Notes:
 - You can change the icon in settings.
 
 > [!tip]
-> Adding the toolbar to the nav bar might allow you access to the toolbar from a canvas on mobile (based on where the canvas file is located and your folder mappings).
+> Adding the toolbar to the nav bar might be a clean option to access your toolbar from a canvas on mobile (based on where the canvas file is located and your folder mappings).
 
 Read more about [[Navigation bar]] access.
 
