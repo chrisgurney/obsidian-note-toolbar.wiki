@@ -1,10 +1,12 @@
+[obsidian-note-toolbar](index.md) / [IToolbar](IToolbar.md) / IToolbar
+
 Toolbar API.
 
 ## Properties
 
-### id
+### id?
 
-> **id**: `string`
+> `optional` **id**: `string`
 
 Unique identifier for the toolbar.
 
@@ -21,3 +23,31 @@ Exports this toolbar to a [Note Toolbar callout](https://github.com/chrisgurney/
 `Promise`\<`null` \| `string`\>
 
 Toolbar as a callout or `null` if the toolbar is undefined.
+
+#### Example
+
+```ts
+const toolbars = ntb.getToolbars();
+for (let toolbar of toolbars) {
+    console.log(`\n## ${toolbar.getName()}\n\n`);
+    console.log(await toolbar.export());
+}
+```
+
+#### See
+
+`NtbExport.js` in the [examples/Scripts folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts).
+
+***
+
+### getName()
+
+> **getName**(): `undefined` \| `string`
+
+Gets the name of this toolbar.
+
+#### Returns
+
+`undefined` \| `string`
+
+Name of the toolbar or `undefined` if the toolbar is invalid.
