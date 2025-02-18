@@ -1,15 +1,18 @@
-The first Note Toolbar APIs allow you to show suggesters, prompts, and modals, enabling Dataview JS, JS Engine, or Templater scripts to ask for information, or to show helpful text.
+The first Note Toolbar APIs allow you basic toolbar access, and to show UI (suggesters, prompts, and modals). The latter enables Dataview JS, JS Engine, or Templater scripts to ask for information, or to show helpful text.
 
 Using the `ntb` object, below are the functions that can be called in scripts that are [executed from Note Toolbar items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts).
 
->[!warning]
-> Documentation is for version [v1.17](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/218).
-> 
+> [!warning]
 > This API is considered BETA, until more functions are added in the future (e.g., manipulating toolbars, and other UI components) and I consider naming and organization of the methods available. Functions may change.
-> 
-> I would appreciate your feedback, which you can leave on the [release announcement](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/218).
+> I would appreciate your feedback, which you can leave in [the discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
 
----
+## Type Parameters
+
+| Type Parameter |
+| ------ |
+| `T` |
+
+## Properties
 
 ### clipboard()
 
@@ -31,6 +34,20 @@ const value = await ntb.clipboard();
 
 new Notice(value);
 ```
+
+***
+
+### getToolbars()
+
+> **getToolbars**: () => [`IToolbar`](IToolbar.Interface.IToolbar.md)[]
+
+Gets all toolbars.
+
+#### Returns
+
+[`IToolbar`](IToolbar.Interface.IToolbar.md)[]
+
+All toolbars.
 
 ***
 
