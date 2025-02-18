@@ -36,13 +36,15 @@ Limitations / Known issues:
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_mobile_floating_button.gif" width="400px"/>
 
-Adds a button that floats over your content in the lower left or right corner of the editor. 
+Adds a button that floats over your content in the lower left or right corner of the editor. When clicked it displays a menu containing the items in your toolbar. Alternately, you can set a **Floating button default item** to show which will execute that item when clicked/tapped. To get access to the toolbar's items, right-click on the button (or long-press on mobile).
 
+Notes:
+
+- Change the toolbar icon in settings.
 - Make adjustments to the button with the [[Style Settings plugin|Style Settings plugin support]], including the precise position of the button.
-- Change the icon in settings.
-- Optionally display a link to the toolbar's configuration in the menu, to more easily make changes.
 - How toolbar items are shown in the "toolbar menu":
   - Each item in the menu consists of the item’s icon, the label, or if the label’s blank, the tooltip.
+  - Optionally display a link to the toolbar's configuration in the menu, to more easily make changes.
 
 > [!tip]
 > Use tooltips to add text to in menus, while keeping the toolbar simple, if you would prefer not to use labels. Note that even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.
