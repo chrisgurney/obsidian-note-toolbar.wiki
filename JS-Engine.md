@@ -3,6 +3,12 @@ Install and enable the [JS Engine plugin ↗](https://obsidian.md/plugins?id=js-
 > [!tip]
 > Example scripts that work with Note Toolbar can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
 
+## Use JavaScript expressions in any toolbar item
+
+Use JavaScript expressions in labels, tooltips, and URIs, to create dynamic toolbars.
+
+For example, set your label to `{{jse: return app.workspace.activeEditor.file.basename}}` to show the file's name, right in your toolbar.
+
 ## Functions available
 
 After creating a new `JS Engine` toolbar item, select from one of the below functions.
