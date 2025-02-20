@@ -47,12 +47,15 @@ Drag a mapping up or down to change where it is in the list.
 
 Enable the **Show toolbar in canvas files** setting to show mapped toolbars in canvases. Disabled by default.
 
+- Any references to properties in variables or script expressions won't work.
+- Toolbars in the `Below Properties` position are shown at the Top instead.
+
 ## Show a toolbar in New tab view
 
 Enable **Show toolbar in New tab view** then select a toolbar to display in the _New tab_ view.
 
 - Any references to files or properties in variables or script expressions won't work.
-- Toolbars in the `Below Properties` position, are shown at the Top instead.
+- Toolbars in the `Below Properties` position are shown at the Top instead.
 - Supports the [Home Tab ↗](https://github.com/olrenso/obsidian-home-tab) and [Beautitab ↗](https://github.com/andrewmcgivery/obsidian-beautitab) plugins.
 
 ### Read Next: [[Note Toolbar Callouts]]
