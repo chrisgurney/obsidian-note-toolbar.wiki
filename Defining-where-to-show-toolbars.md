@@ -43,7 +43,11 @@ The order in which mappings are listed here matters:
 
 Drag a mapping up or down to change where it is in the list.
 
-## Show a toolbar in the New tab view
+## Show toolbars in canvas files
+
+Enable the **Show toolbar in canvas files** setting to show mapped toolbars in canvases. Disabled by default.
+
+## Show a toolbar in New tab view
 
 Enable **Show toolbar in New tab view** then select a toolbar to display in the _New tab_ view.
 
