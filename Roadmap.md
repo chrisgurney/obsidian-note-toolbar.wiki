@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Support for other file types (`In beta`)[https://github.com/chrisgurney/obsidian-note-toolbar/discussions/246]
+- Support for other file types [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/246)
 
 ## Planned ✏️
 
