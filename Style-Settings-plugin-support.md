@@ -28,6 +28,7 @@ Styles are grouped under these headings in the Style Settings plugin:
   - When `Position = Below Properties` note content will be able to show through the toolbar, as the toolbar floats above it.
   - When `Position = Top` the toolbar is inserted underneath the tab's header. In this case, unfortunately it's not possible to have a transparent background.
 - Set the floating button's position to the top by setting the Y position on mobile to a smaller number, e.g., `20` works on an iPhone 15.
+- To be able to style menus, make sure this setting is _disabled_ in Obsidian's settings: **Appearance → Advanced → Native menus**
 - To reset all changes, at the top to the right of "Note Toolbar" click the 🔄 icon (`Reset all settings to default`).
   - ⚠️ Note that it's not possible in that plugin to reset each color/style to the theme's styles, so you'll need to reset everything (or set the style).
 
