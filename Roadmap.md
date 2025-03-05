@@ -26,7 +26,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 - Note Toolbar API
   - APIs for interacting with toolbars and items ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/233))
   - More UI Components (_to compliment what was introduced [so far](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-API)_)
-  - Potentially other ideas from ([this discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
+  - Potentially other ideas (from [this discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/110))
 
 ## Released 🎉
 
