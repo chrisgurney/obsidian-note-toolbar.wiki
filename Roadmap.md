@@ -7,7 +7,6 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 ## In Development 👨‍💻
 
 - Ready-to-use script library
-- TBD
 
 ## Planned ✏️
 
