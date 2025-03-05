@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Support for other file types [`In beta`](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/246)
+- TBD
 
 ## Planned ✏️
 
@@ -30,6 +30,9 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
+- Swap toolbars via toolbar context menu [`1.20.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.20.0)
+- Support for Audio, Images, PDF, and Video [`1.20.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.20.0)
+- Commands for individual items [`1.20.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.20.0)
 - Edit items via toolbar context menu [`1.19.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.19.1)
 - Default item for floating buttons [`1.19.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.19.1)
 - Canvas support [`1.19.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.19.1)
