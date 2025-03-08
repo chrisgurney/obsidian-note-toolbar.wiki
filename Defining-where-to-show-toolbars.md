@@ -48,7 +48,7 @@ Drag a mapping up or down to change where it is in the list.
 
 ## Show toolbars in other files and views
 
-Open the **Show toolbars in other views** heading to add mapped toolbars to audio, images, PDF, and video files, as well as canvases, the File menu, and New tab view.
+Open the **Show toolbars in other views** heading to add mapped toolbars to audio, images, PDF, and video files, as well as canvases, the File menu, and the New tab view.
 
 Notes:
 
