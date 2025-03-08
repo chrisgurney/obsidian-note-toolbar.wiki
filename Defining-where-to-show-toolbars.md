@@ -17,7 +17,7 @@ Set the `notetoolbar` property on any note with the name of the toolbar you want
 Change the name of the property to use by by changing the `Property` setting.
 
 >[!tip]
-> While a note is open, right-click on a toolbar (long-press on mobile) to show an option to swap the toolbar with another you can then choose.
+> While a note is open, right-click on a toolbar (long-press on mobile) and select **Swap toolbar...*** to swap the current toolbar with another you can choose.
 
 If you prefer not to use properties, try Folder Mappings. (This property always overrides folder mappings.)
 
