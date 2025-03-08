@@ -17,7 +17,7 @@ Notes
 
 - Hotkeys assigned to toolbar or item commands will show in the toolbar and item lists in settings respectively, in item tooltips, and in menus. (Only the first mapped hotkey is shown.)
 - For items:
-  - If the label and tooltip are empty, you won't be able to add the item.
+  - If the label and tooltip are empty, you won't be able to add the item, or it will be removed.
   - If the label uses variables or expressions, the tooltip will be used instead; if the tooltip's empty, or also has variables, the command won't be able to be added.
 
 ## Keyboard accessibility
