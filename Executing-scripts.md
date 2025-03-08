@@ -57,5 +57,22 @@ _I may replace this feature with inserting content directly into the callout. I�
 
 Errors with scripts are returned as results where possible (e.g., as a summary at the cursor, or in Output callouts), and/or reported to the development console.
 
+## Accessing toolbars from scripts
+
+See the [[Note Toolbar API]] for methods to show helpful UI such as suggesters and modals (including from Dataview and JS Engine scripts).
+
+>[!note]
+> While you can also directly access Note Toolbar's settings, or toolbar items via the DOM, be aware that these are subject to change and may break your scripts. The API will be the official way to access and change information about toolbars, and will evolve over time.
+
+### Copy developer ID for items
+
+Using the menu on items, you can copy the unique identifier (UUID) for any toolbar item to the clipboard, so that in code you can target the item and make changes to it.
+
+Once you have the ID, you can fetch the HTML element. As an example:
+
+```js
+activeDocument.getElementById('112c7ed3-d5c2-4750-b95d-75bc84e23513');
+```
+
 ### Learn More: [[Dataview]] • [[JS Engine]] • [[Templater]]
 ### Read Next: [[Other settings]]
