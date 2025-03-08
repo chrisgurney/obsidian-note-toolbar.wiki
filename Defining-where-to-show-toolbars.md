@@ -46,20 +46,15 @@ The order in which mappings are listed here matters:
 
 Drag a mapping up or down to change where it is in the list.
 
-## Show toolbars in canvas files
+## Show toolbars in other files and views
 
-Enable the **Show toolbar in canvas files** setting to show mapped toolbars in canvases. Disabled by default.
+Open the **Show toolbars in other views** heading to add mapped toolbars to audio, images, PDF, and video files, as well as canvases, the File menu, and New tab view.
 
-- Any references to properties in variables or script expressions won't work.
-- Toolbars in the `Below Properties` position are shown at the Top instead.
+Notes:
 
-## Show a toolbar in New tab view
-
-Enable **Show toolbar in New tab view** then select a toolbar to display in the _New tab_ view.
-
-- Any references to files or properties in variables or script expressions won't work.
-- Toolbars in the `Below Properties` position are shown at the Top instead.
-- Supports the [Home Tab ↗](https://github.com/olrenso/obsidian-home-tab) and [Beautitab ↗](https://github.com/andrewmcgivery/obsidian-beautitab) plugins.
+- Any references to properties in variables or script expressions won't work, as these file types don't have properties.
+- In all of these file types, toolbars in the `Below Properties` position are shown at the Top position instead.
+- New tab view: Supports the [Home Tab ↗](https://github.com/olrenso/obsidian-home-tab) and [Beautitab ↗](https://github.com/andrewmcgivery/obsidian-beautitab) plugins.
 
 ## Swap toolbars
 
