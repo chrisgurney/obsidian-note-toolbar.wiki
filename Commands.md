@@ -3,6 +3,23 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 > [!tip]
 > Assign a keyboard shortcut to any of these commands in Obsidian, via _Settings > Hotkeys_, or add them to any toolbar directly. Use [[Note Toolbar URIs]] to execute them from [[Note Toolbar Callouts]].
 
+## For items and toolbars
+
+Add a command for any toolbar or item you would like to execute from the command palette or a hotkey.
+
+For toolbars, toggle the **Add toolbar command** setting in the toolbar's settings to enable the command.
+
+For items, use the item action menu to add the command.
+
+<img src="https://github.com/user-attachments/assets/ddcf0e37-c5ec-4f66-bdc9-71979e8ae92f" width="600"/>
+
+Notes
+
+- Hotkeys assigned to toolbar or item commands will show in the toolbar and item lists in settings respectively, in item tooltips, and in menus. (Only the first mapped hotkey is shown.)
+- For items:
+  - If the label and tooltip are empty, you won't be able to add the item.
+  - If the label uses variables or expressions, the tooltip will be used instead; if the tooltip's empty, or also has variables, the command won't be able to be added.
+
 ## Keyboard accessibility
 
 ### `Focus`
