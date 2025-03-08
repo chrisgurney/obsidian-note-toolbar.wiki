@@ -5,7 +5,7 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 
 ## For items and toolbars
 
-Add a command for any toolbar or item you would like to execute from the command palette or a hotkey.
+Add a command for any toolbar you would like to open (in a [[Quick Tools]] window) or for any item you would like to execute.
 
 For toolbars, toggle the **Add toolbar command** setting in the toolbar's settings to enable the command.
 
