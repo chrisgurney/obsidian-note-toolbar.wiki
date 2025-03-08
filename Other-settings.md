@@ -1,6 +1,6 @@
 This page covers features and settings that aren't categorized elsewhere. 
 
-## Show toolbar for the linked note in the File menu
+## Show toolbar in other files and views → File menu
 
 When the **Show toolbar for the linked note in the File menu** setting is enabled (under _Note Toolbar settings → Other_), when right-clicking on an internal link, the toolbar for the linked note is accessible in Obsidian's File menu.
 
