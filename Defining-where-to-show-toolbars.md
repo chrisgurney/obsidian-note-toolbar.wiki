@@ -50,14 +50,12 @@ Drag a mapping up or down to change where it is in the list.
 
 Open the **Show toolbars in other views** heading to add mapped toolbars to audio, images, PDF, and video files, as well as canvases, the File menu, and New tab view.
 
-Notes for all file types:
+Notes:
 
 - Any references to properties in variables or script expressions won't work, as these file types don't have properties.
 - In all of these file types, toolbars in the `Below Properties` position are shown at the Top position instead.
-- File menu:
-  - See the [[Other settings]] page for details on how this works.
-- New tab view:
-  - Supports the [Home Tab ↗](https://github.com/olrenso/obsidian-home-tab) and [Beautitab ↗](https://github.com/andrewmcgivery/obsidian-beautitab) plugins.
+- File menu option: See the [[Other settings]] page for details on how this works.
+- New tab view option: Supports the [Home Tab ↗](https://github.com/olrenso/obsidian-home-tab) and [Beautitab ↗](https://github.com/andrewmcgivery/obsidian-beautitab) plugins.
 
 ## Swap toolbars
 
