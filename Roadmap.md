@@ -29,7 +29,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
-- Swap toolbars via toolbar context menu [`1.20.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.20.0)
+- Swap toolbars via menu [`1.20.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.20.0)
 - Support for Audio, Images, PDF, and Video [`1.20.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.20.0)
 - Commands for individual items [`1.20.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.20.0)
 - Edit items via toolbar context menu [`1.19.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.19.1)
