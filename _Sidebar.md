@@ -22,7 +22,7 @@
   - [[Dataview]]
   - [[JS Engine]]
   - [[Templater]]
-  - [[Note Toolbar API]]
+- [[Note Toolbar API]]
 - [[Other settings]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
