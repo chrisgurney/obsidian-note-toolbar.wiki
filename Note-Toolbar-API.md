@@ -1,5 +1,5 @@
 > [!note]
-> This documentation is for version `1.19`.
+> This documentation is for version `1.21`.
 
 The first Note Toolbar APIs allow you basic toolbar access, and to show UI (suggesters, prompts, and modals). The latter enables Dataview JS, JS Engine, or Templater scripts to ask for information, or to show helpful text.
 
@@ -8,6 +8,12 @@ Using the `ntb` object, below are the functions that can be called in scripts th
 > [!warning]
 > This API is considered BETA, until more functions are added in the future (e.g., manipulating toolbars, and other UI components) and I consider naming and organization of the methods available. Functions may change.
 > I would appreciate your feedback, which you can leave in [the discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
+
+## Type Parameters
+
+| Type Parameter |
+| ------ |
+| `T` |
 
 ## Properties
 
@@ -31,6 +37,44 @@ const value = await ntb.clipboard();
 
 new Notice(value);
 ```
+
+***
+
+### getActiveItem()
+
+> **getActiveItem**: () => `undefined` \| [`IItem`](IItem.Interface.IItem.md)
+
+Gets the active (last activated) toolbar item.
+
+#### Returns
+
+`undefined` \| [`IItem`](IItem.Interface.IItem.md)
+
+The active (last activated) item.
+
+#### Remarks
+
+This does not work with Note Toolbar Callouts.
+
+***
+
+### getItem()
+
+> **getItem**: (`id`) => `undefined` \| [`IItem`](IItem.Interface.IItem.md)
+
+Gets an item by its ID, if it exists.
+
+#### Parameters
+
+| Parameter | Type |
+| ------ | ------ |
+| `id` | `string` |
+
+#### Returns
+
+`undefined` \| [`IItem`](IItem.Interface.IItem.md)
+
+The item, or undefined.
 
 ***
 
@@ -194,3 +238,23 @@ new Notice(selectedKey);
 #### See
 
 `NtbSuggester.js` in the [examples/Scripts folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts).
+
+***
+
+### t
+
+> **t**: `string`
+
+This is the [i18next translation function](https://www.i18next.com/translation-function/essentials), scoped to Note Toolbar's localized strings.
+
+#### Example
+
+```ts
+// shows "Copied to clipboard" if the language is English, or in another langauge if the translation exists
+new Notice(ntb.t('api.msg.clipboard-copied'));
+```
+
+#### See
+
+ - For usage, see the [i18next documentation](https://www.i18next.com/translation-function/essentials).
+ - `en.json` and other translations in the [src/I18n folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/src/I18n).
