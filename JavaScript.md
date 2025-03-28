@@ -7,3 +7,6 @@ Support for executing JavaScript is built-in to Note Toolbar. (Though consider t
 
 TBD
 
+# Functions available
+
+After creating a new JavaScript toolbar item, select from one of the below functions.
