@@ -13,7 +13,7 @@ For example, set your label to `{{jse: return app.workspace.activeEditor.file.ba
 
 After creating a new `JS Engine` toolbar item, select from one of the below functions.
 
-### `Execute`
+### `Execute JavaScript file`
 - Executes the provided script, optionally putting output in the provided Output callout. File path should be relative to your vault's root.
 - Uses the `internal.executeFile` API method.
 
