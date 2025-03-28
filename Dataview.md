@@ -26,7 +26,7 @@ FROM "SomeFolder"
 SORT file.mtime DESC
 ```
 
-### `Execute script`
+### `Execute JavaScript file`
 - Executes the provided script file, much like `dv.view()` (but missing the CSS features).
 - Parameters can be passed in JSON format, e.g., `"name": "Chris"`
 
