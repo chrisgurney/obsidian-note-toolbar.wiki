@@ -10,3 +10,18 @@ TBD
 ## Functions available
 
 After creating a new `JavaScript` toolbar item, select from one of the below functions.
+
+### `Execute JavaScript file`
+- Executes the provided script, optionally putting output in the provided Output callout. File path should be relative to your vault's root.
+
+_JavaScript file example:_
+```javascript
+console.log("👋 Hello console!");
+new Notice("👋 Hello notice!");
+return "👋 Hello note!";
+```
+
+_JavaScript file with markdown rendering:_
+```javascript
+return '*test*'; // must use Output callout ID for this to render into
+```
