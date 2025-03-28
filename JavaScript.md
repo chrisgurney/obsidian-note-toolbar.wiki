@@ -34,3 +34,15 @@ _JavaScript file with markdown rendering:_
 ```javascript
 return '*test*'; // must use Output callout ID for this to render into
 ```
+
+## Note Toolbar Callout support
+
+For Note Toolbar Callouts, use these data attributes:
+
+TBD
+
+## Where does output go, and where are errors reported?
+
+For how output and errors are handled, see [[Executing scripts|Executing scripts#where-does-output-go]].
+
+### Return To: [[Executing scripts]]
