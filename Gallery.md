@@ -2,7 +2,7 @@ The **Note Toolbar Gallery** is a curated list of items that can be added to you
 
 The Gallery is accessed via a button (link on mobile) at the top of Note Toolbar's settings. When adding a new item to the toolbar, Gallery items appear in search results, as well.
 
-The following are currently included:
+The following are currently included. If you have an idea for what you would like to see, please use [this Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8).
 
 ## Daily Notes
 
