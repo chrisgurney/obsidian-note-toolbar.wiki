@@ -222,7 +222,7 @@ Do more with Obsidian's plugins.
 | Version history | View the version history for the current file. |
 | Create/Edit task | Create a new task. |
 
-## Need help? 🛟
+# Need help? 🛟
 
 If you're having an issue with a particular plugin, please refer to their help documentation.
 
