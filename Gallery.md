@@ -6,10 +6,10 @@ Open the Gallery via a button (link on mobile) at the top of Note Toolbar's sett
 
 ## What's in the Gallery?
 
-The following are currently included.
+Below is what is currently included.
 
-- If you have an idea for what you would like to see, please use [this Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8).
-- If you're having an issue with a particular plugin, please refer to their help documentation.
+> If you have an idea for what you would like to see, please use [this Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8).
+> If you're having an issue with a particular plugin, please refer to their help documentation.
 
 ### Daily Notes
 
