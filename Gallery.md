@@ -6,7 +6,7 @@ Open the Gallery via a button (link on mobile) at the top of Note Toolbar's sett
 
 ## What's in the Gallery?
 
-See below is what is currently included.
+See below for the items that are currently available, grouped by category.
 
 > If you have an idea for what you would like to see in the Gallery, please use [this Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8). If you're having an issue with a particular plugin, please refer to their help documentation.
 
