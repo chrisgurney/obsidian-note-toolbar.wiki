@@ -4,6 +4,8 @@ Open the Gallery via a button (link on mobile) at the top of Note Toolbar's sett
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/refs/heads/master/docs/images/gallery.png" width="700"/>
 
+## What's in the Gallery?
+
 The following are currently included. If you have an idea for what you would like to see, please use [this Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8).
 
 ## Daily Notes
