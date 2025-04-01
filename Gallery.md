@@ -6,7 +6,10 @@ Open the Gallery via a button (link on mobile) at the top of Note Toolbar's sett
 
 ## What's in the Gallery?
 
-The following are currently included. If you have an idea for what you would like to see, please use [this Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8).
+The following are currently included.
+
+- If you have an idea for what you would like to see, please use [this Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8).
+- If you're having an issue with a particular plugin, please refer to their help documentation.
 
 ### Daily Notes
 
@@ -223,9 +226,3 @@ Do more with Obsidian's plugins.
 | --- | --- |
 | Version history | View the version history for the current file. |
 | Create/Edit task | Create a new task. |
-
-## Need help? 🛟
-
-If you're having an issue with a particular plugin, please refer to their help documentation.
-
-Otherwise, [ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) or [request a feature](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas)! If you run into something that looks like a bug, please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues).
