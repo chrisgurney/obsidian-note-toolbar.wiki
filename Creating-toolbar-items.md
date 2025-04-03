@@ -7,7 +7,7 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 > [!tip]
 > Directly on the toolbar you can also right-click (long press on mobile) to:
 > - _Add item_, to add a new or existing item where you clicked/tapped; or
-> - _Edit item_ to make changes to an existing item.
+> - _Edit item_, to make changes to an existing item.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_edit_toolbar_item.png" title="Edit Toolbar item form, showing icon, label, tooltip, type, and visibility controls" width="800"/>
 
