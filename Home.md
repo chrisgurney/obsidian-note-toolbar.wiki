@@ -35,7 +35,7 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
 
 # Gallery
 
-The [[**Note Toolbar Gallery**|Gallery]] is a curated list of 100+ items that can be added to your toolbars _in just one (or two) clicks_. The gallery includes pre-made items that use Obsidian's commands, but also plenty of helpful tools that Obsidian does not provide out of the box.
+The **[[Note Toolbar Gallery|Gallery]]** is a curated list of 100+ items that can be added to your toolbars _in just one (or two) clicks_. The gallery includes pre-made items that use Obsidian's commands, but also plenty of helpful tools that Obsidian does not provide out of the box.
 
 Open the [[Gallery]] via a button (or link on mobile) at the top of Note Toolbar's settings. When adding a new item to the toolbar, Gallery items appear in search results, as well.
 
