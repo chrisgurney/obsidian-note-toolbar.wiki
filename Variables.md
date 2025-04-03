@@ -5,7 +5,7 @@ Variables let you substitute the note's title or properties into labels, tooltip
 > [!tip]
 > Tooltips, labels, and URIs also support the use of [[Dataview]] expressions, and [[Templater]] commands, if you need even more dynamic values in your toolbars like dates.
 
-### Supported variables
+## Supported variables
 
 The following variables are supported within labels, tooltips, and URIs:
 
@@ -35,7 +35,7 @@ If your property is called `url` and `url` = `google.com` then:
   - add the protocol in the toolbar item:`https://{{prop_url}}` or 
   - put the `https://` in the property itself: i.e., `url` = `https://google.com`
 
-### Encoding variables
+## Encoding variables
 
 All variables (except for scripts) support an `encode:` prefix, which, if added to a variable encodes that variable using `encodeURIComponent()`.
 
@@ -44,7 +44,7 @@ For example, here's a URI for **Open in VS Code** -- available in the [[Gallery]
 vscode://file/{{encode:vault_path}}%2F{{encode:file_path}}
 ```
 
-### Demo
+## Demo
 
 ![CleanShot 2024-07-03 at 15 36 29](https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/d885e41e-c829-463c-a181-a29ab8e03ff7)
 
