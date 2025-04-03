@@ -1,3 +1,9 @@
+As of version `1.21`, Note Toolbar now includes a built-in [[Gallery]] which features 100+ items that can be added in one click/tap.
+
+Below is an archive of the old Examples and ideas that could be added/imported in batch. [[The Gallery|Gallery]] features all of these, and more. [[Give it a try!|Gallery]]
+
+---
+
 Here are some ideas on how to use Note Toolbar.
 
 Review the markdown at the bottom of each example to see what each icon does. All use built-in commands, unless otherwise mentioned.
