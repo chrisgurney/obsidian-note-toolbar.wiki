@@ -40,7 +40,7 @@ return '*test*'; // must use Output callout ID for this to render into
 For Note Toolbar Callouts, use these data attributes:
 
 |Function|`data-javascript`|`data-src`|`data-expr`|`data-func`|`data-args`|`data-callout`|
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 |Evaluate JavaScript|`evaluate`|_n/a_|expression|_n/a_|_n/a_|callout ID (_optional_)|
 |Execute JavaScript|`exec`|JavaScript filename|_n/a_|_n/a_|_n/a_|callout ID (_optional_)|
 
