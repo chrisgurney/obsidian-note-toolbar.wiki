@@ -6,7 +6,7 @@ The first Note Toolbar APIs allow you basic toolbar access, and to show UI (sugg
 Using the `ntb` object, below are the functions that can be called in scripts that are [executed from Note Toolbar items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts).
 
 > [!warning]
-> While you can also directly access Note Toolbar's settings, or toolbar items, be aware that these are subject to change and may break your scripts. The API will be the official way to access and change information about toolbars, and will evolve over time.
+> While you can also directly access Note Toolbar's settings or toolbar items if you know how, be aware that these are subject to change and may break your scripts. The API will be the official way to access and change information about toolbars, and will evolve over time.
 
 > [!warning]
 > This API is considered BETA, until more functions are added in the future (e.g., manipulating toolbars, and other UI components) and I consider naming and organization of the methods available. Functions may change.
