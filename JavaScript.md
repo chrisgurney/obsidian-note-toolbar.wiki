@@ -39,7 +39,17 @@ return '*test*'; // must use Output callout ID for this to render into
 
 For Note Toolbar Callouts, use these data attributes:
 
-TBD
+|Function|`data-javascript`|`data-src`|`data-func`|`data-args`|`data-callout`|
+|---|---|---|---|---|---|
+|Evaluate JavaScript|`evaluate`|expression|_n/a_|_n/a_|callout ID (_optional_)|
+|Execute JavaScript|`exec`|JavaScript filename|_n/a_|_n/a_|callout ID (_optional_)|
+
+Example:
+
+```markdown
+> [!note-toolbar] JavaScript Toolbar
+> - [Hello World with JavaScript]()<data data-javascript="evaluate" data-src="console.log('Hello world!');"/>
+```
 
 ## Where does output go, and where are errors reported?
 
