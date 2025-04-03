@@ -1,5 +1,5 @@
 > [!important]
-> As of version `1.21`, Note Toolbar now includes a [[built-in Gallery|Gallery]] which features 100+ items that can be added in one click/tap.
+> As of version `1.21`, Note Toolbar includes a [[built-in Gallery|Gallery]] which features 100+ items that can be added in one click/tap.
 
 Below is an archive of the old Examples and ideas that could be added/imported in batch. [[The Gallery|Gallery]] features all of these, and more. [[Give it a try!|Gallery]]
 
