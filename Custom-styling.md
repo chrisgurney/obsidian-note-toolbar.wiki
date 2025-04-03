@@ -1,6 +1,6 @@
 If you're comfortable writing CSS, read on; if not, consider using the [[Style Settings plugin|Style Settings plugin support]] to further style your toolbars.
 
-## Apply styling to all toolbars
+## Apply styling to all toolbars (CSS snippets)
 
 Override any aspect of Note Toolbar's styling with [CSS snippets ↗](https://help.obsidian.md/Extending+Obsidian/CSS+snippets).
 
