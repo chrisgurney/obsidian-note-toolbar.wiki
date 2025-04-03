@@ -14,6 +14,7 @@ It's easy to use the Gallery:
 
 See below for the items that are currently available, grouped by category.
 
+> [!note]
 > If you have an idea for what you would like to see in the Gallery, please use [this Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8). If you're having an issue with a particular plugin, please refer to their help documentation.
 
 ---
