@@ -35,6 +35,8 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 
 After selecting `Commmand`, search for the command to execute when the toolbar item is clicked.
 
+You can also choose where to run the command: in a `New tab` or a `Split pane`. Some commands may override this setting and do their own thing. By default, commands run in the existing tab.
+
 ### Dataview
 
 If the Dataview plugin is installed _and enabled_, after selecting `Dataview` you can configure an item to execute [[Dataview]] queries, expressions, and scripts.
@@ -45,6 +47,8 @@ After selecting `File`, search for any file within your vault, including PDFs an
 
 > [!tip]
 > When clicking on a file item in the toolbar, you can use [these keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
+
+You can also choose where to open files: in a `New tab`, `Split pane`, or `New window`. Use modifier keys to override this setting. By default, files will open in the current tab.
 
 ### Item Group
 
