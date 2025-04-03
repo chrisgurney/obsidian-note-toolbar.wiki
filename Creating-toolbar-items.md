@@ -76,7 +76,9 @@ If the Templater plugin is installed _and enabled_, after selecting `Templater` 
 
 ### URI
 
-URIs, which include URLs, can link to a website or any internal location.
+Link to a website or any internal location using this item type.
+
+Web links are opened in Obsidian's Web Viewer, if this core plugin is enabled; if it's not, the system's default browser will be used instead.
 
 Help on generating URIs for commands: [[How to get a URI with Advanced URI]]
 
