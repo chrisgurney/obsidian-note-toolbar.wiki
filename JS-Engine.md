@@ -7,7 +7,7 @@ Install and enable the [JS Engine plugin ↗](https://obsidian.md/plugins?id=js-
 
 Use JavaScript expressions in labels, tooltips, and URIs, to create dynamic toolbars.
 
-For example, set your label to `{{jse: return app.workspace.activeEditor.file.basename}}` to show the file's name, right in your toolbar.
+For example, set your label to `{{js: return new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}}` to show today's date, right in your toolbar.
 
 ## Functions available
 
