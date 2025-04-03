@@ -18,8 +18,6 @@ Assuming the corresponding plugins are installed and enabled, these item types w
 
 Each type has a number of functions to choose from, each of which behaves differently. Read further on for how output can be handled.
 
-(Under the covers, the API functions noted are wrapped in order to make sure it has the correct parameters and the results are properly returned, and errors are handled consistently. See each of the above pages, for more detail.)
-
 <img src="https://github.com/user-attachments/assets/56225123-145d-4500-aaf1-7b438d299a52" width="600"/>
 
 ## Where does output go?
