@@ -20,6 +20,7 @@
 - [[Sharing toolbars]]
 - [[Executing scripts]]
   - [[Dataview]]
+  - [[JavaScript]]
   - [[JS Engine]]
   - [[Templater]]
 - [[Note Toolbar API]]
