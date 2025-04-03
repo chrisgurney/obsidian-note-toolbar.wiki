@@ -60,9 +60,6 @@ Errors with scripts are returned as results where possible (e.g., as a summary a
 
 See the [[Note Toolbar API]] for methods to update individual toolbar items, or to show helpful UI such as suggesters and modals (including from Dataview and JS Engine scripts).
 
->[!note]
-> While you can also directly access Note Toolbar's settings, or toolbar items, be aware that these are subject to change and may break your scripts. The API will be the official way to access and change information about toolbars, and will evolve over time.
-
 ### Copy developer ID for items
 
 Using the menu on items, you can copy the unique identifier (UUID) for any toolbar item to the clipboard, so that in code you can target the item and make changes to it.
