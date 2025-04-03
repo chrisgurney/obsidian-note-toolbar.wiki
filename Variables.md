@@ -23,7 +23,6 @@ The following variables are supported within labels, tooltips, and URIs:
 Notes:
 
 - If a link with variables resolves to an empty value, then the item will be hidden from the toolbar.
-- Variable values are _not_ [encoded ↗](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent). If this feature is needed, please [let me know ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas).
 
 [Let me know ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas) if you have ideas for variables you would like to see added.
 
@@ -35,6 +34,15 @@ If your property is called `url` and `url` = `google.com` then:
 - To make it a link, either:
   - add the protocol in the toolbar item:`https://{{prop_url}}` or 
   - put the `https://` in the property itself: i.e., `url` = `https://google.com`
+
+### Encoding variables
+
+All variables (except for scripts) support an `encode:` prefix, which, if added to a variable encodes that variable using `encodeURIComponent()`.
+
+For example, here's a URI for **Open in VS Code** -- available in the [[Gallery]] -- using [VS Code's URL handling ↗](https://code.visualstudio.com/docs/configure/command-line#_opening-vs-code-with-urls) to open the current file:
+```
+vscode://file/{{encode:vault_path}}%2F{{encode:file_path}}
+```
 
 ### Demo
 
