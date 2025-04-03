@@ -14,7 +14,7 @@ The following variables are supported within labels, tooltips, and URIs:
 | `{{dv: ... }}` | Dataview expression (or you can use Dataview's prefix, which defaults to `=`).<br/>Example: `{{dv: dateformat(date(today), "MMM d")}}` |
 | `{{file_path}}` | Path to the file, from the root of the vault. |
 | `{{js: ... }}` | JavaScript expression.<br/>Example: `{{js: return new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}}` |
-| `{{jse: ... }}` | JS Engine expression.<br/>Example: `{{jse: return new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}}` |
+| `{{jse: ... }}` | JS Engine expression.<br/>Example: `{{jse: return app.workspace.activeEditor.file.basename}}` |
 | `{{note_title}}` | The name of the current note, without the file extension. |
 | `{{prop_NAME}}` | Property in the current note with the given name. e.g., if you have a property called "date" use `{{prop_date}}` Notes:  If the property does not exist, the variable will be blank. List properties become comma-separated lists. |
 | `{{tp: ... }}` | Templater expression (or you can use Templater tags: `<%` and `%>`).<br/>Example: `{{tp: tp.date.now("MMM Do")}}` |
