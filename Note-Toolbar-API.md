@@ -15,6 +15,7 @@ Using the `ntb` object, below are the functions that can be called in scripts th
 ## Copy developer ID for items
 
 In each item's _More actions..._ menu, use `Copy developer ID` to copy the unique identifier (UUID) for any toolbar item to the clipboard. 
+
 From code you can then target the item and make changes to it. For example:
 
 ```js
