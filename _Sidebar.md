@@ -29,7 +29,8 @@
 - [[Commands]]
 - [[Accessibility]]
 
-[[Examples]]
+[[Gallery]]
+- [[Examples]] 
 - [[Bookmarks]]
 - [[Shell Commands]]
 
