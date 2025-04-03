@@ -58,11 +58,11 @@ export function Hello(engine, args) {
 
 For Note Toolbar Callouts, use these data attributes:
 
-|Function|`data-js-engine`|`data-src`|`data-func`|`data-args`|`data-callout`|
-|---|---|---|---|---|---|
-|Evaluate JavaScript|`evaluate`|expression|_n/a_|_n/a_|callout ID (_optional_)|
-|Execute JavaScript|`exec`|JavaScript filename|_n/a_|_n/a_|callout ID (_optional_)|
-|Import and execute JavaScript|`importExec`|JavaScript filename|function name (_optional_)|arguments (_optional_)|_n/a_|
+|Function|`data-js-engine`|`data-src`|`data-expr`|`data-func`|`data-args`|`data-callout`|
+|---|---|---|---|---|---|---|
+|Evaluate JavaScript|`evaluate`|_n/a_|expression|_n/a_|_n/a_|callout ID (_optional_)|
+|Execute JavaScript|`exec`|JavaScript filename|_n/a_|_n/a_|_n/a_|callout ID (_optional_)|
+|Import and execute JavaScript|`importExec`|JavaScript filename|_n/a_|function name (_optional_)|arguments (_optional_)|_n/a_|
 
 Example:
 
