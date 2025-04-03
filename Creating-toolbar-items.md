@@ -22,7 +22,7 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 | Duplicate this item | Makes a copy of the item. |
 
 > [!tip]
-> Tooltips and labels support use of [[variables]], [[Dataview]] expressions, and [[Templater]] commands.
+> Tooltips and labels support use of [[variables]], [[Dataview]] expressions, [[JavaScript]] expressions, [[JS Engine]] expressions, and [[Templater]] commands.
 
 > [!tip]
 > Visibility settings work well when accessing toolbars from the [[floating button and nav bar|Positioning toolbars]], where you will probably want to display text labels (or tooltips if label is not set) next to icons in the menu.
