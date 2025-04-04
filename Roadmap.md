@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Item gallery
+- Bug fixes
 
 ## Planned ✏️
 
@@ -29,6 +29,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
+- Item gallery [`1.21.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.21.1)
 - Swap toolbars via menu [`1.20.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.20.0)
 - Support for Audio, Images, PDF, and Video [`1.20.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.20.0)
 - Commands for individual items [`1.20.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.20.0)
