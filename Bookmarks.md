@@ -8,6 +8,8 @@ Using [[Note Toolbar Callouts]], you can dynamically generate a toolbar containi
 
 **Example Note Toolbar Callout**
 
+Note that this will only work in a callout, and cannot be imported as a regular toolbar.
+
 ```markdown
 > [!note-toolbar]
 > ```dataview
