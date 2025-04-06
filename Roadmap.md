@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Bug fixes
+- Stabilization / Bug fixes 
 
 ## Planned ✏️
 
