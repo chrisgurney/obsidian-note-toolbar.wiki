@@ -13,6 +13,7 @@ For example, set your label or tooltip to:
 
 - `{{js: return new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) }}` to show today's date;
 - `{{js: return ntb.getProperty('created') }}` to show the `created` property from your note.
+- `{{js: return Math.ceil((new Date(ntb.getProperty('due')) - new Date()) / (1000*60*60*24)).toString() + " day(s)"}}` to show the number of days between now and the date in the `due` property.
 
 > [!warning]
 > Expressions using `await` will not return a value, as it's wrapped in `(async () => { ... })` before execution.
