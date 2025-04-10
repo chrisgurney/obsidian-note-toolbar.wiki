@@ -11,7 +11,7 @@ Use JavaScript expressions in labels, tooltips, and URIs, to create dynamic tool
 
 For example, set your label or tooltip to:
 
-- `{{js: return new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}}` to show today's date;
+- `{{js: return new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) }}` to show today's date;
 - `{{js: return ntb.getProperty('created') }}` to show the `created` property from your note.
 
 > [!warning]
