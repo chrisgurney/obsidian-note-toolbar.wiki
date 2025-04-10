@@ -9,7 +9,10 @@ Note Toolbar's _Scripting_ option must be enabled in order to use this feature.
 
 Use JavaScript expressions in labels, tooltips, and URIs, to create dynamic toolbars.
 
-For example, set your label to `{{js: return new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}}` to show today's date, right in your toolbar.
+Examples:
+
+- Set your label to `{{js: return new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}}` to show today's date, right in your toolbar.
+- Use `{{js: return ntb.getProperty('created') }}` to show the `created` property from your note.
 
 > [!warning]
 > Expressions using `await` will not return a value, as it's wrapped in `(async () => { ... })` before execution.
