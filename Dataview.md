@@ -10,7 +10,7 @@ You can use Dataview expressions in labels, tooltips, and URIs, to create dynami
 
 For example, set your label to `=dateformat(date(today), "MMM d")` to show today's date, right in your toolbar (assuming your Dataview prefix is set to `=`). Alternately use this syntax: `{{dv: dateformat(date(today), "MMM d")}}`
 
-Another example: `{{dv: durationformat(dur(this.somedateproperty - date(today)), "d") }}`
+Another example that shows the number of days from today to some date property in the note: `{{dv: durationformat(dur(this.somedateproperty - date(today)), "d") }}`
 
 ## Functions available
 
