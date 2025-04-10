@@ -11,6 +11,9 @@ Use JavaScript expressions in labels, tooltips, and URIs, to create dynamic tool
 
 For example, set your label to `{{js: return new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}}` to show today's date, right in your toolbar.
 
+> [!warning]
+> Expressions using `await` will not return a value, as it's wrapped in `(async () => { ... })` before execution.
+
 ## Functions available
 
 After creating a new `JavaScript` toolbar item, select from one of the below functions.
