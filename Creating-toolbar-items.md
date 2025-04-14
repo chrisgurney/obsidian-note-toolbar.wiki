@@ -46,7 +46,7 @@ If the Dataview plugin is installed _and enabled_, after selecting `Dataview` yo
 After selecting `File`, search for any file within your vault, including PDFs and images. You can also link to folders, which when selected in the toolbar, will reveal the folder in the file explorer (just like bookmarking the folder).
 
 > [!tip]
-> When clicking on a file item in the toolbar, you can use [these keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
+> When clicking on a file item in the toolbar, you can use [modifier keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
 
 You can also choose where to open files: in a `New tab`, `Split pane`, or `New window`. Use modifier keys to override this setting. By default, files will open in the current tab.
 
