@@ -1,5 +1,3 @@
-### _**Update: I'm currently NOT accepting new translations while I update the process to plug into [Crowdin](https://crowdin.com/). This should (hopefully) make translations even easier to review and contribute in the future.**_
-
 Thanks to the help of generous contributors, Note Toolbar is [available in a few languages](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#translations-).
 
 I'd love your help translating Note Toolbar into other languages, or at least reviewing them! Please [let me know here](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118) if you're interested.
