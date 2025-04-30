@@ -2,7 +2,7 @@ The **Note Toolbar Gallery** is a curated list of 100+ items that can be added t
 
 To open the Gallery (available in version `1.21` or later):
 
-- In Note Toolbar's settings look for the _Gallery_ button/link at the top, or
+- In Note Toolbar's settings look for the _Gallery_ button/link at the top; or
 - Run the `Note Toolbar: Open Gallery` command.
 
 It's easy to use:
