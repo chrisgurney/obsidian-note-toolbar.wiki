@@ -12,7 +12,7 @@ It's easy to use the Gallery:
 
 ## What's in the Gallery?
 
-See below for the items that are currently available, grouped by category.
+Here's what's currently available, grouped by category. If you're missing any of these, make sure you've updated to the latest version of Note Toolbar.
 
 > [!note]
 > If you have an idea for what you would like to see in the Gallery, please use [this Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8). If you're having an issue with a particular plugin, please refer to their help documentation.
@@ -66,8 +66,8 @@ Tools for working with files.
 | Append text | Appends the prompted text to a file you specify. |
 | Move file to folder | Move current file to a chosen folder. |
 | Show file in navigation | Reveal the active file in navigation. |
-| Show file in system | Reveal the active file in the system's file explorer. |
-| Open in VS Code | Opens the current file in VS Code. |
+| Show file in system | Reveal the active file in the system's file explorer. • *Not supported on: mobile* |
+| Open in VS Code | Opens the current file in VS Code. • *Not supported on: mobile* |
 
 ## Formatting
 
@@ -134,6 +134,7 @@ Navigate between files and directories.
 | --- | --- |
 | Previous file | Opens the previous file in the folder, sorted A-Z. Loops back to the last file. |
 | Next file | Opens the next file in the folder, sorted A-Z. Loops over to the first file. |
+| Open file in new tab | Opens the selected file in a new tab. |
 | New tab | Opens a new empty tab. |
 | Previous tab | Go to the previous tab. |
 | Next tab | Go to the next tab. |
@@ -153,6 +154,7 @@ Get access to Note Toolbar settings and tools quickly.
 | Quick Tools | Opens a searchable window with access to all of your Note Toolbar items. |
 | Toolbar settings | Opens the active Note Toolbar's settings to customize your toolbar. |
 | User Guide for Note Toolbar | Access the Note Toolbar User Guide for help and tips. |
+| Backup Note Toolbar config | Backup Note Toolbar's configuration (data.json) file into the vault. |
 
 ## Obsidian Support
 
@@ -188,7 +190,8 @@ Switch themes and toggle views.
 | Toggle CSS class | Adds or removes the provided CSS class in the cssclasses property. |
 | Toggle Reading view | Change between the editor's Preview and Reading modes. |
 | Toggle Source mode | Turn Source mode on and off. |
-| Toggle status bar | Shows or hides Obsidian's status bar. |
+| Toggle status bar | Shows or hides Obsidian's status bar. • *Not supported on: mobile* |
+| Toggle UI | Shows or hides Obsidian's status bar, note properties, sidebar, and view header. • *Not supported on: mobile* |
 | Show snippets in system | Opens the vault's snippets folder in the system's file explorer. |
 
 ## Workspaces
@@ -234,3 +237,4 @@ Do more with Obsidian's plugins.
 | --- | --- |
 | Version history | View the version history for the current file. |
 | Create/Edit task | Create a new task. |
+
