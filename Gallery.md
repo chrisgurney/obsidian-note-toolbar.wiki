@@ -5,14 +5,14 @@ To open the Gallery (available in version `1.21` or later):
 - In Note Toolbar's settings look for the _Gallery_ button/link at the top; or
 - Run the `Note Toolbar: Open Gallery` command.
 
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/refs/heads/master/docs/images/gallery.png" width="700"/>
+
 The Gallery is easy to use:
 
 - Browse though the categories (see the full list below), or search for items at the top.
 - To add an item to a toolbar, just click/tap on it. You will be prompted to select a toolbar to add it to, or you can create a new toolbar.
 - Once the item is added to your toolbar, you can edit it however you see fit.
 - When searching existing items to add to the toolbar, Gallery items will also appear in search results.
-
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/refs/heads/master/docs/images/gallery.png" width="700"/>
 
 ## What's in the Gallery?
 
