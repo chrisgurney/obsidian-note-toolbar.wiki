@@ -5,7 +5,7 @@ To open the Gallery (available in version `1.21` or later):
 - In Note Toolbar's settings look for the _Gallery_ button/link at the top; or
 - Run the `Note Toolbar: Open Gallery` command.
 
-It's easy to use:
+The Gallery is easy to use:
 
 - Browse though the categories, or search for items at the top.
 - To add an item to a toolbar, just click/tap on it. You will be prompted to select a toolbar to add it to, or you can create a new toolbar.
