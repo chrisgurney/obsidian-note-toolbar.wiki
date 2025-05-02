@@ -7,7 +7,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 ## In Development 👨‍💻
 
 - Settings sync (`in beta`) 
-- Auto-fold properties ([#154](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/154))
+- Auto-hide properties ([#154](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/154)) (`in beta`)
 
 ## Planned ✏️
 
