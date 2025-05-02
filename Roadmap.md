@@ -6,23 +6,20 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Stabilization / Bug fixes 
+- Settings sync (`in beta`) 
+- Auto-fold properties ([#154](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/154))
 
 ## Planned ✏️
 
 > _The order and content in this list is subject to change at any time._ 
 
-- Auto-fold properties ([#154](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/154))
 - Localization: [CrowdIn ↗](https://crowdin.com/) support
-- Multiple toolbars in one note
 - Expandable Mappings Settings UX (_required to do the below_)
 - Finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
   - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
     - Note: This can sort of be accomplished today by changing the `notetoolbar` property to `tags` in settings, assuming you name your toolbars according to your tags.
   - `File Pattern` mapping type, so that those who name their folders based on dates for example (e.g., daily notes are in 2024/06) will be able to map a toolbar to a regular expression pattern.
 - [Datacore ↗](https://github.com/blacksmithgu/datacore) support (_though I'm not sure what this will look like, yet_)
-- Note Toolbar API
-  - More UI Components (_to compliment what was introduced [so far](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-API)_)
 
 ## Released 🎉
 
