@@ -46,6 +46,21 @@ _JavaScript file with markdown rendering:_
 return '*test*'; // must use Output callout ID for this to render into
 ```
 
+#### Input parameters
+
+If input parameters are passed to the script, such as:
+```
+param1: "value1", param2: 123
+```
+
+...they can be accessed like so:
+```
+if (input) {
+  ({param1, param2} = input)
+  console.log(param1); // "value1"
+}
+```
+
 ## Note Toolbar Callout support
 
 For Note Toolbar Callouts, use these data attributes:
