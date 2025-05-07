@@ -49,12 +49,12 @@ return '*test*'; // must use Output callout ID for this to render into
 #### Input parameters
 
 If input parameters are passed to the script, such as:
-```
+```ts
 param1: "value1", param2: 123
 ```
 
 ...they can be accessed within the script like so:
-```
+```ts
 if (input) {
   ({param1, param2} = input)
   console.log(param1); // "value1"
