@@ -57,8 +57,8 @@ if (input) {
 
 ### `Import and execute`
 - Imports the provided JavaScript file, then executes a function within it. File path should be relative to your vault's root.
-- Parameters can be passed in JSON format, e.g., `{ "name": "Chris" }`
-- ⚠️ Note that JavaScript file is only imported _once_. You may have to restart Obsidian in order to pick up changes.
+- Parameters can be passed in JSON format, e.g., `{ "name": "Chris" }`. See above for how to use them.
+- ⚠️ Note that the JavaScript file is only imported _once_. You may have to restart Obsidian in order to pick up changes.
 - Uses the `importJs` API method.
 
 _JavaScript file with function and arguments example:_
