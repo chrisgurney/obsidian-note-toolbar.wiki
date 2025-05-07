@@ -53,7 +53,7 @@ If input parameters are passed to the script, such as:
 param1: "value1", param2: 123
 ```
 
-...they can be accessed like so:
+...they can be accessed within the script like so:
 ```
 if (input) {
   ({param1, param2} = input)
