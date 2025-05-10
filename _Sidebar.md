@@ -23,11 +23,12 @@
   - [[JavaScript]]
   - [[JS Engine]]
   - [[Templater]]
-- [[Note Toolbar API]]
 - [[Other settings]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
 - [[Accessibility]]
+
+[[Note Toolbar API]]
 
 [[Gallery]]
 - [[Examples]] 
