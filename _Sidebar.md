@@ -28,12 +28,12 @@
 - [[Commands]]
 - [[Accessibility]]
 
-[[Note Toolbar API]]
-
 [[Gallery]]
 - [[Examples]] 
 - [[Bookmarks]]
 - [[Shell Commands]]
+
+[[Note Toolbar API]]
 
 [[Support]]
 - [[Troubleshooting]]
