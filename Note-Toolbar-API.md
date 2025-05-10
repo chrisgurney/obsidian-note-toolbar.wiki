@@ -1,5 +1,3 @@
-[obsidian-note-toolbar](index.md) / [INoteToolbarApi](INoteToolbarApi.md) / INoteToolbarApi
-
 > [!note]
 > This documentation is for version `1.23`.
 
