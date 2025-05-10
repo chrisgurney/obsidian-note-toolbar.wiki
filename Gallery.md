@@ -45,6 +45,7 @@ For quick text editing and history control.
 | Undo | Reverts the latest action. |
 | Redo | Reapplies the last undone action. |
 | Clear formatting | Remove all text formatting. |
+| Copy note content | Copies the body of the current note to the clipboard, ignoring frontmatter. |
 
 ## Editing
 
@@ -108,7 +109,7 @@ Add various types of content like links or media.
 | Insert code block | Insert a code block. |
 | Insert callout | Insert a callout block. |
 | Insert markdown link | Insert a markdown link. |
-| Add tag | Add a tag to the note. |
+| Insert tag | Insert a tag in the note. |
 | Insert horizontal rule | Insert a horizontal rule to separate sections. |
 | Add internal link | Add an internal link. |
 | Insert table | Insert a table. |
@@ -240,5 +241,5 @@ Do more with Obsidian's plugins.
 | Item | Description |
 | --- | --- |
 | Version history | View the version history for the current file. |
+| New drawing | Create a new Excalidraw drawing. |
 | Create/Edit task | Create a new task. |
-
