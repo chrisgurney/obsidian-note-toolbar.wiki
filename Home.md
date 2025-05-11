@@ -27,7 +27,6 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
 - [[Sharing toolbars]]
 - [[Executing scripts]]
   - [[Dataview]] • [[JS Engine]] • [[Templater]]
-- [[Note Toolbar API]]
 - [[Other settings]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
@@ -42,6 +41,10 @@ In version `1.21` or later, open the [[Gallery]] via a button (or link on mobile
 Link to the previous examples page: [[Examples]]
 
 See the [Show and Tell](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell) discussion for examples of toolbars in practice.
+
+# Note Toolbar API
+
+The [[Note Toolbar API]] provides basic toolbar access, and the ability to show UI (e.g., suggesters, prompts, and modals). The latter enables Dataview JS, JS Engine, or Templater scripts to ask for information, or to show helpful text. [[Learn more.|Note Toolbar API]]
 
 # Support 🛟
 
