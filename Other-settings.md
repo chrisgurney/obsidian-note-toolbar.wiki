@@ -1,6 +1,6 @@
 This page covers features and settings that aren't categorized elsewhere. 
 
-### Load settings on change
+## Load settings on change
 
 If your plugin's settings are being synced across devices, enable the **Load settings changes** option to load Note Toolbar's settings as soon as they change.
 
