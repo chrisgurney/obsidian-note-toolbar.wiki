@@ -23,7 +23,8 @@ For example, set your label or tooltip to:
 After creating a new `JavaScript` toolbar item, select from one of the below functions.
 
 ### `Evaluate JavaScript`
-- Interprets the provided JavaScript expression (which can be multiple lines) and returns the result.
+
+Interprets the provided JavaScript expression (which can be multiple lines) and returns the result.
 
 _Expression example:_
 ```javascript
@@ -32,7 +33,8 @@ new Notice("👋 Hello notice!");
 ```
 
 ### `Execute JavaScript file`
-- Executes the provided script, optionally putting output in the provided Output callout. File path should be relative to your vault's root.
+
+Executes the provided script, optionally putting output in the provided Output callout. File path should be relative to your vault's root.
 
 _JavaScript file example:_
 ```javascript
