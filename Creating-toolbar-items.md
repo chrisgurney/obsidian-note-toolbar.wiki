@@ -43,15 +43,14 @@ Clicking on the gear (⚙️) icon opens advanced options:
 
 Sets the focus in the editor after running the command. On mobile, this keeps the keyboard visible.
 
-This is useful for formatting commands, such as _Toggle bold_, _Toggle italics_, etc.
+- This can be useful for formatting commands, such as _Toggle bold_, _Toggle italics_, etc.
 
 #### Where to run command
 
 Specify where the command should be executed: Default (current tab), in a _New tab_, or in a _Split pane_.
 
-This can be useful for commands such as creating a _Kanban: Create new board_, so that the board is created in a new tab instead of the current one.
-
-Some commands may override this setting as they do their own thing.
+- This can be useful for commands such as creating a _Kanban: Create new board_, so that the board is created in a new tab instead of the current one.
+- Some commands may override this setting as they do their own thing.
 
 ### Dataview
 
@@ -64,7 +63,14 @@ After selecting `File`, search for any file within your vault, including PDFs an
 > [!tip]
 > When clicking on a file item in the toolbar, you can use [modifier keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
 
-You can also choose where to open files: in a `New tab`, `Split pane`, or `New window`. Use modifier keys to override this setting. By default, files will open in the current tab.
+Clicking on the gear (⚙️) icon opens advanced options:
+
+#### Where to open file
+
+Choose where to open files: _Default_ (current tab), in a _New tab_, _Split pane_, or a _New window_.
+
+- By default, files will open in the current tab.
+- Use modifier keys to override this setting.
 
 ### Item Group
 
