@@ -1,5 +1,13 @@
 This page covers features and settings that aren't categorized elsewhere. 
 
+### Load settings on change
+
+If your plugin's settings are being synced across devices, enable the **Load settings changes** option to load Note Toolbar's settings as soon as they change.
+
+- If this option is not enabled (default), Obsidian needs to be restarted to pick up changes to settings made on other devices. 
+- Toolbars should be updated when syncing has completed on the target device.
+- This setting is stored on each device (in local storage). If syncing updates appears to have stopped, review this setting and enable it again if necessary.
+
 ## Show toolbar in other files and views → File menu
 
 When the **File menu** setting is enabled (under _Show toolbar in other files and views → File menu_), when right-clicking on an internal link, the toolbar for the linked note is accessible in Obsidian's File menu.
