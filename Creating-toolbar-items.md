@@ -67,10 +67,11 @@ Clicking on the gear (⚙️) icon opens advanced options:
 
 #### Where to open file
 
-Choose where to open files: _Default_ (current tab), in a _New tab_, _Split pane_, or a _New window_.
+Choose where to open files: _Default_ (current tab), in a _Modal_ (read only), _New tab_, _Split pane_, or in a _New window_.
 
 - By default, files will open in the current tab.
 - Use modifier keys to override this setting.
+- Modal window width can be adjusted (on desktop) via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support/).
 
 ### Item Group
 
@@ -108,6 +109,17 @@ Link to a website or any internal location using this item type.
 
 - Web links are opened in Obsidian's Web Viewer, if this core plugin is enabled; if it's not, the system's default browser will be used instead.
 - Help on generating URIs for commands: [[How to get a URI with Advanced URI]]
+
+Clicking on the gear (⚙️) icon opens advanced options:
+
+#### Where to open
+
+Choose where to open URIs that are external links (i.e., web page URLs): _Default_ (current tab), in a _Modal_, _New tab_, _Split pane_, or in a _New window_. Obsidian's [Web Viewer ↗](https://help.obsidian.md/plugins/web-viewer) must be enabled. 
+
+- If Web Viewer is not enabled (or on mobile where it's not available), the link will open in the system's default browser (outside of Obsidian).
+- If Web Viewer is enabled and _not_ set to _Open external links_, Note Toolbar will still use it for the non-default view types.
+- Use modifier keys to override this setting.
+- Modal window width can be adjusted (on desktop) via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support/).
 
 #### Variables
 
