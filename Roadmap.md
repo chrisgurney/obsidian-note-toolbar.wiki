@@ -6,8 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Settings sync (`in beta`) 
-- Auto-hide properties ([#154](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/154)) (`in beta`)
+
 
 ## Planned ✏️
 
@@ -23,6 +22,8 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
+- Settings sync [`1.23.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.23.01)
+- Auto-hide properties [`1.23.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.23.01)
 - Gallery [`1.21.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.21.1)
 - Swap toolbars via menu [`1.20.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.20.0)
 - Support for Audio, Images, PDF, and Video [`1.20.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.20.0)
