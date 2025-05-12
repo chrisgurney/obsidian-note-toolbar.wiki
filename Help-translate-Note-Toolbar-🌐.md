@@ -31,7 +31,7 @@ description.uk: 'Стилі для плаваючих кнопок (встано
 ```
 ### For _What's New_ notes:
 
-1. Open [`en-whats-new.md`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/I18n/en-whats-new.md),  translate, and save as `LANGUAGECODE-whats-new.md`.
+1. Open `RELEASE.md` from [`docs/releases/en`](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/docs/releases/en), translate, and save as `docs/releases/LANGUAGECODE/RELEASE.md`.
 2. In [`NoteToolbarSettings.ts`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Settings/NoteToolbarSettings.ts):
   a. Import the new markdown file; and
   b. add an `addResourceBundle` line, using the [language codes per Obsidian](https://github.com/obsidianmd/obsidian-translations?tab=readme-ov-file#existing-languages).
