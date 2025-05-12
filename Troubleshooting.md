@@ -10,9 +10,9 @@ If you're impacted by this, feel free to comment on [issue #121](https://github.
 
 ## Settings are not synchronizing between devices...
 
-Try disabling/enabling the plugin, or restarting the app, to pick up the latest changes.
+Enable [Load settings on change](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Other-settings#load-settings-on-change) on the device you want to _receive_ updates on.
 
-Unfortunately changes aren't synced in real-time at the moment. See [issue #21](https://github.com/chrisgurney/obsidian-note-toolbar/issues/21) for updates.
+If syncing stopped, try re-enabling that setting (if it's disabled). Failing that, check if your sync service is working, disable/enable the plugin, or restart the app.
 
 ## Toolbar isn't sticking to the top of the note (or there's a gap)...
 
