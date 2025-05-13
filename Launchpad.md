@@ -15,7 +15,8 @@ This is a simple replacement for the options on the New tab view.
 ## What I will be adding
 
 - [ ] Style Settings support
-- [ ] example CSS to add background image?
+- [ ] Proper setting to enable/disable
+- [ ] Example CSS to add background image?
 
 ## What I won't be adding
 
