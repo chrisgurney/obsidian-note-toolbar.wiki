@@ -1,7 +1,7 @@
+This is a simple replacement for the options on the New tab view.
+
 > [!warning]
 > This is an experimental feature. I am looking for feedback.
-
-This is a simple replacement for the options on the New tab view.
 
 - [ ] SCREENSHOT mobile
 - [ ] SCREENSHOT desktop
