@@ -1,22 +1,29 @@
-Experimental feature; looking for feedback.
+> [!warning]
+> This is an experimental feature. I am looking for feedback.
+
 This is a simple replacement for the options on the New tab view.
 
 - [ ] SCREENSHOT mobile
 - [ ] SCREENSHOT desktop
 
-Make sure you're on version `1.23.02` or later.
+## Instructions
 
-Steps to add New tab toolbar...
-Add style `note-toolbar-launchpad`
+Make sure you're on version `1.23.02` or later.
+**File types and views → New tab view** and select a toolbar.
+For that toolbar, add the **Custom** style: `note-toolbar-launchpad`
  
-What I will be adding:
+## What I will be adding
+
 - [ ] Style Settings support
 - [ ] example CSS to add background image?
 
-What I won't be adding: clock, search
+## What I won't be adding
 
-What I may consider: static text at the top
+Things that aren't central to the goals of this plugin, such as a clock, search bar, etc.
 
-I would entertain the idea of allowing plugins such as Beautitab or Home Tab integrate via an API.
+## What I may consider
 
-Let me know if you have any feedback!
+- Static markdown/text at the top.
+- I would also like to entertain the idea of allowing plugins such as Beautitab or Home Tab integrate via an API.
+
+## Let me know if you have any feedback!
