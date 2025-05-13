@@ -10,7 +10,7 @@ This is a simple replacement for the options on the New tab view.
 
 1. Make sure you're on version `1.23.03` or later.
 2. **File types and views → New tab view** and select a toolbar that will only be used for the New tab view.
-3. For that toolbar, add the **Custom** style: `note-toolbar-launchpad`
+3. For that toolbar, type in this **Custom** style: `note-toolbar-launchpad`
  
 ## What I will be adding
 
