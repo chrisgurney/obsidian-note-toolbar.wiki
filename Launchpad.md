@@ -27,4 +27,6 @@ Things that aren't central to the goals of this plugin, such as a clock, search 
 - Static markdown/text at the top.
 - I would also like to entertain the idea of allowing plugins such as Beautitab or Home Tab integrate via an API.
 
-## Let me know if you have any feedback!
+## Feedback?
+
+- [ ] Add it to this discussion thread.
