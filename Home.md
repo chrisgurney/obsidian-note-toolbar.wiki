@@ -7,8 +7,8 @@ The [Note Toolbar plugin for Obsidian ↗](https://obsidian.md/plugins?id=note-t
 With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) which you can add anywhere in your notes.
 
 - List of [Note Toolbar Features ↗](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#features)
-- Wondering what's new? See the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
-- Wondering what's ahead? See the [[Roadmap]]
+- What's new? See the [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
+- What's ahead? See the [[Roadmap]]
 - [[What makes Note Toolbar different from other plugins?]]
 
 # User Guide
