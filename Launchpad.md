@@ -21,7 +21,7 @@ This is a simple replacement for the options on the New tab view.
 
 ## What I *won't* be adding
 
-I will not ad features that aren't central to the goals of this plugin, such as a clock, search bar, etc.
+I will not add features that aren't central to the goals of this plugin, such as a clock, search bar, etc.
 
 ## What I may consider
 
