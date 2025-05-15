@@ -19,7 +19,7 @@ This is a simple replacement for the options on the New tab view.
 - [ ] Proper setting to enable/disable
 - [ ] Example CSS to add a background image?
 
-## What I **won't** be adding
+## What I *won't* be adding
 
 Things that aren't central to the goals of this plugin, such as a clock, search bar, etc.
 
