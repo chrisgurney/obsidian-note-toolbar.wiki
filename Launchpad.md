@@ -26,7 +26,7 @@ I will not add features that aren't central to the goals of this plugin, such as
 ## What I may consider
 
 - Static markdown/text at the top.
-- I would also like to entertain the idea of allowing plugins such as Beautitab or Home Tab integrate via an API.
+- I would also like to entertain the idea of allowing plugins such as Beautitab or Home Tab integrate via an API, if their authors are interested.
 
 ## Feedback?
 
