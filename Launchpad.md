@@ -1,4 +1,4 @@
-This is a simple replacement for the options on the New tab view.
+The Launchpad is an option to show a toolbar as a replacement for the New tab view.
 
 > [!warning]
 > This is an experimental feature. I am looking for feedback.
@@ -7,7 +7,7 @@ This is a simple replacement for the options on the New tab view.
 
 ## Instructions
 
-1. Make sure you're on version `1.23.05` or later.
+1. Upgrade to version `1.23.05` or later.
 2. Go to **File types and views → New tab view** and select a toolbar that will only be used for the New tab view.
 3. Open a New tab view, to confirm the toolbar you selected is displayed.
 4. Open the settings for the toolbar, and type in this **Custom** style: `note-toolbar-launchpad`
