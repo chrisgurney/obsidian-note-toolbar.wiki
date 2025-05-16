@@ -1,7 +1,7 @@
+This is a simple replacement for the options on the New tab view.
+
 > [!warning]
 > This is an experimental feature. I am looking for feedback.
-
-This is a simple replacement for the options on the New tab view.
 
 <img src="https://github.com/user-attachments/assets/832e128a-b8ad-42be-bd2d-66f6a3ccb345" width="700"/>
 
