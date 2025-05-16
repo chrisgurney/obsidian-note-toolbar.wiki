@@ -20,7 +20,7 @@ This is a simple replacement for the options on the New tab view.
 ## What I will be adding
 
 - [ ] [[Style Settings plugin support]], with ideally a way to control the number of columns
-- [ ] Proper setting to enable/disable
+- [ ] Proper setting to enable/disable (versus using an undocumented style)
 - [ ] Example CSS to add a background image?
 
 ## What I *won't* be adding
