@@ -22,6 +22,7 @@ This is a simple replacement for the options on the New tab view.
 - [ ] [[Style Settings plugin support]], with ideally a way to control the number of columns
 - [ ] Proper setting to enable/disable (versus using an undocumented style)
 - [ ] Example CSS to add a background image?
+- [ ] Text line wrapping adjustments
 
 ## What I *won't* be adding
 
