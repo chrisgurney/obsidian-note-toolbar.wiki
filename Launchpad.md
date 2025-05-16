@@ -34,4 +34,4 @@ I will not add features that aren't central to the goals of this plugin, such as
 
 ## Feedback?
 
-- [ ] Add it to this discussion thread.
+Please add it to this [discussion thread](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/341).
