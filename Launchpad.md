@@ -1,7 +1,7 @@
 The Launchpad is an option to show a toolbar as a replacement for the New tab view.
 
 > [!warning]
-> This is an experimental feature. I am looking for [feedback](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/341).
+> This is an experimental feature. [I am looking for feedback.](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/341)
 
 <img src="https://github.com/user-attachments/assets/832e128a-b8ad-42be-bd2d-66f6a3ccb345" width="700"/>
 
@@ -14,6 +14,7 @@ The Launchpad is an option to show a toolbar as a replacement for the New tab vi
 
 ## Notes
 
+- The existing New tab view might flash momentarily before it's replaced; in a final version I will solve for this.
 - Style: Only the `border` style works, putting a border around all of the buttons.
 
 ## What I will be adding
@@ -27,7 +28,7 @@ The Launchpad is an option to show a toolbar as a replacement for the New tab vi
 
 ## What I *won't* be adding
 
-I will not add features that aren't central to the goals of this plugin, such as a clock, search bar, etc.
+I will **not** add features that aren't central to the goals of this plugin, such as a clock, search bar, etc.
 
 ## What I may consider
 
