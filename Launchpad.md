@@ -23,7 +23,7 @@ The Launchpad is an option to show a toolbar as a replacement for the New tab vi
 - [ ] Example CSS to add a background image?
 - [ ] Text line wrapping adjustments
 
-... and other ideas if they fit the purpose of Note Toolbar.
+... and your ideas, if they don't stray far from the goal of Note Toolbar.
 
 ## What I *won't* be adding
 
