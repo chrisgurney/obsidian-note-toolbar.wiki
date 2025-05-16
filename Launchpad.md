@@ -14,7 +14,7 @@ The Launchpad is an option to show a toolbar as a replacement for the New tab vi
 
 ## Notes
 
-- The existing New tab view might flash momentarily before it's replaced; in a final version I will solve for this.
+- The existing New tab view might flash momentarily before it's replaced. (In a final version I will solve for this.)
 - Style: Only the `border` style works, putting a border around all of the buttons.
 
 ## What I will be adding
