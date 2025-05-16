@@ -23,6 +23,8 @@ The Launchpad is an option to show a toolbar as a replacement for the New tab vi
 - [ ] Example CSS to add a background image?
 - [ ] Text line wrapping adjustments
 
+... and other ideas if they fit the purpose of Note Toolbar.
+
 ## What I *won't* be adding
 
 I will not add features that aren't central to the goals of this plugin, such as a clock, search bar, etc.
