@@ -12,7 +12,11 @@ This is a simple replacement for the options on the New tab view.
 2. Go to **File types and views → New tab view** and select a toolbar that will only be used for the New tab view.
 3. Open a New tab view, to confirm the toolbar you selected is displayed.
 4. Open the settings for the toolbar, and type in this **Custom** style: `note-toolbar-launchpad`
- 
+
+## Notes
+
+- Style: Only the `border` style works, putting a border around all of the buttons.
+
 ## What I will be adding
 
 - [ ] [[Style Settings plugin support]], with ideally a way to control the number of columns
