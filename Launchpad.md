@@ -3,8 +3,7 @@
 
 This is a simple replacement for the options on the New tab view.
 
-- [ ] SCREENSHOT mobile
-- [ ] SCREENSHOT desktop
+<img src="https://github.com/user-attachments/assets/832e128a-b8ad-42be-bd2d-66f6a3ccb345" width="700"/>
 
 ## Instructions
 
