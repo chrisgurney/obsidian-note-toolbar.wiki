@@ -1,7 +1,7 @@
 The Launchpad is an option to show a toolbar as a replacement for the New tab view.
 
 > [!warning]
-> This is an experimental feature. I am looking for feedback.
+> This is an experimental feature. I am looking for [feedback](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/341).
 
 <img src="https://github.com/user-attachments/assets/832e128a-b8ad-42be-bd2d-66f6a3ccb345" width="700"/>
 
@@ -34,4 +34,4 @@ I will not add features that aren't central to the goals of this plugin, such as
 
 ## Feedback?
 
-Please add it to this [discussion thread](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/341).
+Please add your feedback to this [discussion thread](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/341).
