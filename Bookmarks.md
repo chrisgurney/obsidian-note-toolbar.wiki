@@ -1,4 +1,4 @@
-## EXAMPLE: Generate a toolbar callout containing your bookmarks (example)
+## EXAMPLE: Generate a toolbar callout containing your bookmarks
 
 Using [[Note Toolbar Callouts]], you can dynamically generate a toolbar containing bookmarks. (This example works best if you have a small amount of bookmarks.)
 
