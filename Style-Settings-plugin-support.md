@@ -24,20 +24,24 @@ Styles are grouped under these headings in the Style Settings plugin:
 
 ## 💡 Tips
 
-General tips:
+### General tips
+
 - The second slider in the color picker allows you to set transparency.
 - To reset all changes, at the top to the right of "Note Toolbar" click the 🔄 icon (`Reset all settings to default`).
   - ⚠️ Note that it's not possible in that plugin to reset all styles (in particular colors) to the theme's styles, so you'll need to reset everything (or set the style).
 
-Toolbars:
+### Toolbars
+
 - Regarding transparency for the toolbar itself, or buttons/links on top of it:
   - When `Position = Below Properties` note content will be able to show through the toolbar, as the toolbar floats above it.
   - When `Position = Top` the toolbar is inserted underneath the tab's header. In this case, unfortunately it's not possible to have a transparent background.
 
-Floating buttons:
+### Floating buttons
+
 - Set the floating button's position to the top by setting the Y position on mobile to a smaller number, e.g., `20` works on an iPhone 15.
 
-Menus:
+### Menus
+
 - To be able to style menus, make sure this setting is _disabled_ in Obsidian's settings: **Appearance → Advanced → Native menus**
 
 
