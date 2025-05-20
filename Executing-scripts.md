@@ -60,5 +60,5 @@ Errors with scripts are returned as results where possible (e.g., as a summary a
 
 See the [[Note Toolbar API]] for methods to update individual toolbar items, or to show helpful UI such as suggesters and modals (including from Dataview and JS Engine scripts).
 
-### Learn More: [[Dataview]] • [[JS Engine]] • [[Templater]]
+### Learn More: [[Dataview]] • [[JavaScript]] • [[JS Engine]] • [[Templater]]
 ### Read Next: [[Other settings]]
