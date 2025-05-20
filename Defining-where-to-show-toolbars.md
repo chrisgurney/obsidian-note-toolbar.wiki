@@ -78,7 +78,7 @@ While a note is open, right-click on a toolbar (long-press on mobile) to show an
 
 Notes:
 
-- Selecting an option will override the default mapping for the toolbar by updating the Note Toolbar property/frontmatter in the current note (notetoolbar by default).
+- Selecting an option will override the default mapping for the toolbar by updating the Note Toolbar property/frontmatter in the current note (`notetoolbar` by default).
 - Select the "Default" option to remove the property, which reverts to the default (folder) mapping.
 - Note that Swap toolbars will not be available if:
   - the active file is not a note/markdown (as there's no properties to change); or
