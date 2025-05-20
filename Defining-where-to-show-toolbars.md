@@ -82,6 +82,6 @@ Notes:
 - Select the "Default" option to remove the property, which reverts to the default (folder) mapping.
 - Note that Swap toolbars will not be available if:
   - the active file is not a note/markdown (as there's no properties to change); or
-  - your Note Toolbar Property is set to tags (to prevent accidental deletion/overwriting of note tags).
+  - your Note Toolbar Property is set to `tags` (to prevent accidental deletion/overwriting of note tags).
 
 ### Read Next: [[Note Toolbar Callouts]]
