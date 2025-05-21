@@ -45,13 +45,17 @@ tp.file.creation_date()
 
 ### `Execute Templater file`
 - Executes the provided file and returns the result.
+- Make sure you include `tp` in the function's signature in order to use Templater's API within your scripts.
 - Uses the `read_and_parse_template` API method.
 
 _Example file:_
 ```javascript
-<%
-tp.file.creation_date()
-%>
+/**
+ * Adds a date stamp to the filename of the current file.
+ */
+module.exports = async function FileRename(tp) {
+    tp.file.rename(tp.file.title + ' ' + tp.date.now());
+}
 ```
 
 ## Note Toolbar Callout support
