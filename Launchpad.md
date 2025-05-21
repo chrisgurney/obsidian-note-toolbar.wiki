@@ -33,7 +33,7 @@ I will **not** add features that aren't central to the goals of this plugin, suc
 ## What I may consider
 
 - Static markdown/text at the top.
-- I would also like to entertain the idea of allowing plugins such as Beautitab or Home Tab integrate via an API, if their authors are interested.
+- I would also entertain the idea of allowing plugins such as [Beautitab ↗](https://github.com/andrewmcgivery/obsidian-beautitab) or [Home Tab ↗](https://github.com/olrenso/obsidian-home-tab) to integrate with Note Toolbar via an API, if their authors are interested.
 
 ## Feedback?
 
