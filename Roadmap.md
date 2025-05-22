@@ -6,7 +6,9 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Bug fixes and stabilization.
+- Launchpad [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.24-beta-02)
+- Add toolbars to Bases and other file types [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.24-beta-02)
+- Tips
 
 ## Planned ✏️
 
