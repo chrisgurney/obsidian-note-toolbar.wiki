@@ -22,7 +22,7 @@ The Launchpad is an option to show a toolbar as a replacement for the New tab vi
 - [ ] [[Style Settings plugin support]], with ideally a way to control the number of columns
 - [ ] Proper setting to enable/disable (versus using an undocumented style)
 - [ ] Example CSS to add a background image?
-- [ ] Text line wrapping adjustments
+- [x] Text line wrapping adjustments
 
 ... and your ideas, if they don't stray far from the goal of Note Toolbar.
 
