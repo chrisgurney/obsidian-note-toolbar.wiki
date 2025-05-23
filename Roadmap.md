@@ -26,7 +26,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 ## Released 🎉
 
 - Open links in modals and other views with Web Viewer [`1.23.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.23.01)
-- Settings sync [`1.23.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.23.01)
+- ~~Settings sync~~ [`1.23.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.23.01)
 - Auto-hide properties [`1.23.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.23.01)
 - Open files in modals [`1.22.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.22.01)
 - Gallery [`1.21.1`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.21.1)
