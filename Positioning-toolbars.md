@@ -98,4 +98,6 @@ Completely hide the toolbar on that platform.
 > [!tip]
 > Set your toolbar to `Hidden` and add Note Toolbar to the nav bar, for a more minimal way to access your toolbars, on mobile.
 
-### Read Next: [[Styling toolbars]]
+---
+
+### Read next: [[Styling toolbars]]
