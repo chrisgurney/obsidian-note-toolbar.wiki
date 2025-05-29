@@ -45,11 +45,11 @@ See [[File items]].
 
 ### Item Group
 
-See [[Item Groups]]
+See [[Item Groups]].
 
 ### Item Menu
 
-See [[Item Menus]]
+See [[Item Menus]].
 
 ### JS Engine
 
