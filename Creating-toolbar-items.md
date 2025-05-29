@@ -95,6 +95,9 @@ After selecting `Item Menu`, select an existing toolbar to add as a drop-down me
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/images/example_item_menu.png" title="Example of using a variable in a URI" width="800"/>
 
+> [!note]
+> For icons to appear in menus, Obsidian's native menus option must be _disabled_: **Obsidian Settings → Appearance → Native Menus**
+
 ### JS Engine
 
 If the JS Engine plugin is installed _and enabled_, after selecting `JS Engine` you can configure an item to execute JavaScript via [[JS Engine]].
