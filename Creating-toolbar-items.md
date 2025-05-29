@@ -33,24 +33,7 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 
 ### Command
 
-After selecting `Commmand`, search for the command to execute when the toolbar item is clicked.
-
-You can also choose where to run the command: in a `New tab` or a `Split pane`. Some commands may override this setting and do their own thing. By default, commands run in the existing tab.
-
-Clicking on the gear (⚙️) icon opens advanced options:
-
-#### Focus in editor
-
-Sets the focus in the editor after running the command. On mobile, this keeps the keyboard visible.
-
-- This can be useful for formatting commands, such as _Toggle bold_, _Toggle italics_, etc.
-
-#### Where to run command
-
-Specify where the command should be executed: Default (current tab), in a _New tab_, or in a _Split pane_.
-
-- This can be useful for commands such as creating a _Kanban: Create new board_, so that the board is created in a new tab instead of the current one.
-- Some commands may override this setting as they do their own thing.
+See [[Command items]].
 
 ### Dataview
 
@@ -58,45 +41,15 @@ If the Dataview plugin is installed _and enabled_, after selecting `Dataview` yo
 
 ### File
 
-After selecting `File`, search for any file within your vault, including PDFs and images. You can also link to folders, which when selected in the toolbar, will reveal the folder in the file explorer (just like bookmarking the folder).
-
-> [!tip]
-> When clicking on a file item in the toolbar, you can use [modifier keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
-
-Clicking on the gear (⚙️) icon opens advanced options:
-
-#### Where to open file
-
-Choose where to open files: _Default_ (current tab), in a _Modal_ (read only), _New tab_, _Split pane_, or in a _New window_.
-
-- By default, files will open in the current tab.
-- Use modifier keys to override this setting.
-- Modal window width can be adjusted (on desktop) via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support/).
+See [[File items]].
 
 ### Item Group
 
-An `Item Group` type allows you to directly embed a toolbar within another toolbar.
-
-Example:
-
-- Say Toolbar 1 has these items: `A` `B` `C`, and Toolbar 2 has these items: `D` `E`
-- Add an Item Group type item to the end of Toolbar 2 that's just a reference to Toolbar 1's items: Now Toolbar 2 has these items: `D` `E` `A` `B` `C`
-
-Notes:
-
-- Styling of the "parent" toolbar is maintained. e.g., Toolbar 2 will continue to be styled and positioned per Toolbar 2's settings.
-- Only one level of toolbar is embedded, in an effort to prevent recursion and maintain performance.
-- The icon, label, and tooltip fields are disabled as they don't do anything for item groups.
-- [Variables](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Variables) used in toolbar items in the embedded toolbar resolve based on the props/values in the current note.
+See [[Item Groups]]
 
 ### Item Menu
 
-After selecting `Item Menu`, select an existing toolbar to add as a drop-down menu to your toolbar.
-
-<img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/images/example_item_menu.png" title="Example of using a variable in a URI" width="800"/>
-
-> [!note]
-> For icons to appear in menus, Obsidian's native menus option must be _disabled_: **Obsidian Settings → Appearance → Native Menus**
+See [[Item Menus]]
 
 ### JS Engine
 
@@ -108,27 +61,7 @@ If the Templater plugin is installed _and enabled_, after selecting `Templater` 
 
 ### URI
 
-Link to a website or any internal location using this item type.
-
-- Web links are opened in Obsidian's Web Viewer, if this core plugin is enabled; if it's not, the system's default browser will be used instead.
-- Help on generating URIs for commands: [[How to get a URI with Advanced URI]]
-
-Clicking on the gear (⚙️) icon opens advanced options:
-
-#### Where to open
-
-Choose where to open URIs that are external links (i.e., web page URLs): _Default_ (current tab), in a _Modal_, _New tab_, _Split pane_, or in a _New window_. Obsidian's [Web Viewer ↗](https://help.obsidian.md/plugins/web-viewer) must be enabled. 
-
-- If Web Viewer is not enabled (or on mobile where it's not available), the link will open in the system's default browser (outside of Obsidian).
-- If Web Viewer is enabled and _not_ set to _Open external links_, Note Toolbar will still use it for the non-default view types.
-- Use modifier keys to override this setting.
-- Modal window width can be adjusted (on desktop) via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support/).
-
-#### Variables
-
-[[Variables]] let you substitute values like properties into URIs, which can include internal link to files within your vault.
-
-<img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/4175144b-558b-4c9c-b306-fdb8ea70c80e" title="Example of using a variable in a URI" width="400"/>
+See [[URI items]].
 
 ## Add toolbar decoration
 
