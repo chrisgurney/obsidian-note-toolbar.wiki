@@ -5,7 +5,7 @@
 [[User Guide|Home]]
 - Installation [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation)
 - [[Creating toolbars]]
-  - [[Creating toolbar items]]
+- [[Creating toolbar items]]
   - [[Command items]]
   - [[Dataview]]
   - [[File items]]
