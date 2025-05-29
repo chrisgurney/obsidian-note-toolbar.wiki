@@ -31,4 +31,6 @@ How callouts are translated back into toolbars:
 
 See [[creating callouts from toolbars]] to see how toolbars can be exported to callouts. All of the supported features noted there can be imported again. 
 
-### Read Next: [[Sharing toolbars]]
+---
+
+### Read next: [[Sharing toolbars]]
