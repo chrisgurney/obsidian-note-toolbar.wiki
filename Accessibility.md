@@ -27,3 +27,7 @@ Setting tooltips for your toolbar items will set the `aria-label` attribute for 
 ## How can I improve?
 
 If you spot any issues or identify any improvements that would make this plugin (including its settings windows) more accessible, please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues/new?template=bug_report.md).
+
+---
+
+### Read next: [[Gallery]]
