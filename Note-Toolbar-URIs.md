@@ -92,4 +92,6 @@ Examples:
 > - [Tools Menu](obsidian://note-toolbar?menu=Tools%20Menu)
 ```
 
-### Read Next: [[Commands]]
+---
+
+### Read next: [[Commands]]
