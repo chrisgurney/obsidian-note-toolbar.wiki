@@ -84,4 +84,6 @@ Notes:
   - the active file is not a note/markdown (as there's no properties to change); or
   - your Note Toolbar Property is set to `tags` (to prevent accidental deletion/overwriting of note tags).
 
-### Read Next: [[Note Toolbar Callouts]]
+---
+
+### Read next: [[Note Toolbar Callouts]]
