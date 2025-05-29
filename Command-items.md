@@ -2,8 +2,6 @@ Command items allow you to execute a commands built in to Obsidian, or provided 
 
 After selecting `Commmand`, search for the command to execute when the toolbar item is clicked.
 
-You can also choose where to run the command: in a `New tab` or a `Split pane`. Some commands may override this setting and do their own thing. By default, commands run in the existing tab.
-
 ## Advanced options
 
 Clicking on the gear (⚙️) icon opens advanced options:
