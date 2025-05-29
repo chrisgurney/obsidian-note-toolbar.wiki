@@ -17,4 +17,6 @@ Choose where to open files: _Default_ (current tab), in a _Modal_ (read only), _
 - Use modifier keys to override this setting.
 - Modal window width can be adjusted (on desktop) via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support/).
 
+---
+
 ### Return To: [[Creating toolbar items]]
