@@ -33,7 +33,7 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 
 ### Command
 
-See [[Command items]].
+See: [[Command items]]
 
 ### Dataview
 
@@ -41,15 +41,15 @@ If the Dataview plugin is installed _and enabled_, after selecting `Dataview` yo
 
 ### File
 
-See [[File items]].
+See: [[File items]]
 
 ### Item Group
 
-See [[Item Groups]].
+See: [[Item Groups]]
 
 ### Item Menu
 
-See [[Item Menus]].
+See: [[Item Menus]]
 
 ### JS Engine
 
@@ -61,7 +61,7 @@ If the Templater plugin is installed _and enabled_, after selecting `Templater` 
 
 ### URI
 
-See [[URI items]].
+See: [[URI items]]
 
 ## Add toolbar decoration
 
