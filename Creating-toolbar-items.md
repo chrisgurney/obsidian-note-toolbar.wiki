@@ -84,4 +84,6 @@ Notes:
 - Visibility can be set to desktop/mobile/both.
 - Separators can be styled via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support).
 
-### Read Next: [[Positioning toolbars]]
+---
+
+### Read next: [[Positioning toolbars]]
