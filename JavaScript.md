@@ -83,4 +83,8 @@ Example:
 
 For how output and errors are handled, see [[Executing scripts|Executing scripts#where-does-output-go]].
 
-### Return To: [[Executing scripts]]
+---
+
+### Next: [[JS Engine]]
+
+### Learn more: [[Executing scripts]]
