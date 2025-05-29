@@ -6,6 +6,11 @@
 - Installation [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation)
 - [[Creating toolbars]]
   - [[Creating toolbar items]]
+    - [[Command items]]
+    - [[File items]]
+    - [[Item Groups]]
+    - [[Item Menus]]
+    - [[URI items]]
     - [[Variables]]
   - [[Positioning toolbars]]
     - [[Navigation bar]]
