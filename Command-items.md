@@ -19,4 +19,6 @@ Specify where the command should be executed: Default (current tab), in a _New t
 - This can be useful for commands such as creating a _Kanban: Create new board_, so that the board is created in a new tab instead of the current one.
 - Some commands may override this setting as they do their own thing.
 
+---
+
 ### Return To: [[Creating toolbar items]]
