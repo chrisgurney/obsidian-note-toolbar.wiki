@@ -8,4 +8,6 @@ If your plugin's settings are being synced across devices, enable the **Load set
 - Toolbars should be updated when syncing has completed on the target device.
 - This setting is stored on each device (in local storage). If syncing updates appears to have stopped, review this setting and enable it again if necessary.
 
-### Read Next: [[Note Toolbar URIs]]
+---
+
+### Read next: [[Note Toolbar URIs]]
