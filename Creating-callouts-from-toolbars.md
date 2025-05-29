@@ -51,4 +51,6 @@ Several settings, under the `Save as callout` section, let you customize the out
   - If disabled, Note Toolbar URIs will be used instead of data elements, and also provide cleaner-looking markdown.
   - _Enabled by default; leave ON for sharing._
 
-### Read Next: [[Creating toolbars from callouts]]
+---
+
+### Read next: [[Creating toolbars from callouts]]
