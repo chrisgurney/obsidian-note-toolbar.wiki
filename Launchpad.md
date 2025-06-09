@@ -7,10 +7,16 @@ The Launchpad is an option to show a toolbar as a replacement for the New tab vi
 
 ## Instructions
 
-1. Upgrade to version `1.23.05` or later.
-2. Go to **File types and views → New tab view** and select a toolbar that will only be used for the New tab view.
-3. Open a New tab view, to confirm the toolbar you selected is displayed.
-4. Open the settings for the toolbar, and type in this **Custom** style: `note-toolbar-launchpad`
+`1.24`:
+
+1. In Obsidian's settings, go to **New tab view** and select **New tab toolbar**.
+2. Enable the **Replace view with toolbar** setting. 
+
+`1.23.x` (using `1.23.05` or later):
+
+1. Go to **File types and views → New tab view** and select a toolbar that will only be used for the New tab view.
+2. Open a New tab view, to confirm the toolbar you selected is displayed.
+3. Open the settings for the toolbar, and type in this **Custom** style: `note-toolbar-launchpad`
 
 ## Notes
 
@@ -20,7 +26,7 @@ The Launchpad is an option to show a toolbar as a replacement for the New tab vi
 ## What I will be adding
 
 - [ ] [[Style Settings plugin support]], with ideally a way to control the number of columns
-- [ ] Proper setting to enable/disable (versus using an undocumented style)
+- [x] Proper setting to enable/disable (versus using an undocumented style)
 - [ ] Example CSS to add a background image?
 - [x] Text line wrapping adjustments
 
