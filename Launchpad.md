@@ -6,7 +6,7 @@ The Launchpad is an option to show a toolbar as a replacement for the New tab vi
 
 `1.24` or later:
 
-1. In Obsidian's settings, go to **New tab view** and select **New tab toolbar**.
+1. In Note Toolbar's settings, go to **New tab view** and select **New tab toolbar**.
 2. Enable the **Replace view with toolbar** setting. 
 
 `1.23.x` (using `1.23.05` or later):
