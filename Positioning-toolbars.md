@@ -1,5 +1,7 @@
 Choose the position of the toolbar, separately for desktop and mobile (i.e., phone and tablet).
 
+Toolbars can also be accessed from the [[#Navigation bar]].
+
 > [!note]
 > Positioning items left/right/center _within_ a toolbar are done when [[styling toolbars]].
 
