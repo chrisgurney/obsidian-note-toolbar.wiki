@@ -1,4 +1,4 @@
-Choose the position of the toolbar, on desktop and mobile (i.e., phone and tablet).
+Choose the position of the toolbar, separately for desktop and mobile (i.e., phone and tablet).
 
 > [!note]
 > Positioning items left/right/center within a toolbar are done when [[styling toolbars]].
