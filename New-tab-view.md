@@ -1,4 +1,4 @@
-A toolbar can be shown on the New tab view, or completely replace the New tab view as a launchpad for getting into your vault.
+A toolbar can be shown on the New tab view, or completely replace the New tab view as a _launchpad_ for getting into your vault.
 
 Here's how it looks if you choose to replace the New tab view:
 
