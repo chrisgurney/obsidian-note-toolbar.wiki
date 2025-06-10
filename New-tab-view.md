@@ -40,3 +40,7 @@ I will **not** add features that aren't central to the goals of this plugin, suc
 ## Feedback?
 
 Please add your feedback to this [discussion thread](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/341).
+
+---
+
+### Return to: [[Positioning toolbars]]
