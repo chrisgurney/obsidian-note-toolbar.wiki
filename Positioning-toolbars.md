@@ -92,8 +92,7 @@ Enable under **File types and views → Other data types**. Type in the name of 
 - This uses the **data type**, which can be found by:
   - inspecting the editor when you have a file open, and
   - searching for the `data-type` attribute.
-- Let me know if you need help trying to figure this out for a given plugin or file type. 
-- _Thank you for the suggestion @BlitzVI_ via [#314](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/314).
+- _Let me know if you need help trying to figure this out for a given plugin or file type._
 
 | For this plugin/view... | ...enter this data type |
 | --- | --- |
