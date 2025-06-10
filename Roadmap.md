@@ -6,9 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Launchpad [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.24-beta-02)
-- Add toolbars to Bases and other file types [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.24-beta-02)
-- Tips
+- Bug fixes / Stabilization
 
 ## Planned ✏️
 
@@ -20,11 +18,12 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
   - Apply toolbars for subfolders.
   - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
     - Note: This can sort of be accomplished today by changing the `notetoolbar` property to `tags` in settings, assuming you name your toolbars according to your tags.
-  - `File Pattern` mapping type, so that those who name their folders based on dates for example (e.g., daily notes are in 2024/06) will be able to map a toolbar to a regular expression pattern.
 - [Datacore ↗](https://github.com/blacksmithgu/datacore) support (_though I'm not sure what this will look like, yet_)
 
 ## Released 🎉
 
+- Replace New tab view with toolbar (Launchpad) [`1.24.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.24.01)
+- Support for Bases, Excalidraw and other file types [`1.24.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.24.01)
 - Open links in modals and other views with Web Viewer [`1.23.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.23.01)
 - ~~Settings sync~~ [`1.23.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.23.01)
 - Auto-hide properties [`1.23.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.23.01)
