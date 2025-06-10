@@ -2,10 +2,10 @@ Choose the position of the toolbar, separately for desktop and mobile (i.e., pho
 
 You can also access toolbars from:
 
-- The [[New tab view|Positioning-toolbars#new-tab-view]], or completely replace the New tab view with a toolbar.
-- In [[non-markdown files|Positioning-toolbars#Non-markdown-files]] such as canvases, PDFs, and video.
-- On mobile, from the [[Navigation bar|Positioning-toolbars#navigation-bar-access-mobile-only-]].
-- On mobile, from the [[Editing bar|Positioning-toolbars#editing-bar-access-mobile-only-]].
+- the [[New tab view|Positioning-toolbars#new-tab-view]], or completely replace the New tab view with a toolbar;
+- in [[non-markdown files|Positioning-toolbars#Non-markdown-files]] such as canvases, PDFs, and video;
+- on mobile, from the [[Navigation bar|Positioning-toolbars#navigation-bar-access-mobile-only-]]; and
+- on mobile, from the [[Editing bar|Positioning-toolbars#editing-bar-access-mobile-only-]].
 
 > [!note]
 > Positioning items left/right/center _within_ a toolbar are done when [[styling toolbars]].
