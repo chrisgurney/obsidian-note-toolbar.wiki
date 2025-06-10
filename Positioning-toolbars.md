@@ -6,13 +6,15 @@ Choose the position of the toolbar, on desktop and mobile (i.e., phone and table
 > [!note]
 > Positioning items left/right/center within a toolbar are done when [[styling toolbars]].
 
-## Top (fixed)
+## Position setting
+
+### Top (fixed)
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_top_fixed.gif" width="600"/>
 
 Fixes the toolbar to the top of the editor window, above the note's title, regardless of the scroll position.
 
-## Below Properties
+### Below Properties
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_below_props.gif" width="600"/>
 
@@ -21,7 +23,7 @@ Places the toolbar below the note's Properties.
 - If there are no Properties, the toolbar is placed where the properties would be (below your note's title, if they're configured to show).
 - Use this position, in combination with the `sticky` style (in Editing/Source mode), to stick the toolbar to the top of the editor view on scroll.
 
-## Bottom
+### Bottom
 
 Fixes the toolbar at the bottom of the editor window, regardless of the scroll position.
 
@@ -32,7 +34,7 @@ Limitations / Known issues:
 1. Toolbars with breaks have a gap on the right side (equivalent to the size of the wrapped items).
 2. Bottom toolbars + Floating buttons: On mobile, the built-in toolbar disappearing makes it hard to use certain toolbar items (e.g., select text → bold).
 
-## Floating button
+### Floating button
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_mobile_floating_button.gif" width="400px"/>
 
@@ -49,7 +51,7 @@ Notes:
 > [!tip]
 > Use tooltips to add text to in menus, while keeping the toolbar simple, if you would prefer not to use labels. Note that even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.
 
-### Floating button default item
+#### Floating button default item
 
 Set a **Floating button default item** to show an item which will execute when clicked/tapped. To get access to the toolbar's items, right-click on the button (or long-press on mobile).
 
