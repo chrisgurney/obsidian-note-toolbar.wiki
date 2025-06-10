@@ -17,7 +17,7 @@ Here's how it looks if you choose to replace the New tab view:
 2. Open a New tab view, to confirm the toolbar you selected is displayed.
 3. Open the settings for the toolbar, and type in this **Custom** style: `note-toolbar-launchpad`
 
-## Notes
+## Styling
 
 - Look for the _New tab view (Launchpad)_ in the Style Settings plugin to customize color, columns, sizing, and more.
 - Under the toolbar's styles, only the `border` style works, putting a border around all of the buttons.
