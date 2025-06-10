@@ -17,6 +17,7 @@
   - [[URI items]]
   - [[Variables]]
 - [[Positioning toolbars]]
+  - [[New tab view]]
   - [[Navigation bar]]
 - [[Styling toolbars]]
   - [[Custom styling]]
