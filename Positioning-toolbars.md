@@ -2,7 +2,7 @@ Choose the position of the toolbar, separately for desktop and mobile (i.e., pho
 
 A toolbar can be added to the [[New tab view|Positioning-toolbars#new-tab-view]], or can completely replace the New tab view.
 
-Toolbars can also appear in [[non-markdown files|Positioning-toolbars#Non-markdown-files]] file types such as canvases, PDFs, and video.
+Toolbars can also appear in [[non-markdown files|Positioning-toolbars#Non-markdown-files]] such as canvases, PDFs, and video.
 
 On mobile, toolbars can also be accessed from the [[Navigation bar|Positioning-toolbars#navigation-bar-access-mobile-only-]], and [[Editing bar|Positioning-toolbars#editing-bar-access-mobile-only-]].
 
