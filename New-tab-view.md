@@ -1,4 +1,6 @@
-The Launchpad is an option to show a toolbar as a replacement for the New tab view.
+A toolbar can be shown on the New tab view, or completely replace the New tab view.
+
+Here's how it looks if you choose to replace the New tab view:
 
 <img src="https://github.com/user-attachments/assets/832e128a-b8ad-42be-bd2d-66f6a3ccb345" width="700"/>
 
@@ -18,24 +20,6 @@ The Launchpad is an option to show a toolbar as a replacement for the New tab vi
 ## Notes
 
 - Styles: Only the `border` style works, putting a border around all of the buttons.
-
-## What I will be adding
-
-- [ ] [[Style Settings plugin support]], with ideally a way to control the number of columns
-- [x] ~~Proper setting to enable/disable (versus using an undocumented style)~~
-- [x] ~~Text line wrapping adjustments~~
-- [ ] Example CSS to add a background image?
-
-... and your ideas, if they don't stray far from the goal of Note Toolbar.
-
-## What I *won't* be adding
-
-I will **not** add features that aren't central to the goals of this plugin, such as a clock, search bar, etc.
-
-## What I may consider
-
-- Static markdown/text at the top.
-- I would also entertain the idea of allowing plugins such as [Beautitab ↗](https://github.com/andrewmcgivery/obsidian-beautitab) or [Home Tab ↗](https://github.com/olrenso/obsidian-home-tab) to integrate with Note Toolbar via an API, if their authors are interested.
 
 ## Feedback?
 
