@@ -6,6 +6,10 @@ After selecting `Commmand`, search for the command to execute when the toolbar i
 
 Clicking on the gear (⚙️) icon opens advanced options:
 
+### Hide if not available
+
+Enable this setting to hide the command item if the command cannot be performed in the current context. Disabled by default.
+
 ### Focus in editor
 
 Sets the focus in the editor after running the command. On mobile, this keeps the keyboard visible.
