@@ -100,4 +100,6 @@ Completely hide the toolbar on that platform.
 
 ---
 
+### Learn more: [[New tab view]] • [[Navigation bar]]
+
 ### Read next: [[Styling toolbars]]
