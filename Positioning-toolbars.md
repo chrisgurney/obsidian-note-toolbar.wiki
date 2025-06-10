@@ -27,6 +27,8 @@ Fixes the toolbar to the top of the editor window, above the note's title, regar
 
 Places the toolbar below the note's Properties.
 
+Notes:
+
 - If there are no Properties, the toolbar is placed where the properties would be (below your note's title, if they're configured to show).
 - Use this position, in combination with the `sticky` style (in Editing/Source mode), to stick the toolbar to the top of the editor view on scroll.
 
@@ -37,9 +39,9 @@ Fixes the toolbar at the bottom of the editor window, regardless of the scroll p
 > [!tip]
 > Adjust distance from the bottom, left/right padding, and border radius using the [[Style Settings plugin|Style Settings plugin support]] or by changing CSS variables.
 
-Limitations / Known issues:
-1. Toolbars with breaks have a gap on the right side (equivalent to the size of the wrapped items).
-2. Bottom toolbars + Floating buttons: On mobile, the built-in toolbar disappearing makes it hard to use certain toolbar items (e.g., select text → bold).
+Notes:
+
+- Toolbars with breaks have a gap on the right side (equivalent to the size of the wrapped items).
 
 ### Floating button
 
@@ -70,6 +72,13 @@ Notes:
 - The setting appears only when a floating button position is set for either the desktop or mobile.
 - The icon for the item will be shown if one is set, otherwise it will use the toolbar's icon.
 - Remember that the **Show "Edit toolbar" link in toolbar menus** setting can be enabled to add an item to edit the toolbar, if needed.
+
+### Hidden
+
+Completely hide the toolbar on that platform.
+
+> [!tip]
+> Set your toolbar to `Hidden` and add Note Toolbar to the nav bar, for a more minimal way to access your toolbars, on mobile.
 
 ## New tab view
 
@@ -128,13 +137,6 @@ On mobile, you can also access the current toolbar from Obsidian's mobile toolba
 2. Select the `Note Toolbar: Open Quick Tools (for current toolbar)` command.
 
 When using that item, it will open a [Quick Tools](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Quick-Tools) window that shows the items in the toolbar associated with the current note.
-
-## Hidden
-
-Completely hide the toolbar on that platform.
-
-> [!tip]
-> Set your toolbar to `Hidden` and add Note Toolbar to the nav bar, for a more minimal way to access your toolbars, on mobile.
 
 ---
 
