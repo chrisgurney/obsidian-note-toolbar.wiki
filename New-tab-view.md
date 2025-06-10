@@ -1,6 +1,6 @@
 A toolbar can be shown on the New tab view, or completely replace the New tab view.
 
-Here's how it looks if you choose to replace the New tab view:
+Here's how it looks if you choose to replace the New tab view, which I call the _Launchpad_:
 
 <img src="https://github.com/user-attachments/assets/832e128a-b8ad-42be-bd2d-66f6a3ccb345" width="700"/>
 
