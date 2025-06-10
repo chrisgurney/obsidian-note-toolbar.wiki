@@ -1,6 +1,6 @@
 Choose the position of the toolbar, separately for desktop and mobile (i.e., phone and tablet).
 
-Toolbars can also be accessed from the [[Navigation bar|Positioning-toolbars#nav-bar-access-mobile-only-]], Formatting toolbar, and on the New tab page.
+Toolbars can also be accessed from the [[Navigation bar|Positioning-toolbars#Navigation-bar]], [[Navigation bar|Positioning-toolbars#Editing-bar]], and on the New tab page.
 
 > [!note]
 > Positioning items left/right/center _within_ a toolbar are done when [[styling toolbars]].
