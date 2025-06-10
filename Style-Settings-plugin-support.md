@@ -54,4 +54,6 @@ Get support for the Style Settings plugin here:
 - #appearance channel on Obsidian Discord: https://discord.com/channels/686053708261228577/702656734631821413
 - Style Settings on Obsidian Forums: https://forum.obsidian.md/t/style-settings-plugin/15901
 
-### Return To: [[Styling toolbars]]
+---
+
+### Return to: [[Styling toolbars]]
