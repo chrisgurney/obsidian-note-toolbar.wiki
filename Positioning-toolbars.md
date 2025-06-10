@@ -1,6 +1,10 @@
 Choose the position of the toolbar, separately for desktop and mobile (i.e., phone and tablet).
 
-Toolbars can also be accessed from the [[Navigation bar|Positioning-toolbars#navigation-bar-access-mobile-only-]], [[Editing bar|Positioning-toolbars#editing-bar-access-mobile-only-]], and on the New tab view.
+A toolbar can be added to the [[New tab view|Positioning-toolbars#new-tab-view]], or can completely replace the New tab view.
+
+Toolbars can also appear in [[non-markdown files|Positioning-toolbars#Non-markdown-files]] file types such as canvases, PDFs, and video.
+
+On mobile, toolbars can also be accessed from the [[Navigation bar|Positioning-toolbars#navigation-bar-access-mobile-only-]], and [[Editing bar|Positioning-toolbars#editing-bar-access-mobile-only-]].
 
 > [!note]
 > Positioning items left/right/center _within_ a toolbar are done when [[styling toolbars]].
@@ -71,6 +75,30 @@ Notes:
 A toolbar can be shown on the New tab view, or completely replace the New tab view.
 
 Read more about the [[New tab view]].
+
+## Non-markdown files
+
+Enable toolbars in canvases, PDFs, video, and other common file types.
+
+Enable under **File types and views**, and toggle each type you would like to see your toolbars in.
+
+### Even more file types
+
+Other filetypes not listed above can be manually added.
+
+Enable under **File types and views → Other data types**. Type in the name of a data type (e.g., `excalidraw`).
+
+- This is _not_ the same as the file's extension. (e.g., Excalidraw files have a `.md` file extension.)
+- This uses the **data type**, which can be found by:
+  - inspecting the editor when you have a file open, and
+  - searching for the `data-type` attribute.
+- Let me know if you need help trying to figure this out for a given plugin or file type. 
+- _Thank you for the suggestion @BlitzVI_ via [#314](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/314).
+
+| For this plugin/view... | ...enter this data type |
+| --- | --- |
+| Excalidraw | `excalidraw` |
+| Graph view | `graph` (Uses the _New tab view_ toolbar, if one is configured.) |
 
 ## Navigation bar access (mobile only) 📱
 
