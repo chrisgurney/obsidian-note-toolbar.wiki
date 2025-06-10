@@ -1,6 +1,6 @@
 Choose the position of the toolbar, separately for desktop and mobile (i.e., phone and tablet).
 
-Toolbars can also be accessed from the [[Navigation bar|Positioning-toolbars#navigation-bar-access-mobile-only-]], [[Editing bar|Positioning-toolbars#editing-bar-access-mobile-only-]], and on the New tab page.
+Toolbars can also be accessed from the [[Navigation bar|Positioning-toolbars#navigation-bar-access-mobile-only-]], [[Editing bar|Positioning-toolbars#editing-bar-access-mobile-only-]], and on the New tab view.
 
 > [!note]
 > Positioning items left/right/center _within_ a toolbar are done when [[styling toolbars]].
@@ -65,6 +65,12 @@ Notes:
 - The setting appears only when a floating button position is set for either the desktop or mobile.
 - The icon for the item will be shown if one is set, otherwise it will use the toolbar's icon.
 - Remember that the **Show "Edit toolbar" link in toolbar menus** setting can be enabled to add an item to edit the toolbar, if needed.
+
+## New tab view
+
+A toolbar can be shown on the New tab view, or completely replace the New tab view.
+
+Read more about the [[New tab view]].
 
 ## Navigation bar access (mobile only) 📱
 
