@@ -30,3 +30,7 @@ In Note Toolbar's settings in the _Other_ section, set the ribbon icon action to
 - You can optionally set the toolbar's position to `Hidden / Navigation bar` on mobile, which will _not_ show the toolbar within the note, for a cleaner experience.
 - Toolbar menu items use the icon and the label, or if that's not set, it shows the item's tooltip.
   - Note that setting the icon or label to `hidden` on mobile does not affect whether it's shown in the menu.
+
+---
+
+### Return to: [[Positioning toolbars]]
