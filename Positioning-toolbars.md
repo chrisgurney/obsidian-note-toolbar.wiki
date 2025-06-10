@@ -82,7 +82,7 @@ Completely hide the toolbar on that platform.
 
 ## New tab view
 
-A toolbar can be shown on the New tab view, or completely replace the New tab view.
+A toolbar can be shown on the New tab view, or completely replace the New tab view as a _launchpad_ for your vault.
 
 Read more about the [[New tab view]].
 
