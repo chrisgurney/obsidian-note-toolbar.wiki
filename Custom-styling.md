@@ -111,4 +111,6 @@ File items are given a `data-active-file` attribute, if the file you're currentl
 }
 ```
 
-### Return To: [[Styling toolbars]]
+---
+
+### Return to: [[Styling toolbars]]
