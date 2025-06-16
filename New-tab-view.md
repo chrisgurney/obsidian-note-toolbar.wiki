@@ -8,8 +8,8 @@ Here's how it looks if you choose to replace the New tab view:
 
 `1.24` or later:
 
-1. In Note Toolbar's settings, go to **New tab view** and select **New tab toolbar**.
-2. Enable the **Replace view with toolbar** setting. 
+1. In Note Toolbar's settings, go to **New tab view** and select a **New tab toolbar**.
+2. Enable the **Replace view with toolbar** setting that appears. 
 
 `1.23.x` (using `1.23.05` or later):
 
