@@ -16,7 +16,7 @@ Here's how it works:
 - Styles added to the _Defaults_ section apply to both desktop and mobile (i.e., phone and tablet), unless they're overridden...
 - ...in the _Mobile_ section. Here you can add equivalent styles that allow you to override the defaults.
 
-In the example below, on mobile the toolbar will _not_ have a border, and _not_ be sticky, but the items will stay as right aligned.  
+In the example below, on mobile the toolbar will _not_ have a border, and be styled as buttons.  
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/styles_settings.png" title="Styles settings example showing how default styles can be overridden" width="800"/>
 
