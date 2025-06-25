@@ -18,8 +18,9 @@ Hides this item in the toolbar, if its command cannot be performed in the curren
 
 ### Focus in editor
 
-Sets the focus in the editor after running the command. On mobile, this keeps the keyboard visible.
+Sets the focus in the editor after running the command.
 
+- On mobile, if enabled, this keeps the keyboard visible.
 - This can be useful for formatting commands, such as _Toggle bold_, _Toggle italics_, etc.
 
 ### Where to run command
