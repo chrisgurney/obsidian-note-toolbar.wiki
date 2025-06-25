@@ -175,7 +175,7 @@ Shows a menu with the provided items.
 
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
-| `items` | [`NtbMenuItem`](INoteToolbarApi.Interface.NtbMenuItem.md)[] | Array of items to display. |
+| `items` | [`NtbMenuItem`](INoteToolbarApi.Interface.NtbMenuItem.md)[] | Array of items to display. See [NtbMenuItem](INoteToolbarApi.Interface.NtbMenuItem.md). |
 | `options`? | \{ `class`: `string`; \} | Optional display options. |
 | `options.class`? | `string` | Optional CSS class(es) to add to the component. |
 
