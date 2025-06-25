@@ -1,5 +1,5 @@
 > [!note]
-> This documentation is for version `1.24`.
+> This documentation is for version `1.24.05`.
 
 The Note Toolbar API provides basic toolbar access, and the ability to show UI (suggesters, prompts, and modals). The latter enables Dataview JS, JS Engine, or Templater scripts to ask for information, or to show helpful text.
 
@@ -162,6 +162,38 @@ Gets all toolbars.
 [`IToolbar`](IToolbar.Interface.IToolbar.md)[]
 
 All toolbars.
+
+***
+
+### menu()
+
+> **menu**: (`items`, `options`?) => `Promise`\<`void`\>
+
+Shows a menu with the provided items.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `items` | [`NtbMenuItem`](INoteToolbarApi.Interface.NtbMenuItem.md)[] | Array of items to display. |
+| `options`? | \{ `class`: `string`; \} | Optional display options. |
+| `options.class`? | `string` | Optional CSS class(es) to add to the component. |
+
+#### Returns
+
+`Promise`\<`void`\>
+
+Nothing. Displays the menu.
+
+#### Example
+
+```ts
+await ntb.menu([
+  { type: 'command', value: 'editor:toggle-bold', label: 'Toggle Bold', icon: 'bold' },
+  { type: 'file', value: 'Templates/Daily.md', label: 'Open Template' },
+  { type: 'uri', value: 'https://example.com', label: 'Visit Site' }
+]);
+```
 
 ***
 
