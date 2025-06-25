@@ -14,7 +14,7 @@ Hides the command item if the command cannot be performed in the current context
 > Not all commands offer this check (i.e., the "Hide if not available" option won't do anything). The easiest way to check if Note Toolbar should be showing these commands is to see if these commands are available in the command palette when you're in a different context (e.g., in Reading mode vs. Editing mode).
 
 > [!note]
-> Technical note: Under the covers, Note Toolbar is calling [`editorCallback()` and `checkCallback()`](https://docs.obsidian.md/Plugins/User+interface/Commands#Conditional+commands) to confirm command availability.
+> Under the covers, Note Toolbar is calling [`editorCallback()` and `checkCallback()`](https://docs.obsidian.md/Plugins/User+interface/Commands#Conditional+commands) to confirm command availability.
 
 ### Focus in editor
 
