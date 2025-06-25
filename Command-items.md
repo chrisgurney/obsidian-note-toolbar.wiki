@@ -8,7 +8,7 @@ Clicking on the gear (⚙️) icon opens advanced options:
 
 ### Hide if not available
 
-Hides the command item if the command cannot be performed in the current context. Disabled by default.
+Hides the command item if the command cannot be performed in the current context (e.g., the Bold item is not displayed in Reading mode). This setting is disabled by default.
 
 >[!note]
 > Not all commands offer this check (i.e., the "Hide if not available" option won't do anything). The easiest way to check if Note Toolbar should be showing or hiding a command is to see if it is available in the command palette when you're in a different context (e.g., in Reading mode vs. Editing mode).
