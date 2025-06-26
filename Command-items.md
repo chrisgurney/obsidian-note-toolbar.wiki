@@ -1,4 +1,4 @@
-Command items allow you to execute a commands built in to Obsidian, or provided by a plugin.
+Command items allow you to execute commands built in to Obsidian, or provided by a plugin.
 
 After selecting `Commmand`, search for the command to execute when the toolbar item is clicked.
 
