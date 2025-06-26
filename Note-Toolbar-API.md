@@ -26,7 +26,18 @@ const itemEl = activeDocument.getElementById('112c7ed3-d5c2-4750-b95d-75bc84e235
 
 ## `ntb` API
 
-[[clipboard|Note-Toolbar-API#clipboard]]
+- [[clipboard|Note-Toolbar-API#clipboard]]
+- [[fileSuggester|Note-Toolbar-API#filesuggester]]
+- [[getActiveItem|Note-Toolbar-API#getactiveitem]]
+- [[getItem|Note-Toolbar-API#getitem]]
+- [[getProperty|Note-Toolbar-API#getproperty]]
+- [[getToolbars|Note-Toolbar-API#gettoolbars]]
+- [[menu|Note-Toolbar-API#menu]]
+- [[modal|Note-Toolbar-API#modal]]
+- [[prompt|Note-Toolbar-API#prompt]]
+- [[setProperty|Note-Toolbar-API#setproperty]]
+- [[suggester|Note-Toolbar-API#suggester]]
+- [[t|Note-Toolbar-API#t]]
 
 ### clipboard()
 
