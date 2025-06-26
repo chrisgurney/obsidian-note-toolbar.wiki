@@ -26,6 +26,8 @@ const itemEl = activeDocument.getElementById('112c7ed3-d5c2-4750-b95d-75bc84e235
 
 ## `ntb` API
 
+[[clipboard|Note-Toolbar-API#clipboard]]
+
 ### clipboard()
 
 > **clipboard**: () => `Promise`\<`null` \| `string`\>
