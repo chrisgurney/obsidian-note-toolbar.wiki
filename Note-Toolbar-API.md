@@ -1,7 +1,7 @@
 > [!note]
-> This documentation is for version `1.24.05`.
+> This documentation is for version `1.25.02`.
 
-The Note Toolbar API provides basic toolbar access, and the ability to show UI (suggesters, prompts, menus, and modals). The latter enables Dataview JS, JS Engine, or Templater scripts to ask for information, or to show helpful text.
+The Note Toolbar API provides toolbar access, and the ability to show UI (suggesters, prompts, menus, and modals). The latter enables Dataview JS, JS Engine, or Templater scripts to ask for information, or to show helpful text.
 
 Using the `ntb` object, below are the functions that can be called in scripts that are [executed from Note Toolbar items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts).
 
@@ -40,6 +40,8 @@ const itemEl = activeDocument.getElementById('112c7ed3-d5c2-4750-b95d-75bc84e235
 - [[ntb.t|Note-Toolbar-API#t]]
 
 ---
+
+## Properties
 
 ### clipboard()
 
@@ -198,8 +200,9 @@ Shows a menu with the provided items.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `items` | [`NtbMenuItem`](INoteToolbarApi.Interface.NtbMenuItem.md)[] | Array of items to display. See [NtbMenuItem](INoteToolbarApi.Interface.NtbMenuItem.md). |
-| `options`? | \{ `class`: `string`; \} | Optional display options. |
+| `options`? | \{ `class`: `string`; `focusInMenu`: `boolean`; \} | Optional display options. |
 | `options.class`? | `string` | Optional CSS class(es) to add to the component. |
+| `options.focusInMenu`? | `boolean` | If `true`, the menu item will be focused when the menu opens; defaults to `false`. |
 
 #### Returns
 
