@@ -22,7 +22,7 @@ In this window, select the item and it will use it as if you triggered it from t
 - Open File items in various views:
   - use a mouse and [modifier keys ↗](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open in a new tab, split view, or window.
   - use the keyboard to open in a new tab (`cmd` / `ctrl` + `enter`) or in a split view (`cmd+option` / `ctrl+alt` + `enter`).
-- When clicking, hold down ⌘ + shift (on MacOS) / ctrl + shift (on Windows) to open the item for editing, versus executing the item.
+- When clicking, hold down `⌘ + shift` (on MacOS) / `ctrl + shift` (on Windows) to open the item for editing, versus executing the item.
   - Note: If you edit an item that's a duplicate and change the label (or tooltip if not shown), you will create a new unique entry in the Quick Tools list.
 
 ## Mobile access
