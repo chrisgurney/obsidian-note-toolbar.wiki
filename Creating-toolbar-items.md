@@ -47,9 +47,9 @@ Additional options for each item are shown near or under the _More actions..._ (
 
 | Option | What it does |
 | --- | --- |
-| Duplicate this item | Makes a copy of the item in the same toolbar. See [[Commands]] for more info. |
+| Duplicate this item | Makes a copy of the item in the same toolbar. |
 | Copy item to toolbar... | Makes a copy of the item to a toolbar that you select. 💡 Tip: Create your own item library toolbar with common items and use this option to copy items to your toolbars. |
-| Add command for item |  |
+| Add command for item | Adds a command to Obsidian to allow you to execute this item. You can then assign a hotkey to it. See [[Commands]] for more about how this works. |
 | Copy developer ID | Copies the unique identifier (UUID) for the toolbar item to the clipboard. See the [[Note Toolbar API]] for more info. |
 | Delete (⛔️) | Deletes the item from this toolbar. | 
 
