@@ -29,7 +29,7 @@ Unless otherwise mentioned, if output is returned or rendered in the script (e.g
 
 ### Output callout
 
-For those functions that accept a _Output callout ID_ parameter, under _Advanced options_ (⚙️):
+For those functions that accept a _Output callout ID_ parameter, under _Advanced settings_ (⚙️):
 
 1. **Create a `note-toolbar-output` callout** somewhere in your note, and put the ID you want to use in the meta field, like so:
 ```markdown
