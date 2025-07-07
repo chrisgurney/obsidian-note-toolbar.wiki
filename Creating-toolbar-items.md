@@ -13,6 +13,10 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 
 ## Form fields
 
+### General settings
+
+All item types have these options:
+
 | Field / Button | What it does |
 | --- | --- |
 | Icon | (Optional) Choose an icon to use, from Obsidian's icon library. If a label is also set, the icon will be displayed to the left of the label. |
@@ -24,6 +28,8 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 > Tooltips and labels support use of [[variables]], [[Dataview]] expressions, [[JavaScript]] expressions, [[JS Engine]] expressions, and [[Templater]] commands.
 
 ### Item visibility
+
+Control how and whether items appear on desktop and mobile:
 
 | Field / Button | What it does |
 | --- | --- |
