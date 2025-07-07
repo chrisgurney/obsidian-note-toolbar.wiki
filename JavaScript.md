@@ -79,9 +79,19 @@ Example:
 > - [Hello World with JavaScript]()<data data-javascript="evaluate" data-expr="console.log('Hello World!');"/>
 ```
 
-## Where does output go, and where are errors reported?
+## Advanced settings
 
-For how output and errors are handled, see [[Executing scripts|Executing scripts#where-does-output-go]].
+### Output callout ID
+
+Use this to create a callout for where script output can be sent.
+
+See [[Executing scripts|Executing scripts#where-does-output-go]], which also covers how errors are handled.
+
+### Focus in editor
+
+After a script is executed, focus is placed in the editor by default. If set to `false`, it won't be.
+
+This is useful for scripts that don't have an impact on the content of your notes, such as opening a menu with the [`ntb.menu` API](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-API#menu).
 
 ---
 
