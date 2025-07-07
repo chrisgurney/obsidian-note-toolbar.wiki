@@ -33,14 +33,20 @@ To add separators and line breaks, use the buttons/icons in the lower left.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_visibility.gif" width="700"/>
 
-### More actions...
+### More actions
+
+Additional options for each item are shown near or under the _More actions..._ (⋯) menu.
 
 | Option | What it does |
 | --- | --- |
 | Duplicate this item | Makes a copy of the item in the same toolbar. |
 | Copy item to toolbar... | Makes a copy of the item to a toolbar that you select. |
 | Copy developer ID | Copies the unique identifier (UUID) for the toolbar item to the clipboard. See the [[Note Toolbar API]] for more info. |
-| Delete ⛔️ | Deletes the item from this toolbar. | 
+| Delete (⛔️) | Deletes the item from this toolbar. | 
+
+### Advanced settings (⚙️)
+
+Each item type may have advanced settings, accessible by clicking/tapping on the gear icon. See each item type's documentation for details on the options available.
 
 ## Item Types
 
