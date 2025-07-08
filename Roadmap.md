@@ -15,6 +15,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 > _The order and content in this list is subject to change at any time._ 
 
+- Better Reading mode support and visibility settings
 - Localization: [CrowdIn ↗](https://crowdin.com/) support
 - [Datacore ↗](https://github.com/blacksmithgu/datacore) support (_though I'm not sure what this will look like, yet_)
 
