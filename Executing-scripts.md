@@ -64,4 +64,4 @@ See the [[Note Toolbar API]] for methods to update individual toolbar items, or 
 
 ### Learn more: [[Dataview]] • [[JavaScript]] • [[JS Engine]] • [[Templater]]
 
-### Read next: [[Other settings]]
+### Read next: [[Note Toolbar URIs]]
