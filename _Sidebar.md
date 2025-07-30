@@ -29,7 +29,6 @@
   - [[Creating toolbars from callouts]]
 - [[Sharing toolbars]]
 - [[Executing scripts]]
-- [[Other settings]]
 - [[Note Toolbar URIs]]
 - [[Commands]]
 - [[Accessibility]]
