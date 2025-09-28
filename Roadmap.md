@@ -6,7 +6,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- _Lock callouts_ setting, so they don't expand on click (If enabled, you can then use the Edit menu option to make changes to them). 
+- _Lock callouts_ setting, so they don't expand on click (If enabled, you can then use the Edit option in the callout menu to make changes to them). 
 - _Rules_ for finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
   - Apply toolbars for subfolders.
   - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
