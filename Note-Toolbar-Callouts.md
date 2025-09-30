@@ -12,6 +12,11 @@ Get started writing your own by creating a callout containing a list of links, l
 
 Read on for the syntax.
 
+> [!tip]
+> Enable the setting **Other → Lock Note Toolbar Callouts** to prevent edits to callouts when you click/tap on anything other than a toolbar item.
+> - Once enabled, you will need to right-click (long-press on mobile) the callout and select Edit to make changes.
+> - For convenience, the command Note Toolbar: Lock/Unlock Note Toolbar Callouts toggles this setting on and off.
+
 ## Line breaks and separators
 
 For separators use `<hr/>` and for line breaks use `<br/>`:
