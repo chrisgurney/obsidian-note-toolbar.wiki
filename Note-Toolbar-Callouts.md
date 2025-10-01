@@ -14,8 +14,8 @@ Read on for the syntax.
 
 > [!tip]
 > Enable the setting **Other → Lock Note Toolbar Callouts** to prevent edits to callouts when you click/tap on anything other than a toolbar item.
-> - Once enabled, you will need to right-click (long-press on mobile) the callout and select Edit to make changes.
-> - For convenience, the command Note Toolbar: Lock/Unlock Note Toolbar Callouts toggles this setting on and off.
+> - Once enabled, you will need to right-click (long-press on mobile) the callout and select **Edit** to make changes.
+> - For convenience, the command Note Toolbar: `Lock/Unlock Note Toolbar Callouts` toggles this setting on and off.
 
 ## Line breaks and separators
 
