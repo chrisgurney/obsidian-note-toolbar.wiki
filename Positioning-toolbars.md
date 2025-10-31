@@ -82,7 +82,7 @@ Completely hide the toolbar on that platform.
 
 ### Tab bar
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_tabbar.png" width="400px"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_tabbar.png" width="600"/>
 
 Places a toolbar button at the top of the editor, next to the _Reading/Preview mode_ and _File_ menu buttons.
 
