@@ -80,7 +80,7 @@ Completely hide the toolbar on that platform.
 > [!tip]
 > Set your toolbar to `Hidden` and add Note Toolbar to the nav bar, for a more minimal way to access your toolbars, on mobile.
 
-### Tab bar
+### Tab bar `v1.26 beta`
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_tabbar.png" width="600"/>
 
