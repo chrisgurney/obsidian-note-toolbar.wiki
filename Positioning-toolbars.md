@@ -80,6 +80,15 @@ Completely hide the toolbar on that platform.
 > [!tip]
 > Set your toolbar to `Hidden` and add Note Toolbar to the nav bar, for a more minimal way to access your toolbars, on mobile.
 
+### Tab bar
+
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_tabbar.png" width="400px"/>
+
+Places a toolbar button at the top of the editor, next to the _Reading/Preview mode_ and _File_ menu buttons.
+
+- Right-click on the button to change its settings.
+- Change the icon shown under Note Toolbar's settings: _Other > Icon_.
+
 ## New tab view
 
 A toolbar can be shown on the New tab view, or completely replace the New tab view as a _launchpad_ for your vault.
