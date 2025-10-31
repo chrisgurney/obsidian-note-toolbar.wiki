@@ -10,8 +10,6 @@ You can also access toolbars from:
 > [!note]
 > Positioning items left/right/center _within_ a toolbar are done when [[styling toolbars]].
 
-## Position setting
-
 > [!tip]
 > Right-click on a toolbar (long press on mobile) for quick access to Position options.
 
