@@ -12,7 +12,10 @@ You can also access toolbars from:
 
 Adjust the Position via the toolbar's settings, or by right-clicking on a toolbar (long press on mobile):
 
-## Tab bar `(v1.26 beta)`
+## Tab bar
+
+> [!note]
+> Available as of `v1.26 beta`.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_tabbar.png" width="600"/>
 
