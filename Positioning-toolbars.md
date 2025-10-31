@@ -15,13 +15,22 @@ You can also access toolbars from:
 > [!tip]
 > Right-click on a toolbar (long press on mobile) for quick access to Position options.
 
-### Top (fixed)
+## Tab bar `(v1.26 beta)`
+
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_tabbar.png" width="600"/>
+
+Places a toolbar button at the top of the editor, next to the _Reading/Preview mode_ and _File_ menu buttons.
+
+- Right-click on the button to change its settings.
+- Change the icon shown under Note Toolbar's settings: _Other > Icon_.
+
+## Top (fixed)
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_top_fixed.gif" width="600"/>
 
 Fixes the toolbar to the top of the editor window, above the note's title, regardless of the scroll position.
 
-### Below Properties
+## Below Properties
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_below_props.gif" width="600"/>
 
@@ -32,7 +41,7 @@ Notes:
 - If there are no Properties, the toolbar is placed where the properties would be (below your note's title, if they're configured to show).
 - Use this position, in combination with the `sticky` style (in Editing/Source mode), to stick the toolbar to the top of the editor view on scroll.
 
-### Bottom
+## Bottom
 
 Fixes the toolbar at the bottom of the editor window, regardless of the scroll position.
 
@@ -43,7 +52,7 @@ Notes:
 
 - Toolbars with breaks have a gap on the right side (equivalent to the size of the wrapped items).
 
-### Floating button
+## Floating button
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_mobile_floating_button.gif" width="400px"/>
 
@@ -60,7 +69,7 @@ Notes:
 > [!tip]
 > Use tooltips to add text to in menus, while keeping the toolbar simple, if you would prefer not to use labels. Note that even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.
 
-#### Floating button default item
+### Floating button default item
 
 Set a **Floating button default item** to show an item which will execute when clicked/tapped. To get access to the toolbar's items, right-click on the button (or long-press on mobile).
 
@@ -73,39 +82,24 @@ Notes:
 - The icon for the item will be shown if one is set, otherwise it will use the toolbar's icon.
 - Remember that the **Show "Edit toolbar" link in toolbar menus** setting can be enabled to add an item to edit the toolbar, if needed.
 
-### Hidden
+## Hidden
 
 Completely hide the toolbar on that platform.
 
 > [!tip]
 > Set your toolbar to `Hidden` and add Note Toolbar to the nav bar, for a more minimal way to access your toolbars, on mobile.
 
-### Tab bar `(v1.26 beta)`
-
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_tabbar.png" width="600"/>
-
-Places a toolbar button at the top of the editor, next to the _Reading/Preview mode_ and _File_ menu buttons.
-
-- Right-click on the button to change its settings.
-- Change the icon shown under Note Toolbar's settings: _Other > Icon_.
-
 ## New tab view
 
-A toolbar can be shown on the New tab view, or completely replace the New tab view as a _launchpad_ for your vault.
+A toolbar can also be shown on the New tab view, or completely replace the New tab view as a _launchpad_ for your vault.
 
 Read more about the [[New tab view]].
 
 ## Non-markdown files
 
-Enable toolbars in canvases, PDFs, video, and other common file types.
+Enable toolbars in canvases, PDFs, video, and other common file types under the **File types and views** setting. There you can toggle each type you would like to see your toolbars in.
 
-Enable under **File types and views**, and toggle each type you would like to see your toolbars in.
-
-### Other data types
-
-Other file types not listed above can be manually added, if you can sort out their _data type_.
-
-Enable under **File types and views → Other data types**. Type in the name of a data type (e.g., `excalidraw`).
+Other file types not listed above can be manually added, if you can sort out their _data type_. Type in the name of a data type (e.g., `excalidraw`) under **File types and views → Other data types**.
 
 - This is _not_ the same as the file's extension. (e.g., Excalidraw files have a `.md` file extension.)
 - This uses the **data type**, which can be found by:
