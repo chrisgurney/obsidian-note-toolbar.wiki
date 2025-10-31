@@ -10,8 +10,7 @@ You can also access toolbars from:
 > [!note]
 > Positioning items left/right/center _within_ a toolbar are done when [[styling toolbars]].
 
-> [!tip]
-> Right-click on a toolbar (long press on mobile) for quick access to Position options.
+Adjust the Position via the toolbar's settings, or by right-clicking on a toolbar (long press on mobile):
 
 ## Tab bar `(v1.26 beta)`
 
@@ -87,13 +86,17 @@ Completely hide the toolbar on that platform.
 > [!tip]
 > Set your toolbar to `Hidden` and add Note Toolbar to the nav bar, for a more minimal way to access your toolbars, on mobile.
 
-## New tab view
+## Other positions
+
+Additional spots to place toolbars include:
+
+### New tab view
 
 A toolbar can also be shown on the New tab view, or completely replace the New tab view as a _launchpad_ for your vault.
 
 Read more about the [[New tab view]].
 
-## Non-markdown files
+### Non-markdown files
 
 Enable toolbars in canvases, PDFs, video, and other common file types under the **File types and views** setting. There you can toggle each type you would like to see your toolbars in.
 
@@ -110,7 +113,7 @@ Other file types not listed above can be manually added, if you can sort out the
 | Excalidraw | `excalidraw` |
 | Graph view | `graph` (Uses the _New tab view_ toolbar, if one is configured.) |
 
-## Navigation bar access (mobile only) 📱
+### Navigation bar access (mobile only) 📱
 
 <img src="https://github.com/user-attachments/assets/ad35dd4d-e549-4e5c-8170-5501bc96f4c9" width="600"/>
 
@@ -128,7 +131,7 @@ Notes:
 
 Read more about [[Navigation bar]] access.
 
-## Editing bar access (mobile only) 📱
+### Editing bar access (mobile only) 📱
 
 <img src="https://github.com/user-attachments/assets/6a801ce2-62a8-4930-a880-e1f36f5ee3b7" width="600"/>
 
