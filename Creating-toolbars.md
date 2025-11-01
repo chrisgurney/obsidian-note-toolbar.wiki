@@ -1,4 +1,4 @@
-Once the plugin is [installed](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#installation), in Obsidian go to: _Settings... > Note Toolbar_ and click/tap **+ New toolbar**.
+Once the plugin is [installed](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#installation), in Obsidian go to: **Settings... → Note Toolbar** and click/tap **+ New toolbar**.
 
 Getting started is as easy as:
 
