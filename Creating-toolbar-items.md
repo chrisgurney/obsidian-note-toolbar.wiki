@@ -5,9 +5,10 @@ Alternately import items by [[importing callout markdown|Creating-toolbars-from-
 To add separators and line breaks, use the buttons/icons in the lower left.
 
 > [!tip]
-> Directly on the toolbar you can also right-click (long press on mobile) to:
-> - _Add item_, to add a new or existing item where you clicked/tapped; or
-> - _Edit item_, to make changes to an existing item.
+> In any note with a toolbar you can right-click (long press on mobile) to:
+> - _Add item_, to add a new or existing item where you clicked/tapped;
+> - _Edit item_, to make changes to an existing item;
+> - Adjust position, styles, and more.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_edit_toolbar_item.png" title="Edit Toolbar item form, showing icon, label, tooltip, type, and visibility controls" width="800"/>
 
