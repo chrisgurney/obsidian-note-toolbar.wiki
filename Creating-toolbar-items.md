@@ -5,7 +5,7 @@ Alternately import items by [[importing callout markdown|Creating-toolbars-from-
 To add separators and line breaks, use the buttons/icons in the lower left.
 
 > [!tip]
-> In any note with a toolbar you can right-click (long press on mobile) to:
+> In any note with a toolbar you can right-click (long press on mobile) on the toolbar to:
 > - _Add item_, to add a new or existing item where you clicked/tapped;
 > - _Edit item_, to make changes to an existing item;
 > - Adjust position, styles, and more.
