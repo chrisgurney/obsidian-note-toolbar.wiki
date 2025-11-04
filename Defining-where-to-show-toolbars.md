@@ -3,8 +3,6 @@ The **Display rules** section tells the plugin which notes to display toolbars o
 - based on a property; or 
 - based on the folder the note is in.
 
-You can also choose a toolbar to show on the _New tab_ view.
-
 >[!note]
 > For positioning of a toolbar within a note, read about [[Positioning toolbars]].
 
@@ -48,13 +46,12 @@ Drag a mapping up or down to change where it is in the list.
 
 ## Show toolbars in other files and views
 
-Open the **Show toolbars in other views** heading to add mapped toolbars to audio, images, PDF, and video files, as well as canvases, the File menu, and the New tab view.
+Open the **Show toolbars in other views** heading to add mapped toolbars to audio, images, PDF, and video files, as well as canvases, the File menu.
 
 Notes:
 
 - Any references to properties in variables or script expressions won't work, as these file types don't have properties.
 - In all of these file types, toolbars in the `Below Properties` position are shown at the Top position instead.
-- New tab view option: Supports the [Home Tab ↗](https://github.com/olrenso/obsidian-home-tab) and [Beautitab ↗](https://github.com/andrewmcgivery/obsidian-beautitab) plugins.
 
 ### Show toolbar in other files and views → File menu
 
