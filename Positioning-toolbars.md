@@ -20,8 +20,8 @@ Adjust the Position via the toolbar's settings, or by right-clicking on a toolba
 
 Places a toolbar button at the top of the editor, next to the _Reading/Preview mode_ and _File_ menu buttons.
 
-- Right-click on the button to change its settings.
-- Change the icon shown under Note Toolbar's settings: _Other > Icon_.
+- You can right-click on the button (long-press on mobile) to change its settings.
+- Change the icon shown under Note Toolbar's settings: **Other → Icon**.
 
 ## Top (fixed)
 
