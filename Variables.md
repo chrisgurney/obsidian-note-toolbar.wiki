@@ -1,4 +1,4 @@
-Variables let you substitute the note's title or properties into labels, tooltips, and URIs (including links to files in your vault).
+Variables can be used in any item and let you substitute the note's title or properties into labels, tooltips, and URIs (including links to files in your vault).
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/assets/17337703/4175144b-558b-4c9c-b306-fdb8ea70c80e" title="Example of using a variable in a URI" width="400"/>
 
