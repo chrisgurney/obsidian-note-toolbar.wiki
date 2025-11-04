@@ -1,6 +1,8 @@
 A toolbar can be shown on the New tab view, or completely replace the New tab view as a _launchpad_ for your vault.
 
-Here's how it looks if you choose to replace the New tab view:
+# Replace view with toolbar
+
+After selecting a toolbar, enable this setting to replace the New tab view with a toolbar:
 
 <img src="https://github.com/user-attachments/assets/832e128a-b8ad-42be-bd2d-66f6a3ccb345" width="700"/>
 
