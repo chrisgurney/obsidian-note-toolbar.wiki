@@ -1,4 +1,4 @@
-Choose the position of the toolbar, separately for desktop and mobile (i.e., phone and tablet).
+Choose the position of the toolbar, separately for desktop and mobile (i.e., phone and tablet), using each toolbar's **Position** setting.
 
 You can also access toolbars from:
 
