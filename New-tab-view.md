@@ -6,16 +6,8 @@ Here's how it looks if you choose to replace the New tab view:
 
 ## Instructions
 
-`1.24` or later:
-
 1. In Note Toolbar's settings, go to **New tab view** and select a **New tab toolbar**.
 2. Enable the **Replace view with toolbar** setting that appears. 
-
-`1.23.x` (using `1.23.05` or later):
-
-1. Go to **File types and views → New tab view** and select a toolbar that will only be used for the New tab view.
-2. Open a New tab view, to confirm the toolbar you selected is displayed.
-3. Open the settings for the toolbar, and type in this **Custom** style: `note-toolbar-launchpad`
 
 ## Styling
 
