@@ -6,11 +6,6 @@ After selecting a toolbar, enable this setting to replace the New tab view with 
 
 <img src="https://github.com/user-attachments/assets/832e128a-b8ad-42be-bd2d-66f6a3ccb345" width="700"/>
 
-## Instructions
-
-1. In Note Toolbar's settings, go to **New tab view** and select a **New tab toolbar**.
-2. Enable the **Replace view with toolbar** setting that appears. 
-
 ## Styling
 
 - Look for the _New tab view (Launchpad)_ in the Style Settings plugin to customize color, columns, sizing, and more.
