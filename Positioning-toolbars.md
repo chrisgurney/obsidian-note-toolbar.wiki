@@ -8,7 +8,7 @@ You can also access toolbars from:
 - on mobile, from the [[Editing bar|Positioning-toolbars#editing-bar-access-mobile-only-]].
 
 > [!note]
-> Positioning items left/right/center _within_ a toolbar are done when [[styling toolbars]].
+> Positioning items _within_ a toolbar (e.g., left/right/center) are done when [[styling toolbars]].
 
 Adjust the Position via the toolbar's settings, or by right-clicking on a toolbar (long press on mobile):
 
