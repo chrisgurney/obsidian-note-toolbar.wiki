@@ -53,7 +53,7 @@ Notes:
 - Any references to properties in variables or script expressions won't work, as these file types don't have properties.
 - In all of these file types, toolbars in the `Below Properties` position are shown at the Top position instead.
 
-### Show toolbar in other files and views → File menu
+### File menu
 
 When the **File menu** setting is enabled (under _Show toolbar in other files and views → File menu_), when right-clicking on an internal link, the toolbar for the linked note is accessible in Obsidian's File menu.
 
