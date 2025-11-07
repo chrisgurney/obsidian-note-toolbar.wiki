@@ -80,14 +80,6 @@ Read more about how it works in [[Quick Tools]].
 
 ## Note Toolbar Callout helpers
 
-### `Copy URI for command`
-
-Lets you select a command and then copies its URI to the clipboard. Example output:
-
-```markdown
-obsidian://note-toolbar?command=workspace:toggle-pin
-```
-
 ### `Copy callout item for command`
 
 Lets you select a command, and then copies a Note Toolbar Callout line to the clipboard. Example output:
@@ -97,6 +89,18 @@ Lets you select a command, and then copies a Note Toolbar Callout line to the cl
 ```
 
 ...then all you need to do is choose what the item should look like in the link's text ([]).
+
+### `Copy URI for command`
+
+Lets you select a command and then copies its URI to the clipboard. Example output:
+
+```markdown
+obsidian://note-toolbar?command=workspace:toggle-pin
+```
+
+### `Lock/Unlock Note Toolbar Callouts`
+
+Toggles the **Other → Lock Note Toolbar Callouts** setting on and off, which prevents edits to [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) when you click/tap on anything other than a toolbar item.
 
 ## Properties helpers
 
