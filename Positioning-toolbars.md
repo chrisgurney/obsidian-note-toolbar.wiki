@@ -14,7 +14,7 @@ Adjust the Position via the toolbar's settings, or by right-clicking on a toolba
 
 ## Tab bar
 
-> Available as of `v1.26 beta`.
+> Available in the `v1.26 beta`.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_pos_tabbar.png" width="600"/>
 
