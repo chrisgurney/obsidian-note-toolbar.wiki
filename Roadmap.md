@@ -24,7 +24,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
-- New style: Hide toolbars in inactive views [`1.25.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.25.21)
+- New style: Hide toolbar in inactive views [`1.25.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.25.21)
 - Prevent editing of Note Toolbar callouts [`1.25.12`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.25.12)
 - Replace New tab view with toolbar (Launchpad) [`1.24.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.24.01)
 - Support for Bases, Excalidraw and other file types [`1.24.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.24.01)
