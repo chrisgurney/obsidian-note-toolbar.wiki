@@ -6,7 +6,6 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- _Lock Note Toolbar callouts_ setting, so they don't expand on click. If enabled, you can then use the Edit option in the callout menu to make changes to Note Toolbar callouts.
 - _Rules_ for finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
   - Apply toolbars for subfolders.
   - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
@@ -23,6 +22,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## Released 🎉
 
+- Prevent editing of Note Toolbar callouts [`1.25.12`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.25.12)
 - Replace New tab view with toolbar (Launchpad) [`1.24.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.24.01)
 - Support for Bases, Excalidraw and other file types [`1.24.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.24.01)
 - Open links in modals and other views with Web Viewer [`1.23.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.23.01)
