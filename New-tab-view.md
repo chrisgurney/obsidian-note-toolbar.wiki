@@ -4,7 +4,7 @@ A existing toolbar can be shown on the New tab view, using the **New tab toolbar
 
 # Replace view with toolbar
 
-After selecting a toolbar, enable this setting to replace the New tab view with a toolbar. 
+After selecting a toolbar, enable the **Replace view with toolbar** setting to completely replace the New tab view with a toolbar. Use this feature as a launchpad to get to places in your vault quickly. 
 
 <img src="https://github.com/user-attachments/assets/832e128a-b8ad-42be-bd2d-66f6a3ccb345" width="700"/>
 
