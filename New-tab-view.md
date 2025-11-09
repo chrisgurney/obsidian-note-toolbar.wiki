@@ -1,8 +1,10 @@
-A toolbar can be shown on the New tab view, or completely replace the New tab view as a _launchpad_ for your vault.
+A toolbar can be shown on the New tab view.
+
+> This setting also supports the [Home Tab ↗](https://github.com/olrenso/obsidian-home-tab) and [Beautitab ↗](https://github.com/andrewmcgivery/obsidian-beautitab) plugins.
 
 # Replace view with toolbar
 
-After selecting a toolbar, enable this setting to replace the New tab view with a toolbar. This setting also supports the [Home Tab ↗](https://github.com/olrenso/obsidian-home-tab) and [Beautitab ↗](https://github.com/andrewmcgivery/obsidian-beautitab) plugins.
+After selecting a toolbar, enable this setting to replace the New tab view with a toolbar. 
 
 <img src="https://github.com/user-attachments/assets/832e128a-b8ad-42be-bd2d-66f6a3ccb345" width="700"/>
 
