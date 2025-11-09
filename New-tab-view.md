@@ -1,4 +1,4 @@
-A toolbar can be shown on the New tab view.
+A existing toolbar can be shown on the New tab view, using the **New tab toolbar** setting.
 
 > This setting also supports the [Home Tab ↗](https://github.com/olrenso/obsidian-home-tab) and [Beautitab ↗](https://github.com/andrewmcgivery/obsidian-beautitab) plugins.
 
