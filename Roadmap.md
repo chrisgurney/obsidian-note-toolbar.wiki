@@ -12,7 +12,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
   - Apply toolbars to subfolders.
   - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
     - Note: This can sort of be accomplished today by changing the `notetoolbar` property to `tags` in settings, assuming you name your toolbars according to your tags.
-  - Potentially other mapping types for file types, etc.
+  - Future support for other mapping types for file types, etc.
 
 ## Planned ✏️
 
