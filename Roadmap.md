@@ -8,16 +8,16 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 - Toolbars that appear when selecting text [`1.26-beta-02`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.26-beta-02) ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120))
 - Toolbars in the tab bar [`1.26-beta-01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.26-beta-01)
-- _Rules_ for finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
-  - Apply toolbars to subfolders.
-  - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
-    - Note: This can sort of be accomplished today by changing the `notetoolbar` property to `tags` in settings, assuming you name your toolbars according to your tags.
-  - Future support for other mapping types for file types, etc.
 
 ## Planned ✏️
 
 > _The order and content in this list is subject to change at any time._ 
 
+- _Rules_ for finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
+  - Apply toolbars to subfolders.
+  - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
+    - Note: This can sort of be accomplished today by changing the `notetoolbar` property to `tags` in settings, assuming you name your toolbars according to your tags.
+  - Future support for other mapping types for file types, etc.
 - Better Reading mode support and visibility settings
 - Localization: [CrowdIn ↗](https://crowdin.com/) support
 - [Datacore ↗](https://github.com/blacksmithgu/datacore) support (_though I'm not sure what this will look like, yet_)
