@@ -6,8 +6,8 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## In Development 👨‍💻
 
-- Toolbars in the tab bar [`1.26-beta-01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.26-beta-01)
 - Toolbars that appear when selecting text [`1.26-beta-02`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.26-beta-02) ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120))
+- Toolbars in the tab bar [`1.26-beta-01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.26-beta-01)
 - _Rules_ for finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
   - Apply toolbars to subfolders.
   - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
