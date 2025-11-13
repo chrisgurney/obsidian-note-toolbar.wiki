@@ -1,4 +1,4 @@
-The **Display rules** section tells the plugin which notes to display toolbars on, in one of two ways: 
+The **Display rules** section of settings tells the plugin which notes to display toolbars on, in one of two ways: 
 
 - based on a property; or 
 - based on the folder the note is in.
