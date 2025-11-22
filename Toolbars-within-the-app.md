@@ -1,4 +1,9 @@
-Access your toolbars across Obsidian.
+Access your toolbars across Obsidian, including in:
+
+- the File menu
+- the New tab view
+- the Ribbon (on phones); and
+- when text is selected
 
 ## File menu
 
