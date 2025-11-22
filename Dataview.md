@@ -134,6 +134,6 @@ This is useful for scripts that don't have an impact on the content of your note
 
 ---
 
-### Next: [[File items]]
-
 ### Learn more: [[Executing scripts]]
+
+### Read next: [[File items]]
