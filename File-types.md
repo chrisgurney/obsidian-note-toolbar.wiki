@@ -1,5 +1,7 @@
 Enable toolbars in canvases, PDFs, video, and other common file types under the **File types** settings. There you can toggle each type you would like to see your toolbars in.
 
+Toolbars appear based on their position, with the exception of the `Below Properties` position, in which case the toolbar appears in the `Top (fixed)` position instead.
+
 ## Other data types
 
 Other file types not listed above can be manually added, if you can sort out their _data type_. Type in the name of a data type (e.g., `excalidraw`) under **Other data types**.
