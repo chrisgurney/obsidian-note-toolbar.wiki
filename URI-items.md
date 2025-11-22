@@ -24,4 +24,4 @@ Choose where to open URIs that are external links (i.e., web page URLs): _Defaul
 
 ---
 
-### Next: [[Variables]]
+### Read next: [[Variables]]
