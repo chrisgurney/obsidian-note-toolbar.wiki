@@ -32,4 +32,4 @@ Specify where the command should be executed: Default (current tab), in a _New t
 
 ---
 
-### Next: [[Dataview]]
+### Read next: [[Dataview]]
