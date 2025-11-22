@@ -1,9 +1,9 @@
 Access your toolbars across Obsidian, including in:
 
 - the [File menu](#File-menu)
-- the New tab view
-- the Ribbon (on phones); and
-- when text is selected
+- the [New tab view](#New-tab-view)
+- the [Ribbon (on phones)](#Ribbon-); and
+- when [text is selected](#Text-selection)
 
 ## File menu
 
