@@ -113,7 +113,7 @@ Choose a toolbar under **Selected text**, and it will appear when text is select
 
 On mobile, you can also access the current toolbar from Obsidian's mobile toolbar. Here's how to set it up:
 
-1. **Settings → Toolbar → scroll to the bottom of Manage toolbar options → Add global command**
+1. In Obsidian's settings on mobile, go to **Toolbar → scroll to the bottom of Manage toolbar options → Add global command**
 2. Select the `Note Toolbar: Open Quick Tools (for current toolbar)` command.
 
 When using that item, it will open a [Quick Tools](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Quick-Tools) window that shows the items in the toolbar associated with the current note.
