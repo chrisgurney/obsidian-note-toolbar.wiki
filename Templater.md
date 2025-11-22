@@ -94,6 +94,6 @@ This is useful for scripts that don't have an impact on the content of your note
 
 ---
 
-### Next: [[URI items]]
-
 ### Learn more: [[Executing scripts]]
+
+### Read next: [[URI items]]
