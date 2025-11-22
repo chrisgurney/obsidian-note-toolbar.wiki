@@ -20,7 +20,7 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
   - [[Command items]] • [[Dataview]] • [[File items]] 
   - [[Item groups]] • [[Item menus]] • [[JavaScript]]
   - [[JS Engine]] • [[Templater]] • [[URI items]]
-  - [[Variables]]
+- [[Variables]]
 - [[Positioning toolbars]]
   - [[New tab view]] • [[Navigation bar]]
 - [[Styling toolbars]]
