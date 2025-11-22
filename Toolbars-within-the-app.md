@@ -3,7 +3,7 @@ Access your toolbars across Obsidian, including in:
 - the [File menu](#File-menu)
 - the [New tab view](#New-tab-view)
 - the [Ribbon (on phones)](#Ribbon-); and
-- when [text is selected](#Selected-text)
+- [when text is selected](#Selected-text)
 
 ## File menu
 
