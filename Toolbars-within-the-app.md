@@ -120,4 +120,4 @@ When using that item, it will open a [Quick Tools](https://github.com/chrisgurne
 
 ---
 
-### Read next: [[Styling toolbars]]
+### Read next: [[File types]]
