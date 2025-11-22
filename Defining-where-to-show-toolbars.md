@@ -55,17 +55,15 @@ Notes:
 
 ### File menu
 
-When the **File menu** setting is enabled (under _Show toolbar in other files and views → File menu_), when right-clicking on an internal link, the toolbar for the linked note is accessible in Obsidian's File menu.
+Access a toolbar in a linked note from the File menu.
 
-This allows you to execute actions on linked notes, such as updating their properties, without actually opening them.
+See [[App toolbars]].
 
-<img src="https://github.com/user-attachments/assets/2066c677-128a-466f-bb99-d4a508f14630" width="600"/>
+### Text toolbars
 
-Notes:
+Show a toolbar when text is selected.
 
-- Commands are executed by temporarily opening the linked file in a sidebar, executing the command, then closing the sidebar, so you will see a flicker. _Note that I haven't tested this with longer commands/scripts, so I'm not sure how that might work._
-- On desktop, the items are within a sub-menu that shows the toolbar's name (next to Note Toolbar's icon). On mobile, the items are added directly to the menu.
-- Toolbars are _not_ shown in the File menu for the active file.
+See [[App toolbars]].
 
 ## Swap toolbars
 
