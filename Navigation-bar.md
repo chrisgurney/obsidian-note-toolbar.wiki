@@ -1,4 +1,6 @@
-On phones you can access Note Toolbar from the ribbon menu at the bottom of the Obsidian app, in a couple taps.
+See [[Toolbars within the app]] for more details.
+
+On phones you can access Note Toolbar from the ribbon menu at the bottom of the Obsidian app, in a tap or two.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_menu.png" width="400px"/>
 
