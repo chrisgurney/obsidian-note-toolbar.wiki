@@ -5,7 +5,7 @@ The **Toolbars within the app** settings section lets you access your toolbars f
 - the [Ribbon (on phones)](#Ribbon-); and
 - [when text is selected](#Selected-text)
 
-You can also configure access from the [Editing bar (on phones)](#Editing-bar).
+You can also configure access from the [Editing bar (on phones)](#Editing-bar-).
 
 ## File menu
 
