@@ -26,6 +26,7 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
 - [[Variables]]
 - [[Positioning toolbars]]
 - [[Toolbars within the app]]
+- [[File types]]
 - [[Defining where to show toolbars]]
 - [[Quick Tools]]
 - [[Note Toolbar Callouts]]
