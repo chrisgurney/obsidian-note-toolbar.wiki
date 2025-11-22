@@ -73,6 +73,8 @@ In Note Toolbar's settings in the _Other_ section, set the ribbon icon action to
 
 ## Selected text
 
+> Available in `v1.26`
+
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_text_toolbar.gif" width="600"/>
 
 Choose a toolbar under **Selected text**, and it will appear when text is selected.
