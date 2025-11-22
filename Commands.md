@@ -14,7 +14,7 @@ Commands help you to:
 - [Search your toolbars](#Quick-toolbars)
 - [Copy callout item for command](#Copy-callout-item-for-command)
 - [Copy URI for command](#Copy-URI-for-command)
-- [Lock/Unlock Note Toolbar Callouts (to prevent editing)](Lockunlock-Note-Toolbar-Callouts)
+- [Lock/Unlock Note Toolbar Callouts (to prevent editing)](#Lockunlock-Note-Toolbar-Callouts)
 
 ## For items and toolbars
 
