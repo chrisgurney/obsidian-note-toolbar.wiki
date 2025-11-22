@@ -15,6 +15,6 @@ In the **Other data types** setting, you can manually list out other file types 
 | For this plugin/view... | ...enter this data type |
 | --- | --- |
 | Excalidraw | `excalidraw` |
-| Graph view | `graph` (Uses the _New tab view_ toolbar, if one is configured.) |
+| Graph view | `graph`<br/>(Uses the _New tab view_ toolbar, if one is configured.) |
 
 _Let me know if you need help trying to figure this out for a given plugin or file type._
