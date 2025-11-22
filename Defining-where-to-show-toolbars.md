@@ -57,13 +57,13 @@ Notes:
 
 Access a toolbar in a linked note from the File menu.
 
-See [[App toolbars]].
+See [[Toolbars within the app]].
 
 ### Text toolbars
 
 Show a toolbar when text is selected.
 
-See [[App toolbars]].
+See [[Toolbars within the app]].
 
 ## Swap toolbars
 
