@@ -1,11 +1,8 @@
 Choose the position of the toolbar, separately for desktop and mobile (i.e., phone and tablet), using each toolbar's **Position** setting.
 
-You can also access toolbars from:
+You can also access toolbars throughout the app, including: in the New tab view, the Navigation bar (on phones), and more. See [[Toolbars within the app]].
 
-- the [New tab view](#New-tab-view), or completely replace the New tab view with a toolbar;
-- in [non-markdown files](#Non-markdown-files) such as canvases, PDFs, and video;
-- on mobile, from the [Navigation bar](#navigation-bar-access-mobile-only-); and
-- on mobile, from the [Editing bar](#editing-bar-access-mobile-only-).
+Toolbars can also be shown in [non-markdown files](#Non-markdown-files) such as canvases, PDFs, and video.
 
 > [!note]
 > Positioning items _within_ a toolbar (e.g., left/right/center) are done when [[styling toolbars]].
