@@ -11,6 +11,7 @@ Commands help you to:
 - [Open toolbar settings](#Toolbar-settings)
 - [Search and use all of your items](#Quick-tools)
 - [Search and use items in the current toolbar](#Quick-tools-for-current-toolbar)
+- [Search your toolbars](#Quick-toolbars)
 
 ## For items and toolbars
 
