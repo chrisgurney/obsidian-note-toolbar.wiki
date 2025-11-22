@@ -91,7 +91,7 @@ See [[Toolbars within the app]] for additional ways to access toolbars including
 
 ### New tab view
 
-This documentation has been moved [[here|Toolbars within the app]].
+_This documentation has been moved [[here|Toolbars within the app]]._
 
 ---
 
