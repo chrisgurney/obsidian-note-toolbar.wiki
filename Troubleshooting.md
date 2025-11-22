@@ -12,7 +12,7 @@ If you're impacted by this, feel free to comment on [issue #121](https://github.
 
 If you are using a syncing service, restarting the app should pick up the latest settings.
 
-I tried to implement a feature that automatically loaded settings when they changed (from syncing), but could not do so in a reliable way.
+> I tried to implement a feature that automatically loaded settings when they changed (from syncing), but could not do so in a reliable way.
 
 ## Toolbar isn't sticking to the top of the note (or there's a gap)...
 
