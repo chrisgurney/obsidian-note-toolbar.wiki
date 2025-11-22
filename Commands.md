@@ -5,8 +5,8 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 
 - [To open items or toolbars](#For-items-and-toolbars)
 - [Focus](#Focus)
-- [Plugin settings](#Plugin-settings)
-- [Toolbar settings](#Toolbar-settings)
+- [Open plugin settings](#Plugin-settings)
+- [Open toolbar settings](#Toolbar-settings)
 
 ## For items and toolbars
 
