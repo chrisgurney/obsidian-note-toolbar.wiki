@@ -1,6 +1,6 @@
 Enable toolbars in canvases, PDFs, video, and other common file types under the **File types** settings. There you can toggle each type you would like to see your toolbars in.
 
-Other file types not listed above can be manually added, if you can sort out their _data type_. Type in the name of a data type (e.g., `excalidraw`) under **File types and views → Other data types**.
+Other file types not listed above can be manually added, if you can sort out their _data type_. Type in the name of a data type (e.g., `excalidraw`) under **Other data types**.
 
 - This is _not_ the same as the file's extension. (e.g., Excalidraw files have a `.md` file extension.)
 - This uses the **data type**, which can be found by:
