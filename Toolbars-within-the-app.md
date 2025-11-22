@@ -107,7 +107,7 @@ Choose a toolbar under **Selected text**, and it will appear when text is select
 
 - Toolbars with breaks will have empty gaps on the left and/or right sides. You will have to remove breaks and use the **Max width** [Style Setting ↗](https://github.com/mgmeyers/obsidian-style-settings) (or add a CSS snippet) to resolve this.
 
-# Editing bar access (mobile only) 📱
+# Editing bar 📱
 
 <img src="https://github.com/user-attachments/assets/6a801ce2-62a8-4930-a880-e1f36f5ee3b7" width="600"/>
 
