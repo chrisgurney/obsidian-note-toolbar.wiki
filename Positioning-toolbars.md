@@ -87,6 +87,8 @@ Completely hide the toolbar on that platform.
 
 ## Other positions
 
+See [[Toolbars within the app]] for additional ways to access toolbars including the New tab view, 
+
 Additional spots to place toolbars include:
 
 ### New tab view
@@ -107,9 +109,6 @@ Your toolbars are also available from the nav bar (ribbon) on mobile. To add Not
 Notes: 
 - Items completely hidden on mobile will _not_ appear in this menu.
 - You can change the icon in settings.
-
-> [!tip]
-> Adding the toolbar to the nav bar might be a clean option to access your toolbar from a canvas on mobile (based on where the canvas file is located and your folder mappings).
 
 Read more about [[Navigation bar]] access.
 
