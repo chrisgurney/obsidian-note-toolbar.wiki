@@ -154,4 +154,6 @@ Use Note Toolbar Callouts anywhere in your notes, including within other callout
 
 ---
 
-### Read next: [[Creating callouts from toolbars]]
+### Learn more: [[Creating callouts from toolbars]] • [[Creating toolbars from callouts]]
+
+### Read next: [[Sharing toolbars]]
