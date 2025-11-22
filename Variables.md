@@ -51,4 +51,4 @@ vscode://file/{{encode:vault_path}}%2F{{encode:file_path}}
 
 ---
 
-### Next: [[Styling toolbars]]
+### Read next: [[Styling toolbars]]
