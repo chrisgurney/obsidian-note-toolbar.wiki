@@ -18,3 +18,7 @@ In the **Other data types** setting, you can manually list out other file types 
 | Graph view | `graph`<br/>(Uses the _New tab view_ toolbar, if one is configured.) |
 
 _Let me know if you need help trying to figure this out for a given plugin or file type._
+
+---
+
+### Read next: [[Styling toolbars]]
