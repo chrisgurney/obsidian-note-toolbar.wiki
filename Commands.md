@@ -15,6 +15,7 @@ Commands help you to:
 - [Copy callout item for command](#Copy-callout-item-for-command)
 - [Copy URI for command](#Copy-URI-for-command)
 - [Lock/Unlock Note Toolbar Callouts (to prevent editing)](#Lockunlock-Note-Toolbar-Callouts)
+- [Show/Hide note Properties](#Toggle-properties)
 
 ## For items and toolbars
 
