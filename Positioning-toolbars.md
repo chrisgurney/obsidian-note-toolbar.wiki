@@ -95,23 +95,6 @@ A toolbar can also be shown on the New tab view, or completely replace the New t
 
 Read more about the [[New tab view]].
 
-### Non-markdown files
-
-Enable toolbars in canvases, PDFs, video, and other common file types under the **File types and views** setting. There you can toggle each type you would like to see your toolbars in.
-
-Other file types not listed above can be manually added, if you can sort out their _data type_. Type in the name of a data type (e.g., `excalidraw`) under **File types and views → Other data types**.
-
-- This is _not_ the same as the file's extension. (e.g., Excalidraw files have a `.md` file extension.)
-- This uses the **data type**, which can be found by:
-  - inspecting the editor when you have a file open, and
-  - searching for the `data-type` attribute.
-- _Let me know if you need help trying to figure this out for a given plugin or file type._
-
-| For this plugin/view... | ...enter this data type |
-| --- | --- |
-| Excalidraw | `excalidraw` |
-| Graph view | `graph` (Uses the _New tab view_ toolbar, if one is configured.) |
-
 ### Navigation bar access (mobile only) 📱
 
 <img src="https://github.com/user-attachments/assets/ad35dd4d-e549-4e5c-8170-5501bc96f4c9" width="600"/>
