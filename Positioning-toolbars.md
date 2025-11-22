@@ -143,6 +143,6 @@ When using that item, it will open a [Quick Tools](https://github.com/chrisgurne
 
 ---
 
-### Learn more: [[New tab view]] • [[Navigation bar]]
+### Learn more: [[File types]]
 
-### Read next: [[Styling toolbars]]
+### Read next: [[Toolbars within the app]]
