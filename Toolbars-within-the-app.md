@@ -27,6 +27,12 @@ Or you can replace the ribbon menu icon with Note Toolbar, for access with one t
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_bar.png" width="400px"/>
 
+> [!tip]
+> You can still access your other navigation bar / ribbon items by holding your finger down on the Note Toolbar icon (i.e., long-press it). Note that you might be able to add your ribbon items to your toolbar, depending on what commands they provide.
+
+> [!tip]
+> You can optionally set the toolbar's position to `Hidden / Navigation bar` on mobile, which will _not_ show the toolbar within the note, for a cleaner experience.
+
 ### How to add
 
 To add Note Toolbar to your navigation bar:
@@ -43,14 +49,6 @@ In Note Toolbar's settings in the _Other_ section, set the ribbon icon action to
 - _Show current toolbar_, which is the toolbar mapped to the current note.
 
 <img src="https://github.com/user-attachments/assets/59b52e45-66be-40f1-bad5-fb94e59ddbe3" width="700"/>
-
-### 💡 Tips
-
-> [!tip]
-> You can still access your other navigation bar / ribbon items by holding your finger down on the Note Toolbar icon (i.e., long-press it). Note that you might be able to add your ribbon items to your toolbar, depending on what commands they provide.
-
-> [!tip]
-> You can optionally set the toolbar's position to `Hidden / Navigation bar` on mobile, which will _not_ show the toolbar within the note, for a cleaner experience.
 
 ## Selected text
 
