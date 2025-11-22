@@ -39,3 +39,7 @@ Set the ribbon icon (on phones) to open the Quick Tools window, or the Quick Too
 - Both windows can be styled in [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support) under _Quick Tools_.
 
 > 💡 Tip: Eliminate duplicates in the list by making sure they have the same label or tooltip.
+
+---
+
+# Read next: [[Note Toolbar Callouts]]
