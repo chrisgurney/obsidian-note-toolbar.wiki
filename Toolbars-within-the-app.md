@@ -59,7 +59,7 @@ In Note Toolbar's settings in the _Other_ section, set the ribbon icon action to
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_text_toolbar.gif" width="600"/>
 
-Choose a toolbar in settings: **Toolbar locations → Text toolbar**, and it will appear when text is selected.
+Choose a toolbar under **Selected text**, and it will appear when text is selected.
 - Right-click on the toolbar (long-press on mobile) to conveniently change its settings.
 
 ### Styling text toolbars
