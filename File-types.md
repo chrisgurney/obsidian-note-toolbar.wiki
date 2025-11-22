@@ -2,7 +2,7 @@ Enable toolbars in canvases, PDFs, video, and other common file types under the 
 
 Toolbars appear based on their position, with the exception of the `Below Properties` position, in which case the toolbar appears in the `Top (fixed)` position instead.
 
-As with toolbars in notes, which toolbar appears depends its [[Display rules|Defining-where-to-show-toolbars]].
+As with toolbars in notes, which toolbar appears in other file types depend its [[Display rules|Defining-where-to-show-toolbars]].
 
 ## Other data types
 
