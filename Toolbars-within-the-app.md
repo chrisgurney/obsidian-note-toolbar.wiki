@@ -117,3 +117,7 @@ On mobile, you can also access the current toolbar from Obsidian's mobile toolba
 2. Select the `Note Toolbar: Open Quick Tools (for current toolbar)` command.
 
 When using that item, it will open a [Quick Tools](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Quick-Tools) window that shows the items in the toolbar associated with the current note.
+
+---
+
+### Read next: [[Styling toolbars]]
