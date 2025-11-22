@@ -17,6 +17,7 @@
   - [[URI items]]
 - [[Variables]]
 - [[Positioning toolbars]]
+- [[File types]]
 - [[Toolbars within the app]]
 - [[Styling toolbars]]
   - [[Custom styling]]
