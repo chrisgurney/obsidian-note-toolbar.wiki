@@ -3,6 +3,8 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 > [!tip]
 > Assign a keyboard shortcut to any of these commands in Obsidian, via _Settings > Hotkeys_, or add them to any toolbar directly. Use [[Note Toolbar URIs]] to execute them from [[Note Toolbar Callouts]].
 
+- [To open items or toolbars](#For-items-and-toolbars)
+
 ## For items and toolbars
 
 Add a command for any toolbar you would like to open (in a [[Quick Tools]] window) or for any item you would like to execute.
