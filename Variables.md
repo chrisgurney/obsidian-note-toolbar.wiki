@@ -17,7 +17,7 @@ The following variables are supported within labels, tooltips, and URIs:
 | `{{jse: ... }}` | JS Engine expression.<br/>Example: `{{jse: return app.workspace.activeEditor.file.basename}}` |
 | `{{note_title}}` | The name of the current note, without the file extension. |
 | `{{prop_NAME}}` | Property in the current note with the given name. e.g., if you have a property called "date" use `{{prop_date}}` Notes:  If the property does not exist, the variable will be blank. List properties become comma-separated lists. |
-| `{{selection}}` | Populated with the currently selected text, or with the word at the cursor position. |
+| `{{selection}}` | Populated with the currently selected text, or with the word at the cursor position. Example: Search for the current selection in your vault with this URI: `obsidian://search?query={{encode:selection}}` |
 | `{{tp: ... }}` | Templater expression (or you can use Templater tags: `<%` and `%>`).<br/>Example: `{{tp: tp.date.now("MMM Do")}}` |
 | `{{vault_path}}` | Path to the vault on your file system. |
 
