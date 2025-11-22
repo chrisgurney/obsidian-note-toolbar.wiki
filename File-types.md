@@ -21,4 +21,4 @@ _Let me know if you need help trying to figure this out for a given plugin or fi
 
 ---
 
-### Read next: [[Styling toolbars]]
+### Read next: [[Quick Tools]]
