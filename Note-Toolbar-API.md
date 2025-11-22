@@ -1,6 +1,3 @@
-> [!note]
-> This documentation is for version `1.26.01`.
-
 The Note Toolbar API provides toolbar access, and the ability to show UI (suggesters, prompts, menus, and modals). The latter enables Dataview JS, JS Engine, or Templater scripts to ask for information, or to show helpful text.
 
 Using the `ntb` object, below are the functions that can be called in scripts that are [executed from Note Toolbar items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts).
@@ -26,6 +23,7 @@ const itemEl = activeDocument.getElementById('112c7ed3-d5c2-4750-b95d-75bc84e235
 
 ## `ntb` API
 
+- [[ntb.app|Note-Toolbar-API#app]]
 - [[ntb.clipboard|Note-Toolbar-API#clipboard]]
 - [[ntb.fileSuggester|Note-Toolbar-API#filesuggester]]
 - [[ntb.getActiveItem|Note-Toolbar-API#getactiveitem]]
@@ -42,6 +40,29 @@ const itemEl = activeDocument.getElementById('112c7ed3-d5c2-4750-b95d-75bc84e235
 - [[ntb.t|Note-Toolbar-API#t]]
 
 ---
+
+### app
+
+> **app**: `App`
+
+The Obsidian app instance. Use this instead of the global `app` when writing JavaScript.
+
+#### See
+
+https://docs.obsidian.md/Reference/TypeScript+API/App
+
+#### Example
+
+```ts
+const currentFile = ntb.app.workspace.getActiveFile();
+new Notice(currentFile.name);
+```
+
+#### Since
+
+1.26
+
+***
 
 ### clipboard()
 
@@ -190,6 +211,10 @@ Gets the currently selected text, or the word at the current cursor position, if
 
 The selected text, or the word at the current cursor position. Otherwise returns an empty string.
 
+#### Since
+
+1.26
+
 ***
 
 ### getToolbars()
@@ -239,10 +264,10 @@ await ntb.menu([
 
 ```ts
 // shows bookmarks in a menu
-const b = app.internalPlugins.plugins['bookmarks'];
+const b = ntb.app.internalPlugins.plugins['bookmarks'];
 if (!b?.enabled) return;
 const i = b.instance?.getBookmarks();
-const b = app.internalPlugins.plugins['bookmarks'];
+const b = ntb.app.internalPlugins.plugins['bookmarks'];
 const mi = i
   .filter(b => b.type === 'file' || b.type === 'folder')
   .map(b => ({
@@ -288,7 +313,7 @@ await ntb.modal("_Hello_ world!");
 ```ts
 // shows a modal with the rendered contents of a file
 const filename = "Welcome.md";
-const file = app.vault.getAbstractFileByPath(filename);
+const file = ntb.app.vault.getAbstractFileByPath(filename);
 
 if (file) {
   await ntb.modal(file, {
@@ -320,8 +345,12 @@ https://github.com/obsidianmd/obsidian-api/blob/master/obsidian.d.ts
 
 ```ts
 // get the current markdown view
-const view = app.workspace.getActiveViewOfType(ntb.o.MarkdownView);
+const view = ntb.app.workspace.getActiveViewOfType(ntb.o.MarkdownView);
 ```
+
+#### Since
+
+1.26
 
 ***
 
