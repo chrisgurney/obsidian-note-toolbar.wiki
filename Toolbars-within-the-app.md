@@ -1,4 +1,4 @@
-Access your toolbars from other parts of the Obsidian user interface, including:
+The **Toolbars within the app** settings section lets you access your toolbars from other parts of the Obsidian user interface, including:
 
 - the [File menu](#File-menu)
 - the [New tab view](#New-tab-view)
