@@ -59,4 +59,4 @@ To style menus:
 
 ### Learn more: [[Custom styling]] • [[Style Settings plugin support]]
 
-### Read next: [[Defining where to show toolbars]]
+### Read next: [[Variables]]
