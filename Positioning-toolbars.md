@@ -2,7 +2,7 @@ Choose the position of the toolbar, separately for desktop and mobile (i.e., pho
 
 You can also access toolbars from:
 
-- the [New tab view](#New-tab-view)], or completely replace the New tab view with a toolbar;
+- the [New tab view](#New-tab-view), or completely replace the New tab view with a toolbar;
 - in [non-markdown files](#Non-markdown-files) such as canvases, PDFs, and video;
 - on mobile, from the [Navigation bar](#navigation-bar-access-mobile-only-); and
 - on mobile, from the [Editing bar](#editing-bar-access-mobile-only-).
