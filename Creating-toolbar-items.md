@@ -126,4 +126,4 @@ Notes:
 
 ---
 
-### Read next: [[Positioning toolbars]]
+### Read next: [[Styling toolbars]]
