@@ -9,6 +9,7 @@ Commands help you to:
 - [Set keyboard focus in the toolbar](#Focus)
 - [Open plugin settings](#Plugin-settings)
 - [Open toolbar settings](#Toolbar-settings)
+- [Open all of your items](#Quick-tools)
 
 ## For items and toolbars
 
