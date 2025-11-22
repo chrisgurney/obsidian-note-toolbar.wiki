@@ -19,4 +19,4 @@ Choose where to open files: _Default_ (current tab), in a _Modal_ (read only), _
 
 ---
 
-### Next: [[Item Groups]]
+### Read next: [[Item Groups]]
