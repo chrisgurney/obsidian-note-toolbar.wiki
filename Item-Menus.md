@@ -7,4 +7,4 @@ After selecting `Item Menu`, select an existing toolbar to add as a drop-down me
 
 ---
 
-### Next: [[JavaScript]]
+### Read next: [[JavaScript]]
