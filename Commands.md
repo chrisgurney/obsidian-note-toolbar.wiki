@@ -12,6 +12,8 @@ Commands help you to:
 - [Search and use all of your items](#Quick-tools)
 - [Search and use items in the current toolbar](#Quick-tools-for-current-toolbar)
 - [Search your toolbars](#Quick-toolbars)
+- [Copy callout item for command](#Copy-callout-item-for-command)
+- [Copy URI for command](#Copy-URI-for-command)
 
 ## For items and toolbars
 
