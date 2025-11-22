@@ -15,7 +15,7 @@
   - [[JS Engine]]
   - [[Templater]]
   - [[URI items]]
-  - [[Variables]]
+- [[Variables]]
 - [[Positioning toolbars]]
 - [[Toolbars within the app]]
 - [[Styling toolbars]]
