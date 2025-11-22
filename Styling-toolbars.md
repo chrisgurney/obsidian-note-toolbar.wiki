@@ -9,7 +9,7 @@ See [[Note Toolbar Callouts]] for how to apply styles in callouts specifically.
 
 ## Styles section
 
-Style individual toolbars using the **Styles** section of the settings, or right-click on a toolbar (long-press on mobile) and select _Style..._.
+Style individual toolbars using the **Styles** section of the toolbar's settings, or right-click on a toolbar (long-press on mobile) and select _Style..._.
 
 Here's how it works:
 
