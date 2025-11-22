@@ -87,41 +87,11 @@ Completely hide the toolbar on that platform.
 
 ## Other positions
 
-See [[Toolbars within the app]] for additional ways to access toolbars including the New tab view, 
-
-Additional spots to place toolbars include:
+See [[Toolbars within the app]] for additional ways to access toolbars including: the New tab view, mobile navigation bar, mobile editing bars, when text is selected, and more.
 
 ### New tab view
 
-A toolbar can also be shown on the New tab view, or completely replace the New tab view as a _launchpad_ for your vault.
-
-Read more about the [[New tab view]].
-
-### Navigation bar access (mobile only) 📱
-
-<img src="https://github.com/user-attachments/assets/ad35dd4d-e549-4e5c-8170-5501bc96f4c9" width="600"/>
-
-Your toolbars are also available from the nav bar (ribbon) on mobile. To add Note Toolbar to your navigation bar:
-
-1. In the mobile app, go to Obsidian settings: **Appearance → Ribbon menu → Manage**
-2. Set the **Quick access ribbon item** to **Note Toolbar**.
-
-Notes: 
-- Items completely hidden on mobile will _not_ appear in this menu.
-- You can change the icon in settings.
-
-Read more about [[Navigation bar]] access.
-
-### Editing bar access (mobile only) 📱
-
-<img src="https://github.com/user-attachments/assets/6a801ce2-62a8-4930-a880-e1f36f5ee3b7" width="600"/>
-
-On mobile, you can also access the current toolbar from Obsidian's mobile toolbar. Here's how to set it up:
-
-1. **Settings → Toolbar → scroll to the bottom of Manage toolbar options → Add global command**
-2. Select the `Note Toolbar: Open Quick Tools (for current toolbar)` command.
-
-When using that item, it will open a [Quick Tools](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Quick-Tools) window that shows the items in the toolbar associated with the current note.
+This documentation has been moved [[here|Toolbars within the app]].
 
 ---
 
