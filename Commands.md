@@ -5,7 +5,7 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 
 Commands help you to:
 
-- [To open items or toolbars](#For-items-and-toolbars)
+- [Use specific items, or open specific toolbars](#For-items-and-toolbars)
 - [Set keyboard focus in the toolbar](#Focus)
 - [Open plugin settings](#Plugin-settings)
 - [Open toolbar settings](#Toolbar-settings)
