@@ -5,6 +5,8 @@ The **Toolbars within the app** settings section lets you access your toolbars f
 - the [Ribbon (on phones)](#Ribbon-); and
 - [when text is selected](#Selected-text)
 
+You can also configure access from the [Editing bar (on mobile)](#Editing-bar).
+
 ## File menu
 
 When the **File menu** setting is enabled, when right-clicking on an internal link, the toolbar for the linked note is accessible in Obsidian's File menu.
@@ -104,3 +106,14 @@ Choose a toolbar under **Selected text**, and it will appear when text is select
 ### Known issues
 
 - Toolbars with breaks will have empty gaps on the left and/or right sides. You will have to remove breaks and use the **Max width** [Style Setting ↗](https://github.com/mgmeyers/obsidian-style-settings) (or add a CSS snippet) to resolve this.
+
+# Editing bar access (mobile only) 📱
+
+<img src="https://github.com/user-attachments/assets/6a801ce2-62a8-4930-a880-e1f36f5ee3b7" width="600"/>
+
+On mobile, you can also access the current toolbar from Obsidian's mobile toolbar. Here's how to set it up:
+
+1. **Settings → Toolbar → scroll to the bottom of Manage toolbar options → Add global command**
+2. Select the `Note Toolbar: Open Quick Tools (for current toolbar)` command.
+
+When using that item, it will open a [Quick Tools](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Quick-Tools) window that shows the items in the toolbar associated with the current note.
