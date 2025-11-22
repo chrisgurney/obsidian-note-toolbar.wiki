@@ -10,7 +10,7 @@ Commands help you to:
 - [Open plugin settings](#Plugin-settings)
 - [Open toolbar settings](#Toolbar-settings)
 - [Search and use all of your items](#Quick-tools)
-- [Open all of your items](#Quick-tools)
+- [Search and use items in the current toolbar](#Quick-tools-for-current-toolbar)
 
 ## For items and toolbars
 
