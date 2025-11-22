@@ -44,26 +44,18 @@ The order in which mappings are listed here matters:
 
 Drag a mapping up or down to change where it is in the list.
 
-## Show toolbars in other files and views
+## Show toolbars in other files
 
-Open the **Show toolbars in other views** heading to add mapped toolbars to audio, images, PDF, and video files, as well as canvases, the File menu.
+Open the **File types** heading to add mapped toolbars to audio, images, PDF, and video files, as well as canvases.
 
 Notes:
 
 - Any references to properties in variables or script expressions won't work, as these file types don't have properties.
 - In all of these file types, toolbars in the `Below Properties` position are shown at the Top position instead.
 
-### File menu
+## Toolbars within the app
 
-Access a toolbar in a linked note from the File menu.
-
-See [[Toolbars within the app]].
-
-### Text toolbars
-
-Show a toolbar when text is selected.
-
-See [[Toolbars within the app]].
+See [[Toolbars within the app]] to access toolbars from other areas of Obsidian such as the File menu, the New tab view, the Ribbon (on phones), and when text is selected.
 
 ## Swap toolbars
 
