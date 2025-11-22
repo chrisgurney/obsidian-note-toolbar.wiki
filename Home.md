@@ -22,7 +22,7 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
   - [[JS Engine]] • [[Templater]] • [[URI items]]
 - [[Variables]]
 - [[Positioning toolbars]]
-  - [[New tab view]] • [[Navigation bar]]
+- [[Toolbars within the app]]
 - [[Styling toolbars]]
   - [[Custom styling]]
   - [[Style Settings plugin support]]
