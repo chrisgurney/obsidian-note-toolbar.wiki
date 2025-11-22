@@ -73,4 +73,4 @@ Notes:
 
 ---
 
-### Read next: [[Note Toolbar Callouts]]
+### Read next: [[Toolbars within the app]]
