@@ -126,4 +126,4 @@ When using that item, it will open a [Quick Tools](https://github.com/chrisgurne
 
 ---
 
-### Read next: [[Toolbars within the app]]
+### Read next: [[Defining where to show toolbars]]
