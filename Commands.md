@@ -7,7 +7,7 @@ Available commands:
 
 - [Use specific items, or open specific toolbars](#For-items-and-toolbars)
 - [Set keyboard focus in the toolbar](#Focus)
-- [Set keyboard focus in text toolbar](#Focus-in-text-toolbar)
+- [Set keyboard focus in the text toolbars](#Focus-in-text-toolbar)
 - [Search and use all of your items](#Quick-tools)
 - [Search and use items in the current toolbar](#Quick-tools-for-current-toolbar)
 - [Search your toolbars](#Quick-toolbars)
