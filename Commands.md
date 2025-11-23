@@ -138,6 +138,8 @@ Shows (if hidden) and expands/unfolds the Properties heading, if it's closed.
 
 ### `Toggle Base toolbar`
 
+> Available in `v1.26+`
+
 Show/Hide the toolbar above Bases.
 
 ## Settings access
