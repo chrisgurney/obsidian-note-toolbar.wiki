@@ -14,6 +14,7 @@ Available commands:
 - [Copy URI for command](#Copy-URI-for-command)
 - [Lock/Unlock Note Toolbar Callouts (to prevent editing)](#Lockunlock-Note-Toolbar-Callouts)
 - [Show/Hide note Properties](#Toggle-properties)
+- [Show/Hide Base toolbars](#Toggle-Base-toolbar)
 - [Open plugin settings](#Plugin-settings)
 - [Open toolbar settings](#Toolbar-settings)
 
@@ -132,6 +133,12 @@ Completely hides the Properties section from view.
 ### `Show Properties`
 
 Shows (if hidden) and expands/unfolds the Properties heading, if it's closed.
+
+## Other helpers
+
+### `Toggle Base toolbar`
+
+Show/Hide the toolbar above Bases.
 
 ## Settings access
 
