@@ -11,7 +11,7 @@ Clicking on the gear (⚙️) icon opens advanced options:
 Disables this item in the toolbar, if its command cannot be performed in the current context (e.g., the Bold item is not displayed in Reading mode). This setting is disabled by default.
 
 >[!note]
-> Not all commands offer this check (i.e., the "Hide if not available" option won't do anything). The easiest way to check if Note Toolbar should be showing or hiding a command is to see if it is available in the command palette when you're in a different context (e.g., in Reading mode vs. Editing mode).
+> Not all commands offer this check (i.e., the _Disable if not available_ setting won't do anything). The easiest way to check if Note Toolbar should be disabling a command is to see if it is available in the command palette when you're in a different context (e.g., in Reading mode vs. Editing mode).
 
 > [!note]
 > Under the covers, Note Toolbar is calling [`editorCallback()` and `checkCallback()`](https://docs.obsidian.md/Plugins/User+interface/Commands#Conditional+commands) to confirm command availability.
