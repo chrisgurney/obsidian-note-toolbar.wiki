@@ -33,7 +33,7 @@ After selecting a toolbar, enable the **Replace view with toolbar** setting to c
 
 <img src="https://github.com/user-attachments/assets/832e128a-b8ad-42be-bd2d-66f6a3ccb345" width="700"/>
 
-### Styling
+### Styling the Launchpad
 
 - Look for the _New tab view (Launchpad)_ in the Style Settings plugin to customize color, columns, sizing, and more.
 - Under the toolbar's styles, only the `border` style works, putting a border around all of the buttons.
