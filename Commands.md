@@ -142,6 +142,8 @@ Shows (if hidden) and expands/unfolds the Properties heading, if it's closed.
 
 Show/Hide the toolbar above Bases.
 
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_toggle_base_tbar.gif" width="600"/>
+
 ## Settings access
 
 ### `Plugin settings`
