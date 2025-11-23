@@ -2,7 +2,7 @@ There may be times when you want to execute a command via a URI, for example in 
 
 You can use the command `Note Toolbar: Copy URI for Command`, or use the Advanced URI plugin. The steps are similar in both cases:
 
-1. Install the [Advanced URI](https://github.com/Vinzent03/obsidian-advanced-uri) plugin (install via `Community plugins: Advanced URI`)
+1. Install the [Advanced URI plugin ↗](https://github.com/Vinzent03/obsidian-advanced-uri) (install via `Community plugins: Advanced URI`)
 2. Press `Ctrl+P` (or `Cmd+P` on macOS) to open the Command palette.
 3. Run the command: `Advanced URI: copy URI for command`
 4. Select: `<Don't specify a file>`
