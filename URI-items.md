@@ -1,10 +1,11 @@
 Open external files, websites, or any internal location using this item type.
 
-- Web links are opened in Obsidian's Web Viewer, if this core plugin is enabled; if it's not, the system's default browser will be used instead.
-- Help on generating URIs for commands: [[How to get a URI with Advanced URI]]
-
 > [!tip]
 > [This helpful article ↗](https://forum.obsidian.md/t/linking-to-external-files-folders/70121) provides tips and examples of linking to external files and folders. 
+
+Notes:
+
+- Web links are opened in Obsidian's Web Viewer, if this core plugin is enabled; if it's not, the system's default browser will be used instead.
 
 ## Advanced options
 
