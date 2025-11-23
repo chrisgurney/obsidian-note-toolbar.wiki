@@ -6,7 +6,7 @@ After selecting `File`, search for any file within your vault, including other f
 > When clicking on a file item in the toolbar, you can use [modifier keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
 
 > [!note]
-> To link to files _outside_ of your vault, use a [[URI Item]].
+> To link to files _outside_ of your vault, use [[URI Items]].
 
 ## Advanced options
 
