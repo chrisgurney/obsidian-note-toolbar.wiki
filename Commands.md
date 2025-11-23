@@ -7,8 +7,6 @@ Commands help you to:
 
 - [Use specific items, or open specific toolbars](#For-items-and-toolbars)
 - [Set keyboard focus in the toolbar](#Focus)
-- [Open plugin settings](#Plugin-settings)
-- [Open toolbar settings](#Toolbar-settings)
 - [Search and use all of your items](#Quick-tools)
 - [Search and use items in the current toolbar](#Quick-tools-for-current-toolbar)
 - [Search your toolbars](#Quick-toolbars)
@@ -16,6 +14,8 @@ Commands help you to:
 - [Copy URI for command](#Copy-URI-for-command)
 - [Lock/Unlock Note Toolbar Callouts (to prevent editing)](#Lockunlock-Note-Toolbar-Callouts)
 - [Show/Hide note Properties](#Toggle-properties)
+- [Open plugin settings](#Plugin-settings)
+- [Open toolbar settings](#Toolbar-settings)
 
 ## For items and toolbars
 
@@ -46,19 +46,6 @@ Puts keyboard focus within the toolbar. You can then navigate between items usin
 > Open File items via keyboard in various views, but only if these hotkeys are not already mapped in Obsidian's settings:
 > - in a new tab via `cmd` (macOS) / `ctrl` (Windows/Linux) and `enter`; or
 > - in a split view via `cmd+option` (macOS) / `ctrl+alt` (Windows/Linux) and `enter`
-
-## Settings access
-
-### `Plugin settings`
-
-Opens the main plugin configuration.
-
-### `Toolbar settings`
-
-Opens the settings for the toolbar on the present note, if there is one.
-
-> [!tip]
-> You can also right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
 
 ## Quick tools and toolbar access
 
@@ -145,6 +132,19 @@ Completely hides the Properties section from view.
 ### `Show Properties`
 
 Shows (if hidden) and expands/unfolds the Properties heading, if it's closed.
+
+## Settings access
+
+### `Plugin settings`
+
+Opens the main plugin configuration.
+
+### `Toolbar settings`
+
+Opens the settings for the toolbar on the present note, if there is one.
+
+> [!tip]
+> You can also right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
 
 ---
 
