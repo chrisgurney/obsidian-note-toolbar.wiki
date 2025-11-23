@@ -17,7 +17,7 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
 
 - [[Creating toolbars]]
 - [[Creating toolbar items]] 
-  - Item types: [[Command items]] • [[Dataview]] • [[File items]] • [[Item groups]] • [[Item menus]] • [[JavaScript]] • [[JS Engine]] • [[Templater]] • [[URI items]]
+  - [[Command items]] • [[Dataview]] • [[File items]] • [[Item groups]] • [[Item menus]] • [[JavaScript]] • [[JS Engine]] • [[Templater]] • [[URI items]]
   - [[Variables]]
 - [[Styling toolbars]]
   - [[Custom styling]]
