@@ -56,7 +56,7 @@ Or you can replace the ribbon menu icon with Note Toolbar, for access with one t
 
 ### How to add
 
-To add Note Toolbar to your navigation bar:
+To add Note Toolbar to your navigation bar (ribbon menu):
 
 1. In the mobile app, go to Obsidian settings: `Appearance → Ribbon menu → Manage`
 2. Set the `Quick access ribbon item` to `Note Toolbar`
