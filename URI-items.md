@@ -4,7 +4,7 @@ Open a website or any internal location using this item type.
 - Help on generating URIs for commands: [[How to get a URI with Advanced URI]]
 
 > [!tip]
-> [This helpful article ↗](https://forum.obsidian.md/t/linking-to-external-files-folders/70121) provides examples of linking to external files and folders. 
+> [This helpful article ↗](https://forum.obsidian.md/t/linking-to-external-files-folders/70121) provides tips and examples of linking to external files and folders. 
 
 ## Advanced options
 
