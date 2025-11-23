@@ -10,18 +10,6 @@ Via the [Style Settings ↗](https://github.com/mgmeyers/obsidian-style-settings
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/plugin_style_settings.png" title="Style Settings plugin screenshot showing where styles can be overridden" width="800"/>
 
-## Available styles
-
-Styles are grouped under these headings in the Style Settings plugin:
-
-- Floating Button
-- Items
-- Menus
-- Quick tools
-- Separators
-- Toolbars
-- Toolbars (bottom)
-
 ## 💡 Tips
 
 ### General tips
