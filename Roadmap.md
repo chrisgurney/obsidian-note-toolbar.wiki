@@ -11,7 +11,7 @@ Have an idea? Check out the [Ideas discussion category](https://github.com/chris
 
 ## ✏️ Planned
 
-> _The order and content in this list is subject to change at any time._ 
+> _The order and content of this list is subject to change at any time._ 
 
 - _Rules_ for finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
   - Apply toolbars to subfolders.
