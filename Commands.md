@@ -3,7 +3,7 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 > [!tip]
 > Assign a keyboard shortcut to any of these commands in Obsidian, via **Settings → Hotkeys**, or add them to any toolbar directly. Use [[Note Toolbar URIs]] to execute them from [[Note Toolbar Callouts]].
 
-Commands help you to:
+Commands are available to:
 
 - [Use specific items, or open specific toolbars](#For-items-and-toolbars)
 - [Set keyboard focus in the toolbar](#Focus)
