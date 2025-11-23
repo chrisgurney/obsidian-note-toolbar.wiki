@@ -114,6 +114,8 @@ obsidian://note-toolbar?command=workspace:toggle-pin
 
 ### `Lock/Unlock Note Toolbar Callouts`
 
+> Available in `v1.25+`
+
 Toggles the **Other → Lock Note Toolbar Callouts** setting on and off, which prevents edits to [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) when you click/tap on anything other than a toolbar item.
 
 ## Properties helpers
