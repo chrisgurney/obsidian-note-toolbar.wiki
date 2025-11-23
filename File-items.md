@@ -2,11 +2,10 @@ File items allow you to open a specific file, or highlight a specific folder, fr
 
 After selecting `File`, search for any file within your vault, including other file types (e.g., PDFs, images). You can also link to folders, which when selected in the toolbar, will reveal the folder in the file explorer (just like bookmarking the folder).
 
+To link to files _outside_ of your vault, use [[URI items]].
+
 > [!tip]
 > When clicking on a file item in the toolbar, you can use [modifier keys](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open it in a new tab, tab group, or window.
-
-> [!note]
-> To link to files _outside_ of your vault, use [[URI items]].
 
 ## Advanced options
 
