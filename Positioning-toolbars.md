@@ -36,6 +36,7 @@ Notes:
 
 - If there are no Properties, the toolbar is placed where the properties would be (below your note's title, if they're configured to show).
 - Use this position, in combination with the `sticky` style (in Editing/Source mode), to stick the toolbar to the top of the editor view on scroll.
+- Use the Style Settings plugin to shift the toolbar up or down if a theme covers up the toolbar. 
 
 ## Bottom
 
