@@ -8,7 +8,7 @@ Clicking on the gear (⚙️) icon opens advanced options:
 
 ### Disable if not available
 
-Disables this item in the toolbar, if its command cannot be performed in the current context (e.g., the Bold item is not displayed in Reading mode). This setting is disabled by default.
+Disables this item in the toolbar, if its command cannot be performed in the current context (e.g., if enabled, the Bold item is disabled in Reading mode). This setting is disabled by default.
 
 >[!note]
 > Not all commands offer this check (i.e., the _Disable if not available_ setting won't do anything). The easiest way to check if Note Toolbar should be disabling a command is to see if it is available in the command palette when you're in a different context (e.g., in Reading mode vs. Editing mode).
