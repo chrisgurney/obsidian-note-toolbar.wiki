@@ -7,6 +7,7 @@ Available commands:
 
 - [Use specific items, or open specific toolbars](#For-items-and-toolbars)
 - [Set keyboard focus in the toolbar](#Focus)
+- [Set keyboard focus in text toolbars](#Focus-in-text-toolbar)
 - [Search and use all of your items](#Quick-tools)
 - [Search and use items in the current toolbar](#Quick-tools-for-current-toolbar)
 - [Search your toolbars](#Quick-toolbars)
@@ -47,6 +48,13 @@ Puts keyboard focus within the toolbar. You can then navigate between items usin
 > Open File items via keyboard in various views, but only if these hotkeys are not already mapped in Obsidian's settings:
 > - in a new tab via `cmd` (macOS) / `ctrl` (Windows/Linux) and `enter`; or
 > - in a split view via `cmd+option` (macOS) / `ctrl+alt` (Windows/Linux) and `enter`
+
+### `Focus in text toolbar`
+
+Puts keyboard focus in the toolbar that appears when text is selected, if configured under **Toolbars within the app → Selected text**.
+
+> [!TIP]
+> If the toolbar is not already displayed, this command will show the text toolbar at the current cursor position, and place focus in it. This provides a convenient way to access frequently-used tools.
 
 ## Quick tools and toolbar access
 
