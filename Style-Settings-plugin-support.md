@@ -2,7 +2,7 @@ Via the [Style Settings ↗](https://github.com/mgmeyers/obsidian-style-settings
 
 ## Usage
 
-1. [Install the Style Settings plugin](https://obsidian.md/plugins?id=obsidian-style-settings) from Community Plugins and enable it.
+1. [Install the Style Settings plugin ↗](https://obsidian.md/plugins?id=obsidian-style-settings) from Community Plugins and enable it.
 2. Under _Community Plugins > Style Settings_, expand the Note Toolbar section.
 
 > [!tip]
