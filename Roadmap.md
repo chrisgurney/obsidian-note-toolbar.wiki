@@ -6,8 +6,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- Toolbars that appear when selecting text [`1.26-beta-02`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.26-beta-02) ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120))
-- Toolbars in the tab bar [`1.26-beta-01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.26-beta-01)
+- Bug fixes and stabilization.
 
 ## ✏️ Planned
 
@@ -24,6 +23,8 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 🎉 Released
 
+- Toolbars that appear when selecting text [`1.26.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.26.01) ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120))
+- Toolbars in the tab bar [`1.26.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.26.01)
 - New style: Hide toolbar in inactive views [`1.25.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.25.21)
 - Prevent editing of Note Toolbar callouts [`1.25.12`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.25.12)
 - Replace New tab view with toolbar (Launchpad) [`1.24.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.24.01)
