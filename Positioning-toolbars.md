@@ -90,9 +90,15 @@ Completely hide the toolbar on that platform.
 
 See [[Toolbars within the app]] for additional ways to access toolbars including: the New tab view, mobile navigation bar, mobile editing bars, when text is selected, and more.
 
+### File menu
+
+_This documentation has been moved [[here|Toolbars within the app]]._
+
 ### New tab view
 
 _This documentation has been moved [[here|Toolbars within the app]]._
+
+
 
 ---
 
