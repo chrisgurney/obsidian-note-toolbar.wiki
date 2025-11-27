@@ -15,7 +15,7 @@ Available commands:
 - [Copy URI for command](#Copy-URI-for-command)
 - [Lock/Unlock Note Toolbar Callouts (to prevent editing)](#Lockunlock-Note-Toolbar-Callouts)
 - [Show/Hide note Properties](#Toggle-properties)
-- [Show/Hide Base toolbars](#Toggle-Base-toolbar)
+- [Show/Hide Base toolbars](#Toggle-Base-toolbars)
 - [Open plugin settings](#Plugin-settings)
 - [Open toolbar settings](#Toolbar-settings)
 
