@@ -2,7 +2,8 @@ An `Item Group` type allows you to directly embed a toolbar within another toolb
 
 ## Example
 
-- Say Toolbar 1 has these items: `A` `B` `C`, and Toolbar 2 has these items: `D` `E`
+- Say Toolbar 1 has these items: `A` `B` `C`
+- Toolbar 2 has these items: `D` `E`
 - Add an Item Group type item to the end of Toolbar 2 that's just a reference to Toolbar 1's items: Now Toolbar 2 has these items: `D` `E` `A` `B` `C`
 
 ## Notes
