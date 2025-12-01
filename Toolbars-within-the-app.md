@@ -1,11 +1,23 @@
 The **Toolbars within the app** settings section lets you access your toolbars from other parts of the Obsidian user interface, including:
 
+- the [Editor menu)(#Editor-menu)
 - the [File menu](#File-menu)
 - the [New tab view](#New-tab-view)
 - the [Ribbon (on phones)](#Ribbon-); and
 - [when text is selected](#Selected-text)
 
 You can also configure access from the [Editing bar (on phones)](#Editing-bar-).
+
+## Editor menu
+
+> Available in `v1.26.07+`
+
+Choose a toolbar in the **Editor menu** setting, and it will completely replace the Editor menu (which you get when you right-click in the Editor).
+
+Notes:
+
+- [Variables](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Variables) used in item names or tooltips will not be replaced. Variables will still work if they're part of the item's URI.
+- This menu is not available in Reading/Preview mode.
 
 ## File menu
 
