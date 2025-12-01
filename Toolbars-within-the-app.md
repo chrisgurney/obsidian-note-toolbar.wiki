@@ -12,7 +12,7 @@ You can also configure access from the [Editing bar (on phones)](#Editing-bar-).
 
 > Available in `v1.26.07+`
 
-Choose a toolbar in the **Editor menu** setting, and it will completely replace the Editor menu (which you get when you right-click in the Editor).
+Choose a toolbar in the **Editor menu** setting, and it will completely replace the Editor menu (which appears when you right-click in the Editor).
 
 Notes:
 
