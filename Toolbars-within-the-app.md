@@ -14,6 +14,8 @@ You can also configure access from the [Editing bar (on phones)](#Editing-bar-).
 
 Choose a toolbar in the **Editor menu** setting, and it will _completely replace_ the Editor menu (which appears when you right-click in the Editor).
 
+<img width="400" alt="Toolbar replaced the Editor menu" src="https://github.com/user-attachments/assets/1e95c271-127e-4941-a239-9627484554f6" />
+
 Notes:
 
 - [Variables](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Variables) used in item names or tooltips will not be replaced. Variables will still work if they're part of the item's URI.
