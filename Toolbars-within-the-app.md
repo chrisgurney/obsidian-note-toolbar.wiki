@@ -1,6 +1,6 @@
 The **Toolbars within the app** settings section lets you access your toolbars from other parts of the Obsidian user interface, including:
 
-- the [Editor menu)(#Editor-menu)
+- the [Editor menu](#Editor-menu)
 - the [File menu](#File-menu)
 - the [New tab view](#New-tab-view)
 - the [Ribbon (on phones)](#Ribbon-); and
