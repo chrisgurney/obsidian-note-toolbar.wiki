@@ -1,6 +1,6 @@
 Command items allow you to execute commands built in to Obsidian, or commands provided by plugins.
 
-After selecting `Commmand`, search for the command to execute when the toolbar item is clicked.
+After selecting `Commmand`, search for the command that will be executed when the toolbar item is clicked/tapped.
 
 ## Advanced options
 
