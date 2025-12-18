@@ -6,7 +6,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- Bug fixes and stabilization.
+- Obsidian 1.11 support
 
 ## ✏️ Planned
 
