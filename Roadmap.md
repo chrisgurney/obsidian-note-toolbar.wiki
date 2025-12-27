@@ -12,6 +12,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 > _The order and content of this list is subject to change at any time._ 
 
+- More ways to display other toolbars: with commands, and via the API
 - _Rules_ for finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
   - Apply toolbars to subfolders.
   - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
@@ -19,7 +20,6 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
   - Future support for other mapping types for file types, etc.
 - Better Reading mode support and visibility settings
 - Localization: [CrowdIn ↗](https://crowdin.com/) support
-- [Datacore ↗](https://github.com/blacksmithgu/datacore) support (_though I'm not sure what this will look like, yet_)
 
 ## 🎉 Released
 
