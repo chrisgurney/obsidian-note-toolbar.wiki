@@ -1,3 +1,5 @@
+[obsidian-note-toolbar](index.md) / [INoteToolbarApi](INoteToolbarApi.md) / default
+
 The Note Toolbar API provides toolbar access, and the ability to show UI (suggesters, prompts, menus, and modals). The latter enables Dataview JS, JS Engine, or Templater scripts to ask for information, or to show helpful text.
 
 Using the `ntb` object, below are the functions that can be called in scripts that are [executed from Note Toolbar items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts).
@@ -45,6 +47,7 @@ const itemEl = activeDocument.getElementById('112c7ed3-d5c2-4750-b95d-75bc84e235
 - [[ntb.setSelection|Note-Toolbar-API#setselection]]
 - [[ntb.suggester|Note-Toolbar-API#suggester]]
 - [[ntb.t|Note-Toolbar-API#t]]
+- [[ntb.toolbar|Note-Toolbar-API#toolbar]]
 
 ---
 
