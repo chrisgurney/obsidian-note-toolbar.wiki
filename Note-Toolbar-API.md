@@ -16,7 +16,7 @@ To get a unique identifier (UUID):
 
 Use this as another method to uniquely style toolbars or items, or reference them in the API, without worrying if their names might change.
 
-Here's a code examples with items:
+Here's some examples with items:
 
 ```js
 // update this item's icon
