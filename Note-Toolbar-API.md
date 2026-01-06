@@ -11,7 +11,7 @@ I would appreciate your feedback, which you can leave in [the discussions](https
 
 To get a unique identifier (UUID):
 
-- for toolbars, go to Note Toolbar's main settings, and use **More options → Copy developer ID**; and
+- for toolbars, go to Note Toolbar's main settings (in `1.27` or later), and use **More options → Copy developer ID**; and
 - for toolbar items, go to each item's settings, and use **More actions... → Copy developer ID**. 
 
 Use this as another method to uniquely style toolbars or items, or reference them in the API, without worrying if their names might change.
