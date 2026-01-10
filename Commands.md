@@ -29,7 +29,7 @@ For toolbars, toggle the **Add toolbar command** setting in the toolbar's settin
 
 <img width="600" alt="Toolbar command settings" src="https://github.com/user-attachments/assets/238057e1-c46c-4308-bb18-483f306b813e" />
 
-Choose how to open the toolbar (as a menu, toolbar, or in a Quick Tools window). _Available in `v1.27+`_
+Once enabled, quickly get to the hotkeys window, and choose how to open the toolbar (as a menu, toolbar, or in a Quick Tools window). _Available in `v1.27+`_
 
 ### Item commands
 
