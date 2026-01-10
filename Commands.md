@@ -35,7 +35,7 @@ For items, use the item action menu to add the command:
 
 <img src="https://github.com/user-attachments/assets/ddcf0e37-c5ec-4f66-bdc9-71979e8ae92f" width="600"/>
 
-Notes
+### Notes
 
 - Hotkeys assigned to toolbar or item commands will show in the toolbar and item lists in settings respectively, in item tooltips, and in menus. (Only the first mapped hotkey is shown.)
 - For items:
