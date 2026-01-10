@@ -105,6 +105,7 @@ To hide items in Obsidian's mobile navigation bar, select them individually via 
 Choose a toolbar under **Selected text**, and it will appear when text is selected.
 - Right-click on the toolbar (long-press on mobile) to conveniently change its settings.
 - Disable **Toolbars within the app → Display for keyboard selections** to _not_ show the toolbar when using the keyboard to select text. This setting is _enabled_ by default. _Available in `v1.27+`_
+- Pressing `Escape` closes the toolbar.
 
 ### Styling text toolbars
 
