@@ -89,7 +89,7 @@ In Note Toolbar's settings in the _Other_ section, set the ribbon icon action to
 
 > Available in `1.27+`
 
-To hide items in Obsidian's mobile navigation bar. Select them individually via **Other → Navbar item visibility**.
+To hide items in Obsidian's mobile navigation bar, select them individually via **Other → Navbar item visibility**.
 
 - This provides more room for floating buttons, particularly on smaller phone screens.
 - This also reduces redundancy if toolbar items replicate (or enhance upon) navigation bar actions.
