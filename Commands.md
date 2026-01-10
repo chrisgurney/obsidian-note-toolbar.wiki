@@ -23,9 +23,11 @@ Available commands:
 
 Add a command for any toolbar you would like to open (in a [[Quick Tools]] window) or for any item you would like to execute.
 
-For toolbars, toggle the **Add toolbar command** setting in the toolbar's settings to enable the command.
+For toolbars, toggle the **Add toolbar command** setting in the toolbar's settings to enable the command:
 
-For items, use the item action menu to add the command.
+<img width="600" alt="Toolbar command settings" src="https://github.com/user-attachments/assets/238057e1-c46c-4308-bb18-483f306b813e" />
+
+For items, use the item action menu to add the command:
 
 <img src="https://github.com/user-attachments/assets/ddcf0e37-c5ec-4f66-bdc9-71979e8ae92f" width="600"/>
 
