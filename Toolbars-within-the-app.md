@@ -20,6 +20,7 @@ Notes:
 
 - [Variables](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Variables) used in item names or tooltips will not be replaced. Variables will still work if they're part of the item's URI.
 - This menu is not available in Reading/Preview mode.
+- Choose to either display the toolbar as a menu (default), or as a toolbar. If _enabled_, the toolbar uses the styles configured for that toolbar. _Available in `v1.27+`_
 
 ## File menu
 
