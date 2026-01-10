@@ -93,7 +93,7 @@ In Note Toolbar's settings in the _Other_ section, set the ribbon icon action to
 
 Choose a toolbar under **Selected text**, and it will appear when text is selected.
 - Right-click on the toolbar (long-press on mobile) to conveniently change its settings.
-- `v1.27+` Disable **Toolbars within the app → Display for keyboard selections** to _not_ show the toolbar when using the keyboard to select text. This setting is _enabled_ by default.
+- Disable **Toolbars within the app → Display for keyboard selections** to _not_ show the toolbar when using the keyboard to select text. This setting is _enabled_ by default. _Available in `v1.27+`_
 
 ### Styling text toolbars
 
