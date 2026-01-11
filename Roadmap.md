@@ -23,7 +23,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 ## 🎉 Released
 
 - Obsidian 1.11 support [`1.27`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.27.md)
-- More ways to display other toolbars: with commands, and via the API
+- More ways to display other toolbars: with commands, and via the API [`1.27`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.27.md)
 - Toolbars that appear when selecting text [`1.26.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.26.01) ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120))
 - Toolbars in the tab bar [`1.26.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.26.01)
 - New style: Hide toolbar in inactive views [`1.25.21`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.25.21)
