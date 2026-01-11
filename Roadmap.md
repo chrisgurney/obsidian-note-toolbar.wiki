@@ -6,7 +6,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- Obsidian 1.11 support [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.27.md)
+- Bug fixes and stabilization
 
 ## ✏️ Planned
 
