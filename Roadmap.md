@@ -6,8 +6,8 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- Bug fixes and stabilization
 - Reading mode item visibility
+- Bug fixes and stabilization
 
 ## ✏️ Planned
 
