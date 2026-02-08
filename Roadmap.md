@@ -6,8 +6,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- Reading mode item visibility
-- Bug fixes and stabilization
+- Visibility indicators [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.29.md)
 
 ## ✏️ Planned
 
@@ -22,6 +21,10 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 🎉 Released
 
+- Spreaders [`1.28`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.28.md)
+- Callout "Card" style [`1.28`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.28.md)
+- Spreaders [`1.28`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.28.md)
+- Visibility: Reading and Editing mode [`1.28`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.28.md)
 - Obsidian 1.11 support [`1.27`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.27.md)
 - More ways to display other toolbars: with commands, and via the API [`1.27`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.27.md)
 - Toolbars that appear when selecting text [`1.26.01`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.26.01) ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120))
