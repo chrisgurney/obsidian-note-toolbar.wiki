@@ -6,7 +6,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- Visibility indicators [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.29.md)
+- Bug fixes and stabilization
 
 ## ✏️ Planned
 
@@ -21,6 +21,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 🎉 Released
 
+- Visibility indicators [`1.29`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.29.md)
 - Spreaders [`1.28`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.28.md)
 - Callout "Card" style [`1.28`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.28.md)
 - Spreaders [`1.28`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.28.md)
