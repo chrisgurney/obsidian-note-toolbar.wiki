@@ -2,7 +2,7 @@
 
 # Overview
 
-The [Note Toolbar plugin for Obsidian ↗](https://obsidian.md/plugins?id=note-toolbar) provides a flexible way to create toolbars for your notes, which can include commands, and links to vault files or websites/URIs.
+The [Note Toolbar plugin for Obsidian ↗](https://obsidian.md/plugins?id=note-toolbar) provides a flexible way to create context-aware toolbars for your notes, which can include commands, file and folder links, websites/URIs, menus, and scripts (Dataview, Templater, and JavaScript).
 
 With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) which you can add anywhere in your notes.
 
