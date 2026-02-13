@@ -2,7 +2,7 @@ There are several ways to organize and style toolbars, depending on what look yo
 
 - Add separators, gaps, and line breaks when [[creating toolbar items]].
 - Use Note Toolbar's [[Styles|Styling toolbars#Styles]] section of settings: This allows you to individually style toolbars, and define their behavior.
-- Use the [[Style Settings Plugin|Style Settings Plugin Support]] to customize even more details. Note however that this applies styles to all toolbars, overriding the defaults (which are designed to adapt to the theme). You can use this plugin to fix certain issues you encounter with themes.
+- Use the [[Style Settings Plugin|Style Settings Plugin Support]] to customize even more details. Note that this applies styles to _all_ toolbars, overriding the defaults (which are designed to adapt to your themes). Consider using this plugin to fix certain issues you encounter with themes.
 - Apply Custom styles, defined in CSS snippets, if you wish to make even more specific changes. See [[Custom styling]].
 
 See [[Note Toolbar Callouts]] for how to apply styles in callouts specifically.
