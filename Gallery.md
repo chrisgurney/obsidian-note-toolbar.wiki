@@ -82,12 +82,18 @@ Change how text looks.
 
 | Item | Description |
 | --- | --- |
+| Toggle blockquote | Apply or remove blockquote formatting. |
 | Toggle bold | Apply or remove bold formatting. |
+| Toggle code | Apply or remove inline code formatting. |
+| Heading 1 | Set as heading 1 |
+| Heading 2 | Set as heading 2 |
+| Heading 3 | Set as heading 3 |
+| Heading 4 | Set as heading 4 |
+| Heading 5 | Set as heading 5 |
+| Heading 6 | Set as heading 6 |
+| Toggle highlight | Apply or remove text highlighting. |
 | Toggle italic | Apply or remove italic formatting. |
 | Toggle strikethrough | Apply or remove strikethrough formatting. |
-| Toggle code | Apply or remove inline code formatting. |
-| Toggle blockquote | Apply or remove blockquote formatting. |
-| Toggle highlight | Apply or remove text highlighting. |
 
 ## Lists & Indentation
 
@@ -119,20 +125,7 @@ Add various types of content like links or media.
 | Insert attachment | Insert a file attachment. |
 | Insert math block | Insert a math block. |
 
-## New tab view
-
-Replace the new tab view with a toolbar. [Learn more](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/New-tab-view)
-
-| Item | Description |
-| --- | --- |
-| Home | Go to your home note. (Enter your home note in the URL.) |
-| Today's daily note | Go to today's daily note. |
-| New note | Creates a new note. |
-| Open file in new tab | Opens the selected file in a new tab. |
-| New from template | Create a new note from a template you select. |
-| Show bookmarks | Opens the bookmarks sidebar. |
-
-## Editor Navigation
+## Navigating the Editor
 
 Get around the text editor faster.
 
@@ -145,6 +138,52 @@ Get around the text editor faster.
 | Next callout | Moves the cursor to the next callout in the note. |
 | Toggle Vim mode | Turns Vim mode on and off. |
 
+## Navigating on Mobile
+
+Use these after hiding Obsidian's Navigation actions (on phones).
+
+| Item | Description |
+| --- | --- |
+| Previous tab | Go to the previous tab. |
+| Next tab | Go to the next tab. |
+| File switcher | Open the file switcher. |
+| New tab | Opens a new empty tab. |
+| Tab switcher | Open the mobile tab switcher. *Not supported on: desktop* |
+| Toggle keyboard | Toggles the keyboard *Not supported on: desktop, tablet* |
+
+## Navigating the Vault
+
+Navigate between notes and files.
+
+| Item | Description |
+| --- | --- |
+| Previous file | Open previous file in the folder, sorted A-Z. Loops to the last file. |
+| Next file | Open next file in the folder, sorted A-Z. Loops to the first file. |
+| Open file in new tab | Opens the selected file in a new tab. |
+| File switcher | Open the file switcher. |
+| Previous tab | Go to the previous tab. |
+| Next tab | Go to the next tab. |
+| Tab switcher | Open the mobile tab switcher. *Not supported on: desktop* |
+| New tab | Opens a new empty tab. |
+| Close tab | Close the current tab. |
+| Home | Go to your home note. (Enter your home note in the URL.) |
+| Go up | Uses your note's "up" property to link to a parent note. |
+| Show bookmarks | Opens the bookmarks sidebar. |
+| Show vault in system | Opens the vault's folder in the system's file explorer. |
+
+## New Tab View
+
+Replace the new tab view with a toolbar. [Learn more](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/New-tab-view)
+
+| Item | Description |
+| --- | --- |
+| Home | Go to your home note. (Enter your home note in the URL.) |
+| Today's daily note | Go to today's daily note. |
+| New note | Creates a new note. |
+| Open file in new tab | Opens the selected file in a new tab. |
+| New from template | Create a new note from a template you select. |
+| Show bookmarks | Opens the bookmarks sidebar. |
+
 ## Reduce Distractions
 
 Remove Obsidian's UI and focus on your writing.
@@ -155,24 +194,7 @@ Remove Obsidian's UI and focus on your writing.
 | Toggle status bar | Shows or hides Obsidian's status bar. *Not supported on: mobile* |
 | Toggle UI | Shows or hides Obsidian's status bar, note properties, sidebar, and view header. *Not supported on: mobile* |
 | Load workspace | Select and load a configured workspace. |
-
-## Vault Navigation
-
-Navigate between files and directories.
-
-| Item | Description |
-| --- | --- |
-| Previous file | Open previous file in the folder, sorted A-Z. Loops to the last file. |
-| Next file | Open next file in the folder, sorted A-Z. Loops to the first file. |
-| Open file in new tab | Opens the selected file in a new tab. |
-| New tab | Opens a new empty tab. |
-| Previous tab | Go to the previous tab. |
-| Next tab | Go to the next tab. |
-| Close tab | Close the current tab. |
-| Home | Go to your home note. (Enter your home note in the URL.) |
-| Go up | Uses your note's "up" property to link to a parent note. |
-| Show bookmarks | Opens the bookmarks sidebar. |
-| Show vault in system | Opens the vault's folder in the system's file explorer. |
+| Toggle keyboard | Toggles the keyboard *Not supported on: desktop, tablet* |
 
 ## Note Toolbar
 
@@ -204,6 +226,7 @@ Search in notes and across your vault.
 
 | Item | Description |
 | --- | --- |
+| Search for selection | Search the vault for the currently selected text. |
 | Find & Replace | Open the find/replace panel in the current note. |
 | Search all files | Opens the search sidebar. |
 | Search folder | Search in the current folder, or all files if currently in the root. |
@@ -238,6 +261,9 @@ Navigate weekly, monthly, and yearly notes. Requires the [Periodic Notes](obsidi
 
 | Item | Description |
 | --- | --- |
+| Previous daily note | Go to previous daily note. (Must be in a daily note.) |
+| Today's daily note | Go to today's daily note. |
+| Next daily note | Go to next daily note. (Must be in a daily note.) |
 | Previous weekly note | Opens previous weekly note. (Must be in a weekly note.) |
 | Open weekly note | Open weekly note. |
 | Next weekly note | Next weekly note. (Must be in a weekly note.) |
@@ -257,13 +283,12 @@ Insert or create notes from templates. Requires the [Templater](obsidian://show-
 | Insert template | Inserts the chosen template. |
 | New from template | Create a new note from a template you select. |
 
-## Explore More
+## Plugins
 
-Do more with Obsidian's plugins.
+Do even more with other Obsidian plugins.
 
 | Item | Description |
 | --- | --- |
 | Version history | View the version history for the current file. |
 | New drawing | Create a new Excalidraw drawing. |
 | Create/Edit task | Create a new task. |
-
