@@ -7,6 +7,7 @@ _I would appreciate your feedback, which you can leave in [the discussions](http
 
 <details>
 <summary>Copy developer ID for toolbars and items</summary>
+
 To get a unique identifier (UUID):
 
 - for toolbars, go to Note Toolbar's main settings (in `1.27` or later), and use **More options → Copy developer ID**; and
