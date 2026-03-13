@@ -6,6 +6,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
+- Hide top navigation [`1.30 BETA`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.30.md)
 - Bug fixes and stabilization
 
 ## ✏️ Planned
