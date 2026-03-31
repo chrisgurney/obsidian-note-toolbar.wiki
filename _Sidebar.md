@@ -1,6 +1,4 @@
-[Features ↗](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#features)
-
-[Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases) • [[Roadmap]]
+[Features ↗](https://github.com/chrisgurney/obsidian-note-toolbar?tab=readme-ov-file#features) • [Release Notes ↗](https://github.com/chrisgurney/obsidian-note-toolbar/releases) • [[Roadmap]]
 
 [[User Guide|Home]]
 - Installation [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation)
