@@ -1,3 +1,5 @@
+Debug messages from Note Toolbar can help to diagnose issues. Here's how to enable them.
+
 ## Enable debugging
 
 1. In Note Toolbar's settings, enable _Other → Debugging_.
