@@ -1,10 +1,12 @@
+[obsidian-note-toolbar](index.md) / [INoteToolbarApi](INoteToolbarApi.md) / NtbMenuItem
+
 Defines a menu item that can be dynamically created and displayed via [`ntb.menu()`](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-API#menu).
 
 ## Properties
 
 ### icon?
 
-> `optional` **icon**: `string`
+> `optional` **icon?**: `string`
 
 Optional icon to display in the menu item.
 
@@ -12,7 +14,7 @@ Optional icon to display in the menu item.
 
 ### id?
 
-> `optional` **id**: `string`
+> `optional` **id?**: `string`
 
 Optional ID to add to the menu item when it's rendered.
 
@@ -32,7 +34,7 @@ Label for the menu item.
 
 ### type
 
-> **type**: `"file"` \| `"command"` \| `"uri"`
+> **type**: `"command"` \| `"file"` \| `"uri"`
 
 Type of the menu item. Can be `command`, `file`, or `uri`.
 

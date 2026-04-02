@@ -1,10 +1,12 @@
+[obsidian-note-toolbar](index.md) / [IToolbar](IToolbar.md) / IToolbar
+
 The `IToolbar` interface provides basic API access to toolbars, with more functions to be added.
 
 ## Properties
 
 ### id?
 
-> `optional` **id**: `string`
+> `optional` **id?**: `string`
 
 Unique identifier for the toolbar.
 

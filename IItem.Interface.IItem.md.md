@@ -1,10 +1,12 @@
+[obsidian-note-toolbar](index.md) / [IItem](IItem.md) / IItem
+
 The `IItem` interface provides basic API access to toolbar items, with more functions to be added.
 
 ## Properties
 
 ### id?
 
-> `optional` **id**: `string`
+> `optional` **id?**: `string`
 
 Unique identifier for the item.
 
