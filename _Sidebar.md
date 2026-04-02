@@ -42,6 +42,7 @@
 
 [[Support]]
 - [[Troubleshooting]]
+- [[Debugging]]
 - [[More resources]]
 - [Discussions ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions)
 
