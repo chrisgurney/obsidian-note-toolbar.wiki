@@ -3,7 +3,7 @@ The **Toolbars within the app** settings section lets you access your toolbars f
 - the [Editor menu](#Editor-menu)
 - the [File menu](#File-menu)
 - the [New tab view](#New-tab-view)
-- the [Ribbon (on phones)](#Ribbon-)
+- the [Navigation bars (on phones)](#Navigation-bars-)
 - [when text is selected](#Selected-text)
 - the [Web viewer](#Web-viewer)
 
