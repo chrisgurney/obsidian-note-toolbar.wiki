@@ -1,0 +1,1 @@
+Override Obsidian's phone navigation bars.
