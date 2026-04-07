@@ -1,1 +1,1 @@
-Override Obsidian's phone navigation bars.
+The **Navigation bars** section on phones lets you hide Obsidian's phone navigation bars.
