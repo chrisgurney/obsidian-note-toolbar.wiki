@@ -146,6 +146,25 @@ Choose a toolbar under **Selected text**, and it will appear when text is select
 
 - Toolbars with breaks will have empty gaps on the left and/or right sides. You will have to remove breaks and use the **Max width** [Style Setting ↗](https://github.com/mgmeyers/obsidian-style-settings) (or add a CSS snippet) to resolve this.
 
+## Web viewer
+
+> Available in `v1.29.12+`
+
+Select a toolbar to appear in Web viewer tabs, under **Toolbars within the app → Web viewer**.
+
+- The [Web viewer core plugin ↗](https://help.obsidian.md/plugins/web-viewer) must be enabled to see this setting.
+- The toolbar can appear next to the address bar, underneath it, or floating above web content in the _Bottom_, or _Floating button_ positions.
+- Use this to display bookmarks, or to access other tools that might be handy while browsing.
+- _Thank you @azaol-aegnor for the suggestion!_
+
+If needed, access the current page's title and URL with this script:
+
+```js
+const v = ntb.app.workspace.getActiveViewOfType(ntb.o.ItemView);
+const s = v?.getState();
+console.log(s.title, s.url);
+```
+
 # Editing bar 📱
 
 <img src="https://github.com/user-attachments/assets/6a801ce2-62a8-4930-a880-e1f36f5ee3b7" width="600"/>
