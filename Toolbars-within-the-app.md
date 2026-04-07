@@ -6,7 +6,7 @@ The **Toolbars within the app** settings section lets you access your toolbars f
 - [when text is selected](#Selected-text)
 - the [Web viewer](#Web-viewer)
 
-You can also configure access from the [Editing bar (on phones)](#Editing-bar-).
+On phones, you can also customize the [[Navigation bars]].
 
 ## Editor menu
 
@@ -110,17 +110,6 @@ const v = ntb.app.workspace.getActiveViewOfType(ntb.o.ItemView);
 const s = v?.getState();
 console.log(s.title, s.url);
 ```
-
-# Editing bar 📱
-
-<img src="https://github.com/user-attachments/assets/6a801ce2-62a8-4930-a880-e1f36f5ee3b7" width="600"/>
-
-On mobile, you can also access the current toolbar from Obsidian's mobile toolbar. Here's how to set it up:
-
-1. In Obsidian's settings on mobile, go to **Toolbar → scroll to the bottom of Manage toolbar options → Add global command**
-2. Select the `Note Toolbar: Open Quick Tools (for current toolbar)` command.
-
-When using that item, it will open a [Quick Tools](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Quick-Tools) window that shows the items in the toolbar associated with the current note.
 
 ---
 

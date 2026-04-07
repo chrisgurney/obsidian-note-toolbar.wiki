@@ -2,6 +2,8 @@ The **Navigation bars** section, available on phones only, lets you hide Obsidia
 
 This allows you to reduce redundancy if toolbar items replicate (or enhance upon) navigation bar actions.
 
+You can also add Note Toolbar to the [[Editing bar]].
+
 ## Top navigation bar visibility
 
 Completely hide Obsidian's top phone navigation bar by tapping on **Top navigation bar visibility**.
@@ -43,6 +45,18 @@ To set Note Toolbar as the ribbon button itself:
 
 > [!tip]
 > You can optionally set the toolbar's position to `Hidden / Navigation bar` on mobile, which will _not_ show the toolbar within the note, for a cleaner experience.
+
+## Editing bar
+
+<img src="https://github.com/user-attachments/assets/6a801ce2-62a8-4930-a880-e1f36f5ee3b7" width="600"/>
+
+On mobile, you can also access the current toolbar from Obsidian's mobile toolbar. Here's how to set it up:
+
+1. In Obsidian's settings on mobile, go to **Toolbar → scroll to the bottom of Manage toolbar options → Add global command**
+2. Select the `Note Toolbar: Open Quick Tools (for current toolbar)` command.
+
+When using that item, it will open a [Quick Tools](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Quick-Tools) window that shows the items in the toolbar associated with the current note.
+
 
 ---
 
