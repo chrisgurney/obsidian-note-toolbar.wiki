@@ -1,4 +1,4 @@
-The **Navigation bars** section on phones lets you hide Obsidian's phone navigation bars.
+The **Navigation bars** section, available on phones only, lets you hide Obsidian's mobile navigation bars.
 
 This allows you to reduce redundancy if toolbar items replicate (or enhance upon) navigation bar actions.
 
