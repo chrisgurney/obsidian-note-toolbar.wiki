@@ -155,7 +155,6 @@ Select a toolbar to appear in Web viewer tabs, under **Toolbars within the app â
 - The [Web viewer core plugin â†—](https://help.obsidian.md/plugins/web-viewer) must be enabled to see this setting.
 - The toolbar can appear next to the address bar, underneath it, or floating above web content in the _Bottom_, or _Floating button_ positions.
 - Use this to display bookmarks, or to access other tools that might be handy while browsing.
-- _Thank you @azaol-aegnor for the suggestion!_
 
 If needed, access the current page's title and URL with this script:
 
