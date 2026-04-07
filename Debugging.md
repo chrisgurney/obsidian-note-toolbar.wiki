@@ -4,19 +4,17 @@ Debug messages from Note Toolbar can help to diagnose issues. Here's how to enab
 
 1. In Note Toolbar's settings, enable _Other → Debugging_.
 2. Open the developer console (via Obsidian's menu: _View → Toggle Developer Tools_).
-3. Take a screenshot or video that includes the developer console.
-   - Before reproducing your issue and taking a screenshot, make sure you're in the Console (1), and clear the console (2) first:
-   - A video showing both Obsidian and the console at the same time is always super helpful.
+3. See the screenshot below: Make sure (1) the console is open (2) _Verbose_ is enabled (3) the console is cleared: 
 
-Clearing the console:
+<img width="600" src="https://github.com/user-attachments/assets/5705d2e1-7bf9-4951-84eb-a6040c828cae" />
 
-<img width="600" src="https://github.com/user-attachments/assets/ac10257e-76d1-4310-ad85-de76ae47b23d" />
+## Take a screenshot or video
 
-## Logging an issue
+Reproduce your issue. When you take a screenshot or video, make sure to include the developer console. A video is always more helpful.
 
-If you've run into something that looks like a bug, and you haven't already done so, please [log an issue ↗](https://github.com/chrisgurney/obsidian-note-toolbar/issues/new/choose).
+## Log your issue
 
-You can use this [Google form ↗](https://forms.gle/xF1J6psjS3Kmie4z5) if you don't have a GitHub account.
+If you haven't already done so, please log your issue [on GitHub ↗](https://github.com/chrisgurney/obsidian-note-toolbar/issues/new/choose). You can use this [Google form ↗](https://forms.gle/xF1J6psjS3Kmie4z5) if you don't have a GitHub account.
 
 ## When finished debugging
 
