@@ -13,7 +13,9 @@ The **Display rules** section of settings tells the plugin which notes to displa
 
 Displays the selected toolbar on all notes, unless one of the rules below is satisfied (i.e., they take precedence over the default toolbar).
 
-To show toolbars in other file types, see [Show toolbars in other files](#Show-toolbars-in-other-files).
+- You will be asked after creating your first toolbar if you wish to set it as the Default.
+- Using a [Folder mapping](#Folder-mapping) of `*` will do the same thing.
+- To show toolbars in other file types, see [Show toolbars in other files](#Show-toolbars-in-other-files).
 
 ## Property
 
