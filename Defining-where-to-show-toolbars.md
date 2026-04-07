@@ -11,7 +11,7 @@ The **Display rules** section of settings tells the plugin which notes to displa
 
 ## Default toolbar
 
-Displays the selected toolbar on all notes, unless one of the rules below is satisfied (i.e., they take precedence over the default toolbar).
+A **Default toolbar** is displayed on all notes, unless a [Property](#Property) or [Folder mapping](#Folder-mapping) rule is satisfied (i.e., they take precedence over the default toolbar).
 
 - You will be asked after creating your first toolbar if you wish to set it as the Default.
 - Using a [Folder mapping](#Folder-mapping) of `*` will do the same thing.
