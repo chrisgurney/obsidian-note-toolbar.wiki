@@ -48,12 +48,15 @@ Additional options for each item are shown near or under the _More actions..._ (
 
 | Option | What it does |
 | --- | --- |
+| Delete (⛔️) | Deletes the item from this toolbar. | 
 | Duplicate this item | Makes a copy of the item in the same toolbar. |
+| Set hotkey | Sets a hotkey for the item. Creates a command if one doesn't already exist. If a hotkey has already been set, the hotkey is shown instead. _Not available on phones._ |
 | Copy item to toolbar... | Makes a copy of the item to a toolbar that you select. 💡 Tip: Create your own item library toolbar with common items and use this option to copy items to your toolbars. |
+| Move item to toolbar... | Moves the item to a toolbar that you select. |
 | Add command for item | Adds a command to Obsidian to allow you to execute this item. You can then assign a hotkey to it. See [[Commands]] for more about how this works. |
 | Copy command URI | After adding a command for an item via **Add command for item**, this option will become available that copies a corresponding Note Toolbar URI to run that command to the clipboard. 💡 Tip: Once you have the URI (e.g., `obsidian://note-toolbar?command=note-toolbar:...`) you can use it from [[Note Toolbar Callouts]], for example. |
+| Remove command for item | Removes the item's command, if one's been created. |
 | Copy developer ID | Copies the unique identifier (UUID) for the toolbar item to the clipboard. See the [[Note Toolbar API]] for more info. |
-| Delete (⛔️) | Deletes the item from this toolbar. | 
 
 ### Advanced settings (⚙️)
 
