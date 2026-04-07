@@ -9,7 +9,7 @@ Toolbars can also be shown in [non-markdown files](#Non-markdown-files) such as 
 
 Adjust the Position via the toolbar's settings, or by right-clicking on a toolbar (long press on mobile):
 
-## Tab bar
+## Top navigation
 
 > Available in `v1.26+`
 
@@ -34,7 +34,7 @@ Places the toolbar below the note's Properties.
 
 Notes:
 
-- If there are no Properties, the toolbar is placed where the properties would be (below your note's title, if they're configured to show).
+- If there are no Properties, the toolbar is generally placed where the properties would be (below your note's title, if they're configured to show). The `Below Properties` option is not shown in Source mode, and in non-Markdown files, 
 - Use this position, in combination with the `sticky` style (in Editing/Source mode), to stick the toolbar to the top of the editor view on scroll.
 - Use the Style Settings plugin to shift the toolbar up or down if a theme covers up the toolbar. 
 
