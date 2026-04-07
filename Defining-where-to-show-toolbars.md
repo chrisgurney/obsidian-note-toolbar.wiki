@@ -9,6 +9,10 @@ The **Display rules** section of settings tells the plugin which notes to displa
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_rules.png" title="Rules section of the settings, defining where to show the toolbar" width="800"/>
 
+## Default toolbar
+
+Displays the selected toolbar on all notes, unless one of the rules below is satisfied (i.e., they take precedence over the default toolbar).
+
 ## Property
 
 Set the `notetoolbar` property on any note with the name of the toolbar you want to display. Set that note's property to `none` to not display a toolbar at all for that note.
