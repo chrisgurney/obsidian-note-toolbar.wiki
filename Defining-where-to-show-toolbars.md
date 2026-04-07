@@ -13,6 +13,8 @@ The **Display rules** section of settings tells the plugin which notes to displa
 
 Displays the selected toolbar on all notes, unless one of the rules below is satisfied (i.e., they take precedence over the default toolbar).
 
+To show toolbars in other file types, see [[Show toolbars in other files]]. 
+
 ## Property
 
 Set the `notetoolbar` property on any note with the name of the toolbar you want to display. Set that note's property to `none` to not display a toolbar at all for that note.
