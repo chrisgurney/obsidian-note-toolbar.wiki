@@ -12,7 +12,7 @@ Completely hide Obsidian's top or bottom navigation bars, and hide items in the 
 
 ## Ribbon button
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_menu.png" width="400px"/>
+<img width="400" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_menu.png" />
 
 Note Toolbar can be accessed from Obsidian's **Ribbon button** on the bottom navigation bar. Use this setting to customize what it does when tapped:
 
@@ -21,7 +21,7 @@ Note Toolbar can be accessed from Obsidian's **Ribbon button** on the bottom nav
 - _Show all tools_, opens the [[Quick Tools]] window; or
 - _Show all toolbars_, opens the [[Quick Toolbars|Quick Tools]] window.
 
-<img src="https://github.com/user-attachments/assets/59b52e45-66be-40f1-bad5-fb94e59ddbe3" width="700"/>
+<img width="400" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_settings.png"/>
 
 ### Quick access ribbon item
 
