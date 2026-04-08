@@ -8,7 +8,7 @@ Even if you're not a developer, getting started with the API is easy:
 
 1. Create a toolbar item with a **JavaScript type**.
 2. Select **Evaluate JavaScript**.
-3. Copy/Paste the example code.
+3. Copy/Paste one of the examples provided.
 
 ## `ntb` API
 
