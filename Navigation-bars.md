@@ -2,7 +2,7 @@ The **Navigation bars** section, available on phones only, lets you hide Obsidia
 
 This allows you to reduce redundancy if toolbar items replicate (or enhance upon) navigation bar actions.
 
-You can also add Note Toolbar to the [[Editing bar]].
+You can also add Note Toolbar to the [Editing bar](#Editing-bar).
 
 ## Top navigation bar visibility
 
