@@ -35,13 +35,22 @@ In the example below, on mobile the toolbar will _not_ have a border, and be sty
 | glass 📱 | Applies a Liquid Glass type look-and-feel.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_glass.png" width="600"/> |
 | hide in inactive views | Completely hides the toolbar when it's in views that are not active (i.e., tabs that are not in focus). |
 | left align items | This is the default alignment; use this if you want left alignment on mobile.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_left.png" width="600"/> |
-| no border 📱 | Simply remove the `border` style if you don't want a border; use `no border` if you don't want a border specifically on mobile.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_noborder.png" width="600"/> |
-| not sticky | Simply remove the `sticky` style if you don't want it to stick; use `not sticky` if you don't want it to stick on mobile. |
 | right align items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_right.png" width="600"/> |
 | space between items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_border_between.png" width="600"/> |
 | space items evenly | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_border_even.png" width="600"/> |
 | sticky | Sticks toolbar to top on scroll, when toolbars are positioned `Below Properties`.<br/>⚠️ Not supported in Reading mode (see [this issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues/20)). |
 | tab file items | This style gets applied if the file you're currently viewing matches the item's filename, acting as if it were a tab.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_filetabs.gif" width="600"/> |
+
+### Override Default styles
+
+Use these styles on mobile to cancel out Default styles.
+
+| Style | Example/Clarification |
+| --- | --- |
+| no auto-hide | Disables the `auto-hide` style on mobile. |
+| no border | Simply remove the `border` style if you don't want a border; use `no border` if you don't want a border specifically on mobile.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_noborder.png" width="600"/> |
+| not sticky | Simply remove the `sticky` style if you don't want it to stick; use `not sticky` if you don't want it to stick on mobile. |
+| no tab file items | Disables the `tab file items` style on mobile. |
 
 ## Precedence
 
