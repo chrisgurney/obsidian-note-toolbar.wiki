@@ -10,7 +10,7 @@ On phones, you can also customize the [[Navigation bars]].
 
 ## Editor menu
 
-> Available in `v1.26.07+`
+> Desktop only. Available in `v1.26.07+`
 
 Choose a toolbar in the **Editor menu** setting, and it will _completely replace_ the Editor menu (which appears when you right-click in the Editor).
 
@@ -95,7 +95,7 @@ Choose a toolbar under **Selected text**, and it will appear when text is select
 
 ## Web viewer
 
-> Available in `v1.29.12+`
+> Desktop only. Available in `v1.29.12+`
 
 Select a toolbar to appear in Web viewer tabs, under **Toolbars within the app → Web viewer**.
 
