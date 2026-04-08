@@ -8,7 +8,7 @@ You can also add Note Toolbar to the [Editing bar](#Editing-bar).
 
 Completely hide Obsidian's top or bottom navigation bars, and hide items in the bottom navigation bar.
 
-<img width="500" title="Screenshot of the navigation bar overrides" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_navbar_overrides.png" />
+<img width="400" title="Screenshot of the navigation bar overrides" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_navbar_overrides.png" />
 
 ## Ribbon button
 
