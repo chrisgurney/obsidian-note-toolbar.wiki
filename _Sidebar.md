@@ -21,6 +21,7 @@
   - [[Style Settings plugin support]]
 - [[Positioning toolbars]]
 - [[Defining where to show toolbars]]
+  - [[Navigation bars]]
   - [[Toolbars within the app]]
   - [[File types]]
 - [[Quick Tools]]
