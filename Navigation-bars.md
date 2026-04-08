@@ -4,15 +4,11 @@ This allows you to reduce redundancy if toolbar items replicate (or enhance upon
 
 You can also add Note Toolbar to the [Editing bar](#Editing-bar).
 
-## Top navigation bar visibility
+## Top and bottom navigation bar visibility
 
-Completely hide Obsidian's top phone navigation bar by tapping on **Top navigation bar visibility**.
+Completely hide Obsidian's top or bottom navigation bars, and hide items in the bottom navigation bar.
 
-## Bottom navigation bar visibility
-
-To hide items in Obsidian's phone navigation bars, or to hide it completely, use the **Bottom navigation bar visibility** setting.
-
-<img width="600" alt="List of items you can hide from the mobile Navbar" src="https://github.com/user-attachments/assets/94ede83e-eb42-4e64-9990-6305d85b362e" />
+<img width="500" title="Screenshot of the navigation bar overrides" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_navbar_overrides.png" />
 
 ## Ribbon button
 
