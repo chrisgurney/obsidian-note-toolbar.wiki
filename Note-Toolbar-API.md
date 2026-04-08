@@ -2,8 +2,16 @@ The Note Toolbar API can be [executed from Note Toolbar items](https://github.co
 
 _I would appreciate your feedback, which you can leave in [the discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions)._
 
+## Getting started
+
+Even if you're not a developer, getting started with the API is easy:
+
+1. Create a toolbar item with a **JavaScript type**.
+2. Select **Evaluate JavaScript**.
+3. Copy/Paste the example code.
+
 > [!warning]
-> While you could also directly access Note Toolbar's settings or toolbar items via `app.plugins.getPlugin("note-toolbar").settings`, be aware that these are subject to change and may break your scripts. The API will be the official way to access and change information about toolbars.
+> You can also directly access Note Toolbar's settings or toolbar items via `app.plugins.getPlugin("note-toolbar").settings`, but be aware that these are subject to change and may break your scripts. The API will be the official way to access and change information about toolbars.
 
 <details>
 <summary>Copy developer ID for toolbars and items</summary>
