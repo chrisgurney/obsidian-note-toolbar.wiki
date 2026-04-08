@@ -24,8 +24,8 @@ In the example below, on mobile the toolbar will _not_ have a border, and be sty
 
 | Style | Example/Clarification |
 | --- | --- |
-| auto-hide 📱 | On phones the `auto-hide` style transitions toolbars off screen when in the _Top (fixed)_ position. (Toolbars in the _Bottom_ position automatically auto-hide as part of the bottom navigation.) Obsidian's **Appearance → Full screen** setting must be enabled. |
-| auto-hide 🖥️ | Hides the toolbar until you hover over it.<br/>⚠️ Only applies on desktop.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_auto_hide.gif" width="600"/> |
+| auto-hide 📱 | On phones, this style transitions toolbars off screen when in the _Top (fixed)_ position. (Toolbars in the _Bottom_ position automatically auto-hide as part of the bottom navigation.) Obsidian's **Appearance → Full screen** setting must be enabled. |
+| auto-hide 🖥️ | On desktop, this style Hides the toolbar until you hover over it.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_auto_hide.gif" width="600"/> |
 | border | Adds borders to the toolbar depending where it's positioned. Under properties, for example, a top and bottom border are added.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_border_even.png" width="600"/> |
 | button | Styles items to look like buttons.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_button.png" width="600"/> |
 | center items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_center.png" width="600"/> |
