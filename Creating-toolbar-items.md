@@ -65,7 +65,7 @@ Each item type may have advanced settings, accessible by clicking/tapping on the
 
 | Type | What it is |
 | --- | --- |
-| [[Command items]] | Execute commands built in to Obsidian, or provided by a plugin. |
+| [[Command items|Command]] | Execute commands built in to Obsidian, or provided by a plugin. |
 | [[Dataview]] | Execute Dataview queries, expressions, and scripts. Requires the Dataview plugin to be installed _and enabled_. |
 | [[File items]] | Open a specific file, or highlight a specific folder in the file explorer. |
 | [[Item Groups]] | Embed a toolbar within another toolbar. |
