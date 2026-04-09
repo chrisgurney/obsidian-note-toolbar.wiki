@@ -66,12 +66,12 @@ Each item type may have advanced settings, accessible by clicking/tapping on the
 | Type | What it is |
 | --- | --- |
 | [[Command items]] | Execute commands built in to Obsidian, or provided by a plugin. |
-| [[Dataview]] | If the Dataview plugin is installed _and enabled_, execute Dataview queries, expressions, and scripts. |
+| [[Dataview]] | Execute Dataview queries, expressions, and scripts. Requires the Dataview plugin to be installed _and enabled_. |
 | [[File items]] | Open a specific file, or highlight a specific folder in the file explorer. |
 | [[Item Groups]] | Embed a toolbar within another toolbar. |
 | [[Item Menus]] | Select an existing toolbar to add as a drop-down menu to your toolbar. |
-| [[JS Engine]] | If the JS Engine plugin is installed _and enabled_, execute JavaScript via JS Engine. |
-| [[Templater]] | If the Templater plugin is installed _and enabled_, insert templates, create new notes from templates, and execute Templater commands. |
+| [[JS Engine]] | Execute JavaScript via JS Engine. Requires the JS Engine plugin to be installed _and enabled_. |
+| [[Templater]] | Insert templates, create new notes from templates, and execute Templater commands. Requires the Templater plugin to be installed _and enabled_. |
 | [[URI items]] | Open a website or any internal location using this item type. |
 
 ## Add toolbar decoration
