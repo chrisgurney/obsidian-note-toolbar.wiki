@@ -1,16 +1,16 @@
 After setting a Name for the toolbar, in the **Items** section, click the **+ Add** button to start to add items to it, or **Search** to find an item in an existing toolbar, or to search the [[Gallery]].
 
-Alternately import items by [[importing callout markdown|Creating-toolbars-from-callouts]] using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/>.
+To add separators, gaps (spreaders), and line breaks, use the buttons/icons in the lower left.
 
-To add separators and line breaks, use the buttons/icons in the lower left.
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_edit_toolbar_item.png" title="Edit Toolbar item form, showing icon, label, tooltip, type, and visibility controls" width="800"/>
+
+Import items by [[importing callout markdown|Creating-toolbars-from-callouts]] using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/>.
 
 > [!tip]
 > In any note with a toolbar you can right-click (long press on mobile) on the toolbar to:
 > - _Add item_, to add a new or existing item where you clicked/tapped;
 > - _Edit item_, to make changes to an existing item;
 > - Adjust position, styles, and more.
-
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_edit_toolbar_item.png" title="Edit Toolbar item form, showing icon, label, tooltip, type, and visibility controls" width="800"/>
 
 ## Form fields
 
