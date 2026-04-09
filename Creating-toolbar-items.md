@@ -32,8 +32,9 @@ Control how and whether items appear on desktop and mobile:
 
 | Field / Button | What it does |
 | --- | --- |
-| Change desktop visibility (desktop icon) | Click this icon to toggle icon and label visibility on desktop, or to completely hide this item on desktop. |
-| Change mobile visibility (mobile icon)  | Click this icon to toggle icon and label visibility on mobile (phone and tablet), or to completely hide this item on mobile. 💡 Tip: Use this to hide items that just don't work on mobile (e.g., [[Shell Commands]]). |
+| Change desktop visibility (desktop icon) | Toggle icon and label visibility on desktop, or to completely hide this item on desktop. |
+| Change mobile visibility (mobile icon)  | Toggle icon and label visibility on mobile (phone and tablet), or to completely hide this item on mobile. 💡 Tip: Use this to hide items that just don't work on mobile (e.g., [[Shell Commands]]). |
+| Reading mode visibility | Toggle whether the item is visible in Reading mode, Editing mode, or both (default). |
 
 > [!tip]
 > Visibility settings work well when accessing toolbars from the [[floating button and nav bar|Positioning toolbars]], where you will probably want to display text labels (or tooltips if label is not set) next to icons in the menu.
