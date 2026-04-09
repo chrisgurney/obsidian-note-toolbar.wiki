@@ -13,7 +13,7 @@ With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisg
 
 # User Guide
 
-Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar) or see the [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation) for beta releases.
+Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar). To install betas, see the [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation).
 
 - [[Creating toolbars]]
 - [[Creating toolbar items]] 
