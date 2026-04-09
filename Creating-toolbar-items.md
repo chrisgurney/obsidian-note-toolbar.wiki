@@ -12,9 +12,7 @@ Import items by [[importing callout markdown|Creating-toolbars-from-callouts]] u
 > - _Edit item_, to make changes to an existing item;
 > - Adjust position, styles, and more.
 
-## Form fields
-
-### General settings
+## Item settings
 
 All item types have these options:
 
@@ -28,7 +26,7 @@ All item types have these options:
 > [!tip]
 > Tooltips and labels support use of [[variables]], [[Dataview]] expressions, [[JavaScript]] expressions, [[JS Engine]] expressions, and [[Templater]] commands.
 
-### Item visibility
+## Item visibility
 
 Control how and whether items appear on desktop and mobile:
 
@@ -42,7 +40,7 @@ Control how and whether items appear on desktop and mobile:
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_visibility.gif" width="700"/>
 
-### More actions
+## More actions
 
 Additional options for each item are shown near or under the _More actions..._ (⋯) menu.
 
@@ -58,7 +56,7 @@ Additional options for each item are shown near or under the _More actions..._ (
 | Remove command for item | Removes the item's command, if one's been created. |
 | Copy developer ID | Copies the unique identifier (UUID) for the toolbar item to the clipboard. See the [[Note Toolbar API]] for more info. |
 
-### Advanced settings (⚙️)
+## Advanced settings (⚙️)
 
 Each item type may have advanced settings, accessible by clicking/tapping on the gear icon. See each item type's documentation for details on the options available.
 
