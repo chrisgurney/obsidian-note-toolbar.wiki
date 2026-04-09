@@ -78,7 +78,7 @@ Each item type may have advanced settings, accessible by clicking/tapping on the
 
 Add via the icons in the lower left of the item list, or search for any of these when adding a new item:
 
-### Separator `⎹` `⎹` `⏐` `|`
+### Separator `|`
 
 Adds a small vertical line between toolbar items. This allows you to visually group items in the toolbar depending on their function, for example.
 
