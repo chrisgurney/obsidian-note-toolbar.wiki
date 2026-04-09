@@ -23,7 +23,7 @@ All item types have these options:
 | Icon | (Optional) Choose an icon to use, from Obsidian's icon library. If a label is also set, the icon will be displayed to the left of the label. |
 | Label | (Optional) Set text to use for this item. 💡 Tip: If you'd rather use emojis, enter them in place of, or in addition to, a label. |
 | Tooltip | (Optional) Displayed on hovering over the item on the toolbar. Nothing is displayed if this is not set. 💡 Tip: If you choose not to use labels it's recommended that you set tooltips, as this text is used in menus. |
-| Item Type (dropdown) | Select the type of this item. See [Item Types](#Item-Types) below for more details. Fields will appear relevant to each type. |
+| Item Type (dropdown) | Select the [type of this item](#Item-Types). Once selected, fields appear relevant to each type. |
 
 > [!tip]
 > Tooltips and labels support use of [[variables]], [[Dataview]] expressions, [[JavaScript]] expressions, [[JS Engine]] expressions, and [[Templater]] commands.
