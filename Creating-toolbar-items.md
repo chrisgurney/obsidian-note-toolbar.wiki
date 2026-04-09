@@ -76,7 +76,7 @@ Each item type may have advanced settings, accessible by clicking/tapping on the
 
 ## Add toolbar decoration
 
-Add via the icons in the lower left of the item list:
+Add via the icons in the lower left of the item list, or search for any of these when adding a new item:
 
 ### Break
 
@@ -86,6 +86,13 @@ Notes:
 - Visibility can be set to desktop/mobile/both.
 - Breaks are displayed as separators within menus.
 - If you use the `nowrap` style (on mobile) you will not see line breaks.
+
+### Spreader
+
+Push apart groups of items, to the edges of the editor. This allows you to place groups of items on the left side, and on the right side of the editor, for example.
+
+- For toolbars in the `Bottom` position, you may also need to add the `editor width` style.
+- Add it to a [Note Toolbar Callout](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) using a data element on its own line: `> - <data data-spread/>`
 
 ### Separator
 
