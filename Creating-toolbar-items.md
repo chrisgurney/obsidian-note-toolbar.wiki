@@ -36,10 +36,10 @@ Control how and whether items appear on desktop and mobile:
 | Change mobile visibility (mobile icon)  | Toggle icon and label visibility on mobile (phone and tablet), or to completely hide this item on mobile. 💡 Tip: Use this to hide items that just don't work on mobile (e.g., [[Shell Commands]]). |
 | Reading mode visibility | Toggle whether the item is visible in Reading mode, Editing mode, or both (default). |
 
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_visibility.gif" width="700"/>
+
 > [!tip]
 > Visibility settings work well when accessing toolbars from the [[floating button and nav bar|Positioning toolbars]], where you will probably want to display text labels (or tooltips if label is not set) next to icons in the menu.
-
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_visibility.gif" width="700"/>
 
 ## More actions
 
