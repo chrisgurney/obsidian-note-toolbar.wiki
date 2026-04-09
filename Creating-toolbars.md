@@ -2,7 +2,7 @@ Once the plugin is [installed](https://github.com/chrisgurney/obsidian-note-tool
 
 Getting started is as easy as:
 
-1. Give your toolbar a unique **Name**.
+1. Give your toolbar a unique **Name**
 2. [[Add toolbar items|Creating toolbar items]] (or search your existing toolbars or the [[Gallery]])
 3. _Optionally_ set a [[position|Positioning toolbars]] (it's under Properties by default) and [[style|Styling toolbars]] the toolbar
 
