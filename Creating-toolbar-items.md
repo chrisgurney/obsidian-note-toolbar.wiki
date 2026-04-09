@@ -63,47 +63,16 @@ Each item type may have advanced settings, accessible by clicking/tapping on the
 
 ## Item Types
 
-### Command
-
-Execute commands built in to Obsidian, or provided by a plugin.
-
-See: [[Command items]]
-
-### Dataview
-
-If the Dataview plugin is installed _and enabled_, after selecting `Dataview` you can configure an item to execute [[Dataview]] queries, expressions, and scripts.
-
-### File
-
-File items allow you to open a specific file, or highlight a specific folder in the file explorer.
-
-See: [[File items]]
-
-### Item Group
-
-An Item Group type allows you to directly embed a toolbar within another toolbar.
-
-See: [[Item Groups]]
-
-### Item Menu
-
-Select an existing toolbar to add as a drop-down menu to your toolbar.
-
-See: [[Item Menus]]
-
-### JS Engine
-
-If the JS Engine plugin is installed _and enabled_, after selecting `JS Engine` you can configure an item to execute JavaScript via [[JS Engine]].
-
-### Templater
-
-If the Templater plugin is installed _and enabled_, after selecting `Templater` you can configure an item to insert templates, create new notes from templates, and execute [[Templater]] commands.
-
-### URI
-
-Open a website or any internal location using this item type.
-
-See: [[URI items]]
+| Type | What it is |
+| --- | --- |
+| [[Command items]] | Execute commands built in to Obsidian, or provided by a plugin. |
+| [[Dataview]] | If the Dataview plugin is installed _and enabled_, execute Dataview queries, expressions, and scripts. |
+| [[File items]] | Open a specific file, or highlight a specific folder in the file explorer. |
+| [[Item Groups]] | Embed a toolbar within another toolbar. |
+| [[Item Menus]] | Select an existing toolbar to add as a drop-down menu to your toolbar. |
+| [[JS Engine]] | If the JS Engine plugin is installed _and enabled_, execute JavaScript via JS Engine. |
+| [[Templater]] | If the Templater plugin is installed _and enabled_, insert templates, create new notes from templates, and execute Templater commands. |
+| [[URI items]] | Open a website or any internal location using this item type. |
 
 ## Add toolbar decoration
 
