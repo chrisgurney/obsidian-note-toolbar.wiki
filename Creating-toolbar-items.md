@@ -72,7 +72,7 @@ Each item type may have advanced settings, accessible by clicking/tapping on the
 | [[Item Menus]] | Select an existing toolbar to add as a drop-down menu to your toolbar. |
 | [[JS Engine]] | Execute JavaScript via JS Engine. Requires the JS Engine plugin to be installed _and enabled_. |
 | [[Templater]] | Insert templates, create new notes from templates, and execute Templater commands. Requires the Templater plugin to be installed _and enabled_. |
-| [[URI items]] | Open a website or any internal location using this item type. |
+| [[URI items]] | Open a website or any internal location. |
 
 ## Add toolbar decoration
 
