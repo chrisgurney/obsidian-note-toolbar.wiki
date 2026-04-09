@@ -2,9 +2,9 @@ After setting a Name for the toolbar, in the **Items** section, click the **+ Ad
 
 To add separators, gaps (spreaders), and line breaks, use the buttons/icons in the lower left.
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_edit_toolbar_item.png" title="Edit Toolbar item form, showing icon, label, tooltip, type, and visibility controls" width="800"/>
-
 Import items by [[importing callout markdown|Creating-toolbars-from-callouts]] using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/>.
+
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_edit_toolbar_item.png" title="Edit Toolbar item form, showing icon, label, tooltip, type, and visibility controls" width="800"/>
 
 > [!tip]
 > In any note with a toolbar you can right-click (long press on mobile) on the toolbar to:
