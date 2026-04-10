@@ -12,27 +12,27 @@ Even if you're not a developer, getting started with the API is easy:
 
 ## `ntb` API
 
-### Text APIs
+### Text
 
-Get and set note text:
+Functions to get and set note text:
 
 - [[ntb.getProperty|Note-Toolbar-API#getproperty]]
-- [[ntb.getSelection|Note-Toolbar-API#getselection]]
 - [[ntb.setProperty|Note-Toolbar-API#setproperty]]
+- [[ntb.getSelection|Note-Toolbar-API#getselection]]
 - [[ntb.setSelection|Note-Toolbar-API#setselection]]
 
-### Toolbar APIs
+### Toolbars
 
-Get and manipulate toolbars:
+Functions to get and manipulate toolbars:
 
 - [[ntb.export|Note-Toolbar-API#export]]
 - [[ntb.getActiveItem|Note-Toolbar-API#getactiveitem]]
 - [[ntb.getItem|Note-Toolbar-API#getitem]]
 - [[ntb.getToolbars|Note-Toolbar-API#gettoolbars]]
 
-### UI APIs
+### UI
 
-Display UI elements:
+Functions to display UI elements:
 
 - [[ntb.fileSuggester|Note-Toolbar-API#filesuggester]]
 - [[ntb.menu|Note-Toolbar-API#menu]]
@@ -41,7 +41,7 @@ Display UI elements:
 - [[ntb.suggester|Note-Toolbar-API#suggester]]
 - [[ntb.toolbar|Note-Toolbar-API#toolbar]]
 
-### Utility APIs
+### Utilities
 
 - [[ntb.app|Note-Toolbar-API#app]]
 - [[ntb.clipboard|Note-Toolbar-API#clipboard]]
