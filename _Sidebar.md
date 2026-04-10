@@ -41,6 +41,7 @@
 - [[Shell Commands]]
 
 [[Note Toolbar API]]
+- [[Developer IDs]]
 
 [[Support]]
 - [[Troubleshooting]]
