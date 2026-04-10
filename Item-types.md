@@ -13,4 +13,4 @@ When creating an item, select an item type:
 
 ---
 
-### Next: [[Command items]]
+### Next: [[Command items]] or [[Variables]]
