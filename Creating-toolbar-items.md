@@ -32,6 +32,10 @@ All item types have these options:
 
 Learn more: [[Item types]]
 
+### Advanced settings (⚙️)
+
+Each item type may have advanced settings, accessible by clicking/tapping on the gear icon. See each item type's documentation for details on the options available.
+
 ## Item visibility
 
 Control how and whether items appear on desktop and mobile:
@@ -62,10 +66,6 @@ Additional options for each item are shown near or under the _More actions..._ (
 | Copy command URI | After adding a command for an item via **Add command for item**, this option will become available that copies a corresponding Note Toolbar URI to run that command to the clipboard. 💡 Tip: Once you have the URI (e.g., `obsidian://note-toolbar?command=note-toolbar:...`) you can use it from [[Note Toolbar Callouts]], for example. |
 | Remove command for item | Removes the item's command, if one's been created. |
 | Copy developer ID | Copies the unique identifier (UUID) for the toolbar item to the clipboard. See the [[Note Toolbar API]] for more info. |
-
-## Advanced settings (⚙️)
-
-Each item type may have advanced settings, accessible by clicking/tapping on the gear icon. See each item type's documentation for details on the options available.
 
 ## Add toolbar decoration
 
