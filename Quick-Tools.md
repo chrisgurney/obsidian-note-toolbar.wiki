@@ -33,7 +33,7 @@ Set the ribbon icon (on phones) to open the Quick Tools window, or the Quick Too
 
 ## Notes
 
-- Icons help identify File and URI item types; commands do not have icons.
+- Items are followed by icons to help identify File, URI, and JavaScript item types. Commands do not have icons.
 - Menus are not shown in the list.
 - Only items set to be visible on the current platform are shown.
 - Both windows can be styled in [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support) under _Quick Tools_.
