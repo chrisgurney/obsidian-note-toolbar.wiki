@@ -29,7 +29,7 @@ body span#\36 5b1545c-6dd8-496c-9ae9-5f613d6b3f40 svg { color: #c16e67; }
 > Escape the first character with a `\3` _and a space_ **if the ID starts with a number** as per the above example: 
 > > `6` → `\36 `
 >
-> You don't need to do this if the ID starts with a letter.
+> You don't need to do this if the ID starts with a letter. All IDs in `v1.30.08` and later for newly-generated toolbars and items will start with a letter.
 
 ## API examples
 
