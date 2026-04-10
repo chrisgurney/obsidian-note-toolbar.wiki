@@ -37,7 +37,7 @@ Notes:
 
 ## Settings
 
-Several settings, under the `Save as callout` section, let you customize the output, and optimize callouts for sharing with other users:
+Under Note Toolbar's Settings, in the **Save as callout** section, you can customize the output, and optimize callouts for sharing with other users:
 
 - **Include icons**: Adds icon placeholders to callouts. Example: `:LiHome:`
   - The [Iconize ↗](https://obsidian.md/plugins?id=obsidian-icon-folder) plugin must be installed and enabled to see icons. If disabled, tooltips will be used if labels are not set.
