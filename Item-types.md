@@ -4,7 +4,7 @@ When creating an item, select an item type to indicate how it will behave when c
 
 | Type | What it is |
 | --- | --- |
-| [Command](Command-items) | Execute commands built in to Obsidian, or provided by a plugin.<br/>_Useful for:_ Formatting, navigating daily notes. |
+| [Command](Command-items) | Execute commands built in to Obsidian, or provided by a plugin.<br/>**Useful for:** Formatting, navigating daily notes. |
 | [[Dataview]] :two: | Execute Dataview queries, expressions, and scripts. |
 | [File](File-items) | Open a specific file, or highlight a specific folder in the file explorer.<br/>_Useful for:_ Vault navigation.|
 | [Item Group](Item-groups) | Embed a toolbar within another toolbar.<br/>**Useful for:** Reusing groups of items across toolbars. |
