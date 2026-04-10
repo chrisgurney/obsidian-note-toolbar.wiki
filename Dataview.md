@@ -121,7 +121,7 @@ Example:
 > - [Dataview Query Example]()<data data-dataview="query" data-expr="TABLE file.mtime AS &quot;Last Modified&quot; FROM &quot;Templater&quot; SORT file.mtime DESC" data-callout="asf"/>
 ```
 
-## Advanced settings
+## Advanced settings (⚙️)
 
 ### Output callout ID
 
