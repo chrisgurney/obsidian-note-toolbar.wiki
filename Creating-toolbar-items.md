@@ -75,7 +75,6 @@ Add via the icons in the lower left of the item list, or search for any of the b
 
 Adds a small vertical line between toolbar items. This allows you to visually group items in the toolbar depending on their function, for example.
 
-Notes:
 - Visibility can be set to desktop/mobile/both.
 - Separators can be styled via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support).
 
@@ -83,7 +82,6 @@ Notes:
 
 Push apart groups of items, to the edges of the editor. This allows you to place groups of items on the left side, and on the right side of the editor, for example.
 
-Notes:
 - For toolbars in the `Bottom` position, you may also need to add the `editor width` style.
 - Add it to a [Note Toolbar Callout](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) using a data element on its own line: `> - <data data-spread/>`
 
@@ -91,7 +89,6 @@ Notes:
 
 Adds a line break, which forces the toolbar to be displayed over multiple lines.
 
-Notes:
 - Visibility can be set to desktop/mobile/both.
 - Breaks are displayed as separators within menus.
 - If you use the `nowrap` style (on mobile) you will not see line breaks.
