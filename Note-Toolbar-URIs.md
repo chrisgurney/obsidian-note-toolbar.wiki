@@ -71,10 +71,9 @@ Items to be aware of when using URIs:
 
 ### Encoding
 
-Make sure to [escape URIs](https://help.obsidian.md/Editing+and+formatting/Basic+formatting+syntax#Escape+blank+spaces+in+links) (when used within Obsidian) in angle brackets `<` `>` if the URI contains special characters like `:`.
+Make sure to [escape URIs](https://help.obsidian.md/Editing+and+formatting/Basic+formatting+syntax#Escape+blank+spaces+in+links) (when used within Obsidian) in angle brackets `<` `>` if the URI contains special characters like `:`. Otherwise, you must properly encode your URIs, which means converting special characters into a code. You can do using an online tool like [this one ↗](https://www.urlencoder.io/).
 
-Otherwise you must properly encode your URIs, which means converting special characters into a code. You can do using an online tool like [this one ↗](https://www.urlencoder.io/).
-
+Examples:
 - ` ` becomes `%20`
 - `:` becomes `%3A`
 - `/` becomes `%2F`
