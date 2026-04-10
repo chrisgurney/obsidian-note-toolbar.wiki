@@ -1,6 +1,6 @@
 There may be times when you want to execute a command via a URI, for example in [[Note Toolbar Callouts]]. 
 
-You can use the command `Note Toolbar: Copy URI for Command`, or use the Advanced URI plugin if you have a more advanced use case. The steps are similar in both cases:
+You can use the command [Copy URI for Command](Commands#Copy-URI-for-command), or use the Advanced URI plugin if you have a more advanced use case. The steps are similar in both cases:
 
 1. Install the [Advanced URI plugin ↗](https://github.com/Vinzent03/obsidian-advanced-uri) (install via `Community plugins: Advanced URI`)
 2. Press `Ctrl+P` (or `Cmd+P` on macOS) to open the Command palette.
