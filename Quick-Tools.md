@@ -25,20 +25,21 @@ In this window, select the _item_ and it will use it as if you triggered it from
 - When clicking, hold down `⌘ + shift` (on MacOS) / `ctrl + shift` (on Windows) to open the item for editing, versus executing the item.
   - Note: If you edit an item that's a duplicate and change the label (or tooltip if not shown), you will create a new unique entry in the Quick Tools list.
 
-## Mobile access
-
-<img width="400" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_menu.png" />
-
-Set the ribbon icon (on phones) to open the Quick Tools window, or the Quick Toolbars window. See: [Ribbon button](Navigation-bars#ribbon-button)
-
-## Notes
+### Notes
 
 - Items are followed by icons to help identify File, URI, and JavaScript item types. Commands do not have icons.
 - Menus are not shown in the list.
 - Only items set to be visible on the current platform are shown.
 - Both windows can be styled in [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support) under _Quick Tools_.
 
-> 💡 Tip: Eliminate duplicates in the list by making sure they have the same label or tooltip.
+> [!tip]
+> Eliminate duplicates in the list by making sure they have the same label or tooltip.
+
+## Mobile access
+
+<img width="400" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_menu.png" />
+
+Set the ribbon icon (on phones) to open the Quick Tools window, or the Quick Toolbars window. See: [Ribbon button](Navigation-bars#ribbon-button)
 
 ---
 
