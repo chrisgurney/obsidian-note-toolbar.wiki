@@ -5,12 +5,12 @@ Under the **File types** settings, toggle whether toolbars appear in canvases, P
 
 ## Other data types
 
-In the **Other data types** setting, you can manually list out other file types not shown above, if you can sort out their _data type_ (e.g., `excalidraw`). Here are some hints on how to figure out what to enter here:
+In the **Other data types** setting, you can manually list out other file types not shown above, if you can figure out their _data type_ (e.g., `excalidraw`). Here are some hints on how to figure out what to enter here:
 
-- This is _not_ the same as the file's extension (e.g., Excalidraw files actually have a `.md` file extension).
 - This uses the **data type**, which can be found by:
   1. inspecting the editor with the developer console when you have a file open, and
   2. searching for the `data-type` attribute.
+- This is _not_ the same as the file's extension (e.g., Excalidraw files actually have a `.md` file extension).
 
 | For this plugin/view... | ...enter this data type |
 | --- | --- |
