@@ -14,8 +14,8 @@ When creating an item, select an item type to indicate how it will behave when c
 | [[Templater]] | Insert templates, create new notes from templates, and execute Templater commands. Requires the Templater plugin to be installed _and enabled_. |
 | [URI](Uri-items) | Open a website or any internal location using this item type.<br/>_Useful for:_ Navigating to notes linked from properties, accessing websites. |
 
-*: Requires the _Scripting_ option to be enabled.
-**: Requires the plugin to be installed _and enabled_.
+- *: Requires the _Scripting_ option to be enabled.
+- **: Requires the plugin to be installed _and enabled_.
 
 ## Advanced settings (⚙️)
 
