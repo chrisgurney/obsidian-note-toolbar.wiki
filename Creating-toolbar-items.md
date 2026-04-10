@@ -30,7 +30,7 @@ All item types have these options:
 
 [[Item types]] specify what the item does when it's clicked/tapped. Item types include commands, file and folder links, websites/URIs, menus, and scripts (Dataview, Templater, and JavaScript).
 
-See: [[Item types]]
+Learn more: [[Item types]]
 
 ## Item visibility
 
