@@ -8,5 +8,3 @@ You can use the built-in [Copy URI for command](Commands#Copy-URI-for-command) c
 4. Select: `<Don't specify a file>`
 5. Search for the command you wish to run and press enter. The URI will be copied to your clipboard.
 6. Paste the URL into your markdown link or toolbar item URI field.
-
-You can also learn about how to execute commands using [[Note Toolbar URIs]], assuming you have the command ID portion.
