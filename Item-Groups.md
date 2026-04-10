@@ -1,4 +1,6 @@
-An `Item Group` type allows you to directly embed a toolbar within another toolbar.
+An **Item Group** allows you to directly embed a toolbar within another toolbar.
+
+After selecting the **Item Group** type, select the toolbar you want to embed.
 
 ## Example
 
