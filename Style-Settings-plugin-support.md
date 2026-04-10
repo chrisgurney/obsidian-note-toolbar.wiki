@@ -14,7 +14,7 @@ With the [Style Settings ↗](https://github.com/mgmeyers/obsidian-style-setting
 
 ### General tips
 
-- The second slider in the color picker allows you to set transparency.
+- In color pickers, the second slider allows you to set transparency.
 - To reset all changes, at the top to the right of "Note Toolbar" click the 🔄 icon (`Reset all settings to default`).
   - ⚠️ Note that it's not possible in that plugin to reset all styles (in particular colors) to the theme's styles, so you'll need to reset everything (or set the style).
 
