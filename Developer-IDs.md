@@ -4,7 +4,7 @@ These IDs can be used to uniquely style toolbars or items, or reference them fro
 
 ## Get a Developer ID
 
-For **toolbars**, go to Note Toolbar's main settings (in `1.27` or later), and use **More options → Copy developer ID**.
+For **toolbars**, go to Note Toolbar's main settings (in `v1.27` or later), and use **More options → Copy developer ID**.
 
 For **toolbar items**, go to each item's settings, and use **More actions... → Copy developer ID**.
 
