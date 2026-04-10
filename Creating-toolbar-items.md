@@ -95,4 +95,4 @@ Adds a line break, which forces the toolbar to be displayed over multiple lines.
 
 ---
 
-### Read next: [[Item types]] or [[Styling toolbars]]
+### Read next: [[Item types]] or [[Variables]]
