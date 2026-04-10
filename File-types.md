@@ -19,6 +19,10 @@ In the **Other data types** setting, you can manually list out other file types 
 
 _Let me know if you need help trying to figure this out for a given plugin or file type._
 
+## Known issues
+
+- In Canvas files, note that you are unable to connect Canvas cards when the toolbar is in Top (fixed) position. See [#415](https://github.com/chrisgurney/obsidian-note-toolbar/issues/415).
+
 ---
 
 ### Read next: [[Quick Tools]]
