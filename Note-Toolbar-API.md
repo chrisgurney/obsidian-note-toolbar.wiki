@@ -71,6 +71,8 @@ const itemEl = activeDocument.getElementById('112c7ed3-d5c2-4750-b95d-75bc84e235
 
 ---
 
+## Note Manipulation
+
 Functions for reading and manipulating notes in the vault.
 
 ### getProperty
