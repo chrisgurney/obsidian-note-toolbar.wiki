@@ -1,6 +1,6 @@
 Use **Templater** to insert templates, create new notes from specific templates, and to execute Templater commands and files.
 
-- Install and enable the [Templater plugin ↗](https://obsidian.md/plugins?id=templater-obsidian). 
+- The [Templater plugin ↗](https://obsidian.md/plugins?id=templater-obsidian) must be installed _and enabled_. 
 - Note Toolbar's _Scripting_ option must be enabled in order to use this feature.
 
 > [!tip]
