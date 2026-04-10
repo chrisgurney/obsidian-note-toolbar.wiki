@@ -7,7 +7,7 @@ When creating an item, select an item type to indicate how it will behave when c
 | [Command](Command-items) | Execute commands built in to Obsidian, or provided by a plugin.<br/>_Useful for:_ Formatting, navigating daily notes. |
 | [[Dataview]] :two: | Execute Dataview queries, expressions, and scripts. |
 | [File](File-items) | Open a specific file, or highlight a specific folder in the file explorer.<br/>_Useful for:_ Vault navigation.|
-| [Item Group](Item-groups) | Embed a toolbar within another toolbar.<br/>Useful for: Reusing groups of items across toolbars. |
+| [Item Group](Item-groups) | Embed a toolbar within another toolbar.<br/>**Useful for:** Reusing groups of items across toolbars. |
 | [Item Menu](Item-menus) | Select an existing toolbar to add as a drop-down menu to your toolbar.<br/>_Useful for:_ Accessing global items across toolbars. |
 | [[JavaScript]] :one: | Execute JavaScript scripts and files. Built-in to Note Toolbar. |
 | [[JS Engine]] :two: | Execute JavaScript via the JS Engine plugin. |
