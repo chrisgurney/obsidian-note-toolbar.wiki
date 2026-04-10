@@ -4,14 +4,17 @@ When creating an item, select an item type to indicate how it will behave when c
 
 | Type | What it is |
 | --- | --- |
-| [Command](Command-items) | Execute commands built in to Obsidian, or provided by a plugin.<br/>Useful for: Formatting, navigating daily notes. |
+| [Command](Command-items) | Execute commands built in to Obsidian, or provided by a plugin.<br/>_Useful for:_ Formatting, navigating daily notes. |
 | [[Dataview]] | Execute Dataview queries, expressions, and scripts. Requires the Dataview plugin to be installed _and enabled_. |
-| [File](File-items) | Open a specific file, or highlight a specific folder in the file explorer.<br/>Useful for: Vault navigation.|
+| [File](File-items) | Open a specific file, or highlight a specific folder in the file explorer.<br/>_Useful for:_ Vault navigation.|
 | [Item Group](Item-groups) | Embed a toolbar within another toolbar.<br/>Useful for: Reusing groups of items across toolbars. |
-| [Item Menu](Item-menus) | Select an existing toolbar to add as a drop-down menu to your toolbar.<br/>Useful for: Accessing global items across toolbars. |
+| [Item Menu](Item-menus) | Select an existing toolbar to add as a drop-down menu to your toolbar.<br/>_Useful for:_ Accessing global items across toolbars. |
+| [[JavaScript]][^1] | Note Toolbar includes built-in support to execute JavaScript scripts and files. |
 | [[JS Engine]] | Execute JavaScript via JS Engine. Requires the JS Engine plugin to be installed _and enabled_. |
 | [[Templater]] | Insert templates, create new notes from templates, and execute Templater commands. Requires the Templater plugin to be installed _and enabled_. |
-| [URI](Uri-items) | Open a website or any internal location using this item type.<br/>Useful for: Navigating to notes linked from properties, accessing websites. |
+| [URI](Uri-items) | Open a website or any internal location using this item type.<br/>_Useful for:_ Navigating to notes linked from properties, accessing websites. |
+
+[^1]: Requires the _Scripting_ option to be enabled.
 
 ## Advanced settings (⚙️)
 
