@@ -8,7 +8,25 @@ For **toolbars**, go to Note Toolbar's main settings (in `1.27` or later), and u
 
 For **toolbar items**, go to each item's settings, and use **More actions... → Copy developer ID**.
 
-## Usage examples
+<img width="300" src="https://github.com/user-attachments/assets/d3a3f025-d3bd-40ca-96ff-af0ab4f187c8" />
+
+## CSS example
+
+Color a specific toolbar icon using a CSS snippet:
+```css
+/* for IDs that start with a letter */
+body span#a7cae1b8-ee47-4b88-af17-5084d46393b5 svg { color: #c16e67; }
+/* for IDs that start with a number, escape the first character; see note below */
+body span#\36 5b1545c-6dd8-496c-9ae9-5f613d6b3f40 svg { color: #c16e67; }
+```
+
+> [!note]
+> Escape the first character with a `\3` _and a space_ **if the ID starts with a number** as per the above example: 
+> > `6` → `\36 `
+>
+> You don't need to do this if the ID starts with a letter.
+
+## API examples
 
 ```js
 // update this item's icon
