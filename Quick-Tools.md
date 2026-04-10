@@ -27,6 +27,8 @@ In this window, select the _item_ and it will use it as if you triggered it from
 
 ## Mobile access
 
+<img width="400" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_menu.png" />
+
 Set the ribbon icon (on phones) to open the Quick Tools window, or the Quick Toolbars window. See: [Ribbon button](Navigation-bars#ribbon-button)
 
 ## Notes
