@@ -22,7 +22,7 @@ With the [Style Settings ↗](https://github.com/mgmeyers/obsidian-style-setting
 
 - Regarding transparency for the toolbar itself, or buttons/links on top of it:
   - When `Position = Below Properties` note content will be able to show through the toolbar, as the toolbar floats above it.
-  - When `Position = Top` the toolbar is inserted underneath the tab's header. In this case, unfortunately it's not possible to have a transparent background.
+  - When `Position = Top` the toolbar is inserted underneath the tab's header. In this case, it's not possible to have a transparent background.
 
 ### Floating buttons
 
