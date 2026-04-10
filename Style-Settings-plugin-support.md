@@ -39,8 +39,9 @@ Get support for the Style Settings plugin here:
 
 - GitHub: https://github.com/mgmeyers/obsidian-style-settings
 - GitHub Issues: https://github.com/mgmeyers/obsidian-style-settings/issues
-- #appearance channel on Obsidian Discord: https://discord.com/channels/686053708261228577/702656734631821413
 - Style Settings on Obsidian Forums: https://forum.obsidian.md/t/style-settings-plugin/15901
+
+See also the `#appearance` channel on the Obsidian Discord: https://discord.com/channels/686053708261228577/702656734631821413
 
 ---
 
