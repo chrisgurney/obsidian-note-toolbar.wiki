@@ -9,4 +9,4 @@ When creating an item, select an item type:
 | [Item Menu](Item-menu) | Select an existing toolbar to add as a drop-down menu to your toolbar. |
 | [[JS Engine]] | Execute JavaScript via JS Engine. Requires the JS Engine plugin to be installed _and enabled_. |
 | [[Templater]] | Insert templates, create new notes from templates, and execute Templater commands. Requires the Templater plugin to be installed _and enabled_. |
-| [URI](Uri-items] | Open a website or any internal location using this item type. |
+| [URI](Uri-items) | Open a website or any internal location using this item type. |
