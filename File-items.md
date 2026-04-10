@@ -1,6 +1,6 @@
 **File** items allow you to open a specific file, or highlight a specific folder, from your toolbar.
 
-After selecting `File`, search for any file within your vault, including other file types (e.g., PDFs, images). You can also link to folders, which when selected in the toolbar, will reveal the folder in the file explorer (just like bookmarking the folder).
+After selecting the **File** item type, search for any file within your vault, including other file types (e.g., PDFs, images). You can also link to folders, which when selected in the toolbar, will reveal the folder in the file explorer (just like bookmarking the folder).
 
 To link to files _outside_ of your vault, use [[URI items]].
 
