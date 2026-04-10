@@ -1,4 +1,4 @@
-Note Toolbar also provides a URI format that you can use to execute commands, focus on folders, open menus (only within [[Note Toolbar Callouts]]), and open toolbar settings, from within your notes.
+**Note Toolbar URIs** are links that you can use to execute commands, focus on folders, open menus (only within [[Note Toolbar Callouts]]), and open toolbar settings... all from within your note's contents.
 
 Make sure URIs are wrapped in angle brackets `<` `>` (when used within Obsidian) or properly [encoded](#encoding).
 
