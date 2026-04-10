@@ -43,7 +43,7 @@ In the **Note Toolbar's Settings → Save as callout** section, you can customiz
   - The [Iconize ↗](https://obsidian.md/plugins?id=obsidian-icon-folder) plugin must be installed and enabled to see icons. If disabled, tooltips will be used if labels are not set.
   - _Enabled by default; leave ON for sharing, as icons can be imported by other users._
 - **Replace variables**: Any variables used in the toolbar will be replaced with values from the note you're currently viewing. Example: `{{note_title}} → My Note`.
-  - _Enabled by default; turn OFF for sharing if you think the recipient will use [[variables]]._
+  - _Enabled by default; turn OFF for sharing if you think the recipient will use [[variables]] (to prevent conflicts)._
 - **Use IDs in menu items**: This ensures menu items still work for you if the menu toolbar's renamed.
   - If disabled, the toolbar's name will be used instead.
   - _Enabled by default; turn OFF for sharing._
