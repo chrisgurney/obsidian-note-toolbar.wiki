@@ -23,7 +23,7 @@ The following variables are supported within labels, tooltips, and URIs:
 
 Notes:
 
-- If a link with variables resolves to an empty value, then the item will be hidden from the toolbar.
+- If a link with variables resolves to an empty value, then the item will be hidden from the toolbar. For example, if the `next` property is referenced in a URI link using `{{prop_next}}`, and the property is empty or doesn't exist, the toolbar item will not be displayed.
 
 [Let me know ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/ideas) if you have ideas for variables you would like to see added.
 

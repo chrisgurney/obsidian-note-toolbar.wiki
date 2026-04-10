@@ -26,6 +26,16 @@ All item types have these options:
 > [!tip]
 > Tooltips and labels support use of [[variables]], [[Dataview]] expressions, [[JavaScript]] expressions, [[JS Engine]] expressions, and [[Templater]] commands.
 
+## Item types
+
+[[Item types]] specify what the item does when it's clicked/tapped. Item types include [commands](Command-items), [file and folder links](File-items), [websites/URIs](Uri-items), [menus](Item-menus), [groups](Item-groups), and scripts ([[Dataview]], [[Templater]], [[JS Engine]], and built-in support for [[JavaScript]]).
+
+**Learn more:** [[Item types]]
+
+### Advanced settings (⚙️)
+
+Each item type may have advanced settings, accessible by clicking/tapping on the gear icon. See each item type's documentation for details on the options available.
+
 ## Item visibility
 
 Control how and whether items appear on desktop and mobile:
@@ -57,32 +67,14 @@ Additional options for each item are shown near or under the _More actions..._ (
 | Remove command for item | Removes the item's command, if one's been created. |
 | Copy developer ID | Copies the unique identifier (UUID) for the toolbar item to the clipboard. See the [[Note Toolbar API]] for more info. |
 
-## Advanced settings (⚙️)
+## Toolbar layout
 
-Each item type may have advanced settings, accessible by clicking/tapping on the gear icon. See each item type's documentation for details on the options available.
-
-## Item Types
-
-| Type | What it is |
-| --- | --- |
-| [[Command items]] | Execute commands built in to Obsidian, or provided by a plugin. |
-| [[Dataview]] | Execute Dataview queries, expressions, and scripts. Requires the Dataview plugin to be installed _and enabled_. |
-| [[File items]] | Open a specific file, or highlight a specific folder in the file explorer. |
-| [[Item Groups]] | Embed a toolbar within another toolbar. |
-| [[Item Menus]] | Select an existing toolbar to add as a drop-down menu to your toolbar. |
-| [[JS Engine]] | Execute JavaScript via JS Engine. Requires the JS Engine plugin to be installed _and enabled_. |
-| [[Templater]] | Insert templates, create new notes from templates, and execute Templater commands. Requires the Templater plugin to be installed _and enabled_. |
-| [[URI items]] | Open a website or any internal location using this item type. |
-
-## Add toolbar decoration
-
-Add via the icons in the lower left of the item list, or search for any of these when adding a new item:
+Add via the icons in the lower left of the item list, or search for any of the below when adding a new item:
 
 ### Separator `|`
 
 Adds a small vertical line between toolbar items. This allows you to visually group items in the toolbar depending on their function, for example.
 
-Notes:
 - Visibility can be set to desktop/mobile/both.
 - Separators can be styled via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support).
 
@@ -97,11 +89,10 @@ Push apart groups of items, to the edges of the editor. This allows you to place
 
 Adds a line break, which forces the toolbar to be displayed over multiple lines.
 
-Notes:
 - Visibility can be set to desktop/mobile/both.
 - Breaks are displayed as separators within menus.
 - If you use the `nowrap` style (on mobile) you will not see line breaks.
 
 ---
 
-### Read next: [[Styling toolbars]]
+### Read next: [[Item types]] or [[Variables]]

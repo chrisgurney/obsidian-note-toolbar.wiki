@@ -6,6 +6,7 @@
 - Installation [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation)
 - [[Creating toolbars]]
 - [[Creating toolbar items]]
+- [[Item types]]
   - [[Command items]]
   - [[Dataview]]
   - [[File items]]
@@ -15,7 +16,7 @@
   - [[JS Engine]]
   - [[Templater]]
   - [[URI items]]
-  - [[Variables]]
+- [[Variables]]
 - [[Styling toolbars]]
   - [[Custom styling]]
   - [[Style Settings plugin support]]
