@@ -2,7 +2,7 @@ An **Item Group** allows you to directly embed a toolbar within another toolbar.
 
 After selecting the **Item Group** type, select the toolbar you want to embed.
 
-## Example
+## How it works
 
 - Say Toolbar 1 has these items: `A` `B` `C`
 - Toolbar 2 has these items: `D` `E`
