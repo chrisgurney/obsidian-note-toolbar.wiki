@@ -29,8 +29,6 @@ In this window, select the _item_ and it will use it as if you triggered it from
 
 Set the ribbon icon (on phones) to open the Quick Tools window, or the Quick Toolbars window. See: [Ribbon button](Navigation-bars#ribbon-button)
 
-<img src="https://github.com/user-attachments/assets/59b52e45-66be-40f1-bad5-fb94e59ddbe3" width="700"/>
-
 ## Notes
 
 - Icons help identify File and URI item types; commands do not have icons.
