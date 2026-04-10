@@ -2,6 +2,7 @@
 
 Make sure URIs are wrapped in angle brackets `<` `>` (when used within Obsidian) or properly [encoded](#encoding).
 
+Example of a [[Note Toolbar Callout]] using Note Toolbar URIs:
 ```markdown
 > [!note-toolbar]
 > - [Command URI](<obsidian://note-toolbar?command=workspace:toggle-pin>)
