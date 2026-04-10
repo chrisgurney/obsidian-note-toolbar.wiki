@@ -21,7 +21,10 @@ All item types have these options:
 | Icon | (Optional) Choose an icon to use, from Obsidian's icon library. If a label is also set, the icon will be displayed to the left of the label. |
 | Label | (Optional) Set text to use for this item. 💡 Tip: If you'd rather use emojis, enter them in place of, or in addition to, a label. |
 | Tooltip | (Optional) Displayed on hovering over the item on the toolbar. Nothing is displayed if this is not set. 💡 Tip: If you choose not to use labels it's recommended that you set tooltips, as this text is used in menus. |
-| Item Type (dropdown) | Select the [type of this item](#Item-Types). Once selected, fields appear relevant to each type. |
+| [Item type](#Item-types) (dropdown) | Select the type of this item. Once selected, fields appear relevant to each type. |
+| [Item actions](#Item-actions) | Delete, duplicate, set a hotkey, and more. |
+| [](#Item-visibility) | Control how an item appears on desktop, mobile, and in Reading/Editing mode. |
+| [](#Toolbar-layout) | Add separators, gaps, and line breaks to your toolbar. |
 
 > [!tip]
 > Tooltips and labels support use of [[variables]], [[Dataview]] expressions, [[JavaScript]] expressions, [[JS Engine]] expressions, and [[Templater]] commands.
@@ -31,6 +34,22 @@ All item types have these options:
 [[Item types]] specify what the item does when it's clicked/tapped. Item types include [commands](Command-items), [file and folder links](File-items), [websites/URIs](Uri-items), [menus](Item-menus), [groups](Item-groups), and scripts ([[Dataview]], [[Templater]], [[JS Engine]], and built-in support for [[JavaScript]]).
 
 **Learn more:** [[Item types]]
+
+## Item actions
+
+Additional options for each item are shown near or under the _More actions..._ (⋯) menu.
+
+| Option | What it does |
+| --- | --- |
+| Delete (⛔️) | Deletes the item from this toolbar. | 
+| Duplicate this item | Makes a copy of the item in the same toolbar. |
+| Set hotkey | Sets a hotkey for the item. Creates a command if one doesn't already exist. If a hotkey has already been set, the hotkey is shown instead. _Not available on phones._ |
+| Copy item to toolbar... | Makes a copy of the item to a toolbar that you select. 💡 Tip: Create your own item library toolbar with common items and use this option to copy items to your toolbars. |
+| Move item to toolbar... | Moves the item to a toolbar that you select. |
+| Add command for item | Adds a command to Obsidian to allow you to execute this item. You can then assign a hotkey to it. See [[Commands]] for more about how this works. |
+| Copy command URI | After adding a command for an item via **Add command for item**, this option will become available that copies a corresponding Note Toolbar URI to run that command to the clipboard. 💡 Tip: Once you have the URI (e.g., `obsidian://note-toolbar?command=note-toolbar:...`) you can use it from [[Note Toolbar Callouts]], for example. |
+| Remove command for item | Removes the item's command, if one's been created. |
+| Copy developer ID | Copies the unique identifier (UUID) for the toolbar item to the clipboard. See the [[Note Toolbar API]] for more info. |
 
 ## Item visibility
 
@@ -46,22 +65,6 @@ Control how and whether items appear on desktop and mobile:
 
 > [!tip]
 > Visibility settings work well when accessing toolbars from the [[floating button and nav bar|Positioning toolbars]], where you will probably want to display text labels (or tooltips if label is not set) next to icons in the menu.
-
-## More actions
-
-Additional options for each item are shown near or under the _More actions..._ (⋯) menu.
-
-| Option | What it does |
-| --- | --- |
-| Delete (⛔️) | Deletes the item from this toolbar. | 
-| Duplicate this item | Makes a copy of the item in the same toolbar. |
-| Set hotkey | Sets a hotkey for the item. Creates a command if one doesn't already exist. If a hotkey has already been set, the hotkey is shown instead. _Not available on phones._ |
-| Copy item to toolbar... | Makes a copy of the item to a toolbar that you select. 💡 Tip: Create your own item library toolbar with common items and use this option to copy items to your toolbars. |
-| Move item to toolbar... | Moves the item to a toolbar that you select. |
-| Add command for item | Adds a command to Obsidian to allow you to execute this item. You can then assign a hotkey to it. See [[Commands]] for more about how this works. |
-| Copy command URI | After adding a command for an item via **Add command for item**, this option will become available that copies a corresponding Note Toolbar URI to run that command to the clipboard. 💡 Tip: Once you have the URI (e.g., `obsidian://note-toolbar?command=note-toolbar:...`) you can use it from [[Note Toolbar Callouts]], for example. |
-| Remove command for item | Removes the item's command, if one's been created. |
-| Copy developer ID | Copies the unique identifier (UUID) for the toolbar item to the clipboard. See the [[Note Toolbar API]] for more info. |
 
 ## Toolbar layout
 
