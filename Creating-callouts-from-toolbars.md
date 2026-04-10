@@ -44,7 +44,7 @@ In the **Note Toolbar's Settings → Save as callout** section, you can customiz
 | Include icons | Adds icon placeholders to callouts. Example: `:LiHome:`. The [Iconize ↗](https://obsidian.md/plugins?id=obsidian-icon-folder) plugin must be installed and enabled to see icons. If disabled, tooltips will be used if labels are not set.<br/>_Enabled by default; leave ON for sharing, as icons can be imported by other users._ |
 | Replace variables | Any variables used in the toolbar will be replaced with values from the note you're currently viewing. Example: `{{note_title}} → My Note`.<br/>_Enabled by default; turn OFF for sharing if you think the recipient will use [[variables]] (to prevent conflicts)._ |
 | Use IDs in menu items | Ensures menu items still work for you if the menu toolbar's renamed. If disabled, the toolbar's name will be used instead. <br/>_Enabled by default; turn OFF for sharing._ |
-| Use data elements | [Data elements](Note-Toolbar-Callouts#data-elements) allow toolbars opened in new windows to still work. If disabled, Note Toolbar URIs will be used instead of data elements, and also provide cleaner-looking markdown.<br/>_Enabled by default; leave ON for sharing._ |
+| Use data elements | [Data elements](Note-Toolbar-Callouts#data-elements) allow toolbars opened in new windows to still work. If disabled, [[Note Toolbar URIs]] will be used instead of data elements, and also provide cleaner-looking markdown.<br/>_Enabled by default; leave ON for sharing._ |
 
 ---
 
