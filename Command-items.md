@@ -22,6 +22,7 @@ Sets the focus in the editor after running the command.
 
 - On mobile, if enabled, this keeps the keyboard visible.
 - This can be useful for formatting commands, such as _Toggle bold_, _Toggle italics_, etc.
+- Note Toolbar is unable to wait until the command is fully completed.
 
 ### Where to run command
 
