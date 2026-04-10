@@ -67,7 +67,7 @@ Additional options for each item are shown near or under the _More actions..._ (
 | Remove command for item | Removes the item's command, if one's been created. |
 | Copy developer ID | Copies the unique identifier (UUID) for the toolbar item to the clipboard. See the [[Note Toolbar API]] for more info. |
 
-## Add toolbar decoration
+## Toolbar layout
 
 Add via the icons in the lower left of the item list, or search for any of these when adding a new item:
 
