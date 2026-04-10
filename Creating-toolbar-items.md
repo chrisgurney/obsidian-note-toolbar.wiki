@@ -69,7 +69,7 @@ Additional options for each item are shown near or under the _More actions..._ (
 
 ## Toolbar layout
 
-Add via the icons in the lower left of the item list, or search for any of these when adding a new item:
+Add via the icons in the lower left of the item list, or search for any of the below when adding a new item:
 
 ### Separator `|`
 
@@ -83,6 +83,7 @@ Notes:
 
 Push apart groups of items, to the edges of the editor. This allows you to place groups of items on the left side, and on the right side of the editor, for example.
 
+Notes:
 - For toolbars in the `Bottom` position, you may also need to add the `editor width` style.
 - Add it to a [Note Toolbar Callout](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) using a data element on its own line: `> - <data data-spread/>`
 
