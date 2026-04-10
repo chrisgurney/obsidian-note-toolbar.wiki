@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_edit_item_types.png" title="Item types dropdown" width="700"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_edit_item_types.png" title="Item types dropdown" width="600"/>
 
 When creating an item, select an item type to indicate how it will behave when clicked/tapped:
 
