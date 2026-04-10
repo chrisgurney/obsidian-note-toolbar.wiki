@@ -12,7 +12,7 @@ When creating an item, select an item type to indicate how it will behave when c
 | [[JavaScript]] :one: | Execute JavaScript scripts and files. Built-in to Note Toolbar.<br/>_Useful for:_ Complex note manipulation, showing UI components. |
 | [[JS Engine]] :two: | Execute JavaScript via the JS Engine plugin. |
 | [[Templater]] :two: | Insert templates, create new notes from templates, and execute Templater commands. |
-| [URI](Uri-items) | Open a website or any internal location using this item type.<br/>_Useful for:_ Navigating to notes linked from properties, accessing websites. |
+| [URI](Uri-items) | Open a website or any internal or external location using this item type.<br/>_Useful for:_ Navigating to notes linked from properties, linking to files outside your vault, accessing websites. |
 
 Notes:
 - :one: Requires Note Toolbar's _Scripting_ option to be enabled.
