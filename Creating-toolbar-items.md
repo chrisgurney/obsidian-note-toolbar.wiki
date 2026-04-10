@@ -104,4 +104,4 @@ Notes:
 
 ---
 
-### Read next: [[Styling toolbars]]
+### Read next: [[Item types]] or [[Styling toolbars]]
