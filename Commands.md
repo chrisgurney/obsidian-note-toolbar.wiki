@@ -4,7 +4,7 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 > Assign a keyboard shortcut to any of these commands in Obsidian, via **Settings → Hotkeys**, or add them to any toolbar directly. To execute them from [[Note Toolbar Callouts]], use [[Note Toolbar URIs]].
 
 > [!tip]
-> From the [Obsidian CLI ↗](https://help.obsidian.md/cli) (available in Obsidian 1.12 or later): Get a list of Note Toolbar's commands: `obsidian commands filter=note-toolbar` and then use an ID to execute: `obsidian command id=note-toolbar:open-gallery`
+> From the [Obsidian CLI ↗](https://help.obsidian.md/cli) (available in Obsidian 1.12 or later), get a list of Note Toolbar's commands: `obsidian commands filter=note-toolbar` and then use an ID to execute: `obsidian command id=note-toolbar:open-gallery`
 
 ## Available commands
 
