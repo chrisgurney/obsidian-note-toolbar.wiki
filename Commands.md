@@ -10,7 +10,7 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 
 ## Available commands
 
-- [Use specific items, or open specific toolbars](#For-items-and-toolbars)
+- [Use specific items, or open specific toolbars](#Commands-for-items-and-toolbars)
 - [Set keyboard focus in the toolbar](#Focus)
 - [Set keyboard focus in the text toolbars](#Focus-in-text-toolbar)
 - [Search and use all of your items](#Quick-tools)
@@ -24,7 +24,7 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 - [Open plugin settings](#Plugin-settings)
 - [Open toolbar settings](#Toolbar-settings)
 
-## For items and toolbars
+## Commands for items and toolbars
 
 Add a command for any toolbar you would like to open (in a [[Quick Tools]] window) or for any item you would like to execute.
 
