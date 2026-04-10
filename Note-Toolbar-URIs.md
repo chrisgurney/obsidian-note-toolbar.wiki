@@ -26,7 +26,7 @@ obsidian://note-toolbar?command=COMMANDID
 
 Notes:
 
-  - Use the [Copy URI for command](Commands#Copy-URI-for-command) command to get the URI, or [use Advanced URI].(https://github.com/chrisgurney/obsidian-note-toolbar/wiki/How-to-get-a-URI-with-Advanced-URI)
+  - Use the [Copy URI for command](Commands#Copy-URI-for-command) command to get the URI, or [use Advanced URI](How-to-get-a-URI-with-Advanced-URI).
   - You can use either `command=` or `commandid=` as both work the same.
 
 ## Link to Folders
