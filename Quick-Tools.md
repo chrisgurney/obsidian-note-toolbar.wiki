@@ -1,7 +1,7 @@
 Quickly access tools and toolbars wherever you are with the [[Quick Tools commands|Commands#quick-tools-and-toolbar-access]].
 
 > [!tip]
-> Map a hotkey to these commands, or add to your existing toolbars, for access to all of your tools.
+> Map a hotkey to these commands, or add to your existing toolbars, to access all of your tools.
 
 <img src="https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/images/demo_quick_tools.gif?raw=1" width="800" alt="Demo of the Quick Toolbars and Quick Tools commands"/>
 
