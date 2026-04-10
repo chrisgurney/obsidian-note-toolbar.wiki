@@ -1,4 +1,4 @@
-Support for executing JavaScript is built-in to Note Toolbar. (Consider using the [JS Engine plugin ↗](https://github.com/mProjectsCode/obsidian-js-engine-plugin) for more advanced usage.)
+Execute **JavaScript** with built-in support in Note Toolbar. (Consider using the [JS Engine plugin ↗](https://github.com/mProjectsCode/obsidian-js-engine-plugin) for more advanced usage.)
 
 Note Toolbar's _Scripting_ option must be enabled in order to use this feature.
 
