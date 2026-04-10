@@ -15,7 +15,7 @@ When creating an item, select an item type to indicate how it will behave when c
 | [URI](Uri-items) | Open a website or any internal location using this item type.<br/>_Useful for:_ Navigating to notes linked from properties, accessing websites. |
 
 - :one: Requires Note Toolbar's _Scripting_ option to be enabled.
-- :two: Requires Note Toolbar's _Scripting_ option to be enabled, and the corresponding plugin to be installed _and enabled_.
+- :two: Requires Note Toolbar's _Scripting_ option to be enabled, **and** the corresponding plugin to be installed _and enabled_.
 
 ## Advanced settings (⚙️)
 
