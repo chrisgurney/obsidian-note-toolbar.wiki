@@ -3,9 +3,11 @@
 - Note Toolbar's _Scripting_ option must be enabled in order to use this feature.
 - The [Dataview plugin ↗](https://obsidian.md/plugins?id=dataview) must also be installed _and enabled_.
 
-> [!tip]
-> See the `examples` folder in this repo for [example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview) that work with Note Toolbar.
-> See also the [Example Vault for Dataview Queries ↗](https://github.com/s-blu/obsidian_dataview_example_vault) and the [Basic Dataview Query Builder ↗](https://s-blu.github.io/basic-dataview-query-builder/) thanks to @s-blu.
+## Examples
+
+See the `examples` folder in this repo for [example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview) that work with Note Toolbar.
+
+See also the [Example Vault for Dataview Queries ↗](https://github.com/s-blu/obsidian_dataview_example_vault) and the [Basic Dataview Query Builder ↗](https://s-blu.github.io/basic-dataview-query-builder/) thanks to @s-blu.
 
 ## Use Dataview expressions in any toolbar item
 
