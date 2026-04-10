@@ -28,7 +28,7 @@ All item types have these options:
 
 ## Item types
 
-[[Item types]] specify what the item does when it's clicked/tapped. Item types include [commands](Command-items), [file and folder links](File-items), [websites/URIs](Uri-items), [menus](Item-menus), [groups](Item-groups), and scripts ([[Dataview]], [[Templater]], [[JS Engine]], and [[JavaScript]]).
+[[Item types]] specify what the item does when it's clicked/tapped. Item types include [commands](Command-items), [file and folder links](File-items), [websites/URIs](Uri-items), [menus](Item-menus), [groups](Item-groups), and scripts ([[Dataview]], [[Templater]], [[JS Engine]], and built-in support for [[JavaScript]]).
 
 Learn more: [[Item types]]
 
