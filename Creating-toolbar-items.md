@@ -21,8 +21,8 @@ All item types have these options:
 | 1. Icon | (Optional) Choose an icon to use, from Obsidian's icon library. If a label is also set, the icon will be displayed to the left of the label. |
 | 2. Label | (Optional) Set text to use for this item. 💡 Tip: If you'd rather use emojis, enter them in place of, or in addition to, a label. |
 | 3. Tooltip | (Optional) Displayed on hovering over the item on the toolbar. Nothing is displayed if this is not set. 💡 Tip: If you choose not to use labels it's recommended that you set tooltips, as this text is used in menus. |
-| 4. [Item type](#Item-types) (dropdown) | Select the type of this item. Once selected, fields appear relevant to each type. |
-| 5. [Item actions](#Item-actions) | Delete, duplicate, set a hotkey, and more. |
+| 4. [Item&nbsp;type](#Item-types) (dropdown) | Select the type of this item. Once selected, fields appear relevant to each type. |
+| 5. [Item&nbsp;actions](#Item-actions) | Delete, duplicate, set a hotkey, and more. |
 | 6. [Item visibility](#Item-visibility) | Control how an item appears on desktop, mobile, and in Reading/Editing mode. |
 | 7. [Toolbar layout options](#Toolbar-layout) | Add separators, gaps, and line breaks to your toolbar. |
 
@@ -31,7 +31,9 @@ All item types have these options:
 
 ## Item types
 
-[[Item types]] specify what the item does when it's clicked/tapped. Item types include [commands](Command-items), [file and folder links](File-items), [websites/URIs](Uri-items), [menus](Item-menus), [groups](Item-groups), and scripts ([[Dataview]], [[Templater]], [[JS Engine]], and built-in support for [[JavaScript]]).
+[[Item types]] specify what the item does when it's clicked/tapped.
+
+Item types include: [commands](Command-items), [file and folder links](File-items), [websites/URIs](Uri-items), [menus](Item-menus), [groups](Item-groups), and scripts ([[Dataview]], [[Templater]], [[JS Engine]], and built-in support for [[JavaScript]]).
 
 **Learn more:** [[Item types]]
 
