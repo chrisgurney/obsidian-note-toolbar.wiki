@@ -1,4 +1,4 @@
-With the [Style Settings ↗](https://github.com/mgmeyers/obsidian-style-settings) plugin, it is possible to further customize the colors, positioning, sizing, spacing, and more of your toolbars, even if you don’t have knowledge of CSS.
+With the [Style Settings ↗](https://github.com/mgmeyers/obsidian-style-settings) plugin, it is possible to further customize the colors, positioning, sizing, spacing, and more of your toolbars, even if you don’t know CSS.
 
 ## Usage
 
