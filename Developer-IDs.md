@@ -2,7 +2,7 @@ A developer ID is a unique identifier that that is assigned to every toolbar and
 
 These IDs can be used to uniquely style toolbars or items, or reference them from the API, without worrying if their names might change.
 
-## To get a Developer ID
+## Get a Developer ID
 
 For **toolbars**, go to Note Toolbar's main settings (in `1.27` or later), and use **More options → Copy developer ID**.
 
