@@ -12,9 +12,7 @@ Even if you're not a developer, getting started with the API is easy:
 
 ## `ntb` API
 
-### Text
-
-Functions to get and set note text:
+### Note Manipulation
 
 - [[ntb.getProperty|Note-Toolbar-API#getproperty]]
 - [[ntb.setProperty|Note-Toolbar-API#setproperty]]
@@ -23,16 +21,12 @@ Functions to get and set note text:
 
 ### Toolbars
 
-Functions to get and manipulate toolbars:
-
 - [[ntb.export|Note-Toolbar-API#export]]
 - [[ntb.getActiveItem|Note-Toolbar-API#getactiveitem]]
 - [[ntb.getItem|Note-Toolbar-API#getitem]]
 - [[ntb.getToolbars|Note-Toolbar-API#gettoolbars]]
 
-### UI
-
-Functions to display UI elements:
+### UI Components
 
 - [[ntb.fileSuggester|Note-Toolbar-API#filesuggester]]
 - [[ntb.menu|Note-Toolbar-API#menu]]
@@ -77,18 +71,55 @@ const itemEl = activeDocument.getElementById('112c7ed3-d5c2-4750-b95d-75bc84e235
 
 ---
 
-### app
+[obsidian-note-toolbar](index.md) / [INoteToolbarApi](INoteToolbarApi.md) / default
 
-> **app**: `App`
+## Type Parameters
 
-The [Obsidian app instance](https://docs.obsidian.md/Reference/TypeScript+API/App). Use this instead of the global `app` when writing JavaScript.
+| Type Parameter |
+| ------ |
+| `T` |
+
+## Note Manipulation
+
+Functions for reading and manipulating notes in the vault.
+
+### getProperty
+
+> **getProperty**: (`property`) => `string` \| `undefined`
+
+Gets the value of the given property in the active note.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `property` | `string` | The property to get the frontmatter for. |
+
+#### Returns
+
+`string` \| `undefined`
+
+The frontmatter value for the given property, or `undefined` if it does not exist.
 
 #### Example
 
 ```ts
-const currentFile = ntb.app.workspace.getActiveFile();
-new Notice(currentFile.name);
+const createdDate = ntb.getProperty('created');
 ```
+
+***
+
+### getSelection
+
+> **getSelection**: () => `string`
+
+Gets the currently selected text, or the word at the current cursor position, if nothing's selected.  Only works in markdown editing or reading modes.
+
+#### Returns
+
+`string`
+
+The selected text, or the word at the current cursor position. Otherwise returns an empty string.
 
 #### Since
 
@@ -96,28 +127,69 @@ new Notice(currentFile.name);
 
 ***
 
-### clipboard
+### setProperty
 
-> **clipboard**: () => `Promise`\<`string` \| `null`\>
+> **setProperty**: (`property`, `value`) => `Promise`\<`void`\>
 
-Gets the clipboard value.
+Sets the given property's value in the active note.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `property` | `string` | Propety to set in the frontmatter. |
+| `value` | `any` | Value to set for the property. |
 
 #### Returns
 
-`Promise`\<`string` \| `null`\>
-
-The clipboard value or `null`.
+`Promise`\<`void`\>
 
 #### Example
 
 ```ts
-// gets the clipboard value
-const value = await ntb.clipboard();
-
-new Notice(value);
+await ntb.setProperty('Created', moment().format('YYYY-MM-DD'));
+await ntb.setProperty('cssclasses', 'myclass');
+await ntb.setProperty('A Link', '[[Some Note]]');
+await ntb.setProperty('A Number', 1234);
+await ntb.setProperty('A List', ['asdf', 'asdf2']);
 ```
 
 ***
+
+### setSelection
+
+> **setSelection**: (`replacement`) => `void`
+
+Replaces the selected text, or the word at the cursor position, with the provided string.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `replacement` | `string` | The text to replace the selection with. |
+
+#### Returns
+
+`void`
+
+#### Remarks
+
+This does not do anything in Reading mode.
+
+#### Example
+
+```ts
+// makes the selected text or the current word red
+ntb.setSelection(`<span style="color: var(--color-red)">${ntb.getSelection()}</span>`);
+```
+
+#### Since
+
+1.26
+
+## Toolbars
+
+Methods for creating and updating toolbars.
 
 ### export
 
@@ -154,52 +226,6 @@ for (let toolbar of toolbars) {
 #### Since
 
 1.29
-
-***
-
-### fileSuggester
-
-> **fileSuggester**: (`options?`) => `Promise`\<`TAbstractFile` \| `null`\>
-
-Shows a file suggester modal and waits for the user's selection.
-
-#### Parameters
-
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `options?` | \{ `allowCustomInput?`: `boolean`; `class?`: `string`; `collapse?`: `boolean`; `default?`: `string`; `exact?`: `boolean`; `filesonly?`: `boolean`; `foldersonly?`: `boolean`; `icon?`: `string`; `keymap?`: `object`[]; `label?`: `string`; `limit?`: `number`; `placeholder?`: `string`; `prefixes?`: `Record`\<`string`, `unknown`[] \| (() => `unknown`[] \| `Promise`\<`unknown`\>)\>; `rendermd?`: `boolean`; \} | Optional display options. |
-| `options.allowCustomInput?` | `boolean` | If set to `true`, the user can input a custom value that is not in the list of suggestions. Default is `false`. |
-| `options.class?` | `string` | Optional CSS class(es) to add to the component. |
-| `options.collapse?` | `boolean` | If set to `true`, the results and suggester instructions are hidden until input is provided. Default is `false`. **Since** 1.29.14 |
-| `options.default?` | `string` | Optionally pre-set the suggester's input with this value. Matching results will be shown, as if you typed in that string yourself (assuming the string appears in the list of options provided). If not provided, no default is set. |
-| `options.exact?` | `boolean` | Set to `true` to use substring matching instead of fuzzy matching, prioritizing results that start with the input string. Default is `false`. **Since** 1.30.10 |
-| `options.filesonly?` | `boolean` | If set to true, only files are shown. If not provided, defaults to `false`. |
-| `options.foldersonly?` | `boolean` | If set to true, only folders are shown. If not provided, defaults to `false`. |
-| `options.icon?` | `string` | Optional icon to place before the input field. **Since** 1.29.14 |
-| `options.keymap?` | `object`[] | Optionally replace key bindings. **See** [NtbKeyBinding](INoteToolbarApi.Interface.NtbKeyBinding.md) for available actions and modifier options. **Since** 1.30.06 |
-| `options.label?` | `string` | Optional text shown above the input field, with markdown formatting supported. Default is no label. |
-| `options.limit?` | `number` | Optional limit of the number of items rendered at once (useful to improve performance when displaying large lists). |
-| `options.placeholder?` | `string` | Optional placeholder text for input field; defaults to preset message. |
-| `options.prefixes?` | `Record`\<`string`, `unknown`[] \| (() => `unknown`[] \| `Promise`\<`unknown`\>)\> | Maps input prefixes to arrays or functions that return suggestions, or a Promise (e.g. another suggester) that resolves to a value which is injected into the input. **Examples** `{ '#': ['tag1', 'tag2'], '[[': () => getFiles() }` `{ '#': async () => await ntb.suggester(lorem, ipsum) }` **Since** 1.30.0 |
-| `options.rendermd?` | `boolean` | Set to `false` to disable rendering of suggestions as markdown. Default is `true`. |
-
-#### Returns
-
-`Promise`\<`TAbstractFile` \| `null`\>
-
-The selected [TAbstractFile](https://docs.obsidian.md/Reference/TypeScript+API/TAbstractFile).
-
-#### Example
-
-```ts
-const fileOrFolder = await ntb.fileSuggester();
-new Notice(fileOrFolder.name);
-// show only folders
-const folder = await ntb.fileSuggester({
- foldersonly: true
-});
-new Notice(folder.name);
-```
 
 ***
 
@@ -248,50 +274,6 @@ const item = ntb.getItem('112c7ed3-d5c2-4750-b95d-75bc84e23513');
 
 ***
 
-### getProperty
-
-> **getProperty**: (`property`) => `string` \| `undefined`
-
-Gets the value of the given property in the active note.
-
-#### Parameters
-
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `property` | `string` | The property to get the frontmatter for. |
-
-#### Returns
-
-`string` \| `undefined`
-
-The frontmatter value for the given property, or `undefined` if it does not exist.
-
-#### Example
-
-```ts
-const createdDate = ntb.getProperty('created');
-```
-
-***
-
-### getSelection
-
-> **getSelection**: () => `string`
-
-Gets the currently selected text, or the word at the current cursor position, if nothing's selected.  Only works in markdown editing or reading modes.
-
-#### Returns
-
-`string`
-
-The selected text, or the word at the current cursor position. Otherwise returns an empty string.
-
-#### Since
-
-1.26
-
-***
-
 ### getToolbars
 
 > **getToolbars**: () => [`IToolbar`](IToolbar.Interface.IToolbar.md)[]
@@ -303,6 +285,54 @@ Gets all toolbars.
 [`IToolbar`](IToolbar.Interface.IToolbar.md)[]
 
 All toolbars.
+
+## UI Components
+
+Functions for showing various UI components, such as menus, modals, toolbars, and suggesters.
+
+### fileSuggester
+
+> **fileSuggester**: (`options?`) => `Promise`\<`TAbstractFile` \| `null`\>
+
+Shows a file suggester modal and waits for the user's selection.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `options?` | \{ `allowCustomInput?`: `boolean`; `class?`: `string`; `collapse?`: `boolean`; `default?`: `string`; `exact?`: `boolean`; `filesonly?`: `boolean`; `foldersonly?`: `boolean`; `icon?`: `string`; `keymap?`: `object`[]; `label?`: `string`; `limit?`: `number`; `placeholder?`: `string`; `prefixes?`: `Record`\<`string`, `unknown`[] \| (() => `unknown`[] \| `Promise`\<`unknown`\>)\>; `rendermd?`: `boolean`; \} | Optional display options. |
+| `options.allowCustomInput?` | `boolean` | If set to `true`, the user can input a custom value that is not in the list of suggestions. Default is `false`. |
+| `options.class?` | `string` | Optional CSS class(es) to add to the component. |
+| `options.collapse?` | `boolean` | If set to `true`, the results and suggester instructions are hidden until input is provided. Default is `false`. **Since** 1.29.14 |
+| `options.default?` | `string` | Optionally pre-set the suggester's input with this value. Matching results will be shown, as if you typed in that string yourself (assuming the string appears in the list of options provided). If not provided, no default is set. |
+| `options.exact?` | `boolean` | Set to `true` to use substring matching instead of fuzzy matching, prioritizing results that start with the input string. Default is `false`. **Since** 1.30.10 |
+| `options.filesonly?` | `boolean` | If set to true, only files are shown. If not provided, defaults to `false`. |
+| `options.foldersonly?` | `boolean` | If set to true, only folders are shown. If not provided, defaults to `false`. |
+| `options.icon?` | `string` | Optional icon to place before the input field. **Since** 1.29.14 |
+| `options.keymap?` | `object`[] | Optionally replace key bindings. **See** [NtbKeyBinding](INoteToolbarApi.Interface.NtbKeyBinding.md) for available actions and modifier options. **Since** 1.30.06 |
+| `options.label?` | `string` | Optional text shown above the input field, with markdown formatting supported. Default is no label. |
+| `options.limit?` | `number` | Optional limit of the number of items rendered at once (useful to improve performance when displaying large lists). |
+| `options.placeholder?` | `string` | Optional placeholder text for input field; defaults to preset message. |
+| `options.prefixes?` | `Record`\<`string`, `unknown`[] \| (() => `unknown`[] \| `Promise`\<`unknown`\>)\> | Maps input prefixes to arrays or functions that return suggestions, or a Promise (e.g. another suggester) that resolves to a value which is injected into the input. **Examples** `{ '#': ['tag1', 'tag2'], '[[': () => getFiles() }` `{ '#': async () => await ntb.suggester(lorem, ipsum) }` **Since** 1.30.0 |
+| `options.rendermd?` | `boolean` | Set to `false` to disable rendering of suggestions as markdown. Default is `true`. |
+
+#### Returns
+
+`Promise`\<`TAbstractFile` \| `null`\>
+
+The selected [TAbstractFile](https://docs.obsidian.md/Reference/TypeScript+API/TAbstractFile).
+
+#### Example
+
+```ts
+const fileOrFolder = await ntb.fileSuggester();
+new Notice(fileOrFolder.name);
+// show only folders
+const folder = await ntb.fileSuggester({
+ foldersonly: true
+});
+new Notice(folder.name);
+```
 
 ***
 
@@ -414,25 +444,6 @@ else {
 
 ***
 
-### o
-
-> **o**: `__module`
-
-Reference to the [Obsidian API module](https://github.com/obsidianmd/obsidian-api/blob/master/obsidian.d.ts) for accessing Obsidian classes and utilities from scripts.
-
-#### Example
-
-```ts
-// get the current markdown view
-const view = ntb.app.workspace.getActiveViewOfType(ntb.o.MarkdownView);
-```
-
-#### Since
-
-1.26
-
-***
-
 ### prompt
 
 > **prompt**: (`options?`) => `Promise`\<`string` \| `null`\>
@@ -480,68 +491,6 @@ new Notice(result);
 #### See
 
 `NtbPrompt.js` in the [examples/Scripts folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts).
-
-***
-
-### setProperty
-
-> **setProperty**: (`property`, `value`) => `Promise`\<`void`\>
-
-Sets the given property's value in the active note.
-
-#### Parameters
-
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `property` | `string` | Propety to set in the frontmatter. |
-| `value` | `any` | Value to set for the property. |
-
-#### Returns
-
-`Promise`\<`void`\>
-
-#### Example
-
-```ts
-await ntb.setProperty('Created', moment().format('YYYY-MM-DD'));
-await ntb.setProperty('cssclasses', 'myclass');
-await ntb.setProperty('A Link', '[[Some Note]]');
-await ntb.setProperty('A Number', 1234);
-await ntb.setProperty('A List', ['asdf', 'asdf2']);
-```
-
-***
-
-### setSelection
-
-> **setSelection**: (`replacement`) => `void`
-
-Replaces the selected text, or the word at the cursor position, with the provided string.
-
-#### Parameters
-
-| Parameter | Type | Description |
-| ------ | ------ | ------ |
-| `replacement` | `string` | The text to replace the selection with. |
-
-#### Returns
-
-`void`
-
-#### Remarks
-
-This does not do anything in Reading mode.
-
-#### Example
-
-```ts
-// makes the selected text or the current word red
-ntb.setSelection(`<span style="color: var(--color-red)">${ntb.getSelection()}</span>`);
-```
-
-#### Since
-
-1.26
 
 ***
 
@@ -626,30 +575,6 @@ new Notice(selected);
 
 ***
 
-### t
-
-> **t**: `string`
-
-This is the [i18next translation function](https://www.i18next.com/translation-function/essentials), scoped to Note Toolbar's localized strings.
-
-#### Returns
-
-The string translation corresponding with the provided key, if it exists, with a fallback to English. If the key does not exist, the key is returned.
-
-#### Example
-
-```ts
-// shows "Copied to clipboard" if the language is English, or in another langauge if the translation exists
-new Notice(ntb.t('api.msg.clipboard-copied'));
-```
-
-#### See
-
- - For usage, see the [i18next documentation](https://www.i18next.com/translation-function/essentials).
- - `en.json` and other translations in the [src/I18n folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/src/I18n).
-
-***
-
 ### toolbar
 
 > **toolbar**: (`toolbarNameOrId`, `options?`) => `Promise`\<`void`\>
@@ -686,3 +611,88 @@ ntb.toolbar('Daily Notes', { position: 'cursor' });
 #### Since
 
 1.27
+
+## Utilities
+
+### app
+
+> **app**: `App`
+
+The [Obsidian app instance](https://docs.obsidian.md/Reference/TypeScript+API/App). Use this instead of the global `app` when writing JavaScript.
+
+#### Example
+
+```ts
+const currentFile = ntb.app.workspace.getActiveFile();
+new Notice(currentFile.name);
+```
+
+#### Since
+
+1.26
+
+***
+
+### clipboard
+
+> **clipboard**: () => `Promise`\<`string` \| `null`\>
+
+Gets the clipboard value.
+
+#### Returns
+
+`Promise`\<`string` \| `null`\>
+
+The clipboard value or `null`.
+
+#### Example
+
+```ts
+// gets the clipboard value
+const value = await ntb.clipboard();
+
+new Notice(value);
+```
+
+***
+
+### o
+
+> **o**: `__module`
+
+Reference to the [Obsidian API module](https://github.com/obsidianmd/obsidian-api/blob/master/obsidian.d.ts) for accessing Obsidian classes and utilities from scripts.
+
+#### Example
+
+```ts
+// get the current markdown view
+const view = ntb.app.workspace.getActiveViewOfType(ntb.o.MarkdownView);
+```
+
+#### Since
+
+1.26
+
+***
+
+### t
+
+> **t**: `string`
+
+This is the [i18next translation function](https://www.i18next.com/translation-function/essentials), scoped to Note Toolbar's localized strings.
+
+#### Returns
+
+The string translation corresponding with the provided key, if it exists, with a fallback to English. If the key does not exist, the key is returned.
+
+#### Example
+
+```ts
+// shows "Copied to clipboard" if the language is English, or in another langauge if the translation exists
+new Notice(ntb.t('api.msg.clipboard-copied'));
+```
+
+#### See
+
+ - For usage, see the [i18next documentation](https://www.i18next.com/translation-function/essentials).
+ - `en.json` and other translations in the [src/I18n folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/src/I18n).
