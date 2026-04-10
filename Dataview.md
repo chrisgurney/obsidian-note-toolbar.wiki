@@ -1,6 +1,7 @@
 **Dataview** items run Dataview queries, evaluate expressions, and execute scripts (like with `dv.view`).
 
-The [Dataview plugin ↗](https://obsidian.md/plugins?id=dataview) must be installed _and enabled_. Note Toolbar's _Scripting_ option must be enabled in order to use this feature.
+- Note Toolbar's _Scripting_ option must be enabled in order to use this feature.
+- The [Dataview plugin ↗](https://obsidian.md/plugins?id=dataview) must be installed _and enabled_.
 
 > [!tip]
 > See the `examples` folder in this repo for [example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview) that work with Note Toolbar.
