@@ -26,6 +26,12 @@ All item types have these options:
 > [!tip]
 > Tooltips and labels support use of [[variables]], [[Dataview]] expressions, [[JavaScript]] expressions, [[JS Engine]] expressions, and [[Templater]] commands.
 
+## Item types
+
+[[Item types]] specify what the item does when it's clicked/tapped. Item types include commands, file and folder links, websites/URIs, menus, and scripts (Dataview, Templater, and JavaScript).
+
+See: [[Item types]]
+
 ## Item visibility
 
 Control how and whether items appear on desktop and mobile:
@@ -60,19 +66,6 @@ Additional options for each item are shown near or under the _More actions..._ (
 ## Advanced settings (⚙️)
 
 Each item type may have advanced settings, accessible by clicking/tapping on the gear icon. See each item type's documentation for details on the options available.
-
-## Item Types
-
-| Type | What it is |
-| --- | --- |
-| [[Command items]] | Execute commands built in to Obsidian, or provided by a plugin. |
-| [[Dataview]] | Execute Dataview queries, expressions, and scripts. Requires the Dataview plugin to be installed _and enabled_. |
-| [[File items]] | Open a specific file, or highlight a specific folder in the file explorer. |
-| [[Item Groups]] | Embed a toolbar within another toolbar. |
-| [[Item Menus]] | Select an existing toolbar to add as a drop-down menu to your toolbar. |
-| [[JS Engine]] | Execute JavaScript via JS Engine. Requires the JS Engine plugin to be installed _and enabled_. |
-| [[Templater]] | Insert templates, create new notes from templates, and execute Templater commands. Requires the Templater plugin to be installed _and enabled_. |
-| [[URI items]] | Open a website or any internal location. |
 
 ## Add toolbar decoration
 
