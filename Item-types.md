@@ -4,7 +4,7 @@ When creating an item, select an item type:
 | --- | --- |
 | [Command](Command-items) | Execute commands built in to Obsidian, or provided by a plugin. |
 | [[Dataview]] | Execute Dataview queries, expressions, and scripts. Requires the Dataview plugin to be installed _and enabled_. |
-| [File](File-items] | Open a specific file, or highlight a specific folder in the file explorer. |
+| [File](File-items) | Open a specific file, or highlight a specific folder in the file explorer. |
 | [Item Group](Item-groups) | Embed a toolbar within another toolbar. |
 | [Item Menu](Item-menu) | Select an existing toolbar to add as a drop-down menu to your toolbar. |
 | [[JS Engine]] | Execute JavaScript via JS Engine. Requires the JS Engine plugin to be installed _and enabled_. |
