@@ -48,6 +48,7 @@ For items, use the item action menu to add the command:
 - For items:
   - If the label and tooltip are empty, you won't be able to add the item, or it will be removed.
   - If the label uses variables or expressions, the tooltip will be used instead; if the tooltip's empty, or also has variables, the command won't be able to be added.
+- Commands for items with the same name will be created, so be aware that you may end up with two commands that look the same.
 
 ## Keyboard accessibility
 
