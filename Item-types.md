@@ -4,14 +4,14 @@ When creating an item, select an item type to indicate how it will behave when c
 
 | Type | What it is |
 | --- | --- |
-| [Command](Command-items) | Execute commands built in to Obsidian, or provided by a plugin. |
+| [Command](Command-items) | Execute commands built in to Obsidian, or provided by a plugin.<br/>Useful for: Formatting, navigating daily notes. |
 | [[Dataview]] | Execute Dataview queries, expressions, and scripts. Requires the Dataview plugin to be installed _and enabled_. |
-| [File](File-items) | Open a specific file, or highlight a specific folder in the file explorer. |
-| [Item Group](Item-groups) | Embed a toolbar within another toolbar. |
-| [Item Menu](Item-menus) | Select an existing toolbar to add as a drop-down menu to your toolbar. |
+| [File](File-items) | Open a specific file, or highlight a specific folder in the file explorer.<br/>Useful for: Vault navigation.|
+| [Item Group](Item-groups) | Embed a toolbar within another toolbar.<br/>Useful for: Reusing groups of items across toolbars. |
+| [Item Menu](Item-menus) | Select an existing toolbar to add as a drop-down menu to your toolbar.<br/>Useful for: Accessing global items across toolbars. |
 | [[JS Engine]] | Execute JavaScript via JS Engine. Requires the JS Engine plugin to be installed _and enabled_. |
 | [[Templater]] | Insert templates, create new notes from templates, and execute Templater commands. Requires the Templater plugin to be installed _and enabled_. |
-| [URI](Uri-items) | Open a website or any internal location using this item type. |
+| [URI](Uri-items) | Open a website or any internal location using this item type.<br/>Useful for: Navigating to notes linked from properties, accessing websites. |
 
 ## Advanced settings (⚙️)
 
