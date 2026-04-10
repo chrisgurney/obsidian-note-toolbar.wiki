@@ -2,7 +2,9 @@
 
 After selecting `Commmand`, search for the command that will be executed when the toolbar item is clicked/tapped.
 
-## Advanced options (⚙️)
+## Advanced options
+
+Clicking on the gear (⚙️) icon opens advanced options:
 
 ### Disable if not available
 
