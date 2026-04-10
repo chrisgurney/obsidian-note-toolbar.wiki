@@ -27,7 +27,7 @@ In this window, select the _item_ and it will use it as if you triggered it from
 
 ## Mobile access
 
-Set the ribbon icon (on phones) to open the Quick Tools window, or the Quick Toolbars window. Check the _Other_ section for the setting.
+Set the ribbon icon (on phones) to open the Quick Tools window, or the Quick Toolbars window. See: [Ribbon button](Navigation-bars#ribbon-button)
 
 <img src="https://github.com/user-attachments/assets/59b52e45-66be-40f1-bad5-fb94e59ddbe3" width="700"/>
 
