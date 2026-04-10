@@ -23,8 +23,8 @@ All item types have these options:
 | Tooltip | (Optional) Displayed on hovering over the item on the toolbar. Nothing is displayed if this is not set. 💡 Tip: If you choose not to use labels it's recommended that you set tooltips, as this text is used in menus. |
 | [Item type](#Item-types) (dropdown) | Select the type of this item. Once selected, fields appear relevant to each type. |
 | [Item actions](#Item-actions) | Delete, duplicate, set a hotkey, and more. |
-| [](#Item-visibility) | Control how an item appears on desktop, mobile, and in Reading/Editing mode. |
-| [](#Toolbar-layout) | Add separators, gaps, and line breaks to your toolbar. |
+| [Item visibility](#Item-visibility) | Control how an item appears on desktop, mobile, and in Reading/Editing mode. |
+| [Toolbar layout options](#Toolbar-layout) | Add separators, gaps, and line breaks to your toolbar. |
 
 > [!tip]
 > Tooltips and labels support use of [[variables]], [[Dataview]] expressions, [[JavaScript]] expressions, [[JS Engine]] expressions, and [[Templater]] commands.
