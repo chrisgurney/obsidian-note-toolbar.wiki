@@ -32,10 +32,6 @@ All item types have these options:
 
 **Learn more:** [[Item types]]
 
-### Advanced settings (⚙️)
-
-Each item type may have advanced settings, accessible by clicking/tapping on the gear icon. See each item type's documentation for details on the options available.
-
 ## Item visibility
 
 Control how and whether items appear on desktop and mobile:
