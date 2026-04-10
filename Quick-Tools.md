@@ -18,7 +18,7 @@ In this window, select the _toolbar_ from the list and it will open a _Quick Too
 In this window, select the _item_ and it will use it as if you triggered it from the toolbar.
 
 - Duplicates (same label, or tooltip if there's no label, and link or command ID) are not shown in the Quick Tools list.
-- Pressing `left arrow (←)` or `Backspace` when the search field is empty will navigate back to the _Quick Toolbars_ window (if it was opened from there).
+- Pressing `Left arrow (←)` or `Backspace` when the search field is empty will navigate back to the _Quick Toolbars_ window (if it was opened from there).
 - Open File items in various views:
   - use a mouse and [modifier keys ↗](https://help.obsidian.md/User+interface/Tabs#Open+a+link) to open in a new tab, split view, or window.
   - use the keyboard to open in a new tab (`cmd` / `ctrl` + `enter`) or in a split view (`cmd+option` / `ctrl+alt` + `enter`).
