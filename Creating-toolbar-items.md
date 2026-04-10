@@ -44,7 +44,7 @@ Control how and whether items appear on desktop and mobile:
 | --- | --- |
 | Change desktop visibility (desktop icon) | Toggle icon and label visibility on desktop, or to completely hide this item on desktop. |
 | Change mobile visibility (mobile icon)  | Toggle icon and label visibility on mobile (phone and tablet), or to completely hide this item on mobile. 💡 Tip: Use this to hide items that just don't work on mobile (e.g., [[Shell Commands]]). |
-| Reading mode visibility | Toggle whether the item is visible in Reading mode, Editing mode, or both (default). |
+| Reading/Editing mode visibility | Toggle whether the item is visible in Reading mode, Editing mode, or both (default). |
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_visibility.gif" width="700"/>
 
