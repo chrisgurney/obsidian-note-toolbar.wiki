@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/readme_banner.png" title="Note Toolbar Obsidian Plugin"/>
 
-# Overview
+# User Guide
 
 The [Note Toolbar plugin for Obsidian ↗](https://obsidian.md/plugins?id=note-toolbar) provides a flexible way to create context-aware toolbars for your notes, which can include commands, file and folder links, websites/URIs, menus, and scripts (Dataview, Templater, and JavaScript).
 
@@ -11,7 +11,7 @@ With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisg
 - What's ahead? See the [[Roadmap]]
 - [[What makes Note Toolbar different from other plugins?]]
 
-# User Guide
+# Contents
 
 Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar). To install betas, see the [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation).
 
