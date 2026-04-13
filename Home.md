@@ -11,7 +11,7 @@ With this plugin, you also get [Note Toolbar Callouts](https://github.com/chrisg
 - What's ahead? See the [[Roadmap]]
 - [[What makes Note Toolbar different from other plugins?]]
 
-# Contents
+## Contents
 
 Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar). To install betas, see the [README ↗](https://github.com/chrisgurney/obsidian-note-toolbar#installation).
 
