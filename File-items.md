@@ -16,7 +16,7 @@ Clicking on the gear (⚙️) icon opens advanced options:
 Choose where to open files: _Default_ (current tab), in a _Modal_ (read only), _New tab_, _Split pane_, or in a _New window_.
 
 - By default, files will open in the current tab.
-- Use modifier keys to override this setting.
+- Using modifier keys when clicking on file items will override this setting.
 - Modal window width can be adjusted (on desktop) via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support/).
 
 ---

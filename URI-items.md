@@ -1,4 +1,4 @@
-Open external files, websites, or any internal location using this item type.
+**URI** items allow you to link to external files, websites, or any internal location.
 
 > [!tip]
 > [This helpful article ↗](https://forum.obsidian.md/t/linking-to-external-files-folders/70121) provides tips and examples of linking to external files and folders. 
