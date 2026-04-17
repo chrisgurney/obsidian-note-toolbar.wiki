@@ -25,7 +25,6 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 - Visibility indicators [`1.29`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.29.md)
 - Spreaders [`1.28`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.28.md)
 - Callout "Card" style [`1.28`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.28.md)
-- Spreaders [`1.28`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.28.md)
 - Visibility: Reading and Editing mode [`1.28`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.28.md)
 - Obsidian 1.11 support [`1.27`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.27.md)
 - More ways to display other toolbars: with commands, and via the API [`1.27`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.27.md)
