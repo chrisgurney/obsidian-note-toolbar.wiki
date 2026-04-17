@@ -6,7 +6,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- Exploring adding CLI commands
+- Exploring: [CLI commands](https://help.obsidian.md/cli) to create toolbars
 - Bug fixes and stabilization
 
 ## ✏️ Planned
