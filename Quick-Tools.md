@@ -13,6 +13,8 @@ Use a [[Quick Tools command|Commands#quick-tools-and-toolbar-access]] to open on
 
 In this window, select the _toolbar_ from the list and it will open a _Quick Tools_ window showing only the items in that toolbar.
 
+- When clicking a toolbar, hold down `⌘ + shift` (on MacOS) / `ctrl + shift` (on Windows) to open the toolbar for editing, versus selecting the toolbar.
+
 ### Quick Tools window
 
 In this window, select the _item_ and it will use it as if you triggered it from the toolbar.
