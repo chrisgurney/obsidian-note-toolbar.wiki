@@ -96,4 +96,4 @@ Adds a line break, which forces the toolbar to be displayed over multiple lines.
 
 ---
 
-### Read next: [[Item types]] or [[Variables]]
+### Read next: [[Item types]]
