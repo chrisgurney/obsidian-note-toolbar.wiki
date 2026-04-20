@@ -52,7 +52,7 @@ See the [Show and Tell](https://github.com/chrisgurney/obsidian-note-toolbar/dis
 
 # Note Toolbar API
 
-The [[Note Toolbar API]] provides basic toolbar access, and the ability to show UI (e.g., suggesters, prompts, and modals). This enables Dataview JS, JS Engine, or Templater scripts to ask for information, or to show helpful text. [[Learn more.|Note Toolbar API]]
+The [[Note Toolbar API]] provides basic toolbar access, and the ability to show UI (e.g., suggesters, prompts, and modals). This enables Dataview, JavaScript, or Templater scripts to ask for information, or to show helpful text. [[Learn more.|Note Toolbar API]]
 
 # Support 🛟
 
