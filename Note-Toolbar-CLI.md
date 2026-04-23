@@ -8,7 +8,7 @@ Lists all Note Toolbar CLI actions.
 
 ## `note-toolbar:add-break`
 
-```
+```sh
 toolbar=<nameOrId>  # Toolbar name or ID to add item to
 pos=<n>             # Item position in toolbar; default = end
 ```
