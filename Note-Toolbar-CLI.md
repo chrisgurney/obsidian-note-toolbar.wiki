@@ -118,7 +118,7 @@ pos=<n>             # Item position in toolbar (default: end)
 
 ### `note-toolbar:add-toolbar`
 
-Creates a new toolbar
+Creates a new toolbar.
 
 ```sh
 name=<name>  # Toolbar name
