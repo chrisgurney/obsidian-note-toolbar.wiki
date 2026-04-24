@@ -46,7 +46,7 @@ verbose         # Include additional details in output
 format=tsv|csv  # Output format (default: tsv)
 ```
 
-## Items: Adding
+## Items (Adding)
 
 Add items to toolbars.
 
