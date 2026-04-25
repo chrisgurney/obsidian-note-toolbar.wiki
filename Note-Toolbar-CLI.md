@@ -82,7 +82,7 @@ pos=<n>              # Item position in toolbar (default: end of toolbar)
 
 #### Examples
 
-```console
+```sh
 # Add a bold toggle to an existing toolbar
 note-toolbar:add-command toolbar="Formatting Tools" icon=bold command="editor:toggle-bold"
 ```
