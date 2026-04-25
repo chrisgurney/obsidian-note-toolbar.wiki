@@ -47,7 +47,7 @@ Opens Note Toolbar's CLI user guide (this page) in a browser.
 
 Lists all toolbar items, except empty items (no label or tooltip) by default.
 
-```sh
+```console
 empty           # Include empty items in output
 verbose         # Include additional details in output
 format=tsv|csv  # Output format (default: tsv)
