@@ -29,7 +29,7 @@ When adding an icon for a toolbar item, Obsidian uses the [Lucide ↗](https://l
 ### Copy output 
 
 Add `--copy` to any command to copy the output to the clipboard.
-```console
+```sh
 note-toolbar:items empty format=csv --copy
 ```
 
@@ -47,7 +47,7 @@ Opens Note Toolbar's CLI user guide (this page) in a browser.
 
 Lists all toolbar items, except empty items (no label or tooltip) by default.
 
-```console
+```sh
 empty           # Include empty items in output
 verbose         # Include additional details in output
 format=tsv|csv  # Output format (default: tsv)
