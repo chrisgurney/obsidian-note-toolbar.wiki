@@ -38,7 +38,7 @@ If your property is called `url` and `url` = `google.com` then:
 
 ## Encoding variables
 
-All variables (except for scripts) support an `encode:` prefix, which, if added to a variable encodes that variable using `encodeURIComponent()`.
+All variables (except for scripts) support an `encode:` prefix which encodes that variable using `encodeURIComponent()`.
 
 For example, here's a URI for **Open in VS Code** (available in the [[Gallery]]) using [VS Code's URL handling ↗](https://code.visualstudio.com/docs/configure/command-line#_opening-vs-code-with-urls) to open the current file:
 ```
