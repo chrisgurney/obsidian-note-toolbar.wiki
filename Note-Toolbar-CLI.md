@@ -68,7 +68,7 @@ Add items to toolbars.
 Adds a [break](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Creating-toolbar-items#toolbar-layout) to a toolbar.
 
 ```sh
-_toolbar=<nameOrId>_  # Toolbar name or ID to add item to (required)
+toolbar=<nameOrId>  # Toolbar name or ID to add item to (required)
 pos=<n>             # Item position in toolbar (default: end of toolbar)
 ```
 
