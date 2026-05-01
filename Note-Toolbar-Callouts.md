@@ -55,6 +55,7 @@ To add your own styles, see [[Custom styling|Custom-styling#apply-styling-to-cal
 | `border` | `mbrder` | Adds a top and bottom border |
 | `noborder` | `mnbrder` | Turns off border (default) |
 | `button` | `mbtn` | Applies a button-like appearance |
+| `card` | `card` | Card style (see below) |
 | `center` | `mctr` | Aligns items center |
 | `between` | `mbtwn` |  Spreads items out edge to edge |
 | `even` | `mevn` | Distributes items evenly, keeping them centered |
@@ -84,6 +85,41 @@ The [Iconize ↗](https://github.com/FlorianWoelki/obsidian-iconize) plugin allo
 ...appears as:
 
 <img src="https://github.com/user-attachments/assets/1af43091-41fe-494f-b3eb-a4515802ae7b" alt="Example of an Iconize icon in a Note Toolbar Callout item" width="150"/>
+
+## Callout "Card" style
+
+<img width="700" alt="Demostration of card style for Note Toolbar Callouts" src="https://github.com/user-attachments/assets/c1f95d5b-d5b7-4f09-a16a-5e5f0b4dfd0c" />
+
+Use the `card` style to create a larger format toolbar. This can be helpful for "navigation" notes, such as a home dashboard.
+
+- The [Iconize plugin](https://github.com/FlorianWoelki/obsidian-iconize) is required to add icons.
+- Control the width and number of cards with these CSS variables in a snippet:
+  - desktop and mobile: `--ntb-callout-card-width` and `--ntb-callout-card-flex`
+  - mobile override: `--ntb-callout-card-width-mobile` and `--ntb-callout-card-flex-mobile`
+- Add the `nowrap` or `mnwrp` (for mobile only) style to have the cards horizontally scrollable, as shown in the screenshot.
+- Change the color of icons via the callout metadata. Supported: `red-icon`, `orange-icon`, `yellow-icon`, `green-icon`, `cyan-icon`, `blue-icon`, `purple-icon`, `pink-icon`
+
+For example, this shows three cards across a note (in the Default theme, with default settings), with blue icons:
+
+```markdown
+> [!note-toolbar|card-blue-icon]
+> - [[Home.md|:LiHome: Home]]
+> - [:LiGlobe: Website](<https://google.com/>)
+> - [:LiCalendar1: Today]()<data data-ntb-command="daily-notes"/>
+```
+
+Add more cards and make them scroll (as shown in the screenshot):
+
+```markdown
+> [!note-toolbar|card-green-icon-nowrap]
+> - [[Welcome To The Vault.md|:LiHome: Home]]
+> - [:LiGlobe: Google](<https://chrisgurney.ca/>)
+> - [:LiCalendar1: Today]()<data data-ntb-command="daily-notes"/>
+> - [[Meetings.md|:LiPhone: Meetings]]
+> - [[Creative.md|:LiPalette: Creative work]]
+```
+
+Here's an example of a [Dataview JS script](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/499) that shows your bookmarks as a scrollable list of cards.
 
 ## Open menus, execute commands, focus on folders
 
