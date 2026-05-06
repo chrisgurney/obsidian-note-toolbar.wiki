@@ -47,6 +47,10 @@ Lists all Note Toolbar CLI actions.
 
 ## Items
 
+### `note-toolbar:gallery`
+
+Lists items in the [Note Toolbar Gallery](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Gallery). Copy them to toolbars using the `note-toolbar:copy` command.
+
 ### `note-toolbar:items`
 
 Lists all toolbar items, except empty items (no label or tooltip) by default.
