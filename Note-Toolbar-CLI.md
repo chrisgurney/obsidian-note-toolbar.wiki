@@ -198,7 +198,7 @@ pos=<n>                        # Item position in toolbar (default: end of toolb
 
 ## Items (Adding Templater items)
 
-Add Templater items to toolbars.
+Add [Templater items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater) to toolbars.
 
 ### `note-toolbar:add-tp:command`
 
@@ -223,6 +223,7 @@ label=<label>         # Item label (required: label or icon)
 icon=<iconName>       # Item icon, from Lucide's icon set (required: label or icon)
 file=<name>           # Template filename to create note from (required: file, or path)
 path=<path>           # Template filename with path to create note from (required: file, or path)
+output=<path>         # Folder and filename (without file extension) to output to
 tooltip=<tooltip>     # Item tooltip
 pos=<n>               # Item position in toolbar (default: end of toolbar)
 ```
