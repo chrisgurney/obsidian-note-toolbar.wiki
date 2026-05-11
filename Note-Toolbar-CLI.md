@@ -180,7 +180,7 @@ pos=<n>               # Item position in toolbar (default: end of toolbar)
 
 ### `note-toolbar:add-tp`
 
-Lists commands that add [Templater items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater) to a toolbar. See [[#items-adding-templater-items]]
+Lists commands that add [Templater items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater) to a toolbar. See _[Items (Adding Templater items)](#items-adding-templater-items)_
 
 ### `note-toolbar:add-uri`
 
