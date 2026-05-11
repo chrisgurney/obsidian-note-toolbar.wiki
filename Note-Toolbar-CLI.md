@@ -106,6 +106,10 @@ pos=<n>               # Item position in toolbar (default: end of toolbar)
 note-toolbar:add-command to="Formatting Tools" icon=bold command="editor:toggle-bold"
 ```
 
+### `note-toolbar:add-tp`
+
+Lists commands that add [Templater items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater) to a toolbar. See [[#Items-(Adding-Templater-items)]]
+
 ### `note-toolbar:add-file`
 
 Adds a [file item](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/File-items) to a toolbar.
@@ -190,6 +194,38 @@ uri=<link>                     # Website, URI, or note title (required)
 target=modal|split|tab|window  # Where to open the URI
 tooltip=<tooltip>              # Item tooltip
 pos=<n>                        # Item position in toolbar (default: end of toolbar)
+```
+
+## Items (Adding Templater items)
+
+Add Templater items to toolbars.
+
+### `note-toolbar:add-tp:create`
+
+Adds a [Templater item](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater) that creates a note from a template.
+
+```sh
+to=<toolbarNameOrId>  # Toolbar name or ID to add item to (required)
+label=<label>         # Item label (required: label or icon)
+icon=<iconName>       # Item icon, from Lucide's icon set (required: label or icon)
+file=<name>           # Template filename to create note from (required: file, or path)
+path=<path>           # Template filename with path to create note from (required: file, or path)
+tooltip=<tooltip>     # Item tooltip
+pos=<n>               # Item position in toolbar (default: end of toolbar)
+```
+
+### `note-toolbar:add-tp:insert`
+
+Adds a [Templater item](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater) that inserts a template.
+
+```sh
+to=<toolbarNameOrId>  # Toolbar name or ID to add item to (required)
+label=<label>         # Item label (required: label or icon)
+icon=<iconName>       # Item icon, from Lucide's icon set (required: label or icon)
+file=<name>           # Template filename to create note from (required: file, or path)
+path=<path>           # Template filename with path to create note from (required: file, or path)
+tooltip=<tooltip>     # Item tooltip
+pos=<n>               # Item position in toolbar (default: end of toolbar)
 ```
 
 ## Items (Copying + Moving)
