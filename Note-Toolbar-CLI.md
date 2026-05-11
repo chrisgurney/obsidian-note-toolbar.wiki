@@ -37,11 +37,20 @@ note-toolbar:items empty format=csv --copy
 
 ---
 
-## Help
+## General commands
 
 ### `note-toolbar:help`
 
 Lists all Note Toolbar CLI actions.
+
+### `note-toolbar:settings`
+
+Opens settings in Obsidian for the provided item or toolbar. Opens main settings by default.
+
+```sh
+item=<itemId>       # ID of item to open settings for
+toolbar=<nameOrId>  # ID of toolbar to open settings for
+```
 
 ## Adding items
 
@@ -292,17 +301,6 @@ Lists toolbar [folder mappings](https://github.com/chrisgurney/obsidian-note-too
 
 ```sh
 format=csv|tsv  # Output format (default: tsv)
-```
-
-## Settings
-
-### `note-toolbar:settings`
-
-Opens settings in Obsidian for the provided item or toolbar. Opens main settings by default.
-
-```sh
-item=<itemId>       # ID of item to open settings for
-toolbar=<nameOrId>  # ID of toolbar to open settings for
 ```
 
 ## Toolbars
