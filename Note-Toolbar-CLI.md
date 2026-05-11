@@ -106,10 +106,6 @@ pos=<n>               # Item position in toolbar (default: end of toolbar)
 note-toolbar:add-command to="Formatting Tools" icon=bold command="editor:toggle-bold"
 ```
 
-### `note-toolbar:add-tp`
-
-Lists commands that add [Templater items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater) to a toolbar. See [[#items-adding-templater-items]]
-
 ### `note-toolbar:add-file`
 
 Adds a [file item](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/File-items) to a toolbar.
@@ -181,6 +177,10 @@ Adds a [spreader](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Crea
 to=<toolbarNameOrId>  # Toolbar name or ID to add item to (required)
 pos=<n>               # Item position in toolbar (default: end of toolbar)
 ```
+
+### `note-toolbar:add-tp`
+
+Lists commands that add [Templater items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater) to a toolbar. See [[#items-adding-templater-items]]
 
 ### `note-toolbar:add-uri`
 
