@@ -108,7 +108,7 @@ note-toolbar:add-command to="Formatting Tools" icon=bold command="editor:toggle-
 
 ### `note-toolbar:add-tp`
 
-Lists commands that add [Templater items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater) to a toolbar. See [[#Items-(Adding-Templater-items)]]
+Lists commands that add [Templater items](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Templater) to a toolbar. See [[#items-adding-templater-items]]
 
 ### `note-toolbar:add-file`
 
