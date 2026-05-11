@@ -107,9 +107,9 @@ pos=<n>               # Item position in toolbar (default: end of toolbar)
 #### Examples
 
 ```sh
-note-toolbar:add-dv to=Basic label=dvQuery query="LIST FROM \"Templates\" SORT file.name"
+note-toolbar:add-dv to=Basic label=QueryExample query="LIST FROM \"Templates\" SORT file.name"
 
-note-toolbar:add-dv to=Basic label=dvEval eval="this.file.mtime"
+note-toolbar:add-dv to=Basic label=EvalExample eval="this.file.mtime"
 ```
 
 ### `note-toolbar:add-file`
