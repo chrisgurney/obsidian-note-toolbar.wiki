@@ -50,6 +50,10 @@ Link to the previous examples page: [[Examples]]
 
 See the [Show and Tell](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell) discussion for examples of toolbars in practice.
 
+# Note Toolbar CLI
+
+The [[Note Toolbar CLI]] provides command-line access to create toolbars and items, using Obsidian's CLI. This lets you control Note Toolbar from your terminal for scripting, automation, and integration with external tools.
+
 # Note Toolbar API
 
 The [[Note Toolbar API]] provides basic toolbar access, and the ability to show UI (e.g., suggesters, prompts, and modals). This enables Dataview, JavaScript, or Templater scripts to ask for information, or to show helpful text. [[Learn more.|Note Toolbar API]]
