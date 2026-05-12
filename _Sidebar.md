@@ -40,6 +40,8 @@
 - [[Bookmarks]]
 - [[Shell Commands]]
 
+[[Note Toolbar CLI]]
+
 [[Note Toolbar API]]
 - [[Developer IDs]]
 
