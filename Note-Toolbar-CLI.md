@@ -11,7 +11,7 @@ Read the [Obsidian CLI ↗](https://obsidian.md/help/cli) documentation to insta
 
 ## Examples
 
-```sh
+```shell
 # List toolbars
 obsidian note-toolbar
 
