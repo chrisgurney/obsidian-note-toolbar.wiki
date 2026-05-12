@@ -52,7 +52,7 @@ See the [Show and Tell](https://github.com/chrisgurney/obsidian-note-toolbar/dis
 
 # Note Toolbar CLI
 
-The [[Note Toolbar CLI]] provides command-line access to create toolbars and items, using Obsidian's CLI. This lets you control Note Toolbar from your terminal for scripting, automation, and integration with external tools.
+The [[Note Toolbar CLI]] provides command-line access to create toolbars and items, using Obsidian's CLI. This lets you control Note Toolbar from your terminal for scripting, automation, and integration with external tools. [[Learn more.|Note Toolbar CLI]]
 
 # Note Toolbar API
 
