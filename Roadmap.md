@@ -6,7 +6,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- [CLI commands](https://help.obsidian.md/cli) to create toolbars, to support LLMs ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/539))
+- [CLI commands](https://help.obsidian.md/cli) to create toolbars, to support LLMs ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/539)) [`in beta`](https://github.com/chrisgurney/obsidian-note-toolbar/releases)
 - Bug fixes and stabilization
 
 ## ✏️ Planned
