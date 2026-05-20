@@ -13,9 +13,10 @@ See also the [Example Vault for Dataview Queries ↗](https://github.com/s-blu/o
 
 You can use Dataview expressions in labels, tooltips, and URIs, to create dynamic toolbars. (Dataview JS expressions are not supported.)
 
-For example, set your label to `=dateformat(date(today), "MMM d")` to show today's date, right in your toolbar (assuming your Dataview prefix is set to `=`). Alternately use this syntax: `{{dv: dateformat(date(today), "MMM d")}}`
+For example, set your label or tooltip to:
 
-Another example that shows the number of days from today to some date property in the note: `{{dv: durationformat(dur(this.somedateproperty - date(today)), "d") }}`
+- `=dateformat(date(today), "MMM d")` to show today's date, right in your toolbar (assuming your Dataview prefix is set to `=`); alternately use this syntax: `{{dv: dateformat(date(today), "MMM d")}}`
+- `{{dv: durationformat(dur(this.somedateproperty - date(today)), "d") }}` to show the number of days from today to some date property in the note
 
 ## Functions available
 
