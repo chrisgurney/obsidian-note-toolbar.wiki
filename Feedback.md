@@ -2,9 +2,7 @@
 
 Have a question? Have an idea for a feature to add to Note Toolbar, or for an item to add to the Gallery?
 
-Check out the [discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
-
-- **Have a GitHub account?** [Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=q-a) or [request a feature](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=ideas).
+- **Have a GitHub account?** [Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=q-a) or [request a feature](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=ideas), or just browse the [discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
 - **Don't have a GitHub account?** Use this [Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8).
 
 ## Found a bug?
