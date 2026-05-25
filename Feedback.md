@@ -1,6 +1,6 @@
 |Have a...|Do this...|
 |---|---|
-|🙋&nbsp;Question?|**Have a GitHub account?** [Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=q-a)<br/>**Don't use GitHub?** Use this [Google form ↗]()|
+|🙋&nbsp;Question?|**Have a GitHub account?** [Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=q-a).<br/>**Don't use GitHub?** Use this [Google form ↗]()|
 |💡&nbsp;Idea?| |
 |🐞&nbsp;Bug?|**Have a GitHub account?** [Log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues).<br/> **Don't use GitHub?** Use this [Google form ↗](https://docs.google.com/forms/d/e/1FAIpQLSf_cABJLmNqPm-2DjH6vcxyuYKNoP-mmeyk8_vph8KMZHDSyg/viewform).|
 
