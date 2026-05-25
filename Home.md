@@ -66,6 +66,7 @@ First check out [[Troubleshooting]], to see if your issue is addressed.
 - Otherwise, check out the [discussions ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) to [ask a question ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=q-a) or [request a feature ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=ideas).
   - Use this [Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8) if you don't have a GitHub account.
 - If you run into something that feels like a bug, please [log an issue ↗](https://github.com/chrisgurney/obsidian-note-toolbar/issues).
+  - Use this [Google form ↗](https://docs.google.com/forms/d/e/1FAIpQLSf_cABJLmNqPm-2DjH6vcxyuYKNoP-mmeyk8_vph8KMZHDSyg/viewform) if you don't have a GitHub account.
 
 # Contribute
 
