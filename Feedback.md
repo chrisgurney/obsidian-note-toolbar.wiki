@@ -4,19 +4,9 @@
 |💡&nbsp;Idea?|**On GitHub:** [Share your idea](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=ideas).<br/>**Don't use GitHub?** Use this [Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8)|
 |🐞&nbsp;Bug?|**On GitHub:** [Log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues).<br/> **Don't use GitHub?** Use this [Google form ↗](https://docs.google.com/forms/d/e/1FAIpQLSf_cABJLmNqPm-2DjH6vcxyuYKNoP-mmeyk8_vph8KMZHDSyg/viewform).|
 
-## Questions? Ideas?
+## Discussions
 
-Have a question? Have an idea for a feature to add to Note Toolbar, or for an item to add to the Gallery?
-
-- **Have a GitHub account?** [Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=q-a) or [request a feature](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=ideas), or just browse the [discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
-- **Don't have a GitHub account?** Use this [Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8).
-
-## Found a bug?
-
-If you run into something that feels like a bug:
-
-- **Have a GitHub account?** Please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues).
-- **Don't have a GitHub account?** Use this [Google form ↗](https://docs.google.com/forms/d/e/1FAIpQLSf_cABJLmNqPm-2DjH6vcxyuYKNoP-mmeyk8_vph8KMZHDSyg/viewform).
+Browse the [discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) to get inspired!
 
 ---
 
