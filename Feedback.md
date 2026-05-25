@@ -1,4 +1,4 @@
-|Have...|Do this...|
+|Have a...|Do this...|
 |---|---|
 |Question?| |
 |Idea?| |
