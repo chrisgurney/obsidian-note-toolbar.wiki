@@ -14,4 +14,4 @@ If you run into something that feels like a bug:
 
 ---
 
-### Read next: [[Help translate Note Toolbar 🌐]] • [Contributing to Note Toolbar](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/CONTRIBUTING.md)
+### Read next: [[Help translate Note Toolbar 🌐]] or [Contributing to Note Toolbar](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/CONTRIBUTING.md)
