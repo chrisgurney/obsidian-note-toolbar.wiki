@@ -1,8 +1,8 @@
 |Have...|Do this...|
 |---|---|
-| | |
-| | |
-| | |
+|A question?| |
+|An idea?| |
+|A bug?| |
 
 ## Questions? Ideas?
 
