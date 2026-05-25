@@ -52,5 +52,6 @@
 - [Discussions ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions)
 
 Contribute
+- [[Feedback]]
 - [[Help translate Note Toolbar 🌐]]
 - [Buy me a coffee](https://www.buymeacoffee.com/cheznine) ☕️
