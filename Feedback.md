@@ -1,5 +1,3 @@
-# Feedback
-
 ## Questions? Ideas?
 
 Have a question? Have an idea for a feature to add to Note Toolbar, or for an item to add to the Gallery?
