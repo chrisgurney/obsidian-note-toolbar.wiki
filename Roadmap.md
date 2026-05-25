@@ -21,7 +21,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 🎉 Released
 
-- [CLI commands](https://help.obsidian.md/cli)  [`1.31`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/en/1.31.md)
+- Command-line interface [`1.31`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/en/1.31.md)
 - Hide Obsidian's top navigation (on phones) [`1.30`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.30.md)
 - Visibility indicators [`1.29`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.29.md)
 - Spreaders [`1.28`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.28.md)
