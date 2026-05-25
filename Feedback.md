@@ -2,7 +2,7 @@
 |---|---|
 |A question?| |
 |An idea?| |
-|A bug?|- **Have a GitHub account?** Please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues).<br/>- **Don't have a GitHub account?** Use this [Google form ↗](https://docs.google.com/forms/d/e/1FAIpQLSf_cABJLmNqPm-2DjH6vcxyuYKNoP-mmeyk8_vph8KMZHDSyg/viewform).|
+|A bug?|**Have a GitHub account?** Please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues).<br/> **Don't use GitHub?** Use this [Google form ↗](https://docs.google.com/forms/d/e/1FAIpQLSf_cABJLmNqPm-2DjH6vcxyuYKNoP-mmeyk8_vph8KMZHDSyg/viewform).|
 
 ## Questions? Ideas?
 
