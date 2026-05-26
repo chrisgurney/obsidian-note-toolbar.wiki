@@ -2,9 +2,11 @@
 
 ### Append text
 
-Appends the prompted text to a file you specify.
-
 ```js
+/**
+ * Appends the prompted text to a file you specify.
+ */
+
 const fn = 'File.md'; // CHANGE THIS
 const f = ntb.app.vault.getAbstractFileByPath(fn);
 if (!f) { new Notice(ntb.t('api.msg.file-not-exist')); return; };
