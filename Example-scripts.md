@@ -40,6 +40,16 @@ ntb.app.vault.adapter.read(src).then(data => {
 const { metadataCache: m } = app, e = ntb.app.workspace.activeEditor?.editor, f = ntb.app.workspace.getActiveFile(), l = e?.getCursor().line, b = e?.getLine(l).match(/\\^([\\w-]+)/)?.[1] || m.getFileCache(f)?.blocks?.[l]?.id;\nb ? (window.navigator.clipboard.writeText(`[[${f.path}#^${b}]]`), new Notice(ntb.t('api.msg.clipboard-copied'))) : new Notice(ntb.t('api.msg.block-no-id'));
 ```
 
+### Copy note content
+
+```js
+/**
+ * Copy body of the note to the clipboard, ignoring frontmatter.
+ */
+
+const e = ntb.app.workspace.activeLeaf.view?.editor;\nif (!e) return;\nconst c = e.getValue();\nconst b = c.startsWith('---\\n') ? c.replace(/^---\\n[\\s\\S]*?\\n---\\n*/, '') : c;\nawait activeWindow.navigator.clipboard.writeText(b);\nnew Notice(ntb.t('api.msg.clipboard-copied'));
+```
+
 ### Copy to clipboard
 
 ```js
