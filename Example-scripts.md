@@ -2,6 +2,8 @@
 
 ### Append text
 
+Appends the prompted text to a file you specify.
+
 ```js
 const fn = 'File.md'; // CHANGE THIS
 const f = ntb.app.vault.getAbstractFileByPath(fn);
