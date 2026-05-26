@@ -14,6 +14,26 @@ const txt = await ntb.prompt({ large: true });
 if (txt) { const c = await ntb.app.vault.read(f); await ntb.app.vault.modify(f, c + '\\n\\n' + txt); }
 ```
 
+### Export toolbars
+
+```js
+/**
+ * Writes an export file containing all toolbars as callouts.
+ */
+
+const toolbars = ntb.getToolbars();
+let callouts = '';
+for (let toolbar of toolbars) {
+    callouts += `## ${toolbar.getName()}\n\n`;
+    callouts += await ntb.export(toolbar);
+    callouts += '\n';
+}
+const datestamp = new Date().toISOString().replace(/[:.]/g, '').replace('T', '-').split('Z')[0];
+const filename = `TOOLBARS ${datestamp}.md`;
+await ntb.app.vault.create(filename, callouts);
+new Notice(`Toolbars exported to:\n${filename}`);
+```
+
 ## Dataview
 
 ### File list
