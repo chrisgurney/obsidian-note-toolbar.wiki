@@ -47,7 +47,12 @@ const { metadataCache: m } = app, e = ntb.app.workspace.activeEditor?.editor, f 
  * Copy body of the note to the clipboard, ignoring frontmatter.
  */
 
-const e = ntb.app.workspace.activeLeaf.view?.editor;\nif (!e) return;\nconst c = e.getValue();\nconst b = c.startsWith('---\\n') ? c.replace(/^---\\n[\\s\\S]*?\\n---\\n*/, '') : c;\nawait activeWindow.navigator.clipboard.writeText(b);\nnew Notice(ntb.t('api.msg.clipboard-copied'));
+const e = ntb.app.workspace.activeLeaf.view?.editor;
+if (!e) return;
+const c = e.getValue();
+const b = c.startsWith('---\\n') ? c.replace(/^---\\n[\\s\\S]*?\\n---\\n*/, '') : c;
+await activeWindow.navigator.clipboard.writeText(b);
+new Notice(ntb.t('api.msg.clipboard-copied'));
 ```
 
 ### Copy to clipboard
