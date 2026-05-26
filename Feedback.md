@@ -1,16 +1,23 @@
-## Questions? Ideas?
+## 🙋 Have a question?
 
-Have a question? Have an idea for a feature to add to Note Toolbar, or for an item to add to the Gallery?
+[Try the discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) to see if somebody else has asked it already.
 
-- **Have a GitHub account?** [Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=q-a) or [request a feature](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=ideas), or just browse the [discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions).
-- **Don't have a GitHub account?** Use this [Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8).
+- Use GitHub? [Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=q-a)
+- Don't use GitHub? Ask using this [Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8)
 
-## Found a bug?
+## 💡 Have an idea?
 
-If you run into something that feels like a bug:
+[Try the discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) to see if somebody else has suggested it already, and add a comment or your vote.
 
-- **Have a GitHub account?** Please [log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues).
-- **Don't have a GitHub account?** Use this [Google form ↗](https://docs.google.com/forms/d/e/1FAIpQLSf_cABJLmNqPm-2DjH6vcxyuYKNoP-mmeyk8_vph8KMZHDSyg/viewform).
+- Use GitHub? [Share your idea](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=ideas)
+- Don't use GitHub? Suggest it using this [Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8)
+
+## 🐞 Found a bug?
+
+[Check open issues](https://github.com/chrisgurney/obsidian-note-toolbar/issues) to see if it's already been logged, and add a comment. If it's not there, or you still want to let me know about it:
+
+- Use GitHub? [Log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues)
+- Don't use GitHub? Use this [Google form ↗](https://docs.google.com/forms/d/e/1FAIpQLSf_cABJLmNqPm-2DjH6vcxyuYKNoP-mmeyk8_vph8KMZHDSyg/viewform)
 
 ---
 
