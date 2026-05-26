@@ -36,6 +36,8 @@ new Notice(`Toolbars exported to:\n${filename}`);
 
 ## Dataview
 
+🧩 Requires the [Dataview ↗](https://github.com/blacksmithgu/obsidian-dataview) plugin.
+
 ### File list
 
 ```js
