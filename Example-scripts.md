@@ -1,3 +1,15 @@
+## JavaScript
+
+### Append text
+
+```js
+const fn = 'File.md'; // CHANGE THIS
+const f = ntb.app.vault.getAbstractFileByPath(fn);
+if (!f) { new Notice(ntb.t('api.msg.file-not-exist')); return; };
+const txt = await ntb.prompt({ large: true });
+if (txt) { const c = await ntb.app.vault.read(f); await ntb.app.vault.modify(f, c + '\\n\\n' + txt); }
+```
+
 ## Dataview
 
 ### File list
