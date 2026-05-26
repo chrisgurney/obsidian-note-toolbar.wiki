@@ -59,6 +59,10 @@ new Notice(ntb.t('api.msg.clipboard-copied'));
 ### Copy to clipboard
 
 ```js
+/**
+ * Copies the selected text to the clipboard.
+ */
+
 const e = ntb.app.workspace.activeLeaf.view?.editor;
 try { await activeWindow.navigator.clipboard.writeText(e.getSelection()); e?.focus(); } catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
 ```
@@ -66,6 +70,10 @@ try { await activeWindow.navigator.clipboard.writeText(e.getSelection()); e?.foc
 ### Cut to clipboard
 
 ```js
+/**
+ * Cuts the selected text to the clipboard.
+ */
+
 const e = ntb.app.workspace.activeLeaf.view?.editor;
 try { await activeWindow.navigator.clipboard.writeText(e.getSelection()); e.replaceSelection(''); e?.focus(); } catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
 ```
@@ -73,6 +81,10 @@ try { await activeWindow.navigator.clipboard.writeText(e.getSelection()); e.repl
 ### Paste from clipboard
 
 ```js
+/**
+ * Pastes the text from the clipboard.
+ */
+
 const e = ntb.app.workspace.activeLeaf.view?.editor;
 try { let rs = e.replaceSelection; let text = await activeWindow.navigator.clipboard.readText(); if (text) rs.apply(e, [text]); e?.focus(); } catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
 ```
