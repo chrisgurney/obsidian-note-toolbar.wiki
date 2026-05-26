@@ -30,6 +30,27 @@ ntb.app.vault.adapter.read(src).then(data => {
 });
 ```
 
+### Copy to clipboard
+
+```js
+const e = ntb.app.workspace.activeLeaf.view?.editor;
+try { await activeWindow.navigator.clipboard.writeText(e.getSelection()); e?.focus(); } catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
+```
+
+### Cut to clipboard
+
+```js
+const e = ntb.app.workspace.activeLeaf.view?.editor;
+try { await activeWindow.navigator.clipboard.writeText(e.getSelection()); e.replaceSelection(''); e?.focus(); } catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
+```
+
+### Paste from clipboard
+
+```js
+const e = ntb.app.workspace.activeLeaf.view?.editor;
+try { let rs = e.replaceSelection; let text = await activeWindow.navigator.clipboard.readText(); if (text) rs.apply(e, [text]); e?.focus(); } catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
+```
+
 ### Export toolbars
 
 ```js
