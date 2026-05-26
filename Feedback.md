@@ -14,6 +14,8 @@
 
 ## 🐞 Found a bug?
 
+[Check open issues](https://github.com/chrisgurney/obsidian-note-toolbar/issues) to see if it's already been logged, and add a comment. If it's not there, or you still want to let me know about it:
+
 - Use GitHub? [Log an issue](https://github.com/chrisgurney/obsidian-note-toolbar/issues)
 - Don't use GitHub? Use this [Google form ↗](https://docs.google.com/forms/d/e/1FAIpQLSf_cABJLmNqPm-2DjH6vcxyuYKNoP-mmeyk8_vph8KMZHDSyg/viewform)
 
