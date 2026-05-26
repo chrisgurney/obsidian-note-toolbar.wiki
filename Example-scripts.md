@@ -1,6 +1,6 @@
 ## JavaScript
 
-### Append text
+### Append text to a file
 
 ```js
 /**
