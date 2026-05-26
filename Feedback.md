@@ -2,8 +2,9 @@
 
 [Try the discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) to see if somebody else has asked it already.
 
-- Use GitHub? [Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=q-a)
-- Don't use GitHub? Ask using this [Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8)
+|Use GitHub?|Don't use GitHub?|
+|---|---|
+|[Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=q-a)|Ask using this [Google form ↗](https://forms.gle/sa75KNAQiWTtAY4P8)|
 
 ## 💡 Have an idea?
 
