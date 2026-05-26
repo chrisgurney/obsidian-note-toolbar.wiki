@@ -14,6 +14,22 @@ const txt = await ntb.prompt({ large: true });
 if (txt) { const c = await ntb.app.vault.read(f); await ntb.app.vault.modify(f, c + '\\n\\n' + txt); }
 ```
 
+### Backup plugin data
+
+```js
+/**
+ * Copies Note Toolbar's settings (data.json) file into the vault.
+ */
+
+const src = `${ntb.app.vault.configDir}/plugins/note-toolbar/data.json`;
+const date = new Date().toISOString().slice(0, 10).replace(/-/g, '');
+const dest = `note-toolbar-${date}-data.json`;
+ntb.app.vault.adapter.read(src).then(data => { 
+  ntb.app.vault.adapter.write(dest, data); 
+  new Notice(ntb.t('api.msg.file-created', {filename: dest})); 
+});
+```
+
 ### Export toolbars
 
 ```js
