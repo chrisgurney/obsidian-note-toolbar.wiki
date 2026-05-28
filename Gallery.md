@@ -70,7 +70,6 @@ Tools for working with files.
 | New note | Creates a new note. |
 | New kanban | Create a new kanban board. |
 | New canvas | Create a new canvas file. |
-| Append text | Appends the prompted text to a file you specify. |
 | Move file to folder | Move current file to a chosen folder. |
 | Show file in navigation | Reveal the active file in navigation. |
 | Show file in system | Reveal the active file in the system's file explorer. *Not supported on: mobile* |
@@ -209,7 +208,6 @@ Get access to Note Toolbar settings and tools quickly.
 | Quick Tools | Opens a searchable window with access to all toolbar items. |
 | Toolbar settings | Opens the active Note Toolbar's settings to customize your toolbar. |
 | Note Toolbar User Guide | Access the Note Toolbar User Guide for help and tips. |
-| Backup Note Toolbar config | Copy Note Toolbar's settings (data.json) file into the vault. |
 
 ## Obsidian Support
 
@@ -219,7 +217,6 @@ Get help from Obsidian community resources.
 | --- | --- |
 | Obsidian Help | Opens the official Obsidian Help site. |
 | Markdown reference | Opens Obsidian's Markdown formatting guide. |
-| Obsidian forum | Opens Obsidian's forum for discussions and support. |
 
 ## Search
 
