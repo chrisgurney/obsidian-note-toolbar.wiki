@@ -3,14 +3,14 @@
 [Try the discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) to see if somebody else has asked it already.
 
 - Use GitHub? [Ask a question](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=q-a)
-- Don't use GitHub? Ask using this [Google&nbsp;form&nbsp;↗](https://forms.gle/sa75KNAQiWTtAY4P8)
+- Don't use GitHub? Use this [Google&nbsp;form&nbsp;↗](https://forms.gle/sa75KNAQiWTtAY4P8)
 
 ## 💡 Have an idea?
 
 [Try the discussions](https://github.com/chrisgurney/obsidian-note-toolbar/discussions) to see if somebody else has suggested it already, and add a comment or your vote.
 
 - Use GitHub? [Share your idea](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/new?category=ideas)
-- Don't use GitHub? Suggest it using this [Google&nbsp;form&nbsp;↗](https://forms.gle/sa75KNAQiWTtAY4P8)
+- Don't use GitHub? Use this [Google&nbsp;form&nbsp;↗](https://forms.gle/sa75KNAQiWTtAY4P8)
 
 ## 🐞 Found a bug?
 
