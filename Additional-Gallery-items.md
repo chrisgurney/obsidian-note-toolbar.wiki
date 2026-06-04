@@ -27,6 +27,12 @@ This page provides more examples of items to add to your toolbars that make use 
 | [Append text to file](#append-text-to-file) | Prompts for input text and appends it to a specified file in the vault. |
 | [Display file list](#display-file-list) | Displays a list of files from a folder (defaults to current note folder, excludes current file). _Requires Dataview._ |
 
+### Insertions
+
+| Item | Description |
+|------|-------------|
+| [Add external embed](#add-external-embed) | |
+
 ### Note Toolbar
 
 | Item | Description |
@@ -195,6 +201,24 @@ function FileList(input) {
 }
 
 FileList(input);
+```
+
+## Insertions
+
+### Add external embed
+
+Add an embedded external link. Checks the clipboard for a link first, otherwise prompts for a link.
+
+```js
+let url = '';
+
+try { url = (await activeWindow.navigator.clipboard.readText()).trim(); } catch {}
+
+if (!URL.canParse(url)) url = await ntb.prompt({
+    placeholder: ntb.t('api.ui.prompt-placeholder-url')
+});
+
+if (URL.canParse(url)) ntb.setSelection(`![](${url})`);
 ```
 
 ## Note Toolbar
