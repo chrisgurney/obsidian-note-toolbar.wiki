@@ -59,7 +59,7 @@ await activeWindow.navigator.clipboard.writeText(b);
 new Notice(ntb.t('api.msg.clipboard-copied'));
 ```
 
-## Append to a file
+## Files
 
 ### Append text to a file
 
@@ -75,7 +75,7 @@ const txt = await ntb.prompt({ large: true });
 if (txt) { const c = await ntb.app.vault.read(f); await ntb.app.vault.modify(f, c + '\\n\\n' + txt); }
 ```
 
-## Backup
+## Note Toolbar
 
 ### Backup plugin data
 
