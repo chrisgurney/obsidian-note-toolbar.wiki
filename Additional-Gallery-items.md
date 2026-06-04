@@ -9,30 +9,29 @@ This page provides more examples of items to add to your toolbars that make use 
 3. Enter the scripts below.
 
 ## List of items
-
 ### Clipboard
 
 | Item | Description |
 |------|-------------|
-| Copy to clipboard | Copies the selected text, or the current line if no text is selected, to the clipboard. |
-| Cut to clipboard | Cuts the selected text, or the current line if no text is selected, to the clipboard. |
-| Paste from clipboard | Pastes the current clipboard contents at the cursor position. |
-| Copy block link | Copies a link to the current block to the clipboard. |
-| Copy note content | Copies the note content to the clipboard, excluding frontmatter. |
+| [Copy to clipboard](#copy-to-clipboard) | Copies the selected text, or the current line if no text is selected, to the clipboard. |
+| [Cut to clipboard](#cut-to-clipboard) | Cuts the selected text, or the current line if no text is selected, to the clipboard. |
+| [Paste from clipboard](#paste-from-clipboard) | Pastes the current clipboard contents at the cursor position. |
+| [Copy block link](#copy-block-link) | Copies a link to the current block to the clipboard. |
+| [Copy note content](#copy-note-content) | Copies the note content to the clipboard, excluding frontmatter. |
 
 ### Files
 
 | Item | Description |
 |------|-------------|
-| Append text to file | Prompts for text and appends it to a specified file. |
-| Display file list | Displays a list of files from a specified folder. |
+| [Append text to file](#append-text-to-file) | Prompts for text and appends it to a specified file. |
+| [Display file list](#display-file-list) | Displays a list of files from a specified folder. |
 
 ### Note Toolbar
 
 | Item | Description |
 |------|-------------|
-| Backup plugin data | Creates a backup of the plugin's data file in your vault. |
-| Export all toolbars to callouts | Exports all toolbars as callouts that can be shared, archived, or imported later. |
+| [Backup plugin data](#backup-plugin-data) | Creates a backup of the plugin's data file in your vault. |
+| [Export all toolbars to callouts](#export-all-toolbars-to-callouts) | Exports all toolbars as callouts that can be shared, archived, or imported later. |
 
 ## Clipboard
 
