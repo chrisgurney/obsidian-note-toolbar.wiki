@@ -8,6 +8,11 @@ This page provides more examples of items to add to your toolbars that make use 
 2. Select **Evaluate JavaScript**.
 3. Enter the scripts below.
 
+- Clipboard
+  - [Copy to clipboard](#Copy-to-clipboard)
+  - [Cut to clipboard](#Cut-to-clipboard)
+  - [Paste from clipboard](#Paste-from-clipboard)
+
 ## Clipboard
 
 Move note text to and from the clipboard, for use in other applications.
