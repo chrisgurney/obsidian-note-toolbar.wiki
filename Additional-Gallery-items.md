@@ -34,6 +34,8 @@ This page provides more examples of items to add to your toolbars that make use 
 | [Backup plugin data](#backup-plugin-data) | Creates a timestamped backup of the plugin’s `data.json` configuration file in the vault. |
 | [Export all toolbars to callouts](#export-all-toolbars-to-callouts) | Exports all toolbars into a markdown file formatted as callouts for sharing or reuse. |
 
+---
+
 ## Clipboard
 
 Move note text to and from the clipboard, for use in other applications.
