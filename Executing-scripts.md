@@ -52,8 +52,6 @@ Then, on script execution:
 
 Note that the content in these callouts is temporary, and may disappear after a time.
 
-_I may replace this feature with inserting content directly into the callout. I’d love feedback on this._
-
 ## How are errors handled?
 
 Errors with scripts are returned as results where possible (e.g., as a summary at the cursor, or in Output callouts), and/or reported to the development console.
