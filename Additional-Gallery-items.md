@@ -11,9 +11,14 @@ This page provides more examples of items to add to your toolbars that make use 
 ## List of items
 
 - Clipboard
-  - [Copy to clipboard](#Copy-to-clipboard)
-  - [Cut to clipboard](#Cut-to-clipboard)
-  - [Paste from clipboard](#Paste-from-clipboard)
+  - [Copy to clipboard](#copy-to-clipboard)
+  - [Cut to clipboard](#cut-to-clipboard)
+  - [Paste from clipboard](#paste-from-clipboard)
+  - [Copy block link](#copy-block-link)
+  - [Copy note content](#copy-note-content)
+- Files
+  - [Append text to file](#append-text-to-file)
+  - [Copy note content](#copy-note-content)
 
 ## Clipboard
 
@@ -107,7 +112,7 @@ new Notice(ntb.t('api.msg.clipboard-copied'));
 
 Tools for working with files.
 
-### Append text to a file
+### Append text to file
 
 Appends the prompted text to a file you specify.
 
