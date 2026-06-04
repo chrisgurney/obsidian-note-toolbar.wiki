@@ -18,7 +18,10 @@ This page provides more examples of items to add to your toolbars that make use 
   - [Copy note content](#copy-note-content)
 - Files
   - [Append text to file](#append-text-to-file)
-  - [Copy note content](#copy-note-content)
+  - [Display file list](#display-file-list)
+- Note Toolbar
+  - [Backup plugin data](#backup-plugin-data)
+  - [Export all toolbars to callouts](#export-all-toolbars-to-callouts)
 
 ## Clipboard
 
