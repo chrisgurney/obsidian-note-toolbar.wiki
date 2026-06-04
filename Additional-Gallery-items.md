@@ -8,6 +8,8 @@ This page provides more examples of items to add to your toolbars that make use 
 2. Select **Evaluate JavaScript**.
 3. Enter the scripts below.
 
+## List of items
+
 - Clipboard
   - [Copy to clipboard](#Copy-to-clipboard)
   - [Cut to clipboard](#Cut-to-clipboard)
