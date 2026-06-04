@@ -1,6 +1,6 @@
 This page provides more examples of items to add to your toolbars that make use of the clipboard, reading and writing files within your vault.
 
-> These examples were previously included in the [[Gallery]] but have been moved here because they require access to external resources or vault content. They have been moved here so that you can review the scripts first, while still making these advanced examples available to users who want them.
+> These examples were previously included in the [[Gallery]] but have been moved here because they require access to external resources or vault content. Review the scripts before adding these items to a toolbar.
 
 **Instructions**
 
@@ -20,7 +20,8 @@ Copies the selected text to the clipboard.
 
 ```js
 const e = ntb.app.workspace.activeLeaf.view?.editor;
-try { await activeWindow.navigator.clipboard.writeText(e.getSelection()); e?.focus(); } catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
+try { await activeWindow.navigator.clipboard.writeText(e.getSelection()); e?.focus(); } 
+catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
 ```
 
 ### Cut to clipboard
@@ -29,7 +30,8 @@ Cuts the selected text to the clipboard.
 
 ```js
 const e = ntb.app.workspace.activeLeaf.view?.editor;
-try { await activeWindow.navigator.clipboard.writeText(e.getSelection()); e.replaceSelection(''); e?.focus(); } catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
+try { await activeWindow.navigator.clipboard.writeText(e.getSelection()); e.replaceSelection(''); e?.focus(); } 
+catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
 ```
 
 ### Paste from clipboard
@@ -38,7 +40,15 @@ Pastes the text from the clipboard into your note.
 
 ```js
 const e = ntb.app.workspace.activeLeaf.view?.editor;
-try { let rs = e.replaceSelection; let text = await activeWindow.navigator.clipboard.readText(); if (text) rs.apply(e, [text]); e?.focus(); } catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
+try { 
+  let rs = e.replaceSelection;
+  let text = await activeWindow.navigator.clipboard.readText();
+  if (text) rs.apply(e, [text]); e?.focus();
+}
+catch (e) { 
+  console.error(e);
+  new Notice(ntb.t('api.msg.error-console'));
+}
 ```
 
 ### Copy block link
@@ -46,8 +56,20 @@ try { let rs = e.replaceSelection; let text = await activeWindow.navigator.clipb
 Copies a link to the current block to the clipboard.
 
 ```js
-const { metadataCache: m } = app, e = ntb.app.workspace.activeEditor?.editor, f = ntb.app.workspace.getActiveFile(), l = e?.getCursor().line, b = e?.getLine(l).match(/\\^([\\w-]+)/)?.[1] || m.getFileCache(f)?.blocks?.[l]?.id;
-b ? (window.navigator.clipboard.writeText(`[[${f.path}#^${b}]]`), new Notice(ntb.t('api.msg.clipboard-copied'))) : new Notice(ntb.t('api.msg.block-no-id'));
+const editor = ntb.app.workspace.activeEditor?.editor;
+const file = ntb.app.workspace.getActiveFile();
+const line = editor?.getCursor().line;
+
+const blockId =
+    editor?.getLine(line).match(/\^([\w-]+)/)?.[1] ??
+    app.metadataCache.getFileCache(file)?.blocks?.[line]?.id;
+
+if (blockId) {
+    window.navigator.clipboard.writeText(`[[${file.path}#^${blockId}]]`);
+    new Notice(ntb.t('api.msg.clipboard-copied'));
+} else {
+    new Notice(ntb.t('api.msg.block-no-id'));
+}
 ```
 
 ### Copy note content
@@ -55,11 +77,14 @@ b ? (window.navigator.clipboard.writeText(`[[${f.path}#^${b}]]`), new Notice(ntb
 Copy body of the note to the clipboard, ignoring frontmatter.
 
 ```js
-const e = ntb.app.workspace.activeLeaf.view?.editor;
-if (!e) return;
-const c = e.getValue();
-const b = c.startsWith('---\\n') ? c.replace(/^---\\n[\\s\\S]*?\\n---\\n*/, '') : c;
-await activeWindow.navigator.clipboard.writeText(b);
+const editor = ntb.app.workspace.activeLeaf.view?.editor;
+if (!editor) return;
+
+const body = editor
+    .getValue()
+    .replace(/^---\n[\s\S]*?\n---\n*/, '');
+
+await activeWindow.navigator.clipboard.writeText(body);
 new Notice(ntb.t('api.msg.clipboard-copied'));
 ```
 
@@ -72,11 +97,19 @@ Tools for working with files.
 Appends the prompted text to a file you specify.
 
 ```js
-const fn = 'File.md'; // CHANGE THIS
-const f = ntb.app.vault.getAbstractFileByPath(fn);
-if (!f) { new Notice(ntb.t('api.msg.file-not-exist')); return; };
-const txt = await ntb.prompt({ large: true });
-if (txt) { const c = await ntb.app.vault.read(f); await ntb.app.vault.modify(f, c + '\\n\\n' + txt); }
+const filePath = 'File.md'; // CHANGE THIS TO ANY FILE
+
+const file = ntb.app.vault.getAbstractFileByPath(filePath);
+if (!file) {
+    new Notice(ntb.t('api.msg.file-not-exist'));
+    return;
+}
+
+const text = await ntb.prompt({ large: true });
+if (!text) return;
+
+const content = await ntb.app.vault.read(file);
+await ntb.app.vault.modify(file, `${content}\n\n${text}`);
 ```
 
 ## Note Toolbar
