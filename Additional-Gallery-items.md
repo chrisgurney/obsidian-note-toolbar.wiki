@@ -166,7 +166,7 @@ Excludes the current file. Defaults to current folder if folder not provided. So
 3. Select **Execute JavaScript file**.
 4. Enter the script below.
 5. In the **Arguments** field, enter: `fileFolder: "Scripts"` where "Scripts" is the name of the folder you want to list files for.
-6. Add a **Note Toolbar Output Callout** and **add its ID under Advanced settings** ([instructions](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Executing-scripts#output-callout)) to render the output in.
+6. Add a **Note Toolbar Output Callout** and **add its ID under Advanced settings** ([instructions](Executing-scripts#output-callout)) to render the output in.
 
 ```js
 function FileList(input) {
