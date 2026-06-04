@@ -36,6 +36,7 @@
 - [[Accessibility]]
 
 [[Gallery]]
+- [[Additional Gallery items]]
 - [[Examples]] 
 - [[Bookmarks]]
 - [[Shell Commands]]
