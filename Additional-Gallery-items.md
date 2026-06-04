@@ -1,4 +1,8 @@
+
+
 ## Clipboard
+
+Move note text to and from the clipboard, for use in other applications.
 
 ### Copy to clipboard
 
@@ -60,6 +64,8 @@ new Notice(ntb.t('api.msg.clipboard-copied'));
 ```
 
 ## Files
+
+Tools for working with files.
 
 ### Append text to a file
 
