@@ -50,7 +50,10 @@ try {
   await activeWindow.navigator.clipboard.writeText(e.getSelection());
   e?.focus(); 
 } 
-catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
+catch (e) { 
+  console.error(e); 
+  new Notice(ntb.t('api.msg.error-console')); 
+}
 ```
 
 ### Cut to clipboard
