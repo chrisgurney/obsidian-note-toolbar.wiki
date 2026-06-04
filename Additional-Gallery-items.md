@@ -1,4 +1,13 @@
+This page 
 
+[[Gallery]]
+
+**Instructions**
+
+To add these to a toolbar:
+
+1. Create a **JavaScript** type item (unless otherwise mentioned), and select **Evaluate JavaScript**.
+2. Enter the scripts below.
 
 ## Clipboard
 
