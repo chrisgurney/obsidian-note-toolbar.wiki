@@ -20,7 +20,10 @@ Copies the selected text to the clipboard.
 
 ```js
 const e = ntb.app.workspace.activeLeaf.view?.editor;
-try { await activeWindow.navigator.clipboard.writeText(e.getSelection()); e?.focus(); } 
+try { 
+  await activeWindow.navigator.clipboard.writeText(e.getSelection());
+  e?.focus(); 
+} 
 catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
 ```
 
@@ -30,8 +33,15 @@ Cuts the selected text to the clipboard.
 
 ```js
 const e = ntb.app.workspace.activeLeaf.view?.editor;
-try { await activeWindow.navigator.clipboard.writeText(e.getSelection()); e.replaceSelection(''); e?.focus(); } 
-catch (e) { console.error(e); new Notice(ntb.t('api.msg.error-console')); }
+try { 
+  await activeWindow.navigator.clipboard.writeText(e.getSelection()); 
+  e.replaceSelection(''); 
+  e?.focus(); 
+} 
+catch (e) { 
+  console.error(e); 
+  new Notice(ntb.t('api.msg.error-console')); 
+}
 ```
 
 ### Paste from clipboard
