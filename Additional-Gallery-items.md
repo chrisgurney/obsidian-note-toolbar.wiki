@@ -1,12 +1,13 @@
-This page 
+This page provides more examples of items to add to your toolbars that make use of the clipboard, reading and writing files within your vault.
 
-[[Gallery]]
+> These items are optional and were previously included in the [[Gallery]]. They have been moved here so that you can review the scripts first, while still making these advanced examples available to users who want them.
 
 **Instructions**
 
 To add these to a toolbar:
 
-1. Create a **JavaScript** type item (unless otherwise mentioned), and select **Evaluate JavaScript**.
+1. Create a **JavaScript** type item (unless otherwise noted)
+2. Select **Evaluate JavaScript**.
 2. Enter the scripts below.
 
 ## Clipboard
