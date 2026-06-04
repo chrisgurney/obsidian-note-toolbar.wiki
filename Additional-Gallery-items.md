@@ -19,6 +19,7 @@ This page provides more examples of items to add to your toolbars that make use 
 | [Paste from clipboard](#paste-from-clipboard) | Inserts clipboard text at the cursor position in the editor. |
 | [Copy block link](#copy-block-link) | Copies a wiki link to the current block (based on block ID or line metadata). |
 | [Copy note content](#copy-note-content) | Copies the note body to the clipboard, excluding frontmatter. |
+| [Paste external embed](#paste-external-embed) | Pastes an embedded external link. Checks the clipboard for a link first, otherwise prompts for a link. |
 
 ### Files
 
@@ -26,12 +27,6 @@ This page provides more examples of items to add to your toolbars that make use 
 |------|-------------|
 | [Append text to file](#append-text-to-file) | Prompts for input text and appends it to a specified file in the vault. |
 | [Display file list](#display-file-list) | Displays a list of files from a folder (defaults to current note folder, excludes current file). _Requires Dataview._ |
-
-### Insertions
-
-| Item | Description |
-|------|-------------|
-| [Add external embed](#add-external-embed) | Add an embedded external link. Checks the clipboard for a link first, otherwise prompts for a link. |
 
 ### Note Toolbar
 
@@ -134,6 +129,22 @@ await activeWindow.navigator.clipboard.writeText(body);
 new Notice(ntb.t('api.msg.clipboard-copied'));
 ```
 
+### Paste external embed
+
+Add an embedded external link. Checks the clipboard for a link first, otherwise prompts for a link.
+
+```js
+let url = '';
+
+try { url = (await activeWindow.navigator.clipboard.readText()).trim(); } catch {}
+
+if (!URL.canParse(url)) url = await ntb.prompt({
+    placeholder: ntb.t('api.ui.prompt-placeholder-url')
+});
+
+if (URL.canParse(url)) ntb.setSelection(`![](${url})`);
+```
+
 ## Files
 
 Tools for working with files.
@@ -201,24 +212,6 @@ function FileList(input) {
 }
 
 FileList(input);
-```
-
-## Insertions
-
-### Add external embed
-
-Add an embedded external link. Checks the clipboard for a link first, otherwise prompts for a link.
-
-```js
-let url = '';
-
-try { url = (await activeWindow.navigator.clipboard.readText()).trim(); } catch {}
-
-if (!URL.canParse(url)) url = await ntb.prompt({
-    placeholder: ntb.t('api.ui.prompt-placeholder-url')
-});
-
-if (URL.canParse(url)) ntb.setSelection(`![](${url})`);
 ```
 
 ## Note Toolbar
