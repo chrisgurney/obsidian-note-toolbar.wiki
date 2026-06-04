@@ -2,7 +2,7 @@ This page provides more examples of items to add to your toolbars that make use 
 
 > These items were previously included in the [[Gallery]] but have been moved here because they require access to external resources or vault content. Review the scripts before adding these items to a toolbar.
 
-**Instructions**
+## Instructions
 
 1. Create a **JavaScript** type item (unless otherwise noted)
 2. Select **Evaluate JavaScript**.
