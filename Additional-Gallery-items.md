@@ -31,7 +31,7 @@ This page provides more examples of items to add to your toolbars that make use 
 
 | Item | Description |
 |------|-------------|
-| [Add external embed](#add-external-embed) | |
+| [Add external embed](#add-external-embed) | Add an embedded external link. Checks the clipboard for a link first, otherwise prompts for a link. |
 
 ### Note Toolbar
 
