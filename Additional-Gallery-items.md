@@ -120,47 +120,7 @@ const content = await ntb.app.vault.read(file);
 await ntb.app.vault.modify(file, `${content}\n\n${text}`);
 ```
 
-## Note Toolbar
-
-### Backup plugin data
-
-Copies Note Toolbar's settings (data.json) file into the vault.
-
-```js
-const src = `${ntb.app.vault.configDir}/plugins/note-toolbar/data.json`;
-const date = new Date().toISOString().slice(0, 10).replace(/-/g, '');
-const dest = `note-toolbar-${date}-data.json`;
-
-ntb.app.vault.adapter.read(src).then(data => { 
-  ntb.app.vault.adapter.write(dest, data); 
-  new Notice(ntb.t('api.msg.file-created', {filename: dest})); 
-});
-```
-
-### Export all toolbars to callouts
-
-Writes an export file containing all toolbars as callouts.
-
-```js
-const toolbars = ntb.getToolbars();
-let callouts = '';
-
-for (let toolbar of toolbars) {
-    callouts += `## ${toolbar.getName()}\n\n`;
-    callouts += await ntb.export(toolbar);
-    callouts += '\n';
-}
-
-const datestamp = new Date().toISOString().replace(/[:.]/g, '').replace('T', '-').split('Z')[0];
-const filename = `TOOLBARS ${datestamp}.md`;
-await ntb.app.vault.create(filename, callouts);
-
-new Notice(`Toolbars exported to:\n${filename}`);
-```
-
-## Other
-
-### File list
+### Display file list
 
 🧩 Requires the [Dataview ↗](https://github.com/blacksmithgu/obsidian-dataview) plugin.
 
@@ -203,4 +163,42 @@ function FileList(input) {
 }
 
 FileList(input);
+```
+
+## Note Toolbar
+
+### Backup plugin data
+
+Copies Note Toolbar's settings (data.json) file into the vault.
+
+```js
+const src = `${ntb.app.vault.configDir}/plugins/note-toolbar/data.json`;
+const date = new Date().toISOString().slice(0, 10).replace(/-/g, '');
+const dest = `note-toolbar-${date}-data.json`;
+
+ntb.app.vault.adapter.read(src).then(data => { 
+  ntb.app.vault.adapter.write(dest, data); 
+  new Notice(ntb.t('api.msg.file-created', {filename: dest})); 
+});
+```
+
+### Export all toolbars to callouts
+
+Writes an export file containing all toolbars as callouts.
+
+```js
+const toolbars = ntb.getToolbars();
+let callouts = '';
+
+for (let toolbar of toolbars) {
+    callouts += `## ${toolbar.getName()}\n\n`;
+    callouts += await ntb.export(toolbar);
+    callouts += '\n';
+}
+
+const datestamp = new Date().toISOString().replace(/[:.]/g, '').replace('T', '-').split('Z')[0];
+const filename = `TOOLBARS ${datestamp}.md`;
+await ntb.app.vault.create(filename, callouts);
+
+new Notice(`Toolbars exported to:\n${filename}`);
 ```
