@@ -2,11 +2,11 @@ This page provides more examples of items to add to your toolbars that make use 
 
 > These items were previously included in the [[Gallery]] but have been moved here because they require access to external resources or vault content. Review the scripts before adding these items to a toolbar.
 
-**Instructions:**
+**Instructions**
 
 1. Create a **JavaScript** type item (unless otherwise noted)
 2. Select **Evaluate JavaScript**.
-3. Enter the scripts below.
+3. Enter the script for the selected item, below.
 
 ## List of items
 
@@ -159,7 +159,7 @@ await ntb.app.vault.modify(file, `${content}\n\n${text}`);
 Shows a list of files in the specified folder (and subfolders), in the current note.
 Excludes the current file. Defaults to current folder if folder not provided. Sorts alphabetically.
 
-**Instructions:**
+**Instructions**
 
 1. Paste this script into a .js file in your vault.
 2. Create a **Dataview** type item.
