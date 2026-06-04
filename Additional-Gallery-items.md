@@ -1,6 +1,6 @@
 This page provides more examples of items to add to your toolbars that make use of the clipboard, reading and writing files within your vault.
 
-> These items are optional and were previously included in the [[Gallery]]. They have been moved here so that you can review the scripts first, while still making these advanced examples available to users who want them.
+> These examples were previously included in the [[Gallery]] but have been moved here because they require access to external resources or vault content. They have been moved here so that you can review the scripts first, while still making these advanced examples available to users who want them.
 
 **Instructions**
 
