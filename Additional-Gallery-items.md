@@ -106,7 +106,8 @@ const blockId =
 if (blockId) {
     window.navigator.clipboard.writeText(`[[${file.path}#^${blockId}]]`);
     new Notice(ntb.t('api.msg.clipboard-copied'));
-} else {
+}
+else {
     new Notice(ntb.t('api.msg.block-no-id'));
 }
 ```
