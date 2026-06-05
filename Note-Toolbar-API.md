@@ -599,26 +599,21 @@ new Notice(currentFile.name);
 
 ***
 
-### clipboard
+### ~~clipboard~~
 
-> **clipboard**: () => `Promise`\<`string` \| `null`\>
+> **clipboard**: () => `string` \| `null`
 
 Gets the clipboard value.
 
 #### Returns
 
-`Promise`\<`string` \| `null`\>
+`string` \| `null`
 
 The clipboard value or `null`.
 
-#### Example
+#### Deprecated
 
-```ts
-// gets the clipboard value
-const value = await ntb.clipboard();
-
-new Notice(value);
-```
+Since 1.33. Use `await activeWindow.navigator.clipboard.readText()` instead.
 
 ***
 
