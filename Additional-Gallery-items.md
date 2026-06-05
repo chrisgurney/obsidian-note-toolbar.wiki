@@ -2,11 +2,11 @@ This page provides more examples of items to add to your toolbars that make use 
 
 > These items were previously included in the [[Gallery]] but have been moved here because they require access to external resources or vault content. Review the scripts before adding these items to a toolbar.
 
-**To add these to a toolbar:**
+## Instructions
 
 1. Create a **JavaScript** type item (unless otherwise noted)
 2. Select **Evaluate JavaScript**.
-3. Enter the scripts below.
+3. Enter the script for the selected item, below.
 
 ## List of items
 
@@ -19,6 +19,7 @@ This page provides more examples of items to add to your toolbars that make use 
 | [Paste from clipboard](#paste-from-clipboard) | Inserts clipboard text at the cursor position in the editor. |
 | [Copy block link](#copy-block-link) | Copies a wiki link to the current block (based on block ID or line metadata). |
 | [Copy note content](#copy-note-content) | Copies the note body to the clipboard, excluding frontmatter. |
+| [Paste external embed](#paste-external-embed) | Pastes an embedded external link. Checks the clipboard for a link first, otherwise prompts for a link. |
 
 ### Files
 
@@ -128,6 +129,22 @@ await activeWindow.navigator.clipboard.writeText(body);
 new Notice(ntb.t('api.msg.clipboard-copied'));
 ```
 
+### Paste external embed
+
+Add an embedded external link. Checks the clipboard for a link first, otherwise prompts for a link.
+
+```js
+let url = '';
+
+try { url = (await activeWindow.navigator.clipboard.readText()).trim(); } catch {}
+
+if (!URL.canParse(url)) url = await ntb.prompt({
+    placeholder: ntb.t('api.ui.prompt-placeholder-url')
+});
+
+if (URL.canParse(url)) ntb.setSelection(`![](${url})`);
+```
+
 ## Files
 
 Tools for working with files.
@@ -159,7 +176,7 @@ await ntb.app.vault.modify(file, `${content}\n\n${text}`);
 Shows a list of files in the specified folder (and subfolders), in the current note.
 Excludes the current file. Defaults to current folder if folder not provided. Sorts alphabetically.
 
-**To add to a toolbar:**
+**Instructions**
 
 1. Paste this script into a .js file in your vault.
 2. Create a **Dataview** type item.
