@@ -27,6 +27,7 @@ This page provides more examples of items to add to your toolbars that make use 
 |------|-------------|
 | [Append text to file](#append-text-to-file) | Prompts for input text and appends it to a specified file in the vault. |
 | [Display file list](#display-file-list) | Displays a list of files from a folder (defaults to current note folder, excludes current file). _Requires Dataview._ |
+| [Open file in new tab](#open-file-in-new-tab) | Opens the selected file in a new tab. |
 
 ### Note Toolbar
 
@@ -167,6 +168,18 @@ if (!text) return;
 
 const content = await ntb.app.vault.read(file);
 await ntb.app.vault.modify(file, `${content}\n\n${text}`);
+```
+
+### Open file in new tab
+
+Opens the selected file in a new tab.
+
+```js
+const file = await ntb.fileSuggester(
+  ntb.app.vault.getAllLoadedFiles(),
+  {filesonly: true}
+);
+if (file) ntb.app.workspace.getLeaf(true).openFile(file);
 ```
 
 ### Display file list
