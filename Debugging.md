@@ -1,4 +1,4 @@
-Debug messages from Note Toolbar can help to diagnose issues. Here's how to see them.
+Debug messages from Note Toolbar can help to diagnose issues. Here's how to see them, and what to do with them.
 
 ## Enable debugging
 
