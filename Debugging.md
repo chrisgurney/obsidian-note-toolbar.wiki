@@ -13,7 +13,7 @@ On desktop:
 
 On mobile:
 
-To see debugging messages on mobile, use the [vConsole plugin](https://github.com/zhouhua/obsidian-vconsole).
+- To see debugging messages on mobile, use the [vConsole plugin](https://github.com/zhouhua/obsidian-vconsole).
 
 ## Take a screenshot or video
 
