@@ -1,6 +1,6 @@
-Debug messages from Note Toolbar can help to diagnose issues. Here's how to see them, and what to do with them.
+Debug messages from Note Toolbar can help to diagnose issues.
 
-## Enable debugging
+## 1. Enable debugging
 
 In Note Toolbar's settings, enable _Other → Debugging_.
 
@@ -15,11 +15,11 @@ In Note Toolbar's settings, enable _Other → Debugging_.
 
 - To see debugging messages on mobile, use the [vConsole plugin](https://github.com/zhouhua/obsidian-vconsole).
 
-## Take a screenshot or video
+## 2. Take a screenshot or video
 
 Reproduce your issue. When you take a screenshot or video, make sure to include the developer console. A video is always more helpful.
 
-## Log your issue
+## 3. Log your issue
 
 If you haven't already done so, please log your issue [on GitHub ↗](https://github.com/chrisgurney/obsidian-note-toolbar/issues/new/choose). You can use this [Google form ↗](https://forms.gle/xF1J6psjS3Kmie4z5) if you don't have a GitHub account.
 
