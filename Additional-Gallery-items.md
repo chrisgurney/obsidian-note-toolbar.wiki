@@ -172,14 +172,18 @@ await ntb.app.vault.modify(file, `${content}\n\n${text}`);
 
 ### Open file in new tab
 
-Opens the selected file in a new tab.
+Opens the selected file in a new tab and switches to it.
 
 ```js
 const file = await ntb.fileSuggester(
   ntb.app.vault.getAllLoadedFiles(),
   {filesonly: true}
 );
-if (file) ntb.app.workspace.getLeaf(true).openFile(file);
+if (file) {
+  const leaf = ntb.app.workspace.getLeaf(true);
+  await leaf.openFile(file);
+  ntb.app.workspace.setActiveLeaf(leaf, {focus: true});
+}
 ```
 
 ### Display file list
