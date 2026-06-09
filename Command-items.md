@@ -2,6 +2,9 @@
 
 After selecting the **Commmand** item type, search for the command that will be executed when the toolbar item is clicked/tapped.
 
+> [!tip]
+> Can't find a command that does what you want? Explore the [[Gallery]] or learn about [[Executing scripts]].
+
 ## Advanced settings
 
 Clicking on the gear (⚙️) icon opens advanced options:
