@@ -54,7 +54,7 @@ try {
 } 
 catch (e) { 
   console.error(e); 
-  new Notice(ntb.t('api.msg.error-console')); 
+  new Notice(ntb.t('Error: Please check console for details')); 
 }
 ```
 
@@ -71,7 +71,7 @@ try {
 } 
 catch (e) { 
   console.error(e); 
-  new Notice(ntb.t('api.msg.error-console')); 
+  new Notice(ntb.t('Error: Please check console for details')); 
 }
 ```
 
@@ -88,7 +88,7 @@ try {
 }
 catch (e) { 
   console.error(e);
-  new Notice(ntb.t('api.msg.error-console'));
+  new Notice(ntb.t('Error: Please check console for details'));
 }
 ```
 
