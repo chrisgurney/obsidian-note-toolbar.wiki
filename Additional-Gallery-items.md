@@ -71,7 +71,7 @@ try {
 } 
 catch (e) { 
   console.error(e); 
-  new Notice(Error: Please check console for details'); 
+  new Notice('Error: Please check console for details'); 
 }
 ```
 
