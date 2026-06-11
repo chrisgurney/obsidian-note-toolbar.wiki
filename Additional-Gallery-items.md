@@ -54,7 +54,7 @@ try {
 } 
 catch (e) { 
   console.error(e); 
-  new Notice(ntb.t('Error: Please check console for details')); 
+  new Notice('Error: Please check console for details'); 
 }
 ```
 
@@ -71,7 +71,7 @@ try {
 } 
 catch (e) { 
   console.error(e); 
-  new Notice(ntb.t('Error: Please check console for details')); 
+  new Notice(Error: Please check console for details'); 
 }
 ```
 
@@ -88,7 +88,7 @@ try {
 }
 catch (e) { 
   console.error(e);
-  new Notice(ntb.t('Error: Please check console for details'));
+  new Notice('Error: Please check console for details');
 }
 ```
 
@@ -107,10 +107,10 @@ const blockId =
 
 if (blockId) {
     window.navigator.clipboard.writeText(`[[${file.path}#^${blockId}]]`);
-    new Notice(ntb.t('Copied to clipboard'));
+    new Notice('Copied to clipboard');
 }
 else {
-    new Notice(ntb.t('No block ID found'));
+    new Notice('No block ID found');
 }
 ```
 
@@ -127,7 +127,7 @@ const body = editor
     .replace(/^---\n[\s\S]*?\n---\n*/, '');
 
 await activeWindow.navigator.clipboard.writeText(body);
-new Notice(ntb.t('Copied to clipboard'));
+new Notice('Copied to clipboard');
 ```
 
 ### Paste external embed
@@ -140,7 +140,7 @@ let url = '';
 try { url = (await activeWindow.navigator.clipboard.readText()).trim(); } catch {}
 
 if (!URL.canParse(url)) url = await ntb.prompt({
-    placeholder: ntb.t('api.ui.prompt-placeholder-url')
+    placeholder: 'Type a URL'
 });
 
 if (URL.canParse(url)) ntb.setSelection(`![](${url})`);
@@ -159,7 +159,7 @@ const filePath = 'File.md'; // CHANGE THIS TO ANY FILE
 
 const file = ntb.app.vault.getAbstractFileByPath(filePath);
 if (!file) {
-    new Notice(ntb.t('File does not exist'));
+    new Notice('File does not exist');
     return;
 }
 
