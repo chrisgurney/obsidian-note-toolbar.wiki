@@ -110,7 +110,7 @@ if (blockId) {
     new Notice(ntb.t('Copied to clipboard'));
 }
 else {
-    new Notice(ntb.t('api.msg.block-no-id'));
+    new Notice(ntb.t('No block ID found'));
 }
 ```
 
@@ -159,7 +159,7 @@ const filePath = 'File.md'; // CHANGE THIS TO ANY FILE
 
 const file = ntb.app.vault.getAbstractFileByPath(filePath);
 if (!file) {
-    new Notice(ntb.t('api.msg.file-not-exist'));
+    new Notice(ntb.t('File does not exist'));
     return;
 }
 
@@ -244,7 +244,7 @@ const dest = `note-toolbar-${date}-data.json`;
 
 ntb.app.vault.adapter.read(src).then(data => { 
   ntb.app.vault.adapter.write(dest, data); 
-  new Notice(ntb.t('api.msg.file-created', {filename: dest})); 
+  new Notice(`Created: ${dest}`); 
 });
 ```
 
