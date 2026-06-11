@@ -107,7 +107,7 @@ const blockId =
 
 if (blockId) {
     window.navigator.clipboard.writeText(`[[${file.path}#^${blockId}]]`);
-    new Notice(ntb.t('api.msg.clipboard-copied'));
+    new Notice(ntb.t('Copied to clipboard'));
 }
 else {
     new Notice(ntb.t('api.msg.block-no-id'));
@@ -127,7 +127,7 @@ const body = editor
     .replace(/^---\n[\s\S]*?\n---\n*/, '');
 
 await activeWindow.navigator.clipboard.writeText(body);
-new Notice(ntb.t('api.msg.clipboard-copied'));
+new Notice(ntb.t('Copied to clipboard'));
 ```
 
 ### Paste external embed
