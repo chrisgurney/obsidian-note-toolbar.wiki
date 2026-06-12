@@ -200,6 +200,9 @@ await ntb.app.vault.modify(file, `${content}\n\n${text}`);
 
 Opens the selected file in a new tab and switches to it.
 
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%0A%3E%20-%20%5B%3ALiFilePlus%3A%5D()%3Cdata%20data-javascript%3D%22evaluate%22%20data-expr%3D%22const%20file%20%3D%20await%20ntb.fileSuggester(%20ntb.app.vault.getAllLoadedFiles()%2C%20%7Bfilesonly%3A%20true%7D%20)%3B%20if%20(file)%20%7B%20const%20leaf%20%3D%20ntb.app.workspace.getLeaf(true)%3B%20await%20leaf.openFile(file)%3B%20ntb.app.workspace.setActiveLeaf(leaf%2C%20%7Bfocus%3A%20true%7D)%3B%20%7D%22%2F%3E%20%3C!--%20Open%20file%20in%20new%20tab%20--%3E"><img src="https://img.shields.io/badge/Add%20this%20item-8A5CF5?style=plastic
+" title="Add this item to Obsidian"/></a>
+
 ```js
 const file = await ntb.fileSuggester(
   ntb.app.vault.getAllLoadedFiles(),
