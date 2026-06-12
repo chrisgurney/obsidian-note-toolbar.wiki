@@ -103,7 +103,7 @@ catch (e) {
 
 ### Copy link to block
 
-Copies a link to the current block to the clipboard, if there is one.
+Copies a [link to the current block](https://obsidian.md/help/links#Link+to+a+block+in+a+note) to the clipboard, if there is one.
 
 <a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%0A%3E%20-%20%5B%3ALiLink2%3A%5D()%3Cdata%20data-javascript%3D%22evaluate%22%20data-expr%3D%22const%20editor%20%3D%20ntb.app.workspace.activeEditor%3F.editor%3B%20const%20file%20%3D%20ntb.app.workspace.getActiveFile()%3B%20const%20line%20%3D%20editor%3F.getCursor().line%3B%20const%20blockId%20%3D%20editor%3F.getLine(line).match(%2F%5C%5E(%5B%5Cw-%5D%2B)%2F)%3F.%5B1%5D%20%3F%3F%20app.metadataCache.getFileCache(file)%3F.blocks%3F.%5Bline%5D%3F.id%3B%20if%20(blockId)%20%7B%20window.navigator.clipboard.writeText(%60%5B%5B%24%7Bfile.path%7D%23%5E%24%7BblockId%7D%5D%5D%60)%3B%20new%20Notice('Copied%20to%20clipboard')%3B%20%7D%20else%20%7B%20new%20Notice('No%20block%20ID%20found')%3B%20%7D%22%2F%3E%20%3C!--%20Copy%20link%20to%20block%20--%3E"><img src="https://img.shields.io/badge/Add%20this%20item-8A5CF5?style=plastic
 " title="Add this item to Obsidian"/></a>
