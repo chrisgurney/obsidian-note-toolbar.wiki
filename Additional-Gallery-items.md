@@ -147,18 +147,29 @@ new Notice('Copied to clipboard');
 
 ### Paste external embed
 
-Add an embedded external link. Checks the clipboard for a link first, otherwise prompts for a link.
+Add an embedded external link. Checks the clipboard for a valid media link first (defined in the list of hosts), otherwise prompts for a link.
+
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%0A%3E%20-%20%5B%3ALiImagePlay%3A%5D()%3Cdata%20data-javascript%3D%22evaluate%22%20data-expr%3D%22let%20url%20%3D%20''%3B%20try%20%7B%20url%20%3D%20(await%20activeWindow.navigator.clipboard.readText()).trim()%3B%20%7D%20catch%20%7B%7D%20const%20allowedHosts%20%3D%20%5B'youtube'%5D%3B%20const%20isAllowed%20%3D%20(u)%20%3D%26gt%3B%20%7B%20if%20(!URL.canParse(u))%20return%20false%3B%20const%20host%20%3D%20new%20URL(u).hostname%3B%20return%20allowedHosts.some(h%20%3D%26gt%3B%20host.includes(h))%3B%20%7D%3B%20if%20(!isAllowed(url))%20%7B%20url%20%3D%20(await%20ntb.prompt(%7B%20placeholder%3A%20'Paste%20a%20supported%20media%20URL'%20%7D))%20%3F%3F%20''%3B%20%7D%20if%20(isAllowed(url))%20ntb.setSelection(%60!%5B%5D(%24%7Burl%7D)%60)%3B%22%2F%3E%20%3C!--%20Paste%20external%20embed%20--%3E"><img src="https://img.shields.io/badge/Add%20this%20item-8A5CF5?style=plastic
+" title="Add this item to Obsidian"/></a>
 
 ```js
 let url = '';
 
 try { url = (await activeWindow.navigator.clipboard.readText()).trim(); } catch {}
 
-if (!URL.canParse(url)) url = await ntb.prompt({
-    placeholder: 'Type a URL'
-});
+const allowedHosts = ['youtube'];
 
-if (URL.canParse(url)) ntb.setSelection(`![](${url})`);
+const isAllowed = (u) => {
+    if (!URL.canParse(u)) return false;
+    const host = new URL(u).hostname;
+    return allowedHosts.some(h => host.includes(h));
+};
+
+if (!isAllowed(url)) {
+    url = (await ntb.prompt({ placeholder: 'Paste a supported media URL' })) ?? '';
+}
+
+if (isAllowed(url)) ntb.setSelection(`![](${url})`);
 ```
 
 ## Files
