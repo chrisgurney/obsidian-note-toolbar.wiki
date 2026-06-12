@@ -46,6 +46,9 @@ Move note text to and from the clipboard, for use in other applications.
 
 Copies the selected text to the clipboard.
 
+<a href=""><img src="https://img.shields.io/badge/Add%20this%20item-8A5CF5?style=plastic
+" title="Add this item to Obsidian"/></a>
+
 ```js
 const e = ntb.app.workspace.activeLeaf.view?.editor;
 try { 
