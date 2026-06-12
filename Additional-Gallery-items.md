@@ -4,7 +4,7 @@ This page provides more examples of items to add to your toolbars that make use 
 
 ## Instructions
 
-Use the button to add the item to Obsidian, or: 
+Use the _Add this item_ button to add it to Obsidian, or: 
 
 1. Create a **JavaScript** type item (unless otherwise noted)
 2. Select **Evaluate JavaScript**.
