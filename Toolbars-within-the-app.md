@@ -1,4 +1,4 @@
-The **Toolbars within the app** settings section lets you access your toolbars from other parts of the Obsidian user interface, including:
+**Toolbars within the app** settings let you access your toolbars from other parts of the Obsidian user interface, including:
 
 - the [Editor menu](#Editor-menu)
 - the [File menu](#File-menu)
