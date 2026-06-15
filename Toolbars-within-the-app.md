@@ -86,7 +86,7 @@ Choose a toolbar under **Selected text**, and it will appear when text is select
 
 ### Selection variable
 
-- A new `{{selection}}` [variable](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Variables) (for labels, tooltips, and URIs) is populated with the currently selected text, or with the word at the cursor position. Encode the selected text via `{{encode:selection}}` for inclusion in URIs.
+- The `{{selection}}` [variable](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Variables) (for labels, tooltips, and URIs) is populated with the currently selected text, or with the word at the cursor position. Encode the selected text via `{{encode:selection}}` for inclusion in URIs.
 - For example, search for the current selection with a [URI item](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/URI-items) that has this URI: `obsidian://search?query={{encode:selection}}`
 
 ### Known issues
