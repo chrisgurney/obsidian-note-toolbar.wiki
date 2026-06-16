@@ -131,7 +131,7 @@ Two methods are available to add menus, execute commands, and focus on folders f
 
 ```markdown
 > [!note-toolbar]
-> - [Command URI](obsidian://note-toolbar?command=workspace%3Atoggle-pin)
+> - [Command URI](obsidian://note-toolbar?command=workspace:toggle-pin)
 > - [Folder URI](obsidian://note-toolbar?folder=Demos)
 > - <hr>
 > - [Menu URI](obsidian://note-toolbar?menu=Tools)
