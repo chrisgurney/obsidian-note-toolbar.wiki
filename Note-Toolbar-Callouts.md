@@ -6,7 +6,7 @@ Get started writing your own by creating a callout containing a list of links, l
 ```markdown
 > [!note-toolbar]
 > - [Some Website](https://google.com)
-> - [Some Command](obsidian://...)
+> - [Some Command](obsidian://workspace:toggle-pin)
 > - [[Some Note]]
 ```
 
@@ -40,7 +40,7 @@ For example, here's the above callout with three styles applied:
 ```markdown
 > [!note-toolbar|border-right-sticky]
 > - [Some Website](https://google.com)
-> - [Some Command](obsidian://...)
+> - [Some Command](obsidian://workspace:toggle-pin)
 > - [[Some Note]]
 ```
 
