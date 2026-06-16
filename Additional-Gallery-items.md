@@ -35,7 +35,7 @@ Use the _Add this item_ button to add it to Obsidian, or:
 
 | Item | Description |
 |------|-------------|
-| [Backup plugin data](#backup-plugin-data) | Creates a timestamped backup of the plugin’s `data.json` configuration file in the vault. |
+| [Backup Note Toolbar data](#backup-note-toolbar-data) | Creates a timestamped backup of the plugin’s `data.json` configuration file in the vault. |
 | [Export all toolbars to callouts](#export-all-toolbars-to-callouts) | Exports all toolbars into a markdown file formatted as callouts for sharing or reuse. |
 
 ---
@@ -264,9 +264,12 @@ FileList(input);
 
 ## Note Toolbar
 
-### Backup plugin data
+### Backup Note Toolbar data
 
 Copies Note Toolbar's settings (data.json) file into the vault.
+
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%0A%3E%20-%20%5B%3ALiFileStack%3A%5D()%3Cdata%20data-javascript%3D%22evaluate%22%20data-expr%3D%22const%20src%20%3D%20%60%24%7Bntb.app.vault.configDir%7D%2Fplugins%2Fnote-toolbar%2Fdata.json%60%3B%20const%20date%20%3D%20new%20Date().toISOString().slice(0%2C%2010).replace(%2F-%2Fg%2C%20'')%3B%20const%20dest%20%3D%20%60note-toolbar-%24%7Bdate%7D-data.json%60%3B%20ntb.app.vault.adapter.read(src).then(data%20%3D%26gt%3B%20%7B%20ntb.app.vault.adapter.write(dest%2C%20data)%3B%20new%20Notice(%60Created%3A%20%24%7Bdest%7D%60)%3B%20%7D)%3B%22%2F%3E%20%3C!--%20Backup%20Note%20Toolbar%20data%20--%3E"><img src="https://img.shields.io/badge/Add%20this%20item-8A5CF5?style=plastic
+" title="Add this item to Obsidian"/></a>
 
 ```js
 const src = `${ntb.app.vault.configDir}/plugins/note-toolbar/data.json`;
