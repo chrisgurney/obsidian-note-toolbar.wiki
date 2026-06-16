@@ -286,6 +286,9 @@ ntb.app.vault.adapter.read(src).then(data => {
 
 Writes an export file containing all toolbars as callouts.
 
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%0A%3E%20-%20%5B%3ALiForm%3A%5D()%3Cdata%20data-javascript%3D%22evaluate%22%20data-expr%3D%22const%20toolbars%20%3D%20ntb.getToolbars()%3B%20let%20callouts%20%3D%20''%3B%20for%20(let%20toolbar%20of%20toolbars)%20%7B%20callouts%20%2B%3D%20%60%23%23%20%24%7Btoolbar.getName()%7D%5Cn%5Cn%60%3B%20callouts%20%2B%3D%20await%20ntb.export(toolbar)%3B%20callouts%20%2B%3D%20'%5Cn'%3B%20%7D%20const%20datestamp%20%3D%20new%20Date().toISOString().replace(%2F%5B%3A.%5D%2Fg%2C%20'').replace('T'%2C%20'-').split('Z')%5B0%5D%3B%20const%20filename%20%3D%20%60TOOLBARS%20%24%7Bdatestamp%7D.md%60%3B%20await%20ntb.app.vault.create(filename%2C%20callouts)%3B%20new%20Notice(%60Toolbars%20exported%20to%3A%5Cn%24%7Bfilename%7D%60)%3B%22%2F%3E%20%3C!--%20Export%20all%20toolbars%20as%20callouts%20--%3E"><img src="https://img.shields.io/badge/Add%20this%20item-8A5CF5?style=plastic
+" title="Add this item to Obsidian"/></a>
+
 ```js
 const toolbars = ntb.getToolbars();
 let callouts = '';
