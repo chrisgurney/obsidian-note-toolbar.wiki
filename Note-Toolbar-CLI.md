@@ -367,6 +367,15 @@ format=csv|tsv  # Output format (default: tsv)
 
 ## Create toolbars
 
+### `note-toolbar:import`
+
+Adds items, or creates a toolbar from a [Note Toolbar Callout](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts). Newlines should be escaped (`\\n`).
+
+```sh
+toolbar=<name>      # Toolbar name
+callout=<markdown>  # Callout markdown (required)
+```
+
 ### `note-toolbar:new`
 
 Creates a new toolbar.
