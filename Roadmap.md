@@ -6,7 +6,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- Bug fixes and stabilization
+- Optional icons + descriptions for toolbars
 
 ## ✏️ Planned
 
