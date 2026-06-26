@@ -7,7 +7,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 ## 👨‍💻 In Development
 
 - Access toolbars and items from the Ribbon ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/567))
-- Optional toolbar icon and description
+- Optional toolbar icon and description ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/329))
 
 ## ✏️ Planned
 
