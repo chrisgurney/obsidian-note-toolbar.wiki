@@ -6,7 +6,8 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- Optional icons + descriptions for toolbars
+- Access toolbars and items from the Ribbon ([discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/567))
+- Optional toolbar icon and description
 
 ## ✏️ Planned
 
