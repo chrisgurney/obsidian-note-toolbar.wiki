@@ -1,4 +1,4 @@
-Quickly access tools and toolbars wherever you are with the [[Quick Tools commands|Commands#quick-tools-and-toolbar-access]].
+Quickly access tools and toolbars wherever you are with the [[Quick Tools commands|Commands#quick-tools-and-toolbar-access]]: `Note Toolbar: Quick tools` and `Note Toolbar: Quick toolbars`.
 
 > [!tip]
 > Map a hotkey to these commands, or add to your existing toolbars, to access all of your tools.
