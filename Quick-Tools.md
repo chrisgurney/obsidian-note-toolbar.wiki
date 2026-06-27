@@ -1,4 +1,4 @@
-Quickly access tools and toolbars wherever you are with the [[Quick Tools commands|Commands#quick-tools-and-toolbar-access]].
+Quickly access tools and toolbars wherever you are with the [[Quick Tools commands|Commands#quick-tools-and-toolbar-access]]: `Note Toolbar: Quick tools` and `Note Toolbar: Quick toolbars`.
 
 > [!tip]
 > Map a hotkey to these commands, or add to your existing toolbars, to access all of your tools.
@@ -11,13 +11,13 @@ Use a [[Quick Tools command|Commands#quick-tools-and-toolbar-access]] to open on
 
 ### Quick Toolbars window
 
-In this window, select the _toolbar_ from the list and it will open a _Quick Tools_ window showing only the items in that toolbar.
+Use `Note Toolbar: Quick toolbars` command to open a window that lists all of your toolbars. Select any _toolbar_ from the list and it will open a _Quick Tools_ window showing only the items in that toolbar.
 
 - When clicking a toolbar, hold down `⌘ + shift` (on MacOS) / `ctrl + shift` (on Windows) to open the toolbar for editing, versus selecting the toolbar.
 
 ### Quick Tools window
 
-In this window, select the _item_ and it will use it as if you triggered it from the toolbar.
+Use the `Note Toolbar: Quick tools` command to open this window (for the current toolbar), select an _item_ and it will use it as if you triggered it from the toolbar.
 
 - Duplicates (same label, or tooltip if there's no label, and link or command ID) are not shown in the Quick Tools list.
 - Pressing `Left arrow (←)` or `Backspace` when the search field is empty will navigate back to the _Quick Toolbars_ window (if it was opened from there).
