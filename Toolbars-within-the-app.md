@@ -55,9 +55,7 @@ After selecting a toolbar, enable the **Replace view with toolbar** setting to c
 
 ## Ribbon
 
-> Available in `v1.34+`
-
-Access to toolbars and toolbar items can be added to the ribbon from their settings. [Learn more.](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Ribbon)
+Use Obsidian's **Ribbon** to access individual toolbars and toolbar items. [Learn more.](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Ribbon)
 
 ## Selected text
 

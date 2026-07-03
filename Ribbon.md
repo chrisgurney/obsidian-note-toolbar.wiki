@@ -1,8 +1,8 @@
-> Available in `1.34+`
-
-Access to toolbars and toolbar items can be individually added to the ribbon from their settings.
+Use Obsidian's **Ribbon** to access individual toolbars and toolbar items.
 
 ## Toolbars
+
+> Available in `1.34+`
 
 In a toolbar's settings, toggle **Add to ribbon**.
 
@@ -20,13 +20,49 @@ Choose an option under **How to display toolbar** which gives you these options 
 
 ## Toolbar items
 
+> Available in `1.34+`
+
 In an item's more options (...) menu, select **Add to ribbon**.
 
 When an item is added tot he ribbon, the item's icon is used; Note Toolbar's icon is used by default.
 
+## Ribbon button 📱
+
+<img width="400" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_menu.png" />
+
+Note Toolbar can be accessed from Obsidian's **Ribbon button** on the bottom navigation bar. Use this setting to customize what it does when tapped:
+
+- _Show current toolbar_, shows the toolbar mapped to the current note;
+- _Show selected toolbar_, shows the chosen toolbar;
+- _Show all tools_, opens the [[Quick Tools]] window; or
+- _Show all toolbars_, opens the [[Quick Toolbars|Quick Tools]] window.
+
+<img width="400" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_settings.png"/>
+
+### Quick access ribbon item
+
+You can the ribbon button icon with Note Toolbar, for access with one tap, if you don't mind replacing one of your other items:
+
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_bar.png" width="400px"/>
+
+To set Note Toolbar as the ribbon button itself:
+
+1. Go to Obsidian settings: `Appearance → Ribbon menu → Manage`
+2. Set the `Quick access ribbon item` to `Note Toolbar`
+
+> [!tip]
+> You can still access your other navigation bar / ribbon items by holding your finger down on the Note Toolbar icon (i.e., long-press it). Note that you might be able to add your ribbon items to your toolbar, depending on what commands they provide.
+
+> [!tip]
+> You can optionally set the toolbar's position to `Hidden / Navigation bar` on mobile, which will _not_ show the toolbar within the note, for a cleaner experience.
+
 ## Notes
 
 - To **order items** in the ribbon, use Obsidian's settings: **Interface → Ribbon menu configuration**
-- Right-click (or long-press) on a ribbon icon to edit the toolbar or item.
+- Right-click (or long-press) on a ribbon icon to edit the toolbar or item (if you added them from toolbar or item settings).
 - Deleting toolbars also deletes their items, which will remove them from the ribbon.
 - Enable the ribbon on tablets in Obsidian's settings: **Interface → Show ribbon**
+
+---
+
+### Read next: [[Navigation bars]] 📱
