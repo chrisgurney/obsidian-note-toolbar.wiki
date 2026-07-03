@@ -27,6 +27,7 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
   - [[Style Settings plugin support]]
 - [[Positioning toolbars]]
 - [[Defining where to show toolbars]]
+  - [[Ribbon]]
   - [[Navigation bars]]
   - [[Toolbars within the app]]
   - [[File types]]
