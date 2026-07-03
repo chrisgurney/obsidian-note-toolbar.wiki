@@ -24,7 +24,7 @@ Choose an option under **How to display toolbar** which gives you these options 
 
 In an item's more options (...) menu, select **Add to ribbon**.
 
-When an item is added tot he ribbon, the item's icon is used; Note Toolbar's icon is used by default.
+When an item is added to the ribbon, the item's icon is used; Note Toolbar's icon is used by default.
 
 ## Ribbon button 📱
 
