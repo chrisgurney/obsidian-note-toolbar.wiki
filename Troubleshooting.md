@@ -18,7 +18,7 @@ If you are using a syncing service, restarting the app should pick up the latest
 
 In Reading mode, the `sticky` style does not work. See [issue #20](https://github.com/chrisgurney/obsidian-note-toolbar/issues/20) for any updates.
 
-Themes and CSS snippets can affect the placement of the toolbar. Consider trying [[Style Settings plugin|Style Settings plugin support]] to adjust the top offset. Or, if you would rather create a snippet to override the top position, search for "sticky" in [the CSS](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css).
+Themes and CSS snippets can affect the placement of the toolbar. Consider trying [[Style Settings plugin|Style Settings plugin support]] to adjust the top offset. Or, if you would rather create a snippet to override the top position, search for "sticky" in [the CSS](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Styles/callout.css).
 
 _I am interested in any conflicts with themes (and plugins), so feel free to [submit specifics here](https://github.com/chrisgurney/obsidian-note-toolbar/issues/new?template=bug_report.md)._
 
