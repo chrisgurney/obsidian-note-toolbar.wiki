@@ -46,6 +46,17 @@ On phones, Note Toolbar can be accessed from Obsidian's **Ribbon button** on the
 
 <img width="400" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_settings.png"/>
 
+### Migrating to `1.34`
+
+Ribbon access works slightly differently in `1.34`:
+
+| Option | Do this instead... |
+| ------ | ----- |
+| _Show current toolbar_ | Add item with command `Quick tools (for current toolbar)` |
+| _Show selected toolbar_ | Open the toolbar's settings and toggle `Add to ribbon` |
+| _Show all tools_ | Add item with command `Quick tools` |
+| _Show all toolbars_ | Add item with command `Quick toolbars` |
+
 ### Quick access ribbon item
 
 You can the ribbon button icon with Note Toolbar, for access with one tap, if you don't mind replacing one of your other items:
