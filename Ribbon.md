@@ -24,11 +24,20 @@ In an item's more options (...) menu, select **Add to ribbon**.
 
 When an item is added to the ribbon, the item's icon is used; Note Toolbar's icon is used by default.
 
+## Notes for toolbars and toolbar items
+
+- To **order items** in the ribbon, use Obsidian's settings: **Interface → Ribbon menu configuration**
+- Right-click (or long-press) on a ribbon icon to edit the toolbar or item (if you added them from toolbar or item settings).
+- Deleting toolbars also deletes their items, which will remove them from the ribbon.
+- Enable the ribbon on tablets in Obsidian's settings: **Interface → Show ribbon**
+
 ## Ribbon button 📱
+
+> Available in `1.33 and earlier`. (Replaced with the above ribbon options in `1.34+`)
 
 <img width="400" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_menu.png" />
 
-Note Toolbar can be accessed from Obsidian's **Ribbon button** on the bottom navigation bar. Use this setting to customize what it does when tapped:
+On phones, Note Toolbar can be accessed from Obsidian's **Ribbon button** on the bottom navigation bar. Use this setting to customize what it does when tapped:
 
 - _Show current toolbar_, shows the toolbar mapped to the current note;
 - _Show selected toolbar_, shows the chosen toolbar;
@@ -53,13 +62,6 @@ To set Note Toolbar as the ribbon button itself:
 
 > [!tip]
 > You can optionally set the toolbar's position to `Hidden / Navigation bar` on mobile, which will _not_ show the toolbar within the note, for a cleaner experience.
-
-## Notes
-
-- To **order items** in the ribbon, use Obsidian's settings: **Interface → Ribbon menu configuration**
-- Right-click (or long-press) on a ribbon icon to edit the toolbar or item (if you added them from toolbar or item settings).
-- Deleting toolbars also deletes their items, which will remove them from the ribbon.
-- Enable the ribbon on tablets in Obsidian's settings: **Interface → Show ribbon**
 
 ---
 
