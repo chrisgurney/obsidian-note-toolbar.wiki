@@ -53,6 +53,12 @@ After selecting a toolbar, enable the **Replace view with toolbar** setting to c
 - Look for the _New tab view (Launchpad)_ in the Style Settings plugin to customize color, columns, sizing, and more.
 - Under the toolbar's styles, only the `border` style works, putting a border around all of the buttons.
 
+## Ribbon
+
+> Available in `v1.34+`
+
+Access to toolbars and toolbar items can be added to the ribbon from their settings. [Learn more.](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Ribbon)
+
 ## Selected text
 
 > Available in `v1.26+`
