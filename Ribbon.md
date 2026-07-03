@@ -46,9 +46,9 @@ On phones, Note Toolbar can be accessed from Obsidian's **Ribbon button** on the
 
 <img width="400" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_settings.png"/>
 
-### Migrating to `1.34`
+### Migrating to `1.34+`
 
-Ribbon access works slightly differently in `1.34`:
+Ribbon access works slightly differently in `1.34+`:
 
 | Option | Do this instead... |
 | ------ | ----- |
