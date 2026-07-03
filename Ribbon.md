@@ -12,11 +12,9 @@ When the toolbar is added to the ribbon, the toolbar's icon is used; Note Toolba
 
 Choose an option under **How to display toolbar** which gives you these options when the ribbon's icon is clicked/tapped:
 
-| Option             | What it does |
-| ------------------ | ------------ |
-| Floating toolbar   | Displays a floating toolbar where the ribbin icon is. |
-| Menu               | Opens a menu where the ribbon icon is. |
-| Quick Tools window | Opens the toolbar as a [[Quick Tools]] window. |
+- _Floating toolbar_, displays a floating toolbar where the ribbin icon is;
+- _Menu_, opens a menu where the ribbon icon is; or
+- _Quick Tools window_, opens the toolbar as a [[Quick Tools]] window.
 
 ## Toolbar items
 
