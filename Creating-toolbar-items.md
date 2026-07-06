@@ -51,8 +51,8 @@ Additional options for each item are shown near or under the _More actions..._ (
 | Add command for item | Adds a command to Obsidian to allow you to execute this item. You can then assign a hotkey to it. See [[Commands]] for more about how this works. |
 | Copy command URI | After adding a command for an item via **Add command for item**, this option will become available that copies a corresponding Note Toolbar URI to run that command to the clipboard. 💡 Tip: Once you have the URI (e.g., `obsidian://note-toolbar?command=note-toolbar:...`) you can use it from [[Note Toolbar Callouts]], for example. |
 | Remove command for item | Removes the item's command, if one's been created. |
-| Share item | Gives you a link to [[share this item|Sharing toolbars]] with another Note Toolbar user. |
-| Copy as callout item | Copies this item as a line you can add to a [[Note Toolbar Callout]]. |
+| Share item | Gives you a link to [[Sharing toolbars|share this item]] with another Note Toolbar user. |
+| Copy as callout item | Copies this item as a line you can add to [[Note Toolbar Callouts]]. |
 | Copy developer ID | Copies the unique identifier (UUID) for the toolbar item to the clipboard. See the [[Note Toolbar API]] for more info. |
 
 ## Item visibility
