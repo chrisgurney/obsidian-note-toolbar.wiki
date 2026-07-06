@@ -21,8 +21,8 @@ All item types have these options:
 | 1. Icon | (Optional) Choose an icon to use, from Obsidian's icon library. If a label is also set, the icon will be displayed to the left of the label. |
 | 2. Label | (Optional) Set text to use for this item. 💡 Tip: If you'd rather use emojis, enter them in place of, or in addition to, a label. |
 | 3. Tooltip | (Optional) Displayed on hovering over the item on the toolbar. Nothing is displayed if this is not set. 💡 Tip: If you choose not to use labels it's recommended that you set tooltips, as this text is used in menus. |
-| 4. [Item&nbsp;type](#Item-types) (dropdown) | Select the type of this item. Once selected, fields appear relevant to each type. |
-| 5. [Item&nbsp;actions](#Item-actions) | Delete, duplicate, set a hotkey, and more. |
+| 4.&nbsp;[Item&nbsp;type](#Item-types) (dropdown) | Select the type of this item. Once selected, fields appear relevant to each type. |
+| 5.&nbsp;[Item&nbsp;actions](#Item-actions) | Delete, duplicate, set a hotkey, and more. |
 | 6. [Item visibility](#Item-visibility) | Control how an item appears on desktop, mobile, and in Reading/Editing mode. |
 | 7. [Toolbar layout options](#Toolbar-layout) | Add separators, gaps, and line breaks to your toolbar. |
 
@@ -51,6 +51,8 @@ Additional options for each item are shown near or under the _More actions..._ (
 | Add command for item | Adds a command to Obsidian to allow you to execute this item. You can then assign a hotkey to it. See [[Commands]] for more about how this works. |
 | Copy command URI | After adding a command for an item via **Add command for item**, this option will become available that copies a corresponding Note Toolbar URI to run that command to the clipboard. 💡 Tip: Once you have the URI (e.g., `obsidian://note-toolbar?command=note-toolbar:...`) you can use it from [[Note Toolbar Callouts]], for example. |
 | Remove command for item | Removes the item's command, if one's been created. |
+| Share item | Gives you a link to share this item with another Note Toolbar user. |
+| Copy as callout item | Copies this item as a line you can add to a Note Toolbar Callout. |
 | Copy developer ID | Copies the unique identifier (UUID) for the toolbar item to the clipboard. See the [[Note Toolbar API]] for more info. |
 
 ## Item visibility
