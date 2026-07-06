@@ -23,7 +23,7 @@ Toggle this option to change the link to either an `https://` or an `obsidian://
 
 ## How sharing works
 
-Toolbars are shared as Note Toolbar Callouts, encoded in the link.
+Toolbars and items are shared as Note Toolbar Callouts, encoded in the share link.
 
 See how Note Toolbar [[copies to callouts|creating callouts from toolbars]], but there are minor differences when sharing as a link:
 
@@ -33,7 +33,7 @@ See how Note Toolbar [[copies to callouts|creating callouts from toolbars]], but
 
 ## What the recipient sees when clicking on a link
 
-When users click on the link, they're prompted for confirmation and a preview of the toolbar.
+When users click on the link, they're prompted for confirmation and a preview of the toolbar or item.
 
 Once confirmed:
 
@@ -42,7 +42,7 @@ Once confirmed:
   - If the command looks valid, a link will be shown link to the plugin's Community Plugins page, so the recipient can review and install/enable it if they so choose.
 - Other items may be highlighted if they're invalid.
 
-_The toolbar will still need to be mapped, or its name added to a Note Toolbar property, in order to display the toolbar in their notes._
+_Toolbars will still need to be mapped, or its name added to a Note Toolbar property, in order to display the toolbar in their notes._
 
 ---
 
