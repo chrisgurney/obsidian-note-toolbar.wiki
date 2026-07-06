@@ -6,7 +6,7 @@ For toolbars: Right-click (or long-press on mobile) on a toolbar to see the **Co
 
 <img src="https://github.com/user-attachments/assets/87a0cfd7-1af6-4ce4-a93e-b3fa075b431b" width="700"/>
 
-For items: Use the **More actions (...) → Copy as callout** option.
+For items: Edit an item and use the **More actions (...) → Copy as callout** option.
 
 ## What's supported
 
