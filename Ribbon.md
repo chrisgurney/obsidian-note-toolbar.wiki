@@ -33,7 +33,10 @@ When an item is added to the ribbon, the item's icon is used; Note Toolbar's ico
 
 ## Ribbon button 📱
 
-> Available in `1.33 and earlier`. Replaced with the above ribbon options in `1.34+`
+> Available in `1.33 and earlier`
+
+> [!note]
+> Replaced with the above ribbon options in `1.34+`.
 
 <img width="400" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_menu.png" />
 
