@@ -1,16 +1,21 @@
 Share toolbars and items with a link that you can send to other users.
 
-- To share toolbars: Right-click (or long-press on mobile) on a toolbar and select the **Share** option, or use the "More" (...) menu in Settings when hovering over a toolbar in the toolbar list.
-- To share items: Edit an item and use **More actions (...) → Share item** option.
+## Sharing toolbars
+
+Right-click (or long-press on mobile) on a toolbar and select the **Share** option, or use the "More" (...) menu in Settings when hovering over a toolbar in the toolbar list.
 
 > [!tip]
 > If you prefer, you can also [[copy a toolbar as a callout|Creating callouts from toolbars]] and share those with other users. Just review the _Copy as callout_ settings prior to sharing.
 
 <img src="https://github.com/user-attachments/assets/a1d59acb-729c-4017-83d9-99985a920cf9" width="700"/>
 
+## Sharing items
+
+Edit an item and use **More actions (...) → Share item** option.
+
 ## Share options
 
-### Use Obsidian URI
+### Use Obsidian URI option
 
 Toggle this option to change the link to either an `https://` or an `obsidian://` link.
 - `https://` links can be pasted into more places, including chats and discussion forums.
