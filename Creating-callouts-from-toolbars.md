@@ -1,10 +1,12 @@
-Use _**Copy as callout**_ to convert toolbars to [[Note Toolbar Callouts]] for use within the body of your own notes, or for sharing your toolbars with other users.
+Use _**Copy as callout**_ to convert toolbars or items to [[Note Toolbar Callouts]] for use within the body of your own notes, or for sharing with other Note Toolbar users.
 
 ## How it works
 
-Right-click on a toolbar to see the export option, or use the export icon in the toolbar’s settings, just above the item list, and markdown will be copied to the clipboard.
+For toolbars: Right-click (or long-press on mobile) on a toolbar to see the **Copy as callout** option, or use the export icon in the toolbar’s settings.
 
 <img src="https://github.com/user-attachments/assets/87a0cfd7-1af6-4ce4-a93e-b3fa075b431b" width="700"/>
+
+For items: Use the **More actions (...) → Copy as callout** option.
 
 ## What's supported
 
