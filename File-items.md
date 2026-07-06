@@ -18,6 +18,9 @@ Choose where to open files: _Default_ (current tab), in a _Modal_ (read only), _
 - By default, files will open in the current tab.
 - Using modifier keys when clicking on file items will override this setting.
 - Modal window width can be adjusted (on desktop) via [Style Settings](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Style-Settings-plugin-support/).
+- When opening files in modals, set the **Use originating file as context** option to specify that the active file that opened the modal should be used as context on rendering.
+  - For example, this allows you to open a Base file that shows backlinks in a modal, and have it show the backlinks in the file that _opened_ the modal.
+  - To specify a different file altogether to use as context, see the `ntb.modal` [[Note Toolbar API]].
 
 ---
 
