@@ -1,6 +1,7 @@
-Share toolbars with a link that you can send to other users.
+Share toolbars and items with a link that you can send to other users.
 
-Right-click on a toolbar and select the _Share_ option, or use the new "More" (...) menu in Settings when hovering over a toolbar in the toolbar list.
+- To share toolbars: Right-click (or long-press on mobile) on a toolbar and select the **Share** option, or use the "More" (...) menu in Settings when hovering over a toolbar in the toolbar list.
+- To share items: Edit an item and use **More actions (...) → Share item** option.
 
 > [!tip]
 > If you prefer, you can also [[copy a toolbar as a callout|Creating callouts from toolbars]] and share those with other users. Just review the _Copy as callout_ settings prior to sharing.
