@@ -26,7 +26,7 @@ When an item is added to the ribbon, the item's icon is used; Note Toolbar's ico
 
 ## Notes for toolbars and toolbar items
 
-- To order items in the ribbon, drag and drop (on desktop) or use Obsidian's settings: **Interface → Ribbon menu configuration**
+- To order items in the ribbon, drag and drop (on desktop) or use Obsidian's settings: **Appearance / Interface → Ribbon menu configuration**
 - To edit the ribbon item, right-click (or long-press) on a ribbon icon.
 - Deleting toolbars also deletes their items, which will remove them from the ribbon.
 - On tablets, enable the ribbon in Obsidian's settings: **Interface → Show ribbon**
