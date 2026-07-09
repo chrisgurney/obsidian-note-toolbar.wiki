@@ -27,13 +27,13 @@ When an item is added to the ribbon, the item's icon is used; Note Toolbar's ico
 ## Notes for toolbars and toolbar items
 
 - To order items in the ribbon, drag and drop (on desktop) or use Obsidian's settings: **Appearance / Interface → Ribbon menu configuration**
-- To edit the ribbon item, right-click (or long-press) on a ribbon icon.
+- For convenience on desktop, to edit the ribbon item, right-click on a ribbon icon.
 - Deleting toolbars also deletes their items, which will remove them from the ribbon.
 - On tablets, enable the ribbon in Obsidian's settings: **Interface → Show ribbon**
 
 ## Ribbon button 📱
 
-> Available in `1.33 and earlier`. (Replaced with the above ribbon options in `1.34+`)
+> Available in `1.33 and earlier`. Replaced with the above ribbon options in `1.34+`.
 
 <img width="400" src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/mobile_nav_ribbon_menu.png" />
 
