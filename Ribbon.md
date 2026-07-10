@@ -30,7 +30,7 @@ When an item is added to the ribbon, the item's icon is used; Note Toolbar's ico
 - For convenience on desktop, to edit the ribbon item, right-click on a ribbon icon.
 - Removing toolbars or items from the ribbon will remove them immediately, and they won't be added on restart. However, they may still appear in Obsidian's configuration. On restarting Obsidian, they will no longer show in settings.
 - Deleting toolbars also deletes their items, which will remove them from the ribbon.
-- On tablets, enable the ribbon in Obsidian's settings: **Interface → Show ribbon**
+- On tablets, enable the ribbon in Obsidian's settings: **Appearance/Interface → Show ribbon**
 
 ## Ribbon button 📱
 
