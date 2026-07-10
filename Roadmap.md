@@ -24,7 +24,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 🎉 Released
 
-- Access toolbars and items from the Ribbon [`1.34`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.34.md)
+- Ribbon support: Toolbar and item access [`1.34`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.34.md)
 - Toolbar icons and descriptions [`1.34`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.34.md)
 - Command-line interface [`1.31`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.31.md)
 - Hide Obsidian's top navigation (on phones) [`1.30`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.30.md)
