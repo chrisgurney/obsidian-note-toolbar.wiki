@@ -218,10 +218,6 @@ Tools for working with files.
 
 Appends the prompted text to a file you specify.
 
-<details>
-<summary><code>View script...</code></summary>
-<code>
-
 ```js
 const filePath = 'File.md'; // CHANGE THIS TO ANY FILE
 
@@ -237,8 +233,6 @@ if (!text) return;
 const content = await ntb.app.vault.read(file);
 await ntb.app.vault.modify(file, `${content}\n\n${text}`);
 ```
-</code>
-</details>
 
 ### Open file in new tab
 
