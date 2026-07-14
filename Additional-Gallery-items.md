@@ -344,7 +344,7 @@ Writes an export file containing all toolbars as callouts.
 " title="Add this item to Obsidian"/></a>
 
 <details>
-<summary>View script...</summary>
+<summary>`View script...`</summary>
 <code>
 
 ```js
