@@ -4,39 +4,11 @@ This page provides more examples of items to add to your toolbars that make use 
 
 ## Instructions
 
-Use the _Add this item_ button to add it to Obsidian, or: 
+Use the **Add this item to Obsidian** button, or: 
 
 1. Create a **JavaScript** type item (unless otherwise noted)
 2. Select **Evaluate JavaScript**
-3. Enter the script for the selected item, below
-
-## List of items
-
-### Clipboard
-
-| Item | Description |
-|------|-------------|
-| [Copy to clipboard](#copy-to-clipboard) | Copies the selected text to the clipboard. |
-| [Cut to clipboard](#cut-to-clipboard) | Cuts the selected text to the clipboard. |
-| [Paste from clipboard](#paste-from-clipboard) | Inserts clipboard text at the cursor position in the editor. |
-| [Copy link to block](#copy-link-to-block) | Copies a wiki link to the current block (based on block ID or line metadata). |
-| [Copy note content](#copy-note-content) | Copies the note body to the clipboard, excluding frontmatter. |
-| [Paste external embed](#paste-external-embed) | Pastes an embedded external link. Checks the clipboard for a link first, otherwise prompts for a link. |
-
-### Files
-
-| Item | Description |
-|------|-------------|
-| [Append text to file](#append-text-to-file) | Prompts for input text and appends it to a specified file in the vault. |
-| [Display file list](#display-file-list) | Displays a list of files from a folder (defaults to current note folder, excludes current file). _Requires Dataview._ |
-| [Open file in new tab](#open-file-in-new-tab) | Opens the selected file in a new tab. |
-
-### Note Toolbar
-
-| Item | Description |
-|------|-------------|
-| [Backup Note Toolbar data](#backup-note-toolbar-data) | Creates a timestamped backup of the plugin’s `data.json` configuration file in the vault. |
-| [Export all toolbars to callouts](#export-all-toolbars-to-callouts) | Exports all toolbars into a markdown file formatted as callouts for sharing or reuse. |
+3. Copy/Paste the script, shown under each item below
 
 ---
 
