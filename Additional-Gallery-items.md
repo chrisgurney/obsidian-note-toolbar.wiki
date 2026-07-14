@@ -1,4 +1,5 @@
-> [!note] If you're viewing this page within Obsidian's web viewer, right-click on the page and select _Open in default browser_.
+> [!important]
+> If you're viewing this page within Obsidian's web viewer, right-click on the page and select _Open in default browser_.
 
 This page provides more examples of items to add to your toolbars that make use of the clipboard, and reading/writing files within your vault.
 
