@@ -1,3 +1,5 @@
+> [!note] If you're viewing this page within Obsidian's web viewer, right-click on the page and select _Open in default browser_.
+
 This page provides more examples of items to add to your toolbars that make use of the clipboard, and reading/writing files within your vault.
 
 > These items were previously included in the [[Gallery]] but have been moved here because they require access to external resources or vault content. Review the scripts before adding these items to a toolbar.
