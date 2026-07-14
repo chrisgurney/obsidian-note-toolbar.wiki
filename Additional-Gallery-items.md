@@ -52,7 +52,7 @@ Copies the selected text to the clipboard.
 " title="Add this item to Obsidian"/></a>
 
 <details>
-<summary>View script...</summary>
+<summary><code>View script...</code></summary>
 <code>
 
 ```js
@@ -77,7 +77,7 @@ Cuts the selected text to the clipboard.
 " title="Add this item to Obsidian"/></a>
 
 <details>
-<summary>View script...</summary>
+<summary><code>View script...</code></summary>
 <code>
 
 ```js
@@ -103,7 +103,7 @@ Pastes the text from the clipboard into your note.
 " title="Add this item to Obsidian"/></a>
 
 <details>
-<summary>View script...</summary>
+<summary><code>View script...</code></summary>
 <code>
 
 ```js
@@ -129,7 +129,7 @@ Copies a [link to the current block ↗](https://obsidian.md/help/links#Link+to+
 " title="Add this item to Obsidian"/></a>
 
 <details>
-<summary>View script...</summary>
+<summary><code>View script...</code></summary>
 <code>
 
 ```js
@@ -160,7 +160,7 @@ Copy body of the note to the clipboard, ignoring frontmatter.
 " title="Add this item to Obsidian"/></a>
 
 <details>
-<summary>View script...</summary>
+<summary><code>View script...</code></summary>
 <code>
 
 ```js
@@ -185,7 +185,7 @@ Add an embedded external link. Checks the clipboard for a valid media link first
 " title="Add this item to Obsidian"/></a>
 
 <details>
-<summary>View script...</summary>
+<summary><code>View script...</code></summary>
 <code>
 
 ```js
@@ -219,7 +219,7 @@ Tools for working with files.
 Appends the prompted text to a file you specify.
 
 <details>
-<summary>View script...</summary>
+<summary><code>View script...</code></summary>
 <code>
 
 ```js
@@ -248,7 +248,7 @@ Opens the selected file in a new tab and switches to it.
 " title="Add this item to Obsidian"/></a>
 
 <details>
-<summary>View script...</summary>
+<summary><code>View script...</code></summary>
 <code>
 
 ```js
@@ -320,7 +320,7 @@ Copies Note Toolbar's settings (data.json) file into the vault.
 " title="Add this item to Obsidian"/></a>
 
 <details>
-<summary>View script...</summary>
+<summary><code>View script...</code></summary>
 <code>
 
 ```js
