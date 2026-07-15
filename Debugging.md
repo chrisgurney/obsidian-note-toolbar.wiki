@@ -6,7 +6,7 @@ In Note Toolbar's settings, enable **Other → Debugging**. Once enabled:
 
 **On desktop:**
 
-1. Open the developer console (via Obsidian's menu: _View → Toggle Developer Tools_).
+1. Open the developer console (via Obsidian's menu: **View → Toggle Developer Tools**).
 2. See the screenshot below: Make sure (1) the console is open (2) _Verbose_ is enabled (3) the console is cleared: 
 
 <img width="600" src="https://github.com/user-attachments/assets/5705d2e1-7bf9-4951-84eb-a6040c828cae" />
@@ -25,4 +25,4 @@ If you haven't already done so, please log your issue [on GitHub ↗](https://gi
 
 ## When finished debugging
 
-Close the Developer Tools window. (Optionally turn off _Other → Debugging_)
+Close the Developer Tools window. (Optionally turn off **Other → Debugging**)
