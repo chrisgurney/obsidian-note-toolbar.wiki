@@ -2,7 +2,7 @@ Debug messages from Note Toolbar can help to diagnose issues.
 
 ## 1. Enable debugging
 
-In Note Toolbar's settings, enable _Other → Debugging_.
+In Note Toolbar's settings, enable **Other → Debugging**. Once enabled:
 
 **On desktop:**
 
@@ -13,7 +13,7 @@ In Note Toolbar's settings, enable _Other → Debugging_.
 
 **On mobile:**
 
-- To see debugging messages on mobile, use the [vConsole plugin](https://github.com/zhouhua/obsidian-vconsole).
+- To see debugging messages on mobile, use the [vConsole plugin ↗](https://github.com/zhouhua/obsidian-vconsole).
 
 ## 2. Take a screenshot or video
 
