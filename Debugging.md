@@ -25,4 +25,4 @@ If you haven't already done so, please log your issue [on GitHub ↗](https://gi
 
 ## When finished debugging
 
-Close the Developer Tools window. (Optionally turn off **Other → Debugging**)
+Close the Developer Tools window. Optionally turn off **Other → Debugging**.
