@@ -10,6 +10,7 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 
 ## Available commands
 
+- [Create toolbar](#create-a-toolbar)
 - [Use specific items, or open specific toolbars](#Commands-for-items-and-toolbars)
 - [Set keyboard focus in the toolbar](#Focus)
 - [Set keyboard focus in the text toolbars](#Focus-in-text-toolbar)
@@ -23,6 +24,14 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 - [Show/Hide Base toolbars](#Toggle-Base-toolbars)
 - [Open plugin settings](#Plugin-settings)
 - [Open toolbar settings](#Toolbar-settings)
+
+## Create a toolbar
+
+### `Create toolbar`
+
+> Available in `v1.34.11+`
+
+Opens settings to create a new toolbar, and provides an option to display it on the current note (via the property).
 
 ## Commands for items and toolbars
 
