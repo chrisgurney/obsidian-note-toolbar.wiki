@@ -31,7 +31,7 @@ In the example below, on mobile the toolbar will _not_ have a border, and be sty
 | center items | <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_center.png" width="600"/> |
 | content width | Stretches out the toolbar to fit the content's full width. This is the default.<br/>⚠️ Only available in mobile styles, if needed to override the `editor width` style. |
 | don't wrap items | When set, all items will be on one line making the toolbar horizontally scrollable.<br/>⚠️ For this to work best, ensure your items are not centered or evenly spaced (i.e., left-align them).<br/><img src="https://github.com/user-attachments/assets/12614b63-6870-4002-bde2-231758ec788c" title="Toolbar with items that are not wrapped" width="500"/> |
-| editor width | Stretches out the toolbar to fit the editor's full width. On mobile, this only works when the toolbar is in the `Top (fixed)` or `Bottom` position. |
+| editor width | Stretches out the toolbar to fit the editor's full width. This only works when the toolbar is in the `Top (fixed)` or `Bottom` position. |
 | glass 📱 | Applies a Liquid Glass type look-and-feel.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_glass.png" width="600"/> |
 | hide in inactive views | Completely hides the toolbar when it's in views that are not active (i.e., tabs that are not in focus). |
 | left align items | This is the default alignment; use this if you want left alignment on mobile.<br/><img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/style_left.png" width="600"/> |
