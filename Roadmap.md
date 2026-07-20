@@ -6,6 +6,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
+- Gallery: Add categories as toolbars in one click/tap
 - Bug fixes and stabilization.
 
 ## ✏️ Planned
