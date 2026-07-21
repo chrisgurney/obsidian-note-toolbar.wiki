@@ -18,7 +18,7 @@ Then [[choose the notes|Defining-where-to-show-toolbars]] on which to show toolb
 
 Optionally add an icon and description to toolbars, to help you find and manage them better. Use the gear icon (⚙️) next to the toolbar name field to set them.
 
-- Descriptions appear in the toolbar list, can be searched on in settings and in _Swap toolbars_ and [[Quick Tools|Quick Toolbars]], and appear in the [[Note Toolbar CLI]].
+- Descriptions appear in the toolbar list, can be searched on in settings and in _Swap toolbars_ and [[Quick Toolbars|Quick Tools]], and appear in the [[Note Toolbar CLI]].
 - Icons appear: on floating buttons, in the tab bar, in the Ribbon (if the toolbar is added), on the file menu (if enabled), in toolbar suggesters (including _Swap toolbars_ + _Quick Toolbars_), and in the toolbar list in settings. The icon is suggested as a default for item menus (if no icon is already set).
 
 ---
