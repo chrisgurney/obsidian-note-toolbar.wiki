@@ -9,7 +9,7 @@ Then:
 1. Give your toolbar a unique **Name**
 2. [[Add toolbar items|Creating toolbar items]] (or search your existing toolbars or the [[Gallery]])
 3. _Optionally_ set a [[position|Positioning toolbars]] (it's under Properties by default) and [[style|Styling toolbars]] the toolbar
-4. [[Choose the notes|Defining-where-to-show-toolbars]] on which to show toolbars, in Note Toolbar's settings (not shown below).
+4. [[Choose the notes|Defining-where-to-show-toolbars]] on which to show toolbars, in Note Toolbar's settings (not shown below)
 
 **Continue to: [[Creating toolbar items]]** or read on below for more details.
 
