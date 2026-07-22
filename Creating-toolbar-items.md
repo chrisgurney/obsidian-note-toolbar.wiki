@@ -72,7 +72,7 @@ Control how and whether items appear on desktop and mobile:
 
 ## Toolbar layout
 
-Add via the icons in the lower left of the item list, or search for any of the below when adding a new item:
+Add the following via the icons in the lower left of the item list, or search for any of the below when adding a new item:
 
 ### Separator `|`
 
