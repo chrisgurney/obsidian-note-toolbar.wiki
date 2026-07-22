@@ -7,10 +7,9 @@ To get started:
 1. Give your toolbar a unique **Name**
 2. [[Add toolbar items|Creating toolbar items]] (or search your existing toolbars or the [[Gallery]])
 3. _Optionally_ set a [[position|Positioning toolbars]] (it's under Properties by default) and [[style|Styling toolbars]] the toolbar
+4. [[Choose the notes|Defining-where-to-show-toolbars]] on which to show toolbars, in Note Toolbar's settings (not shown below).
 
-Then [[choose the notes|Defining-where-to-show-toolbars]] on which to show toolbars, in Note Toolbar's settings (not shown below).
-
-**Continue to [[Creating toolbar items]]** or read on below for more details.
+**Continue to: [[Creating toolbar items]]** or read on below for more details.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_edit_toolbar_empty.png" title="Edit Toolbar dialog, showing name, items, styles, and a delete button" width="800"/>
 
