@@ -6,7 +6,6 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- Gallery: Add categories as toolbars in one click/tap
 - Bug fixes and stabilization.
 
 ## ✏️ Planned
@@ -25,6 +24,7 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 🎉 Released
 
+- Gallery: Add categories as toolbars in one click/tap [`1.34`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.34.md)
 - Ribbon support: Toolbar and item access [`1.34`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.34.md)
 - Toolbar icons and descriptions [`1.34`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.34.md)
 - Command-line interface [`1.31`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.31.md)
