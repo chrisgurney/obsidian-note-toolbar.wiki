@@ -24,7 +24,7 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 - [Show/Hide Base toolbars](#Toggle-Base-toolbars)
 - [Open plugin settings](#Plugin-settings)
 - [Open toolbar settings](#Toolbar-settings)
-- [Open toolbar rules](#Toolbar-rules)
+- [Open toolbar rules](#Open-rules)
 
 ## Create a toolbar
 
