@@ -24,6 +24,7 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 - [Show/Hide Base toolbars](#Toggle-Base-toolbars)
 - [Open plugin settings](#Plugin-settings)
 - [Open toolbar settings](#Toolbar-settings)
+- [Open toolbar rules](#Toolbar-rules)
 
 ## Create a toolbar
 
@@ -187,6 +188,12 @@ Opens the settings for the toolbar on the present note, if there is one.
 
 > [!tip]
 > You can also right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
+
+### `Toolbar rules`
+
+> Available in `v1.35+`
+
+Opens the toolbar rules window. See: [[Defining where to show toolbars]]
 
 ---
 
