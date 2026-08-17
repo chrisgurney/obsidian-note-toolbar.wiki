@@ -189,7 +189,7 @@ Opens the settings for the toolbar on the present note, if there is one.
 > [!tip]
 > You can also right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
 
-### `Toolbar rules`
+### `Open rules`
 
 > Available in `v1.35+`
 
