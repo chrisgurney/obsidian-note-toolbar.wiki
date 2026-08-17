@@ -6,25 +6,18 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- Gallery: Add categories as toolbars in one click/tap
-- Bug fixes and stabilization.
+- _Rules_ for finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
 
 ## ✏️ Planned
 
 > _The order and content of this list is subject to change at any time._ 
 
-- Update to the Obsidian 1.13 [declarative settings API ↗](https://docs.obsidian.md/Plugins/User+interface/Settings) (searchable)
-- Contexts/States that can be used for finer-grained item visibility + active states.
-  - This work sets the stage for _Rules_, below.
-- _Rules_ for finer-grained toolbars ([Discussion](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/120#discussioncomment-10639663))
-  - Apply toolbars to subfolders.
-  - `Tag` mapping type, so that toolbars can apply to types of notes, regardless of folder.
-    - Note: This can sort of be accomplished today by changing the `notetoolbar` property to `tags` in settings, assuming you name your toolbars according to your tags.
-  - Future support for other mapping types for file types, etc.
 - Localization: [CrowdIn ↗](https://crowdin.com/) support
+- Update to the Obsidian 1.13 [declarative settings API ↗](https://docs.obsidian.md/Plugins/User+interface/Settings) (searchable)
 
 ## 🎉 Released
 
+- Gallery: Add categories as toolbars in one click/tap [`1.34`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.34.md)
 - Ribbon support: Toolbar and item access [`1.34`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.34.md)
 - Toolbar icons and descriptions [`1.34`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.34.md)
 - Command-line interface [`1.31`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/docs/releases/en/1.31.md)
