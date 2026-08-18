@@ -45,10 +45,9 @@ Create one or more conditions for each toolbar, including checking parts of file
 
 ### Notes
 
-- Rules replaces folder mappings (folder mappings will be converted into Rules on plugin update).
+- The Rules window replaces _folder mappings_ (folder mappings will be converted into Rules on plugin update).
 - Create a rule for _No toolbar_ if you don't want to show a toolbar under a provided set of conditions.
 - If you open the Rules window while you have a file open, the actively applied rule is highlighted.
-- Settings for the `notetoolbar` property, and Default toolbar have been moved to the new winow.
 - If any [File types](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/File-types) you want to display toolbars for are not enabled, the Rules window will show an error.
 
 ### About precedence
