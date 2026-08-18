@@ -9,13 +9,6 @@ The **Display rules** section of settings tells the plugin which notes to displa
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_rules.png" title="Rules section of the settings, defining where to show the toolbar" width="800"/>
 
-## Default toolbar
-
-A **Default toolbar** is displayed on all notes, unless a [Property](#Property) or [Folder mapping](#Folder-mappings) rule is satisfied (i.e., they take precedence over the default toolbar).
-
-- You will be asked after creating your first toolbar if you wish to set it as the Default.
-- Using a [Folder mapping](#Folder-mappings) of `*` will do the same thing.
-- To show toolbars in other file types, see [Show toolbars in other files](#Show-toolbars-in-other-files).
 
 ## Property
 
@@ -26,7 +19,15 @@ Change the name of the property to use by by changing the `Property` setting.
 >[!tip]
 > While a note is open, right-click on a toolbar (long-press on mobile) and select **Swap toolbar...*** to swap the current toolbar with another you can choose.
 
-If you prefer not to use properties, try Folder Mappings. (This property always overrides folder mappings.)
+If you don't use properties, or prefer not to use them, try Rules (available in `v1.35+`) or Folder Mappings (`1.34 and earlier`). (This property always overrides any rules such as for folders.)
+
+## Default toolbar
+
+A **Default toolbar** is displayed on all notes, unless a [Property](#Property) or [Folder mapping](#Folder-mappings) rule is satisfied (i.e., they take precedence over the default toolbar).
+
+- You will be asked after creating your first toolbar if you wish to set it as the Default.
+- Using a [Folder mapping](#Folder-mappings) of `*` will do the same thing.
+- To show toolbars in other file types, see [Show toolbars in other files](#Show-toolbars-in-other-files).
 
 ## Folder mappings
 
