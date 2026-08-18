@@ -1,6 +1,6 @@
-Create a global navigation toolbar by using the `*` folder mapping to get a default toolbar to appear across your vault, or make more specific toolbars for navigating across collections of notes.
+Create a global navigation toolbar by using a folder mapping or folder path rule of `*` to get a default toolbar to appear across your vault, or make more specific toolbars for navigating across collections of notes.
 
-> 💡 Tip: Put the mapping for `*` at the bottom of your [[Folder Mappings|Defining-where-to-show-toolbars#folder-mappings]] in order to make sure more specific folder mappings take precedence.
+> 💡 Tip: Use a folder mapping or folder path rule of `*` at the bottom of your [[toolbar rules|Defining-where-to-show-toolbars]] in order to make sure more specific folder mappings take precedence.
 
 ## Item examples
 
