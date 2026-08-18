@@ -1,4 +1,4 @@
-The **Display rules** section of settings tells the plugin which files to display toolbars on, in this order: 
+**Toolbar display rules** tell the plugin which files to display toolbars on, in this order: 
 
 1. based on a property;
 2. based on a rule (such as the folder the file is in); or
