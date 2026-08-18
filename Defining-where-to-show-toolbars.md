@@ -7,8 +7,6 @@ The **Display rules** section of settings tells the plugin which notes to displa
 >[!note]
 > For positioning of a toolbar within a note, read about [[Positioning toolbars]].
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_rules.png" title="Rules section of the settings, defining where to show the toolbar" width="800"/>
-
 ## Property
 
 Set the `notetoolbar` property on any note with the name of the toolbar you want to display. Set that note's property to `none` to not display a toolbar at all for that note.
@@ -32,7 +30,7 @@ A **Default toolbar** is displayed on all notes, unless a property or other rule
 
 Open the Rules window from settings, or with a command: `Note Toolbar: Open rules`:
 
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/rules.png" width="700"/>
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/rules.png" width="800"/>
 
 Create one or more conditions for each toolbar, including checking parts of file, folder, or tag names:
 
@@ -54,6 +52,8 @@ Notes:
 ## Folder mappings (`v1.34 and earlier`)
 
 Use the folder the note lives in to determine what toolbar should appear.
+
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_rules.png" title="Rules section of the settings, defining where to show the toolbar" width="800"/>
 
 For example, if your daily notes are all in the same parent folder, just specify that folder and map it to your "Daily Notes" toolbar, and it will appear on all existing, and new daily notes.
 
