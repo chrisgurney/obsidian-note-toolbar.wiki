@@ -55,7 +55,7 @@ Drag a mapping up or down to change where it is in the list.
 
 ## Show toolbars in other files
 
-Open the **File types** heading to add mapped toolbars to audio, images, PDF, and video files, as well as canvases.
+Open the [[File types]] heading to add mapped toolbars to audio, images, PDF, and video files, as well as canvases.
 
 Notes:
 
