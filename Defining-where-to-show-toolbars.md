@@ -1,8 +1,8 @@
 The **Display rules** section of settings tells the plugin which notes to display toolbars on: 
 
-- by default (for all notes);
-- based on a property; or 
-- based on the folder the note is in.
+- based on a property;
+- based on a rule (such as the folder the file is in); or
+- by default, if no other rules apply.
 
 >[!note]
 > For positioning of a toolbar within a note, read about [[Positioning toolbars]].
