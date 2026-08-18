@@ -32,6 +32,8 @@ Open the Rules window from settings, or with a command: `Note Toolbar: Open rule
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/rules.png" width="800"/>
 
+### Conditions
+
 Create one or more conditions for each toolbar, including checking parts of file, folder, or tag names:
 
 |Condition type|Available operators|Options and notes|
