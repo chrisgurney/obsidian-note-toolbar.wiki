@@ -26,8 +26,8 @@ If you don't use properties, or prefer not to use them, try Rules (available in 
 A **Default toolbar** is displayed on all notes, unless a property or other rule is satisfied (i.e., they take precedence over the default toolbar).
 
 - You will be asked after creating your first toolbar if you wish to set it as the Default.
-- Using a [Folder mapping](#Folder-mappings) of `*` will do the same thing.
-- To show toolbars in other file types, see [Show toolbars in other files](#Show-toolbars-in-other-files).
+- Using a folder mapping or `folder path` rule of `*` will do the same thing.
+- To show toolbars in other file types, see: [Show toolbars in other files](#Show-toolbars-in-other-files).
 
 ## Folder mappings (`v1.34 and earlier`)
 
