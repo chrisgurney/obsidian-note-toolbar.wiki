@@ -71,13 +71,12 @@ See [[Toolbars within the app]] to access toolbars from other areas of Obsidian 
 
 ### Swap toolbars
 
-While a note is open, right-click on a toolbar (long-press on mobile) to show an option to swap the toolbar with another you can then choose.
+While a note is open, right-click on a toolbar (long-press on mobile) to show an option to swap the toolbar with another you can then choose. Selecting an option will update the Note Toolbar property in the current note (`notetoolbar` by default).
 
 <img src="https://github.com/user-attachments/assets/7f76705c-1b07-454c-be55-aafe29c4dba6" width="700"/>
 
 Notes:
 
-- Selecting an option will override the default mapping for the toolbar by updating the Note Toolbar property/frontmatter in the current note (`notetoolbar` by default).
 - Select the "Default" option to remove the property, which reverts to the default (folder) mapping.
 - Note that Swap toolbars will not be available if:
   - the active file is not a note/markdown (as there's no properties to change); or
