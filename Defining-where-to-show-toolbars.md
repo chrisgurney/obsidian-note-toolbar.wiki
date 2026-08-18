@@ -29,7 +29,7 @@ A **Default toolbar** is displayed on all notes, unless a [Property](#Property) 
 - Using a [Folder mapping](#Folder-mappings) of `*` will do the same thing.
 - To show toolbars in other file types, see [Show toolbars in other files](#Show-toolbars-in-other-files).
 
-## Folder mappings
+## Folder mappings (`v1.34 and earlier`)
 
 Use the folder the note lives in to determine what toolbar should appear.
 
