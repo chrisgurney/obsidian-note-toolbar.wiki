@@ -1,4 +1,4 @@
-Under the **File types** settings, toggle whether toolbars appear in canvases, PDFs, video, and in other common file types.
+Under the **File types** settings, toggle whether toolbars appear in bases, canvases, PDFs, video, and in other common file types.
 
 - Which toolbar appears in these file types depend on its [[Display rules|Defining-where-to-show-toolbars]], as they do with notes.
 - Toolbars appear based on their **Position** setting, with the exception of the `Below Properties` position, in which case the toolbar appears in the `Top (fixed)` position instead.
