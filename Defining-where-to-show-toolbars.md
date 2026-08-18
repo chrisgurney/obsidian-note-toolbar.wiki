@@ -9,7 +9,6 @@ The **Display rules** section of settings tells the plugin which notes to displa
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_rules.png" title="Rules section of the settings, defining where to show the toolbar" width="800"/>
 
-
 ## Property
 
 Set the `notetoolbar` property on any note with the name of the toolbar you want to display. Set that note's property to `none` to not display a toolbar at all for that note.
@@ -28,6 +27,29 @@ A **Default toolbar** is displayed on all notes, unless a property or other rule
 - You will be asked after creating your first toolbar if you wish to set it as the Default.
 - Using a folder mapping or `folder path` rule of `*` will do the same thing.
 - To show toolbars in other file types, see: [Show toolbars in other files](#Show-toolbars-in-other-files).
+
+## Rules (`v1.35 and later`)
+
+Open the Rules window from settings, or with a command: `Note Toolbar: Open rules`:
+
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/rules.png" width="700"/>
+
+Create one or more conditions for each toolbar, including checking parts of file, folder, or tag names:
+
+- editor mode `is | is not` _editing_ or _reading_
+- file name `contains | does not contain | starts with | ends with | is | is not`
+- file type `is | is not` any file type supported by Note Toolbar, including manually entered types 
+- folder path `contains | does not contain | starts with | ends with | is | is not`
+- platform `is | is not` _desktop_, _mobile_, _phone_, or _tablet_
+- tags `contains | does not contain | is empty | is not empty`
+
+Notes:
+
+- Rules replaces folder mappings (your folder mappings will be converted into Rules on plugin update).
+- Create a rule for _No toolbar_ if you don't want to show a toolbar under a provided set of conditions.
+- If you open the Rules window while you have a file open, the actively applied rule is highlighted.
+- Settings for the `notetoolbar` property, and Default toolbar have been moved to the new winow.
+- If any [File types](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/File-types) you want to display toolbars for are not enabled, the Rules window will show an error.
 
 ## Folder mappings (`v1.34 and earlier`)
 
