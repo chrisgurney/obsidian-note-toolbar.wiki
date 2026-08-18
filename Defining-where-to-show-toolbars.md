@@ -49,6 +49,15 @@ Notes:
 - Settings for the `notetoolbar` property, and Default toolbar have been moved to the new winow.
 - If any [File types](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/File-types) you want to display toolbars for are not enabled, the Rules window will show an error.
 
+### About precedence
+
+The order in which rules are listed here matters:
+
+- Files are matched to rules starting from the top of the list.
+- If you have a property on a given note, it will override the rule.
+
+Drag a rule up or down to change where it is in the list.
+
 ## Folder mappings (`v1.34 and earlier`)
 
 Open the **Note Toolbar → Display rules** section to use folders your vault files live in to determine what toolbar should appear:
