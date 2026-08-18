@@ -54,11 +54,11 @@ The order in which mappings are listed here matters:
 
 Drag a mapping up or down to change where it is in the list.
 
-## Other settings
+## Related settings
 
 ### Show toolbars in other files
 
-Open the [[File types]] heading to add mapped toolbars to audio, bases, images, PDF, and video files, as well as canvases.
+Open the **Note Toolbar → [[File types]]** settings section to add enable toolbars in audio, bases, canvases, images, PDF, videos, and more.
 
 Notes:
 
@@ -67,7 +67,7 @@ Notes:
 
 ### Toolbars within the app
 
-See [[Toolbars within the app]] to access toolbars from other areas of Obsidian such as the File menu, the New tab view, the Ribbon (on phones), and when text is selected.
+Open the **Note Toolbar → [[Toolbars within the app]]** settings section to enable toolbars in other areas of Obsidian such as the File menu, the New tab view, the Ribbon (on phones), and when text is selected.
 
 ### Swap toolbars
 
