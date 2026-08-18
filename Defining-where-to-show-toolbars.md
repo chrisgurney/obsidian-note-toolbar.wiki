@@ -36,7 +36,7 @@ Open the Rules window from settings, or with a command: `Note Toolbar: Open rule
 
 A rule consists of one or more conditions for each toolbar, including checking parts of file, folder, or tag names:
 
-|Condition type|Available operators|Options and notes|
+|Compare...|using...|with these options...|
 |--------------|-------------------|-----------------|
 | editor mode | `is, is not` | _editing_ or _reading_ |
 | file name | `contains, does not contain, starts with, ends with, is, is not` | |
