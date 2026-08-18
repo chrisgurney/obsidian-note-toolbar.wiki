@@ -43,9 +43,9 @@ Create one or more conditions for each toolbar, including checking parts of file
 | platform | `is, is not` | _desktop_, _mobile_, _phone_, or _tablet_ |
 | tags | `contains, does not contain, is empty, is not empty` | |
 
-Notes:
+### Notes
 
-- Rules replaces folder mappings (your folder mappings will be converted into Rules on plugin update).
+- Rules replaces folder mappings (folder mappings will be converted into Rules on plugin update).
 - Create a rule for _No toolbar_ if you don't want to show a toolbar under a provided set of conditions.
 - If you open the Rules window while you have a file open, the actively applied rule is highlighted.
 - Settings for the `notetoolbar` property, and Default toolbar have been moved to the new winow.
