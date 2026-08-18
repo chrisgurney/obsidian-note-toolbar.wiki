@@ -51,7 +51,7 @@ Notes:
 
 ## Folder mappings (`v1.34 and earlier`)
 
-Use the folder the note lives in to determine what toolbar should appear.
+Open the **Note Toolbar → Display rules** section to use folders your vault files live in to determine what toolbar should appear:
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_rules.png" title="Rules section of the settings, defining where to show the toolbar" width="800"/>
 
