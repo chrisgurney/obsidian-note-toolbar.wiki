@@ -45,13 +45,6 @@ A rule consists of one or more conditions for each toolbar, including checking p
 | platform | `is, is not` | _desktop_, _mobile_, _phone_, or _tablet_ |
 | tags | `contains, does not contain, is empty, is not empty` | |
 
-### Notes
-
-- The Rules window replaces _folder mappings_ (folder mappings will be converted into Rules on plugin update).
-- Create a rule for _No toolbar_ if you don't want to show a toolbar under a provided set of conditions.
-- If you open the Rules window while you have a file open, the actively applied rule is highlighted.
-- If any [File types](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/File-types) you want to display toolbars for are not enabled, the Rules window will show an error.
-
 ### About precedence
 
 The order in which rules are listed here matters:
@@ -60,6 +53,13 @@ The order in which rules are listed here matters:
 - If you have a property on a given note, it will override the rule.
 
 Drag a rule up or down to change where it is in the list.
+
+### Notes
+
+- The Rules window replaces _folder mappings_ (folder mappings will be converted into Rules on plugin update).
+- Create a rule for _No toolbar_ if you don't want to show a toolbar under a provided set of conditions.
+- If you open the Rules window while you have a file open, the actively applied rule is highlighted.
+- If any [File types](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/File-types) you want to display toolbars for are not enabled, the Rules window will show an error.
 
 ## Folder mappings (`v1.34 and earlier`)
 
