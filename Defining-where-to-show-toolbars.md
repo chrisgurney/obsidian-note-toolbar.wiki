@@ -46,7 +46,7 @@ A rule consists of one or more conditions for each toolbar, including checking p
 | folder path | contains • does not contain • starts with • ends with • is • is not | |
 | platform | is • is not | _desktop_, _mobile_, _phone_, or _tablet_ |
 | tags | contains • does not contain • is empty • is not empty | |
-| any property | exists • does not exist • is empty • is not empty • contains • does not contain | for checkbox properties, use `contains` _true_ or _false_ |
+| _any property_ | exists • does not exist • is empty • is not empty • contains • does not contain | for checkbox properties, use `contains` _true_ or _false_ |
 
 ### About precedence
 
