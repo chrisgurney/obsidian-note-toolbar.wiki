@@ -66,7 +66,7 @@ Drag a rule up or down to change where it is in the list.
 
 ## Folder mappings
 
-> Available in `v1.34` and earlier
+> Available in `v1.34` and earlier. Replaced with Rules in `v1.35` or later.
 
 Open the **Note Toolbar → Display rules** section to use folders your vault files live in to determine what toolbar should appear:
 
