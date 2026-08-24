@@ -26,7 +26,9 @@ A **Default toolbar** is displayed on all notes, unless a property or other rule
 - Using a folder mapping or `folder path` rule of `*` will do the same thing.
 - To show toolbars in other file types, see: [Show toolbars in other files](#Show-toolbars-in-other-files).
 
-## Rules (`v1.35` and later)
+## Rules
+
+> Available in `v1.35` and later
 
 Open the Rules window from settings, or with a command: `Note Toolbar: Open rules`:
 
@@ -61,7 +63,9 @@ Drag a rule up or down to change where it is in the list.
 - If you open the Rules window while you have a file open, the actively applied rule is highlighted.
 - If any [File types](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/File-types) you want to display toolbars for are not enabled, the Rules window will show an error.
 
-## Folder mappings (`v1.34` and earlier)
+## Folder mappings
+
+> Available in `v1.34` and earlier
 
 Open the **Note Toolbar → Display rules** section to use folders your vault files live in to determine what toolbar should appear:
 
