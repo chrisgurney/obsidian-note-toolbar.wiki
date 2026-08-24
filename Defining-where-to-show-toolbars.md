@@ -46,10 +46,10 @@ A rule consists of one or more conditions for each toolbar, including checking p
 | editor mode | is • is not | _editing_ or _reading_ |
 | file name | contains • does not contain • starts with • ends with • is • is not | |
 | file type | is • is not | any of the [[file types]] supported by Note Toolbar, including manually entered types (e.g., `excalidraw`) |
-| folder path | contains • does not contain • starts with • ends with • is • is not | Use a folder path of `/` for files that _just_ live in the root folder; and `*` for _all_ files. |
-| platform | is • is not | _desktop_, _mobile_, _phone_, or _tablet_ |
+| folder path | contains • does not contain • starts with • ends with • is • is not | Use a _folder path_ of `/` for files in the root folder, and `*` for _all_ files. |
+| platform | is • is not | `desktop`, `mobile`, `phone`, or `tablet` |
 | tags | contains • does not contain • is empty • is not empty | |
-| _any property_ | exists • does not exist • is empty • is not empty • contains • does not contain | For checkbox properties, use `contains` _true_ or _false_ |
+| _any property_ | exists • does not exist • is empty • is not empty • contains • does not contain | For checkbox properties, use _contains_ `true` or `false` |
 
 ### About precedence
 
