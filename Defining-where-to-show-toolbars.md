@@ -43,7 +43,7 @@ A rule consists of one or more conditions for each toolbar, including checking p
 
 | Compare...   | using...          | with these options / notes... |
 |--------------|-------------------|-------------------------------|
-| editor mode | is • is not | _editing_ or _reading_ |
+| editor mode | is • is not | `editing` or `reading` |
 | file name | contains • does not contain • starts with • ends with • is • is not | |
 | file type | is • is not | any of the [[file types]] supported by Note Toolbar, including manually entered types (e.g., `excalidraw`) |
 | folder path | contains • does not contain • starts with • ends with • is • is not | Use a _folder path_ of `/` for files in the root folder, and `*` for _all_ files. |
