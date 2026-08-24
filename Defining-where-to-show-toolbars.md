@@ -46,7 +46,7 @@ A rule consists of one or more conditions for each toolbar, including checking p
 | editor mode | is • is not | _editing_ or _reading_ |
 | file name | contains • does not contain • starts with • ends with • is • is not | |
 | file type | is • is not | any of the [[file types]] supported by Note Toolbar, including manually entered types (e.g., `excalidraw`) |
-| folder path | contains • does not contain • starts with • ends with • is • is not | |
+| folder path | contains • does not contain • starts with • ends with • is • is not | Use a folder path of _/_ for files that _just_ live in the root folder; and _*_ for _all_ files. |
 | platform | is • is not | _desktop_, _mobile_, _phone_, or _tablet_ |
 | tags | contains • does not contain • is empty • is not empty | |
 | _any property_ | exists • does not exist • is empty • is not empty • contains • does not contain | For checkbox properties, use `contains` _true_ or _false_ |
@@ -66,13 +66,6 @@ Drag a rule up or down to change where it is in the list.
 - Create a rule for _No toolbar_ if you don't want to show a toolbar under a provided set of conditions.
 - If you open the Rules window while you have a file open, the actively applied rule is highlighted.
 - If any [File types](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/File-types) you want to display toolbars for are not enabled, the Rules window will show an error.
-
-### Special folder paths
-
-| Folder | What it does |
-| --- | --- |
-| `/` | Applies condition to files that _just_ live in the root folder. |
-| `*` | Applies condition for _all_ files. |
 
 ## Folder mappings
 
