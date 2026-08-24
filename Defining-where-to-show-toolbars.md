@@ -26,6 +26,9 @@ A **Default toolbar** is displayed on all notes, unless a property or other rule
 - Using a folder mapping or `folder path` rule of `*` will do the same thing.
 - To show toolbars in other file types, see: [Show toolbars in other files](#Show-toolbars-in-other-files).
 
+> [!tip]
+> Create a rule (in `v1.35` or later) at the bottom of your list with _folder path_ `is` _*_, to create a more specific set of conditions as to when it appears.
+
 ## Rules
 
 > Available in `v1.35` and later
