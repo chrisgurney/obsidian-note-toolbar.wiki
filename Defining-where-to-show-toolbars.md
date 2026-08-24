@@ -45,7 +45,7 @@ A rule consists of one or more conditions for each toolbar, including checking p
 | file type | is • is not | any of the [[file types]] supported by Note Toolbar, including manually entered types (e.g., `excalidraw`) |
 | folder path | contains • does not contain • starts with • ends with • is • is not | |
 | platform | is • is not | _desktop_, _mobile_, _phone_, or _tablet_ |
-| any property | exists • does not exist • is empty • is not empty • contains • does not contain | |
+| any property | exists • does not exist • is empty • is not empty • contains • does not contain | for checkbox properties, use `contains true/false` |
 | tags | contains • does not contain • is empty • is not empty | |
 
 ### About precedence
