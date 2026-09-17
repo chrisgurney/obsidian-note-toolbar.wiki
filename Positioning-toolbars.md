@@ -61,7 +61,6 @@ Notes:
 - Make adjustments to the button with the [[Style Settings plugin|Style Settings plugin support]], including the precise position of the button.
 - How toolbar items are shown in the "toolbar menu":
   - Each item in the menu consists of the item’s icon, the label, or if the label’s blank, the tooltip.
-  - Remember that the **Show "Edit toolbar" link in toolbar menus** setting can be enabled to add an item to edit the toolbar, if needed.
 
 > [!tip]
 > Use tooltips to add text to in menus, while keeping the toolbar simple, if you would prefer not to use labels. Note that even if the icon or label is set to hidden for both desktop and mobile, it will still be shown in the menu.

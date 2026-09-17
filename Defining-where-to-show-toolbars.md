@@ -1,25 +1,22 @@
-The **Display rules** section of settings tells the plugin which notes to display toolbars on: 
+**Toolbar display rules** tell the plugin which files to display toolbars on, in this order: 
 
-- based on a property;
-- based on a rule (such as the folder the file is in); or
-- by default, if no other rules apply.
+1. based on a property;
+2. based on a rule (such as the folder the file is in); or
+3. by default, if no other rules apply.
 
->[!note]
+> [!note]
 > For positioning of a toolbar within a note, read about [[Positioning toolbars]].
-
-<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_rules.png" title="Rules section of the settings, defining where to show the toolbar" width="800"/>
-
 
 ## Property
 
 Set the `notetoolbar` property on any note with the name of the toolbar you want to display. Set that note's property to `none` to not display a toolbar at all for that note.
 
-Change the name of the property to use by by changing the `Property` setting.
+Change the name of the property to use by by changing the `Property` setting. This property always overrides any other rules, such as for folders.
 
->[!tip]
+> [!tip]
 > While a note is open, right-click on a toolbar (long-press on mobile) and select **Swap toolbar...*** to swap the current toolbar with another you can choose.
 
-If you don't use properties, or prefer not to use them, try Rules (available in `v1.35+`) or Folder Mappings (`1.34 and earlier`). (This property always overrides any rules such as for folders.)
+If you don't use properties, or prefer not to use them, read on to learn about Rules (available in `v1.35+`) or Folder Mappings (`1.34 and earlier`).
 
 ## Default toolbar
 
@@ -29,9 +26,54 @@ A **Default toolbar** is displayed on all notes, unless a property or other rule
 - Using a folder mapping or `folder path` rule of `*` will do the same thing.
 - To show toolbars in other file types, see: [Show toolbars in other files](#Show-toolbars-in-other-files).
 
-## Folder mappings (`v1.34 and earlier`)
+> [!tip]
+> In `v1.35` or later: To create an even more specific set of conditions as to when a default toolbar appears, create a rule at the bottom of your list with `folder path is *`.
 
-Use the folder the note lives in to determine what toolbar should appear.
+## Rules
+
+> Available in `v1.35` and later
+
+Open the Rules window from settings, or with a command: `Note Toolbar: Open rules`:
+
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/rules.png" width="800"/>
+
+### Conditions
+
+A rule consists of one or more conditions for each toolbar, including checking parts of file, folder, or tag names:
+
+| Compare...   | using...          | with these options / notes... |
+|--------------|-------------------|-------------------------------|
+| editor mode | is • is not | ...`editing` or `reading` |
+| file name | contains • does not contain • starts with • ends with • is • is not | |
+| file type | is • is not | ...any of the [[file types]] supported by Note Toolbar, including manually entered types (e.g., `excalidraw`) |
+| folder path | contains • does not contain • starts with • ends with • is • is not | Use a _folder path_ of `/` for files in the root folder, and `*` for _all_ files. |
+| platform | is • is not | ...`desktop`, `mobile`, `phone`, or `tablet` |
+| tags | contains • does not contain • is empty • is not empty | |
+| _any property_ | exists • does not exist • is empty • is not empty • contains • does not contain | For checkbox properties, use _contains_ `true` or `false` |
+
+### About precedence
+
+The order in which rules are listed here matters:
+
+- Files are matched to rules starting from the top of the list.
+- If you have a property on a given note, it will override the rule.
+
+Drag a rule up or down to change where it is in the list.
+
+### Notes
+
+- The Rules format replaces _Folder Mappings_ (folder mappings will be converted into Rules on plugin update).
+- Create a rule for _No toolbar_ if you don't want to show a toolbar under a provided set of conditions.
+- If you open the Rules window while you have a file open, the actively applied rule is highlighted.
+- If any [File types](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/File-types) you want to display toolbars for are not enabled, the Rules window will show an error.
+
+## Folder mappings
+
+> Available in `v1.34` and earlier. Replaced with Rules in `v1.35` or later.
+
+Open the **Note Toolbar → Display rules** section to use folders your vault files live in to determine what toolbar should appear:
+
+<img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/settings_rules.png" title="Rules section of the settings, defining where to show the toolbar" width="800"/>
 
 For example, if your daily notes are all in the same parent folder, just specify that folder and map it to your "Daily Notes" toolbar, and it will appear on all existing, and new daily notes.
 
