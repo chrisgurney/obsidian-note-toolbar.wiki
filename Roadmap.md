@@ -112,4 +112,4 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 - URLs can be note names [`1.2`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.2)
 - URLs can use props as variables [`1.1.0`](https://github.com/chrisgurney/obsidian-note-toolbar/releases/tag/1.1.0)
 - 🚩 _First commit: March 10, 2024_
-- [CSS prototype](https://gist.github.com/chrisgurney/9dbe03101316c8f612e6f5bc0c21195f)
+- Prototyped [in CSS](https://gist.github.com/chrisgurney/9dbe03101316c8f612e6f5bc0c21195f)
