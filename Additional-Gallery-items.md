@@ -129,7 +129,7 @@ else {
 
 Copy body of the note to the clipboard, ignoring frontmatter.
 
-<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%0A%3E%20-%20%5B%3ALiClipboardCheck%3A%5D()%3Cdata%20data-javascript%3D%22evaluate%22%20data-expr%3D%22const%20editor%20%3D%20ntb.app.workspace.activeLeaf.view%3F.editor%3B%20if%20(!editor)%20return%3B%20const%20body%20%3D%20editor%20.getValue()%20.replace(%2F%5E---%5Cn%5B%5Cs%5CS%5D*%3F%5Cn---%5Cn*%2F%2C%20'')%3B%20await%20activeWindow.navigator.clipboard.writeText(body)%3B%20new%20Notice('Copied%20to%20clipboard')%3B%22%2F%3E%20%3C!--%20Copy%20note%20content%20--%3E"><img src="https://img.shields.io/badge/Add%20this%20item-8A5CF5?style=plastic
+<a href="https://chrisgurney.github.io/obsidian-note-toolbar/open.htm?uri=obsidian%3A%2F%2Fnote-toolbar%3Fimport%3D%3E%20-%20%5B%3ALiClipboardCheck%3A%5D()%3Cdata%20data-javascript%3D%22evaluate%22%20data-expr%3D%22const%20view%20%3D%20ntb.app.workspace.activeLeaf%3F.view%3B%20const%20editor%20%3D%20view%3F.editor%3B%20if%20(!editor)%20return%3B%20const%20title%20%3D%20%60%23%20%24%7Bview.file.basename%7D%5Cn%5Cn%60%3B%20const%20body%20%3D%20editor.getValue().replace(%2F%5E---%5Cn%5B%5Cs%5CS%5D*%3F%5Cn---%5Cn*%2F%2C%20'')%3B%20await%20activeWindow.navigator.clipboard.writeText(title%20%2B%20body)%3B%20new%20Notice('Copied%20to%20clipboard')%3B%22%2F%3E%20%3C!--%20Copy%20note%20content%20--%3E"><img src="https://img.shields.io/badge/Add%20this%20item-8A5CF5?style=plastic
 " title="Add this item to Obsidian"/></a>
 
 <details>
@@ -137,14 +137,14 @@ Copy body of the note to the clipboard, ignoring frontmatter.
 <code>
 
 ```js
-const editor = ntb.app.workspace.activeLeaf.view?.editor;
+const view = ntb.app.workspace.activeLeaf?.view;
+const editor = view?.editor;
 if (!editor) return;
 
-const body = editor
-    .getValue()
-    .replace(/^---\n[\s\S]*?\n---\n*/, '');
+const title = `# ${view.file.basename}\n\n`;
+const body = editor.getValue().replace(/^---\n[\s\S]*?\n---\n*/, '');
 
-await activeWindow.navigator.clipboard.writeText(body);
+await activeWindow.navigator.clipboard.writeText(title + body);
 new Notice('Copied to clipboard');
 ```
 </code>
