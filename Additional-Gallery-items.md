@@ -227,10 +227,9 @@ if (file) {
 
 ### Display file list
 
-🧩 Requires the [Dataview ↗](https://github.com/blacksmithgu/obsidian-dataview) plugin.
-
 > Shows a list of files in the specified folder (and subfolders), in the current note.
 > Excludes the current file. Defaults to current folder if folder not provided. Sorts alphabetically.
+> 🧩 Requires the [Dataview ↗](https://github.com/blacksmithgu/obsidian-dataview) plugin.
 
 **Instructions**
 
