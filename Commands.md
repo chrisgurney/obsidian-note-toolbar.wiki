@@ -37,7 +37,7 @@ Opens settings to create a new toolbar, and provides an option to display it on 
 
 ### `Use toolbar`
 
-> Available in `v1.34.19+`
+> Available in `v1.34.20+`
 
 Select a toolbar to use in the current note (via the property).
 
