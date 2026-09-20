@@ -4,6 +4,8 @@
 2. based on a rule (such as the folder the file is in); or
 3. by default, if no other rules apply.
 
+Toolbars can also be used in Obsidian's menus, the new tab view, and when text is selected. See: [[Toolbars within the app]].
+
 > [!note]
 > For positioning of a toolbar within a note, read about [[Positioning toolbars]].
 
