@@ -39,7 +39,7 @@ Notes:
 
 ## Settings
 
-In the **Note Toolbar's Settings → Save as callout** section, you can customize the output, and optimize callouts for sharing with other users:
+In **Copy / Share modal → Copy as callout → Settings...**, you can customize the output, and optimize callouts for sharing with other users:
 
 | Setting | Description |
 | --- | --- |
