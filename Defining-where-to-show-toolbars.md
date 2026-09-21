@@ -35,7 +35,7 @@ A **Default toolbar** is displayed on all notes, unless a property or other rule
 
 > Available in `v1.35` and later
 
-Open the Rules window from settings, or with a command: `Note Toolbar: Open rules`:
+Open the _Toolbar display rules_ window from settings, or with a command: `Note Toolbar: Open display rules`:
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/rules.png" width="800"/>
 

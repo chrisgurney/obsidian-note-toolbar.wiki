@@ -196,11 +196,11 @@ Opens the settings for the toolbar on the present note, if there is one.
 > [!tip]
 > You can also right-click anywhere on a (non-callout) toolbar to edit the toolbar, or for access to settings.
 
-### `Open rules`
+### `Open display rules`
 
 > Available in `v1.35+`
 
-Opens the toolbar rules window. See: [[Defining where to show toolbars]]
+Opens the _Toolbar display rules_ window. See: [[Defining where to show toolbars]]
 
 ---
 
