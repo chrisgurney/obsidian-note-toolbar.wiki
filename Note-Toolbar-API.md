@@ -103,6 +103,15 @@ Returns list of tags in the vault, sorted alphabetically.
 
 List of tags in the vault.
 
+#### Example
+
+```ts
+// gets all tags, then shows a suggester with those tags
+const tags = ntb.getTags();
+const selected = await ntb.suggester(tags);
+new Notice(selected);
+```
+
 #### Since
 
 1.35
