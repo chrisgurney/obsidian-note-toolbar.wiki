@@ -13,6 +13,7 @@ Even if you're not a developer, getting started with the API is easy:
 ## `ntb` API
 
 - **[Notes](#Notes)**
+    - [[ntb.append|Note-Toolbar-API#append]]
     - [[ntb.getProperty|Note-Toolbar-API#getproperty]]
     - [[ntb.setProperty|Note-Toolbar-API#setproperty]]
     - [[ntb.getSelection|Note-Toolbar-API#getselection]]
@@ -28,11 +29,13 @@ Even if you're not a developer, getting started with the API is easy:
     - [[ntb.menu|Note-Toolbar-API#menu]]
     - [[ntb.modal|Note-Toolbar-API#modal]]
     - [[ntb.prompt|Note-Toolbar-API#prompt]]
+    - [[ntb.sidebar|Note-Toolbar-API#sidebar]]
     - [[ntb.suggester|Note-Toolbar-API#suggester]]
     - [[ntb.toolbar|Note-Toolbar-API#toolbar]]
 - **[Utilities](#Utilities)**
     - [[ntb.app|Note-Toolbar-API#app]]
     - [[ntb.clipboard|Note-Toolbar-API#clipboard]]
+    - [[ntb.loadScript|Note-Toolbar-API#loadscript]]
     - [[ntb.o|Note-Toolbar-API#o]]
     - [[ntb.t|Note-Toolbar-API#t]]
 
@@ -46,6 +49,49 @@ Even if you're not a developer, getting started with the API is easy:
 ## Notes
 
 Functions for reading and manipulating notes in the vault.
+
+### append
+
+> **append**: (`content`, `options?`) => `Promise`\<`void`\>
+
+Appends the given content to the current file.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `content` | `string` | content to append |
+| `options?` | \{ `file?`: `TFile`; `linePrefix?`: `string`; `separator?`: `string`; \} | - |
+| `options.file?` | `TFile` | File to append to. Defaults to active file. |
+| `options.linePrefix?` | `string` | Text to prepend to each line of the content, such as `'> '` for a blockquote. |
+| `options.separator?` | `string` | Text to insert between the existing file content and the appended content. Defaults to `'\n\n'`. |
+
+#### Returns
+
+`Promise`\<`void`\>
+
+Nothing.
+
+#### Examples
+
+```ts
+// append text to the current note
+ntb.append('New text added to note.');
+```
+
+```ts
+// append text to the current note, add a divider, and quote it
+ntb.append('New text added to note.', { 
+  separator: '\n\n---\n', 
+  linePrefix: '> ' 
+} );
+```
+
+#### Since
+
+1.35
+
+***
 
 ### getProperty
 
@@ -75,9 +121,16 @@ const createdDate = ntb.getProperty('created');
 
 ### getSelection
 
-> **getSelection**: () => `string`
+> **getSelection**: (`options?`) => `string`
 
 Gets the currently selected text, or the word at the current cursor position, if nothing's selected.  Only works in markdown editing or reading modes.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `options?` | \{ `wordAtCursor?`: `boolean`; \} | - |
+| `options.wordAtCursor?` | `boolean` | Return the word at the cursor, if there's no selection. If set to `false`, text must be selected in order for a string to be returned. Default is `true`. **Since** 1.35 |
 
 #### Returns
 
@@ -516,6 +569,54 @@ new Notice(result);
 
 ***
 
+### sidebar
+
+> **sidebar**: (`content`, `options?`) => `Promise`\<`void`\>
+
+Opens a sidebar view with the given content.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `content` | `string` \| `TFile` | Text or file content to display. |
+| `options?` | \{ `reuse?`: `boolean`; `viewIcon?`: `string`; `viewTitle?`: `string`; \} | Optional display options. |
+| `options.reuse?` | `boolean` | Reuse an existing sidebar view instead of creating a new one. |
+| `options.viewIcon?` | `string` | Sets the icon for the sidebar view. Can only be set once. |
+| `options.viewTitle?` | `string` | Sets the title for the sidebar view. Can only be set once. |
+
+#### Returns
+
+`Promise`\<`void`\>
+
+Nothing.
+
+#### Examples
+
+```ts
+// show the selected file
+const file = await ntb.fileSuggester(
+  ntb.app.vault.getAllLoadedFiles(), { filesonly: true }
+);
+await ntb.sidebar(file);
+```
+
+```ts
+// show a web page
+await ntb.sidebar(new URL('https://obsidian.md'));
+```
+
+```ts
+// show a string, creating a new sidebar view each time
+await ntb.sidebar(`*It is now:*\n${new Date()}`, { reuse: false });
+```
+
+#### Since
+
+1.35
+
+***
+
 ### suggester
 
 > **suggester**: (`values?`, `keys?`, `options?`) => `Promise`\<`T` \| `null`\>
@@ -722,3 +823,59 @@ new Notice(ntb.t('api.msg.clipboard-copied'));
 
  - For usage, see the [i18next documentation](https://www.i18next.com/translation-function/essentials).
  - `en.json` and other translations in the [src/I18n folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/src/I18n).
+
+***
+
+### loadScript()
+
+> **loadScript**\<`T`\>(`path`): `Promise`\<`T`\>
+
+Loads a user script from the vault and returns its result.
+For example, use this to return functions for use in other scripts.
+
+#### Type Parameters
+
+| Type Parameter | Default type |
+| ------ | ------ |
+| `T` | `Record`\<`string`, `unknown`\> |
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `path` | `string` | The path to the script file. |
+
+#### Returns
+
+`Promise`\<`T`\>
+
+A promise resolving to the loaded script.
+
+#### Since
+
+1.35
+
+#### Examples
+
+```ts
+// library script: Scripts/NTB Library.js
+async function myFunction() {
+  await ntb.setProperty('SomeProperty', true);
+}
+
+function anotherFunction() {
+  console.log('Hello from anotherFunction');
+}
+
+return {
+  myFunction,
+  anotherFunction
+};
+```
+
+```ts
+// load a script and call its functions
+const lib = await ntb.loadScript('Scripts/NTB Library.js');
+await lib.myFunction();
+lib.anotherFunction();
+```
