@@ -3,7 +3,7 @@ Execute **JavaScript** with built-in support in Note Toolbar. (Consider using th
 - Note Toolbar's _Scripting_ option must be enabled in order to use this feature.
 
 > [!tip]
-> The [[Note Toolbar API]] documentation provides examples of how to access Note Toolbar's utility functions. Try also adding items from the [[Gallery]], then editing them, to see usage of JavaScript expressions. For even more, see the script files [in the JS Engine folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine).
+> The [[Note Toolbar API]] documentation provides examples of how to access Note Toolbar's utility functions. Try also adding items from the [[Gallery]], then editing them, to see usage of JavaScript expressions. For even more, see the script files [in the JS Engine folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/docs/examples/scripts/JsEngine).
 
 ## Use JavaScript expressions in any toolbar item
 

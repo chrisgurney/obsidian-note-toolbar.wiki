@@ -5,7 +5,7 @@
 
 ## Examples
 
-See the `examples` folder in this repo for [example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Dataview) that work with Note Toolbar.
+See the `examples` folder in this repo for [example scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/docs/examples/scripts/Dataview) that work with Note Toolbar.
 
 See also the [Example Vault for Dataview Queries ↗](https://github.com/s-blu/obsidian_dataview_example_vault) and the [Basic Dataview Query Builder ↗](https://s-blu.github.io/basic-dataview-query-builder/) thanks to @s-blu.
 

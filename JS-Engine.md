@@ -4,7 +4,7 @@ Use **JS Engine** to execute JavaScript with this item type.
 - Note Toolbar's _Scripting_ option must be enabled in order to use this feature.
 
 > [!tip]
-> Example scripts that work with Note Toolbar can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/JsEngine)
+> Example scripts that work with Note Toolbar can be found [in this folder ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/docs/examples/scripts/JsEngine)
 
 ## Use JavaScript expressions in any toolbar item
 

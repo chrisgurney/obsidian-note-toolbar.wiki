@@ -11,7 +11,7 @@ Review the markdown at the bottom of each example to see what each icon does. Al
 
 These are just ideas. Mix and match these to create a toolbar that's uniquely yours. [Share your own examples](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell) or see what the community has contributed, and help me make this even better.
 
-For example scripts, check out the [examples folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples).
+For example scripts, check out the [examples folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/docs/examples).
 
 > [!tip]
 > With Note Toolbar v1.14 or later, you can use the buttons below to easily add each toolbar directly to Obsidian. Alternately, copy the markdown shown, then add it as a new or existing toolbar, using the import button <img src="https://github.com/user-attachments/assets/05de8c9f-04ff-4ef3-b91d-5aa0e88213ce" width="24"/> in Note Toolbar's Settings.
@@ -42,7 +42,7 @@ Quickly navigate between daily notes.
 
 Add a bunch of note formatting commands. 
 
-🧩 Some items require [Dataview ↗](https://obsidian.md/plugins?id=dataview), [Templater ↗](https://obsidian.md/plugins?id=templater-obsidian), [JS Engine ↗](https://obsidian.md/plugins?id=js-engine), and scripts from the [examples folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts).
+🧩 Some items require [Dataview ↗](https://obsidian.md/plugins?id=dataview), [Templater ↗](https://obsidian.md/plugins?id=templater-obsidian), [JS Engine ↗](https://obsidian.md/plugins?id=js-engine), and scripts from the [examples folder](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/docs/examples/scripts).
 
 ![CleanShot 2024-12-26 at 10 36 00@2x](https://github.com/user-attachments/assets/48cd46e0-e412-4eee-b97f-b46ad4bdfda4)
 

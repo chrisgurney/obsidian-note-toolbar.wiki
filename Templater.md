@@ -4,7 +4,7 @@ Use **Templater** to insert templates, create new notes from specific templates,
 - Note Toolbar's _Scripting_ option must be enabled in order to use this feature.
 
 > [!tip]
-> See the `examples` folder in this repo for [user scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Scripts/Templater) and [templates ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/examples/Templates) that work with Note Toolbar.
+> See the `examples` folder in this repo for [user scripts ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/docs/examples/scripts/Templater) and [templates ↗](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/docs/examples/templates) that work with Note Toolbar.
 > See also [Zach Young's Templater Snippets ↗](https://zachyoung.dev/posts/templater-snippets/).
 
 ## Use Templater commands in toolbar item fields
