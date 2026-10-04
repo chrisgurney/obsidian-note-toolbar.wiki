@@ -580,8 +580,12 @@ Opens a sidebar view with the given content.
 | Parameter | Type | Description |
 | ------ | ------ | ------ |
 | `content` | `string` \| `TFile` | Text or file content to display. |
-| `options?` | \{ `reuse?`: `boolean`; `viewIcon?`: `string`; `viewTitle?`: `string`; \} | Optional display options. |
-| `options.reuse?` | `boolean` | Reuse an existing sidebar view instead of creating a new one. |
+| `options?` | \{ `active?`: `boolean`; `id?`: `string`; `reuse?`: `boolean`; `side?`: `"left"` \| `"right"`; `split?`: `boolean`; `viewIcon?`: `string`; `viewTitle?`: `string`; \} | Optional display options. |
+| `options.active?` | `boolean` | Activate the sidebar after opening or updating it. Defaults to `true`. |
+| `options.id?` | `string` | Uniquely identify the sidebar view for reuse. When set, only a sidebar with the same ID is reused. |
+| `options.reuse?` | `boolean` | Reuse an existing sidebar view instead of creating a new one. Ignored when `id` is set. |
+| `options.side?` | `"left"` \| `"right"` | Indicates which side to open the sidebar on. Default is `right`. |
+| `options.split?` | `boolean` | Indicates whether to create the sidebar in a new split. Default is `false`. |
 | `options.viewIcon?` | `string` | Sets the icon for the sidebar view. Can only be set once. |
 | `options.viewTitle?` | `string` | Sets the title for the sidebar view. Can only be set once. |
 
