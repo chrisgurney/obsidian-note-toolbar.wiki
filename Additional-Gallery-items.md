@@ -41,6 +41,8 @@ catch (e) {
 </code>
 </details>
 
+---
+
 ### Cut to clipboard
 
 > Cuts the selected text to the clipboard.
@@ -66,6 +68,8 @@ catch (e) {
 </code>
 </details>
 
+---
+
 ### Paste from clipboard
 
 > Pastes the text from the clipboard into your note.
@@ -90,6 +94,8 @@ catch (e) {
 ```
 </code>
 </details>
+
+---
 
 ### Copy link to block
 
@@ -121,6 +127,8 @@ else {
 </code>
 </details>
 
+---
+
 ### Copy note content
 
 > Copies the title and body of the note to the clipboard, ignoring frontmatter.
@@ -144,6 +152,8 @@ new Notice('Copied to clipboard');
 ```
 </code>
 </details>
+
+---
 
 ### Paste external embed
 
@@ -177,6 +187,8 @@ if (isAllowed(url)) ntb.setSelection(`![](${url})`);
 </code>
 </details>
 
+---
+
 ## Files
 
 Tools for working with files.
@@ -201,6 +213,8 @@ const content = await ntb.app.vault.read(file);
 await ntb.app.vault.modify(file, `${content}\n\n${text}`);
 ```
 
+---
+
 ### Open file in new tab
 
 > Opens the selected file in a new tab and switches to it.
@@ -224,6 +238,8 @@ if (file) {
 ```
 </code>
 </details>
+
+---
 
 ### Display file list
 
@@ -269,6 +285,8 @@ function FileList(input) {
 FileList(input);
 ```
 
+---
+
 ## Note Toolbar
 
 ### Backup Note Toolbar data
@@ -293,6 +311,8 @@ ntb.app.vault.adapter.read(src).then(data => {
 ```
 </code>
 </details>
+
+---
 
 ### Export all toolbars to callouts
 
