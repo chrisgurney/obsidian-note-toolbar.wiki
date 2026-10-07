@@ -94,7 +94,7 @@ Add your own styles to [[Note Toolbar Callouts]] with CSS snippets:
 - To style specific items, see [[Developer IDs]].
 - To style menus, Obsidian's native menus option must be _disabled_: **Settings → Appearance → Native Menus**
 - Consider creating classes that you can apply to more than one toolbar with common styling. However, if you want all your buttons across toolbars to look similar, for example, just override the default button styling.
-- Refer to [`styles.css`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/styles.css), particularly the `body` section, for the core set of variables that can be easily overridden.
+- Refer to [`body.css`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Styles/body.css), particularly the `body` section, for the core set of variables that can be easily overridden.
 
 ### Styling the active file item
 
