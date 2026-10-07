@@ -7,7 +7,7 @@ Toolbars can also be shown in [non-markdown files](#Non-markdown-files) such as 
 > [!note]
 > Positioning items _within_ a toolbar (e.g., left/right/center) are done when [[styling toolbars]].
 
-Adjust the Position via the toolbar's settings, or by right-clicking on a toolbar (long press on mobile):
+Adjust the Position via the toolbar's settings, or by right-clicking on a toolbar (long press on mobile).
 
 ## Top navigation
 
