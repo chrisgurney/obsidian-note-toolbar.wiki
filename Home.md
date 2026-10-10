@@ -61,7 +61,7 @@ The [[Note Toolbar CLI]] provides command-line access to create toolbars and ite
 
 ## AI and Note Toolbar
 
-**Note Toolbar has no built-in AI integrations, and there are no plans to add them.** However, you can use external AI tools to build custom workflows, write scripts, and configure toolbars. Learn how to use [[AI Tools and Note Toolbar]] with the plugin, and read about [[Privacy and AI]] and data handling.
+**Note Toolbar has no built-in AI integrations, and there are no plans to add them.** However, you can use external AI tools to build custom workflows, write scripts, and configure toolbars. Learn how to use [[AI Tools and Note Toolbar]] together, and read about [[Privacy and AI]] and data handling.
 
 # Support 🛟
 
