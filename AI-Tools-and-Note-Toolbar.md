@@ -1,8 +1,8 @@
 External AI tools can help you get more out of Note Toolbar, whether you want to build custom workflows, write scripts, or configure toolbars.
 
-Note Toolbar does _not_ include native AI integrations. The approaches described here use external tools and optional resources.
-
-For details about data handling and the use of AI during development, see [[Privacy and AI]].
+> [!note]
+> Note Toolbar does _not_ include native AI integrations. The approaches described here use external tools and optional resources. 
+> For details about data handling and the use of AI during development, see [[Privacy and AI]].
 
 ## Use AI in your workflows
 
