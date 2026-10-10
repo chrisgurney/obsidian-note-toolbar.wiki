@@ -6,7 +6,7 @@ For details about data handling and the use of AI during development, see [[Priv
 
 ## Use AI in your workflows
 
-You can build toolbar items that send instructions and selected content from your vault to an external AI service, then display the response in Obsidian.
+Build toolbar items that send instructions and selected content from your vault to an external AI service, then display the response in Obsidian.
 
 For example, you could create a toolbar item to:
 
@@ -15,31 +15,27 @@ For example, you could create a toolbar item to:
 - Extract action items from meeting notes.
 - Generate ideas or questions based on your notes.
 
-These workflows require you to configure the connection to an AI service and decide what information to send.
+These workflows require you to configure the connection to an AI service, and decide what information to send.
 
-**Example:** [Integrating AI with Note Toolbar](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/627).
+**Example:** [Gemini + Note Toolbar](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/627).
 
 ## Use AI to learn and configure Note Toolbar
 
-Compatible AI tools can also help you understand Note Toolbar, write scripts, and manage toolbar configurations. The resources below provide instructions and tools to help them do that more effectively.
+Compatible AI tools can also help you understand Note Toolbar, write scripts, and manage toolbar configurations.
 
 ### Skills
 
-[Browse Note Toolbar skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills)
+Use [Note Toolbar Skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills) as sets of instructions to help compatible AI tools perform specific tasks. Note Toolbar's skills provide guidance on using its API, writing scripts, configuring toolbars, and more.
 
-Skills are sets of instructions that help compatible AI tools perform specific tasks. Note Toolbar's skills provide guidance on using its API, writing scripts, and configuring toolbars.
+To get started: Follow the instructions on the [Note Toolbar Skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills) page.
 
-Use a relevant skill when asking an AI tool for help with a Note Toolbar task. The instructions give it plugin-specific context that it might not otherwise know.
+### Note Toolbar CLI (command-line interface)
 
-### CLI (command-line interface)
+The [[Note Toolbar CLI]] lets you configure Note Toolbar using commands rather than through Obsidian's user interface.
 
-[Read the Note Toolbar CLI guide](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-CLI)
+It is designed to let compatible tools, including AI coding assistants such as [Codex ↗](https://chatgpt.com/codex/) to inspect and modify toolbar configurations.
 
-The CLI lets you manage Note Toolbar configurations using commands rather than the plugin's graphical interface.
-
-It is designed to let compatible tools, including AI coding assistants such as Codex, inspect and modify toolbar configurations through supported commands.
-
-For AI-assisted configuration, use the CLI alongside the relevant Note Toolbar skill. Review proposed changes before relying on them, especially if they affect existing toolbars.
+To get started: Read about the [[Note Toolbar CLI]] and add the [Note Toolbar Skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills).
 
 ## Which approach should I use?
 
