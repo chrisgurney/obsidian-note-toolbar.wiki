@@ -41,7 +41,7 @@ Install from [Community Plugins ↗](https://obsidian.md/plugins?id=note-toolbar
 - [[Commands]]
 - [[Accessibility]]
 
-# Gallery
+## Gallery
 
 The **[[Note Toolbar Gallery|Gallery]]** is a curated list of 130+ items that can be added to your toolbars _in just one (or two) clicks_. The gallery includes pre-made items that use Obsidian's commands, but also plenty of helpful tools that Obsidian does not provide out of the box.
 
@@ -51,15 +51,15 @@ Link to the previous examples page: [[Examples]]
 
 See the [Show and Tell](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/categories/show-and-tell) discussion for examples of toolbars in practice.
 
-# Note Toolbar CLI
-
-The [[Note Toolbar CLI]] provides command-line access to create toolbars and items, using Obsidian's CLI. This lets you control Note Toolbar from your terminal for scripting, automation, and integration with external tools. [[Learn more.|Note Toolbar CLI]]
-
-# Note Toolbar API
+## Note Toolbar API
 
 The [[Note Toolbar API]] provides basic toolbar access, and the ability to show UI (e.g., suggesters, prompts, and modals). This enables Dataview, JavaScript, or Templater scripts to ask for information, or to show helpful text. [[Learn more.|Note Toolbar API]]
 
-# AI and Note Toolbar
+## Note Toolbar CLI
+
+The [[Note Toolbar CLI]] provides command-line access to create toolbars and items, using Obsidian's CLI. This lets you control Note Toolbar from your terminal for scripting, automation, and integration with external tools. [[Learn more.|Note Toolbar CLI]]
+
+## AI and Note Toolbar
 
 Note Toolbar has no built-in AI integrations, and there are no plans to add them. However, you can use external AI tools to build custom workflows, write scripts, and configure toolbars. Learn how to use [[AI Tools and Note Toolbar]] with the plugin, and read about [[Privacy and AI]] and data handling.
 
