@@ -20,3 +20,6 @@ I use large language models (LLMs) during development to help explore solutions,
 
 This is a development practice, not a feature of the plugin. Note Toolbar does not require AI to run, and it does not automatically send your vault content to an AI provider as part of an AI integration.
 
+---
+
+### Read next: [[AI Tools and Note Toolbar]]
