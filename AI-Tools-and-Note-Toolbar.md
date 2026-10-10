@@ -27,7 +27,7 @@ Compatible AI tools can also help you understand Note Toolbar, write scripts, an
 
 Use [Note Toolbar Skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills) as sets of instructions to help compatible AI tools perform specific tasks. Note Toolbar's skills provide guidance on using its API, writing scripts, configuring toolbars, and more.
 
-To get started: Follow the instructions on the [Note Toolbar Skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills) page.
+**To get started:** Follow the instructions on the [Note Toolbar Skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills) page.
 
 ### Note Toolbar CLI (command-line interface)
 
@@ -35,7 +35,7 @@ The [[Note Toolbar CLI]] lets you configure Note Toolbar using commands rather t
 
 It is designed to let compatible tools, including AI coding assistants such as [Codex ↗](https://chatgpt.com/codex/) to inspect and modify toolbar configurations.
 
-To get started: Read about the [[Note Toolbar CLI]] and add the [Note Toolbar Skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills).
+**To get started:** Read about the [[Note Toolbar CLI]] and add the [Note Toolbar Skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills).
 
 ## Which approach should I use?
 
