@@ -59,7 +59,7 @@ The [[Note Toolbar CLI]] provides command-line access to create toolbars and ite
 
 The [[Note Toolbar API]] provides basic toolbar access, and the ability to show UI (e.g., suggesters, prompts, and modals). This enables Dataview, JavaScript, or Templater scripts to ask for information, or to show helpful text. [[Learn more.|Note Toolbar API]]
 
-## AI and Note Toolbar
+# AI and Note Toolbar
 
 Note Toolbar has no built-in AI integrations, and there are no plans to add them. However, you can use external AI tools to build custom workflows, write scripts, and configure toolbars. Learn how to use [[AI Tools and Note Toolbar]] with the plugin, and read about [[Privacy and AI]] and data handling.
 
