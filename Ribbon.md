@@ -77,4 +77,4 @@ To set Note Toolbar as the ribbon button itself:
 
 ---
 
-### Read next: [[Navigation bars]] 📱
+### Read next: [[Navigation bars]] 📱 or [[Toolbars within the app]]
