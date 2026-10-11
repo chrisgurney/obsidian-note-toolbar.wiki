@@ -3,6 +3,7 @@
 - the [Editor menu](#Editor-menu)
 - the [File menu](#File-menu)
 - the [New tab view](#New-tab-view)
+- the [Ribbon](#Ribbon)
 - [when text is selected](#Selected-text)
 - the [Web viewer](#Web-viewer)
 
@@ -53,7 +54,7 @@ After selecting a toolbar, enable the **Replace view with toolbar** setting to c
 - Look for the _New tab view (Launchpad)_ in the Style Settings plugin to customize color, columns, sizing, and more.
 - Under the toolbar's styles, only the `border` style works, putting a border around all of the buttons.
 
-## Ribbon 📱
+## Ribbon
 
 [Documentation has been moved here.](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Ribbon#ribbon-button-)
 
