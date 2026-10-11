@@ -128,4 +128,4 @@ Notes:
 
 ---
 
-### Read next: [[Ribbon]] or [[Toolbars within the app]]
+### Read next: [[Ribbon]], [[Navigation bars]], or [[Toolbars within the app]]
