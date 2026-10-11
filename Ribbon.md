@@ -51,7 +51,7 @@ On phones, Note Toolbar can be accessed from Obsidian's **Ribbon button** on the
 
 Ribbon access works slightly differently in `1.34+`:
 
-| Option | Do this instead... |
+| Previous setting | Do this instead... |
 | ------ | ----- |
 | _Show current toolbar_ | Add item with command `Quick tools (for current toolbar)` |
 | _Show selected toolbar_ | Open the toolbar's settings and toggle `Add to ribbon` |
