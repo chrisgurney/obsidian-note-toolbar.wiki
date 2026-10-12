@@ -37,8 +37,8 @@ It is designed to let compatible tools, including AI coding assistants such as [
 
 **To get started:** Read about the [[Note Toolbar CLI]] and add the [Note Toolbar Skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills).
 
-## Which approach should I use?
+## Which approach should you use?
 
-- **I want AI to work with my notes:** Start with the [AI integration example](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/627).
-- **I want help writing a script:** Start with the [Note Toolbar skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills).
-- **I want AI to create or modify toolbar configurations:** Read about the [[Note Toolbar CLI]] and add the [Note Toolbar skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills).
+- **Use AI to work with your notes:** Start with the [AI integration example](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/627).
+- **Help creating a toolbar, or with writing a script:** Start with [Note Toolbar skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills).
+- **Create or modify toolbar configuration:** Read about the [[Note Toolbar CLI]] and add the [Note Toolbar skills](https://github.com/chrisgurney/obsidian-note-toolbar/tree/master/skills).
