@@ -98,7 +98,7 @@ Add your own styles to [[Note Toolbar Callouts]] with CSS snippets:
 
 ### Styling the active file item
 
-File items are given a `data-active-file` attribute, if the file you're currently viewing matches the item's filename. This allows you to optionally style a button as if it was a tab. If you'd prefer a different style from the `tab file item` default style, create a CSS snippet such as the following:
+File and URI items are given a `data-active-file` attribute, if the file you're currently viewing matches the item's filename. This allows you to optionally style a button as if it was a tab. If you'd prefer a different style from the `active file` default style, create a CSS snippet such as the following:
 
 ```css
 .callout[data-callout="note-toolbar"] {
