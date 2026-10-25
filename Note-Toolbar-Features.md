@@ -4,7 +4,7 @@ Note Toolbar adds customizable toolbars to notes and other parts of Obsidian. Us
 
 ## Where toolbars can appear
 
-Each toolbar has a **Position**, set separately for desktop and mobile. Internal ids (shown as `id: …`) are the values used in settings data, the API, and the CLI. Most readers can ignore them.
+Each toolbar has a **Position**, set separately for desktop and mobile. See [[Positioning]]. Internal ids (shown as `id: …`) are the values used in settings data, the API, and the CLI. Most readers can ignore them.
 
 | Position | Behavior |
 | --- | --- |
@@ -12,10 +12,10 @@ Each toolbar has a **Position**, set separately for desktop and mobile. Internal
 | Top (fixed) (id: `top`) | Fixed to the top of the editor, above the note title, regardless of scroll. |
 | Below Properties (id: `props`) | Below the note's Properties. Not shown in Source mode; in non-Markdown files it falls back to the top. Can be made sticky on scroll with the `sticky` style. |
 | Bottom (id: `bottom`) | Fixed to the bottom of the editor window. |
-| Floating button (ids: `fabl`/`fabr`) | A floating button in the lower-left or lower-right corner; opens a menu of the toolbar's items. An optional **default item** executes on tap; right-click / long-press opens the full menu. |
+| Floating button (ids: `fabl` / `fabr`) | A floating button in the lower-left or lower-right corner; opens a menu of the toolbar's items. An optional **default item** executes on tap; right-click / long-press opens the full menu. |
 | Hidden (id: `hidden`) | Not rendered in the editor for that platform (the toolbar can still be surfaced elsewhere: ribbon, menus, commands). |
 
-Toolbars also surface in other parts of the app, configured under **Toolbars within the app**:
+Toolbars also surface in other parts of the app, configured under [[Toolbars within the app]]:
 
 - **Ribbon** (v1.34+, desktop and mobile): access individual toolbars and toolbar items.
 - **Navigation bar** on phones, including a Note Toolbar button for switching toolbars.
@@ -28,7 +28,7 @@ Toolbars also surface in other parts of the app, configured under **Toolbars wit
 
 ## Item types
 
-Every item has an icon (from Obsidian's icon set / Lucide), an optional label and tooltip (both support variables and expressions), per-platform visibility (icon/label shown or hidden on desktop vs mobile), and Reading/Editing mode visibility. Items can be given their own Obsidian command (and therefore a hotkey), copied/moved between toolbars, shared, or copied as callout items.
+Every item has an icon (from Obsidian's icon set / Lucide), an optional label and tooltip (both support variables and expressions), per-platform visibility (icon/label shown or hidden on desktop vs mobile), and Reading/Editing mode visibility. Items can be given their own Obsidian command (and therefore a hotkey), copied/moved between toolbars, shared, or copied as callout items. See [[Item types]] for details.
 
 | Type | What it does | Requirements |
 | --- | --- | --- |
@@ -48,7 +48,7 @@ Three further type values appear in stored data but are NOT user-creatable: `fol
 
 ## Which toolbar shows: display rules
 
-Resolved in this order:
+Resolved in this order (see [[Defining where to show toolbars]]):
 
 1. **Property**: the `notetoolbar` note property (name configurable) names the toolbar for that note; the value `none` shows no toolbar. A property always overrides rules. The **Swap toolbar** context action and the `Use toolbar` command set this property.
 2. **Rules** (v1.35+; replaced Folder Mappings from v1.34 and earlier, which are converted automatically on upgrade): an ordered list; the first matching rule wins. Each rule has one or more conditions on: editor mode (editing/reading), file name (contains / starts with / ends with / is …), file type, folder path (`/` = vault root, `*` = all files), platform (desktop / mobile / phone / tablet), tags, and any note property (exists / is empty / contains …). A rule can also specify **No toolbar**.
@@ -58,13 +58,13 @@ Toolbars can be enabled for non-Markdown **file types**: audio, Bases, canvas, i
 
 ## Styling
 
-Per-toolbar styles, with a Defaults set and a Mobile override set: `active file` (item styled like a tab when its file is open), `auto-hide` (hover-reveal on desktop, slide-away on phones), `border`, `button`, alignment (`left align items`, `center items`, `right align items`, `space between items`, `space items evenly`), `content width`, `editor width`, `don't wrap items` (single-line, scrollable), `glass`, `hide in inactive views`, `sticky`. Mobile overrides can negate defaults: `no border`, `no auto-hide`, `no active file`, `not sticky`. Deeper customization is available via the Style Settings plugin and CSS snippets (custom classes per toolbar/item).
+Per-toolbar styles, with a Defaults set and a Mobile override set: `active file` (item styled like a tab when its file is open), `auto-hide` (hover-reveal on desktop, slide-away on phones), `border`, `button`, alignment (`left align items`, `center items`, `right align items`, `space between items`, `space items evenly`), `content width`, `editor width`, `don't wrap items` (single-line, scrollable), `glass`, `hide in inactive views`, `sticky`. Mobile overrides can negate defaults: `no border`, `no auto-hide`, `no active file`, `not sticky`. Deeper customization is available via the Style Settings plugin and CSS snippets (custom classes per toolbar/item). See [[Styling-toolbars]] for details.
 
 **Glass style**: On desktop, applies a Liquid Glass type look-and-feel to toolbars in the `Top (fixed)` and `Floating button` positions. On mobile, to *all* positions.
 
 ## The Gallery
 
-A built-in catalog of ready-made items (137 items in v1.35), organized into categories such as formatting and daily-note navigation. Items can be added to a toolbar individually; categories marked `addAsToolbar` can be added as a whole toolbar in one click/tap. Some Gallery items require another plugin (e.g. Daily Notes core plugin, Periodic Notes, Workspaces, Templater). Note Toolbar does not install or enable plugins for the user. A separate list of additional, externally hosted Gallery items exists in the documentation.
+The [[Gallery]] is a built-in catalog of ready-made items (137 items in v1.35), organized into categories such as formatting and daily-note navigation. Items can be added to a toolbar individually; categories marked `addAsToolbar` can be added as a whole toolbar in one click/tap. Some Gallery items require another plugin (e.g. Daily Notes core plugin, Periodic Notes, Workspaces, Templater). Note Toolbar does not install or enable plugins for the user. A separate list is on the [[Additional Gallery items]] page.
 
 ## Note Toolbar Callouts
 
@@ -81,7 +81,7 @@ Toolbars can be defined inside a note as a special callout containing links and 
 
 ## Built-in commands
 
-Note Toolbar adds Obsidian commands including: Create toolbar; Use toolbar; Open display rules (v1.35+); Focus (keyboard focus into the toolbar, arrow-key navigation); Focus in text toolbar; Quick tools / Quick tools (for current toolbar) / Quick toolbars; Toggle, Fold, Hide, and Show Properties; Toggle Base toolbars; Copy callout item for command; Copy URI for command; Lock/Unlock Note Toolbar Callouts; Open Gallery; Open Help; Plugin settings; Toolbar settings. Users can additionally generate a command for any individual toolbar (opens it as a menu, toolbar, or Quick Tools window) or any individual item.
+Note Toolbar adds Obsidian commands including (see [[Commands]] for the full list): Create toolbar; Use toolbar; Open display rules (v1.35+); Focus (keyboard focus into the toolbar, arrow-key navigation); Focus in text toolbar; Quick tools / Quick tools (for current toolbar) / Quick toolbars; Toggle, Fold, Hide, and Show Properties; Toggle Base toolbars; Copy callout item for command; Copy URI for command; Lock/Unlock Note Toolbar Callouts; Open Gallery; Open Help; Plugin settings; Toolbar settings. Users can additionally generate a command for any individual toolbar (opens it as a menu, toolbar, or Quick Tools window) or any individual item.
 
 ## Sharing and portability
 
