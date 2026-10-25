@@ -35,7 +35,7 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
   - [Open Gallery](#open-gallery)
   - [Open plugin settings](#Plugin-settings)
   - [Open toolbar settings](#Toolbar-settings)
-  - [Open toolbar rules](#Open-rules)
+  - [Open display rules](#Open-display-rules)
 
 ## Create a toolbar
 
