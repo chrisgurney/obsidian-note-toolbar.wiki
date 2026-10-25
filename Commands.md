@@ -10,24 +10,32 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 
 ## Available commands
 
-- [Create toolbar](#create-a-toolbar)
-- [Use toolbar](#use-toolbar)
-- [Use specific items, or open specific toolbars](#Commands-for-items-and-toolbars)
-- [Set keyboard focus in the toolbar](#Focus)
-- [Set keyboard focus in the text toolbars](#Focus-in-text-toolbar)
-- [Search and use all of your items](#Quick-tools)
-- [Search and use items in the current toolbar](#Quick-tools-for-current-toolbar)
-- [Search your toolbars](#Quick-toolbars)
-- [Copy callout item for command](#Copy-callout-item-for-command)
-- [Copy URI for command](#Copy-URI-for-command)
-- [Lock/Unlock Note Toolbar Callouts (to prevent editing)](#Lockunlock-Note-Toolbar-Callouts)
-- [Show/Hide note Properties](#Toggle-properties)
-- [Show/Hide Base toolbars](#Toggle-Base-toolbars)
-- [Open Help](#open-help)
-- [Open Gallery](#open-gallery)
-- [Open plugin settings](#Plugin-settings)
-- [Open toolbar settings](#Toolbar-settings)
-- [Open toolbar rules](#Open-rules)
+- Create a toolbar
+  - [Create toolbar](#create-a-toolbar)
+  - [Use toolbar](#use-toolbar)
+- Commands for items and toolbars
+  - [Use specific items, or open specific toolbars](#Commands-for-items-and-toolbars)
+= Keyboard accessibility
+  - [Set keyboard focus in the toolbar](#Focus)
+  - [Set keyboard focus in the text toolbars](#Focus-in-text-toolbar)
+- Quick tools and toolbar access
+  - [Search and use all of your items](#Quick-tools)
+  - [Search and use items in the current toolbar](#Quick-tools-for-current-toolbar)
+  - [Search your toolbars](#Quick-toolbars)
+- Note Toolbar Callout helpers
+  - [Copy callout item for command](#Copy-callout-item-for-command)
+  - [Copy URI for command](#Copy-URI-for-command)
+  - [Lock/Unlock Note Toolbar Callouts (to prevent editing)](#Lockunlock-Note-Toolbar-Callouts)
+- Properties helpers
+  - [Show/Hide note Properties](#Toggle-properties)
+- Other helpers
+  - [Show/Hide Base toolbars](#Toggle-Base-toolbars)
+- Help + Settings
+  - [Open Help](#open-help)
+  - [Open Gallery](#open-gallery)
+  - [Open plugin settings](#Plugin-settings)
+  - [Open toolbar settings](#Toolbar-settings)
+  - [Open toolbar rules](#Open-rules)
 
 ## Create a toolbar
 
