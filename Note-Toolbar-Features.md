@@ -8,12 +8,12 @@ Each toolbar has a **Position**, set separately for desktop and mobile. Internal
 
 | Position | Behavior |
 | --- | --- |
-| Top navigation (id: `tabbar`, v1.26+) | A toolbar button at the top of the editor, next to the Reading/Preview and File menu buttons. |
-| Top (fixed) (id: `top`) | Fixed to the top of the editor, above the note title, regardless of scroll. |
-| Below Properties (id: `props`) | Below the note's Properties. Not shown in Source mode; in non-Markdown files it falls back to the top. Can be made sticky on scroll with the `sticky` style. |
-| Bottom (id: `bottom`) | Fixed to the bottom of the editor window. |
-| Floating button (ids: `fabl` / `fabr`) | A floating button in the lower-left or lower-right corner; opens a menu of the toolbar's items. An optional **default item** executes on tap; right-click / long-press opens the full menu. |
-| Hidden (id: `hidden`) | Not rendered in the editor for that platform (the toolbar can still be surfaced elsewhere: ribbon, menus, commands). |
+| Top navigation<br/>(id: `tabbar`, v1.26+) | A toolbar button at the top of the editor, next to the Reading/Preview and File menu buttons. |
+| Top (fixed)<br/>(id: `top`) | Fixed to the top of the editor, above the note title, regardless of scroll. |
+| Below Properties<br/>(id: `props`) | Below the note's Properties. Not shown in Source mode; in non-Markdown files it falls back to the top. Can be made sticky on scroll with the `sticky` style. |
+| Bottom<br/>(id: `bottom`) | Fixed to the bottom of the editor window. |
+| Floating button<br/>(ids: `fabl`/`fabr`) | A floating button in the lower-left or lower-right corner; opens a menu of the toolbar's items. An optional **default item** executes on tap; right-click / long-press opens the full menu. |
+| Hidden<br/>(id: `hidden`) | Not rendered in the editor for that platform (the toolbar can still be surfaced elsewhere: ribbon, menus, commands). |
 
 Toolbars also surface in other parts of the app, configured under **Toolbars within the app**:
 
