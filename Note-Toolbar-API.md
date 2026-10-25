@@ -56,6 +56,8 @@ Functions for reading and manipulating notes in the vault.
 
 Appends the given content to the current file.
 
+Error behavior: throws with no active file, or if the file is not markdown. Await it (or catch it).
+
 #### Parameters
 
 | Parameter | Type | Description |
@@ -177,6 +179,8 @@ new Notice(selected);
 
 Sets the given property's value in the active note. Set the property to `null` to remove it.
 
+Error behavior: does not throw. With no active note, it reports the error and returns.
+
 #### Parameters
 
 | Parameter | Type | Description |
@@ -206,6 +210,8 @@ await ntb.setProperty('Delete Me', null);
 > **setSelection**: (`replacement`) => `void`
 
 Replaces the selection, the word at the cursor, or inserts at the cursor if neither exists.
+
+Error behavior: throws synchronously with no active editor.
 
 #### Parameters
 
@@ -577,6 +583,8 @@ new Notice(result);
 
 Opens a sidebar view with the given content.
 
+Error behavior: throws with no content, no sidebar leaf, or `append` with file content. Await it (or catch it).
+
 #### Parameters
 
 | Parameter | Type | Description |
@@ -788,6 +796,42 @@ The clipboard value or `null`.
 #### Deprecated
 
 Since 1.33. Use `await activeWindow.navigator.clipboard.readText()` instead.
+
+***
+
+### exportSettings
+
+> **exportSettings**: (`filename?`) => `Promise`\<`string`\>
+
+Copies the plugin's settings file (`data.json`), exactly as it is stored, into the vault.
+The current settings are not saved first, so the copy captures the stored file as-is.
+
+#### Parameters
+
+| Parameter | Type | Description |
+| ------ | ------ | ------ |
+| `filename?` | `string` | Optional file name, or vault-relative path, for the copy. A name without a folder is placed in the `Note Toolbar Backups` folder, and `.json` is added if no extension is provided. If omitted, a timestamped name in the `Note Toolbar Backups` folder is used. An existing file is never overwritten: a number is appended to the name instead. |
+
+#### Returns
+
+`Promise`\<`string`\>
+
+The vault path of the backup copy.
+
+#### Examples
+
+```ts
+const backupPath = await ntb.exportSettings();
+```
+
+```ts
+const name = await ntb.prompt({ label: 'Note Toolbar backup filename' });
+if (name) await ntb.exportSettings(name);
+```
+
+#### Since
+
+1.36
 
 ***
 
