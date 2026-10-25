@@ -86,6 +86,7 @@ Adds a small vertical line between toolbar items. This allows you to visually gr
 Push apart groups of items, to the edges of the editor. This allows you to place groups of items on the left side, and on the right side of the editor, for example.
 
 - For toolbars in the `Bottom` position, you may also need to add the `editor width` style.
+- Spreaders are displayed as separators within menus.
 - Add it to a [Note Toolbar Callout](https://github.com/chrisgurney/obsidian-note-toolbar/wiki/Note-Toolbar-Callouts) using a data element on its own line: `> - <data data-spread/>`
 
 ### Break `⮐`
