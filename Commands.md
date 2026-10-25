@@ -23,6 +23,8 @@ Note Toolbar includes a few helpful commands, accessible via Obsidian's command 
 - [Lock/Unlock Note Toolbar Callouts (to prevent editing)](#Lockunlock-Note-Toolbar-Callouts)
 - [Show/Hide note Properties](#Toggle-properties)
 - [Show/Hide Base toolbars](#Toggle-Base-toolbars)
+- [Open Help](#open-help)
+- [Open Gallery](#open-gallery)
 - [Open plugin settings](#Plugin-settings)
 - [Open toolbar settings](#Toolbar-settings)
 - [Open toolbar rules](#Open-rules)
@@ -183,7 +185,15 @@ Show/Hide the toolbar above Bases, including embedded Bases.
 
 <img src="https://raw.githubusercontent.com/chrisgurney/obsidian-note-toolbar/master/docs/images/demo_toggle_base_tbar.gif" width="600"/>
 
-## Settings access
+## Help + Settings
+
+### `Open Help`
+
+Opens Note Toolbar's help view.
+
+### `Open Gallery`
+
+Opens Note Toolbar's [[Gallery]].
 
 ### `Plugin settings`
 
