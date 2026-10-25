@@ -4,7 +4,7 @@ Note Toolbar adds customizable toolbars to notes and other parts of Obsidian. Us
 
 ## Where toolbars can appear
 
-Each toolbar has a **Position**, set separately for desktop and mobile. See [[Positioning]]. Internal ids (shown as `id: …`) are the values used in settings data, the API, and the CLI. Most readers can ignore them.
+Each toolbar has a **Position**, set separately for desktop and mobile. See [[Positioning toolbars]]. Internal ids (shown as `id: …`) are the values used in settings data, the API, and the CLI. Most readers can ignore them.
 
 | Position | Behavior |
 | --- | --- |
