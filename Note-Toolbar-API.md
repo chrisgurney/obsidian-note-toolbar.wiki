@@ -4,7 +4,7 @@ _I would appreciate your feedback, which you can leave in [the discussions](http
 
 ## Getting started
 
-Even if you are not a developer, getting started with the API is easy:
+Even if you're not a developer, getting started with the API is easy:
 
 1. Create a new toolbar item with a **JavaScript type**.
 2. **Select function... → Evaluate JavaScript**.

@@ -13,11 +13,12 @@ In Note Toolbar's settings, enable **Other → Debugging**. Once enabled:
 
 **On mobile:**
 
-- To see debugging messages on mobile, use the [vConsole plugin ↗](https://github.com/zhouhua/obsidian-vconsole).
+- Note Toolbar `1.36` or later: Errors and warnings are shown in a **Note Toolbar errors** sidebar. When Debugging is enabled, debug messages appear there too.
+- Note Toolbar `1.35` or earlier: To see debugging messages on mobile, use the [vConsole plugin ↗](https://github.com/zhouhua/obsidian-vconsole).
 
 ## 2. Take a screenshot or video
 
-Reproduce your issue. When you take a screenshot or video, make sure to include the developer console. A video is always more helpful.
+Reproduce your issue. When you take a screenshot or video, make sure to include the developer console on desktop, or use the export button in the **Note Toolbar errors** sidebar on mobile (Note Toolbar `1.36` or later). A video is always more helpful.
 
 ## 3. Log your issue
 
@@ -25,4 +26,4 @@ If you haven't already done so, please log your issue [on GitHub ↗](https://gi
 
 ## When finished debugging
 
-Close the Developer Tools window. Optionally turn off **Other → Debugging**.
+Close the Developer Tools window on desktop, or close the **Note Toolbar errors** sidebar on mobile. Optionally turn off **Other → Debugging**.
