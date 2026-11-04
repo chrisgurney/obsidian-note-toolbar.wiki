@@ -6,7 +6,7 @@ For toolbars: Right-click (or long-press on mobile) on a toolbar to see the **Co
 
 <img src="https://github.com/user-attachments/assets/87a0cfd7-1af6-4ce4-a93e-b3fa075b431b" width="700"/>
 
-For items: Edit an item and use the **More actions (...) → Copy as callout** option. Copy the text and paste it into a Note Toolbar Callout (it won't work on its own).
+For items: Edit an item and use **More actions (...) → Copy / Share... → Copy as callout tab**. Copy the text and paste it into a Note Toolbar Callout (it won't work on its own).
 
 ## What's supported
 
