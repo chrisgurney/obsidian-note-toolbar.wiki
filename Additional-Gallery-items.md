@@ -1,8 +1,5 @@
 This page provides more examples of items to add to your toolbars that make use of the clipboard, and reading/writing files within your vault. Review the scripts before adding these items to a toolbar.
 
-> [!important]
-> If you're viewing this page within Obsidian's web viewer, the **Add this item** button will not work. Right-click on the page and select _Open in default browser_.
-
 ## Instructions
 
 For each item you would like to add, use the **Add this item** button, or: 
@@ -10,6 +7,9 @@ For each item you would like to add, use the **Add this item** button, or:
 1. Create a **JavaScript** type item (unless otherwise noted)
 2. Select **Evaluate JavaScript**
 3. Copy/Paste the script, shown under each item below
+
+> [!important]
+> If you're viewing this page within Obsidian's web viewer, the **Add this item** button will not work. Right-click on the page and select _Open in default browser_.
 
 ---
 
