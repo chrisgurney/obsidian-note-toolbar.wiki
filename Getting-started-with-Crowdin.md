@@ -41,12 +41,8 @@ These rules are specific to this plugin. They come from the glossary and the con
 - **Product and plugin names stay in English.** Note Toolbar, Obsidian, Dataview, Templater, JsEngine, and the other plugin names are never translated.
 - **Obsidian feature names follow Obsidian.** Where the glossary says to follow Obsidian's naming, use Obsidian's own term for your language, from [Obsidian's term dictionary ↗](https://github.com/obsidianmd/obsidian-translations/blob/master/terms.txt). That covers Properties, Bases, Daily Notes, and the Copy, Cut, Paste, Undo, and Redo commands.
 - **Register:** German uses the formal "Sie", matching the existing translations. Japanese uses polite forms. Other languages follow their existing translations.
-- **Keep labels short.** Buttons and menu items have little room. If a translation is much longer than the English, prefer a shorter wording over a literal one.
-
-<!-- Screenshot: a toolbar in a note, showing buttons and menu items with little room. -->
-- **Non-breaking spaces:** some strings contain `\u00A0`, a non-breaking space that holds two words together (product names, button labels, and the [[callout-syntax|Note Toolbar Callouts]] example). Keep it in the same place in the translation.
-
-<!-- Screenshot: a callout in a note, showing the callout-syntax example. -->
+- **Keep labels short.** Buttons and menu items have little room. If a translation is much longer than the English, prefer a shorter wording over a literal one. <!-- Screenshot: a toolbar in a note, showing buttons and menu items with little room. -->
+- **Non-breaking spaces:** some strings contain `\u00A0`, a non-breaking space that holds two words together (product names, button labels, and the [[callout-syntax|Note Toolbar Callouts]] example). Keep it in the same place in the translation. <!-- Screenshot: a callout in a note, showing the callout-syntax example. -->
 - **Do not translate command IDs, flag names, code examples, file paths, or URLs.**
 - **Leave untranslated strings blank.** If you do not know a string yet, leave it empty rather than copying the English into the translation. The plugin falls back to English for strings with no translation, so a blank string is correct and a copied English string is not.
 
