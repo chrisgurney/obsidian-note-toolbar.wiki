@@ -5,7 +5,7 @@ The source language is English. See the [project page ↗](https://crowdin.com/p
 <!-- Screenshot: the plugin Settings tab, where most of the translated strings appear. -->
 <!-- Screenshot: the Gallery browser, showing item descriptions and tooltips. -->
 
-Links marked ↗ go to pages outside this User Guide.
+Note: this Crowdin setup is new, and the full translator flow has not been walked through end to end yet. Help testing it is welcome. If anything on this page does not match what you see in Crowdin, or if any step is confusing, please say so in the [translation discussion ↗](https://github.com/chrisgurney/obsidian-note-toolbar/discussions/118).
 
 ## Join the project
 
