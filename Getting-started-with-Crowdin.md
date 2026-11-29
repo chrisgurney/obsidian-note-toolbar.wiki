@@ -2,7 +2,10 @@
 
 Note Toolbar is translated on [Crowdin ↗](https://crowdin.com/project/obsidian-note-toolbar), a website where translators work in a browser. You do not need a GitHub account to translate, and you do not need to touch code. If you can read English and write fluently in another language, you can help.
 
-The source language is English. The languages with translations so far are German, Japanese, Ukrainian, and Chinese Simplified. The strings cover three files: the plugin interface (settings, menus, notices, dialogs, and error messages), the [[Gallery]] (descriptions and tooltips for the example toolbars), and the [[command-line tool|Note Toolbar CLI]] (help text and messages).
+The source language is English. See the [project page ↗](https://crowdin.com/project/obsidian-note-toolbar) for the languages with translations. The strings cover three files: the plugin interface (settings, menus, notices, dialogs, and error messages), the [[Gallery]] (descriptions and tooltips for the example toolbars), and the [[command-line tool|Note Toolbar CLI]] (help text and messages).
+
+<!-- Screenshot: the plugin Settings tab, where most of the translated strings appear. -->
+<!-- Screenshot: the Gallery browser, showing item descriptions and tooltips. -->
 
 Links marked ↗ go to pages outside this User Guide.
 
@@ -18,6 +21,8 @@ If your language is not listed, you can request it from the project Dashboard: c
 ## Translate in the Editor
 
 The Editor shows the English source string on one side and a field for your translation on the other. Pick a string from the list, type your translation, and save it. Strings you have translated turn blue; untranslated strings stay red.
+
+<!-- Screenshot: the Crowdin Editor, showing the string list, the translation field, and the suggestions panel. -->
 
 Three things help you translate consistently:
 
@@ -39,15 +44,22 @@ These rules are specific to this plugin. They come from the glossary and the con
 - **Obsidian feature names follow Obsidian.** Where the glossary says to follow Obsidian's naming, use Obsidian's own term for your language, from [Obsidian's term dictionary ↗](https://github.com/obsidianmd/obsidian-translations/blob/master/terms.txt). That covers Properties, Bases, Daily Notes, and the Copy, Cut, Paste, Undo, and Redo commands.
 - **Register:** German uses the formal "Sie", matching the existing translations. Japanese uses polite forms. Other languages follow their existing translations.
 - **Keep labels short.** Buttons and menu items have little room. If a translation is much longer than the English, prefer a shorter wording over a literal one.
+
+<!-- Screenshot: a toolbar in a note, showing buttons and menu items with little room. -->
 - **Non-breaking spaces:** some strings contain `\u00A0`, a non-breaking space that holds two words together (product names, button labels, and the [[callout-syntax|Note Toolbar Callouts]] example). Keep it in the same place in the translation.
+
+<!-- Screenshot: a callout in a note, showing the callout-syntax example. -->
 - **Do not translate command IDs, flag names, code examples, file paths, or URLs.**
 - **Leave untranslated strings blank.** If you do not know a string yet, leave it empty rather than copying the English into the translation. The plugin falls back to English for strings with no translation, so a blank string is correct and a copied English string is not.
 
 ## What happens after you translate
 
-1. When you have finished a language, or a batch of strings, let the maintainer know by opening a [GitHub issue ↗](https://github.com/chrisgurney/obsidian-note-toolbar/issues). Title it `Translations ready for review: German`, with your language in place of German, and say what you did (new translations, a review of existing ones, or both) and flag any strings you were unsure about. If you do not have a GitHub account, use the [feedback form ↗](https://forms.gle/sa75KNAQiWTtAY4P8) instead.
-2. The maintainer reviews your translations in Crowdin and approves them. If a translation is changed or not used, it is usually because it did not fit one of the rules above, or because the English string changed.
-3. Approved translations are downloaded and included in the next plugin release that includes translation updates. The issue is closed once they have shipped.
+When you have finished a language, or a batch of strings, let the maintainer know:
+
+- **If you have a GitHub account:** open a [GitHub issue ↗](https://github.com/chrisgurney/obsidian-note-toolbar/issues) and choose the `Translations ready for review` template. It asks for the language, what you did, and any strings you were unsure about.
+- **If you do not:** use the [feedback form ↗](https://forms.gle/sa75KNAQiWTtAY4P8) instead, with the same details: the language, what you did, and any strings you were unsure about.
+
+Then the maintainer reviews your translations in Crowdin and approves them. If a translation is changed or not used, it is usually because it did not fit one of the rules above, or because the English string changed. Approved translations are downloaded and included in the next plugin release that includes translation updates. If you opened an issue, it is closed once they have shipped.
 
 Translations contributed here may also be shared with Crowdin's Global Translation Memory, where they can help other open-source projects translate the same words. That is part of using Crowdin's free plan for open-source projects.
 
