@@ -1,5 +1,3 @@
-# Getting started with Crowdin
-
 Note Toolbar is translated on [Crowdin ↗](https://crowdin.com/project/obsidian-note-toolbar), a website where translators work in a browser. You do not need a GitHub account to translate, and you do not need to touch code. If you can read English and write fluently in another language, you can help.
 
 The source language is English. See the [project page ↗](https://crowdin.com/project/obsidian-note-toolbar) for the languages with translations. The strings cover three files: the plugin interface (settings, menus, notices, dialogs, and error messages), the [[Gallery]] (descriptions and tooltips for the example toolbars), and the [[command-line tool|Note Toolbar CLI]] (help text and messages).
