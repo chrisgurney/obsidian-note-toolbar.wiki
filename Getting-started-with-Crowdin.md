@@ -36,7 +36,7 @@ Your translations are suggestions until they are approved. The maintainer review
 
 These rules are specific to this plugin. They come from the glossary and the context notes in the project.
 
-- **[[Placeholders|Variables]]:** never translate the text inside `{{...}}`, and keep the braces. For example, in `{{note_title}}`, translate nothing inside the braces. `{{count}}` is a number; use your language's plural forms instead of copying the English "(s)".
+- **Placeholders:** never translate the text inside `{{...}}`, and keep the braces. For example, in `{{note_title}}`, translate nothing inside the braces. `{{count}}` is a number; use your language's plural forms instead of copying the English "(s)".
 - **Word order:** placeholders are named, so you can move them to fit your language. If a sentence reads better with the placeholder first, put it first.
 - **Product and plugin names stay in English.** Note Toolbar, Obsidian, Dataview, Templater, JsEngine, and the other plugin names are never translated.
 - **Obsidian feature names follow Obsidian.** Where the glossary says to follow Obsidian's naming, use Obsidian's own term for your language, from [Obsidian's term dictionary ↗](https://github.com/obsidianmd/obsidian-translations/blob/master/terms.txt). That covers Properties, Bases, Daily Notes, and the Copy, Cut, Paste, Undo, and Redo commands.
