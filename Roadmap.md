@@ -6,13 +6,13 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
+- Localization: [CrowdIn ↗](https://crowdin.com/) support
 - Bug fixes and stabilization
 
 ## ✏️ Planned
 
 > _The order and content of this list is subject to change at any time._ 
 
-- Localization: [CrowdIn ↗](https://crowdin.com/) support
 - Update to the Obsidian 1.13 [declarative settings API ↗](https://docs.obsidian.md/Plugins/User+interface/Settings) (searchable)
 
 ## 🎉 Released
