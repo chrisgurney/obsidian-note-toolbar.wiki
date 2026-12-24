@@ -6,7 +6,6 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 👨‍💻 In Development
 
-- Localization: [CrowdIn ↗](https://crowdin.com/) support
 - Bug fixes and stabilization
 
 ## ✏️ Planned
@@ -17,6 +16,8 @@ Have an idea? Check out the [_Ideas_ discussion category](https://github.com/chr
 
 ## 🎉 Released
 
+- Toolbar categories in settings [`1.37`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.37.md)
+- Localization: [CrowdIn ↗](https://crowdin.com/) support [`1.36`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.36.md)
 - Script error handling/reporting improvements [`1.36`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.36.md)
 - Rules for finer-grained toolbars [`1.35`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.35.md)
 - Gallery: Add categories as toolbars in one click/tap [`1.34`](https://github.com/chrisgurney/obsidian-note-toolbar/blob/master/src/Help/Releases/en/1.34.md)
